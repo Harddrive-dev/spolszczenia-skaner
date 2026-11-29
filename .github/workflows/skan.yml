@@ -1,0 +1,44 @@
+name: Skan plików (antywirus)
+# Próba 29.11.2026: pliki spolszczeń VetSpolszczenia – ClamAV + nasz czujnik skryptów (+ opcjonalnie MalwareBazaar). Pliki NIGDY nie są uruchamiane.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Ile plików sprawdzić w tym przebiegu"
+        default: "25"
+permissions:
+  contents: write               # zapis skan-wyniki.json
+concurrency:
+  group: skan
+  cancel-in-progress: false
+jobs:
+  skan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: ClamAV (darmowy antywirus) i 7-Zip (zaglądanie do archiwów)
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq clamav 7zip > /dev/null || sudo apt-get install -y -qq clamav p7zip-full > /dev/null
+          sudo systemctl stop clamav-freshclam 2>/dev/null || true
+          sudo freshclam --quiet || sudo freshclam
+      - name: Skanuj
+        run: node skan.mjs
+        env:
+          MB_KLUCZ: ${{ secrets.MB_KLUCZ }}   # opcjonalnie: MalwareBazaar (abuse.ch)
+          LIMIT: ${{ inputs.limit }}
+      - name: Zapisz wyniki
+        if: always()
+        run: |
+          git config user.name "spolszczenia-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add skan-wyniki.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Wyniki skanu plików"
+            git pull --rebase -q || true
+            git push
+          fi

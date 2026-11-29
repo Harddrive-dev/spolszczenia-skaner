@@ -1,0 +1,258 @@
+// Sprawdzanie plików spolszczeń antywirusem (29.11.2026, próba na VetSpolszczenia).
+// Dla każdego projektu z linkiem do pliku: znajdź bezpośredni plik (GitHub, Google Drive, Pixeldrain, MediaFire, zwykły link),
+// ściągnij go do folderu tymczasowego (NIGDY nie uruchamiamy plików), policz „odcisk” SHA-256, sprawdź:
+//   1) ClamAV (darmowy antywirus na serwerze GitHuba, bez limitów, wolno też przy zarabianiu),
+//   2) NASZ CZUJNIK: zaglądamy do archiwum (7-Zip), czytamy skrypty (.bat .ps1 .py .vbs …) i szukamy groźnych działań
+//      (ukryty kod, autostart, wyłączanie antywirusa, ściąganie z obcych stron) + opis zwykłym językiem, co robi instalator,
+//   3) (opcjonalnie) MalwareBazaar po odcisku – gdy jest sekret MB_KLUCZ,
+// VirusTotal świadomie NIE jest używany automatem (darmowy klucz nie wolno używać przy zarabianiu na stronie) –
+// na stronie gry jest tylko podpowiedź, jak każdy może sam sprawdzić plik na virustotal.com.
+// Werdykt: 🔴 zagrożenie (ClamAV / MalwareBazaar / groźne działanie w skrypcie), 🟡 do sprawdzenia, 🟢 czysto.
+// Wyniki: skan-wyniki.json (klucz „vet:<id>”). Plik jest usuwany zaraz po sprawdzeniu.
+// Ustawienia (zmienne): MB_KLUCZ (opcjonalny sekret), LIMIT (ile plików na przebieg, domyślnie 25), ODNOW_DNI (po ilu dniach sprawdzić ponownie, 30).
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import crypto from "node:crypto";
+import { execFileSync } from "node:child_process";
+
+// Osobne, publiczne repozytorium bez żadnych kluczy (29.11): nawet gdyby złośliwe archiwum wykorzystało błąd w 7-Zip / ClamAV,
+// nie ma tu nic, co dotyka strony GryPoPolsku.pl ani głównego bota.
+const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
+const VET_API = "https://vetspolszczenia.pl/api/projects";
+const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
+const LIMIT = Math.max(1, +process.env.LIMIT || 25);
+const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
+const MAKS_ROZMIAR = 650 * 1024 * 1024;             // większych paczek nie ściągamy
+const spij = ms => new Promise(r => setTimeout(r, ms));
+const dzis = () => new Date().toISOString().slice(0, 10);
+
+// ---------- skąd wziąć sam plik ----------
+const ROZSZ = /\.(zip|rar|7z|exe|msi|xdelta|ppf|ips|bps|pak|tar|gz)(\?|#|$)/i;
+export function rozwiaz(url) {
+  let u; try { u = new URL(url); } catch { return { blad: "zły adres" }; }
+  const h = u.hostname.replace(/^www\./, "");
+  if (h === "mega.nz" || h === "mega.co.nz") return { blad: "Mega (pliki szyfrowane – nie da się sprawdzić automatem)" };
+  if (/(^|\.)drive\.google\.com$/.test(h) || h === "drive.usercontent.google.com") {
+    const id = (u.pathname.match(/\/file\/d\/([\w-]{10,})/) || [])[1] || u.searchParams.get("id");
+    if (u.pathname.includes("/folders/")) return { blad: "folder Google Drive (nie pojedynczy plik)" };
+    return id ? { adres: `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`, rodzaj: "Google Drive" } : { blad: "Google Drive bez numeru pliku" };
+  }
+  if (h === "pixeldrain.com") {
+    const id = (u.pathname.match(/\/(?:u|api\/file)\/([\w-]+)/) || [])[1];
+    return id ? { adres: `https://pixeldrain.com/api/file/${id}?download`, rodzaj: "Pixeldrain" } : { blad: "Pixeldrain bez numeru pliku" };
+  }
+  if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
+  if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
+  return { adres: url, rodzaj: ROZSZ.test(u.pathname) ? "bezpośredni link" : "strona", strona: !ROZSZ.test(u.pathname) };
+}
+// strona (np. MediaFire albo strona autora) – szukamy na niej linku do archiwum
+export function linkZeStrony(html, baza) {
+  const mf = String(html).match(/href="(https:\/\/download\d*\.mediafire\.com\/[^"]+)"/i);
+  if (mf) return mf[1];
+  for (const m of String(html).matchAll(/href="([^"]+)"/gi)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, "&"), baza); } catch { continue; }
+    if (ROZSZ.test(u.pathname)) return u.href;
+  }
+  return "";
+}
+
+async function sciagnij(adres, cel) {
+  const r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const typ = r.headers.get("content-type") || "";
+  const dlugosc = +r.headers.get("content-length") || 0;
+  if (dlugosc > MAKS_ROZMIAR) { r.body?.cancel(); throw new Error(`plik za duży (${Math.round(dlugosc / 1048576)} MB)`); }
+  if (/text\/html/i.test(typ)) return { html: await r.text(), koniec: r.url };
+  const nazwa = decodeURIComponent(((r.headers.get("content-disposition") || "").match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i) || [])[1] || new URL(r.url).pathname.split("/").pop() || "plik");
+  const skrot = crypto.createHash("sha256");
+  let ile = 0;
+  const fd = fs.openSync(cel, "w");
+  try {
+    for await (const k of r.body) {                    // zapis kawałkami, bez trzymania całego pliku w pamięci
+      ile += k.length;
+      if (ile > MAKS_ROZMIAR) throw new Error("plik za duży (ponad 650 MB)");
+      skrot.update(k); fs.writeSync(fd, k);
+    }
+  } finally { fs.closeSync(fd); }
+  return { nazwa, rozmiar: ile, sha256: skrot.digest("hex") };
+}
+
+// ---------- ClamAV ----------
+function clam(plik) {
+  try { execFileSync("clamscan", ["--no-summary", "--infected", "--max-filesize=700M", "--max-scansize=2000M", plik], { stdio: "pipe", timeout: 10 * 60000 }); return { wynik: "czysty" }; }
+  catch (e) {
+    if (e.code === "ENOENT") return { wynik: "brak ClamAV" };
+    const out = String(e.stdout || "");
+    if (e.status === 1) return { wynik: "ZAGROŻENIE", nazwa: (out.match(/:\s*(.+?)\s+FOUND/) || [])[1] || "?" };
+    return { wynik: "błąd", opis: String(e.stderr || e.message).trim().slice(0, 120) };
+  }
+}
+
+// ---------- nasz czujnik: co jest w archiwum i co robią skrypty ----------
+const SKRYPTY = /\.(bat|cmd|ps1|psm1|vbs|vbe|js|jse|wsf|hta|py|pyw|reg|sh)$/i;
+const ZAUFANE = /(^|\.)(github\.com|githubusercontent\.com|python\.org|pythonhosted\.org|pypi\.org|grypopolsku\.pl|vetspolszczenia\.pl|grajpopolsku\.pl|bazarowespolszczenia\.pl|bazaspolszczen\.pl|microsoft\.com|steampowered\.com|nexusmods\.com)$/i;
+// [poziom, opis, wzorzec]  –  "red" = groźne działanie, "yel" = do sprawdzenia, "info" = tylko do opisu „co robi instalator”
+const REGULY = [
+  ["red", "ukryty, zakodowany kod PowerShella (-EncodedCommand)", /powershell[^\n]*\s-(e|ec|enc|encodedcommand)\s+[A-Za-z0-9+/=]{20,}/i],
+  ["red", "rozkodowuje i uruchamia ukryty kod (base64 + uruchomienie)", /(FromBase64String|b64decode|atob)\s*\([^\n]{0,200}(Invoke-Expression|\biex\b|exec\(|eval\(|marshal\.loads|Start-Process)|(Invoke-Expression|\biex\b|exec\(|eval\()[^\n]{0,80}(FromBase64String|b64decode|zlib\.decompress|marshal\.loads)/i],
+  ["red", "uruchamia kod prosto z internetu (DownloadString / iwr | iex)", /(DownloadString|DownloadData)\s*\(|(iwr|irm|Invoke-WebRequest|Invoke-RestMethod)[^\n|]{0,200}\|\s*(iex|Invoke-Expression)/i],
+  ["red", "wyłącza antywirusa albo dodaje wyjątek w Windows Defender", /Add-MpPreference|Set-MpPreference[^\n]*Disable|DisableRealtimeMonitoring|DisableAntiSpyware/i],
+  ["red", "dopisuje się do autostartu Windows", /CurrentVersion\\Run(Once)?\b|\\Start Menu\\Programs\\Startup|shell:startup|%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Startup/i],
+  ["red", "tworzy zaplanowane zadanie Windows", /schtasks(\.exe)?\s+\/create|Register-ScheduledTask/i],
+  ["red", "usuwa kopie zapasowe systemu albo wyłącza UAC", /vssadmin[^\n]*delete\s+shadows|EnableLUA[^\n]*\b0\b|bcdedit[^\n]*recoveryenabled/i],
+  ["red", "ściąga pliki narzędziem często używanym przez wirusy (certutil / bitsadmin / mshta)", /certutil(\.exe)?[^\n]*-urlcache|bitsadmin(\.exe)?[^\n]*\/transfer|mshta(\.exe)?\s+["']?https?:/i],
+  ["yel", "uruchamia PowerShella w ukrytym oknie", /powershell[^\n]*-(w|win|window|windowstyle)\s+hidden/i],
+  ["info", "prosi o uprawnienia administratora", /-Verb\s+RunAs|\brunas\b|elevate\.exe|ShellExecute[^\n]*runas/i],
+  ["info", "instaluje program po cichu (bez okienek)", /\/(quiet|silent|verysilent|qn)\b|InstallAllUsers=/i],
+];
+const ADRES_W_KODZIE = /https?:\/\/[^\s"'`<>)\]]+/gi;
+function siedem() { for (const k of ["7zz", "7z"]) { try { execFileSync(k, ["i"], { stdio: "ignore" }); return k; } catch { /* brak */ } } return ""; }
+const SZ = siedem();
+function zawartosc(plik) {
+  if (SZ) {
+    const out = execFileSync(SZ, ["l", "-slt", "-p-", plik], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 120000 });
+    const wpisy = out.split(/\n\n/).map(b => Object.fromEntries(b.split("\n").map(l => l.split(" = ")).filter(x => x.length === 2)))
+      .filter(w => w.Path && w.Size !== undefined && w.Folder !== "+");
+    return wpisy.slice(1).map(w => ({ nazwa: w.Path, rozmiar: +w.Size || 0, haslo: w.Encrypted === "+" }));
+  }
+  const out = execFileSync("unzip", ["-Z1", plik], { encoding: "utf8", maxBuffer: 64 << 20 });   // zapas bez 7-Zip (tylko ZIP)
+  return out.split("\n").filter(n => n && !n.endsWith("/")).map(n => ({ nazwa: n, rozmiar: 0, haslo: false }));
+}
+function wyciagnijTekst(plik, nazwa) {
+  const args = SZ ? [SZ, ["e", "-so", "-p-", plik, nazwa]] : ["unzip", ["-p", plik, nazwa]];
+  return execFileSync(args[0], args[1], { maxBuffer: 2 << 20, timeout: 60000 }).toString("utf8");
+}
+export function ocenSkrypt(tekst) {
+  const znalezione = [];
+  const info = [];
+  for (const [poziom, opis, wz] of REGULY) if (wz.test(tekst)) (poziom === "info" ? info : znalezione).push({ poziom, opis });
+  const hosty = [...new Set([...tekst.matchAll(ADRES_W_KODZIE)].map(m => { try { return new URL(m[0]).hostname.replace(/^www\./, ""); } catch { return ""; } }).filter(Boolean))];
+  const sciaga = /Invoke-WebRequest|\biwr\b|curl(\.exe)?\s|wget\s|urlretrieve|urlopen|requests\.get|WebClient|Start-BitsTransfer/i.test(tekst);
+  const obce = hosty.filter(h => !ZAUFANE.test(h) && !/^(127\.|localhost)/.test(h));
+  if (sciaga && obce.length) znalezione.push({ poziom: "yel", opis: `ściąga pliki z mniej znanych stron: ${obce.slice(0, 3).join(", ")}` });
+  const opis = [];
+  if (sciaga) opis.push(`ściąga pliki${hosty.length ? " z: " + hosty.slice(0, 3).join(", ") : ""}`);
+  if (/python\.org\/ftp\/python/i.test(tekst)) opis.push("instaluje Pythona z oficjalnej strony python.org");
+  if (/pip["']?,?\s*["']?install|-m\s+pip\s+install/i.test(tekst)) opis.push("doinstalowuje biblioteki Pythona (pip)");
+  if (/Expand-Archive|zipfile|7z(\.exe)?\s+x|tar\s+-x/i.test(tekst)) opis.push("rozpakowuje archiwum");
+  if (/steamapps|SteamPath|Valve\\Steam/i.test(tekst)) opis.push("szuka folderu gry w bibliotece Steam");
+  opis.push(...info.map(x => x.opis));
+  return { znalezione, opis };
+}
+export function czujnik(plik, nazwaPliku) {
+  const wynik = { znalezione: [], opis: [], pliki: 0, exe: 0, skrypty: 0, archiwa: 0, haslo: false };
+  const dodajZ = (z, skad) => { for (const x of z) if (!wynik.znalezione.some(y => y.opis === x.opis)) wynik.znalezione.push({ ...x, plik: skad }); };
+  let lista;
+  if (/\.(zip|rar|7z|tar|gz)$/i.test(nazwaPliku) || SZ) { try { lista = zawartosc(plik); } catch { lista = null; } }
+  if (!lista) {                                            // nie archiwum – sam plik (np. instalator .exe albo skrypt)
+    if (SKRYPTY.test(nazwaPliku)) { const o = ocenSkrypt(fs.readFileSync(plik, "utf8")); dodajZ(o.znalezione, nazwaPliku); wynik.opis.push(...o.opis); wynik.skrypty = 1; }
+    if (/\.(exe|msi)$/i.test(nazwaPliku)) { wynik.exe = 1; wynik.opis.push("to instalator .exe – sprawdza go tylko ClamAV"); }
+    wynik.opis = [...new Set(wynik.opis)]; return wynik;
+  }
+  wynik.pliki = lista.length;
+  for (const f of lista) {
+    const n = f.nazwa.split(/[\\/]/).pop();
+    if (f.haslo) wynik.haslo = true;
+    if (/\.(exe|msi|dll|scr|com|pif)$/i.test(n)) wynik.exe++;
+    if (/\.(zip|rar|7z)$/i.test(n)) wynik.archiwa++;
+    if (/\.(txt|pdf|doc|docx|jpg|png|mp3|mp4)\.(exe|scr|bat|cmd|com|pif|vbs|js)$/i.test(n)) dodajZ([{ poziom: "red", opis: `plik udaje dokument (podwójne rozszerzenie): ${n}` }], n);
+    if (/\.(scr|pif|hta|lnk|jar)$/i.test(n)) dodajZ([{ poziom: "yel", opis: `nietypowy plik w paczce: ${n}` }], n);
+    if (SKRYPTY.test(n) && f.rozmiar <= 1048576 && !f.haslo) {
+      wynik.skrypty++;
+      try { const o = ocenSkrypt(wyciagnijTekst(plik, f.nazwa)); dodajZ(o.znalezione, n); wynik.opis.push(...o.opis); } catch { /* nieczytelny – pomijamy */ }
+    }
+  }
+  if (wynik.haslo) wynik.znalezione.push({ poziom: "yel", opis: "archiwum na hasło – zawartości nie dało się sprawdzić" });
+  if (wynik.archiwa) wynik.opis.push(`w środku są kolejne archiwa (${wynik.archiwa}) – ich zawartość sprawdza tylko ClamAV`);
+  if (wynik.exe) wynik.opis.push(`zawiera programy .exe/.dll (${wynik.exe}) – sprawdza je ClamAV`);
+  wynik.opis = [...new Set(wynik.opis)];
+  return wynik;
+}
+
+// ---------- MalwareBazaar (abuse.ch): czy ktoś już zgłosił ten plik jako złośliwy ----------
+async function malwareBazaar(sha) {
+  const r = await fetch("https://mb-api.abuse.ch/api/v1/", { method: "POST", headers: { "Auth-Key": process.env.MB_KLUCZ, "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ query: "get_info", hash: sha }), signal: AbortSignal.timeout(60000) });
+  const d = await r.json().catch(() => ({}));
+  if (d.query_status === "hash_not_found" || d.query_status === "no_results") return { wynik: "nieznany (dobrze)" };
+  if (d.query_status === "ok") return { wynik: "ZNANY WIRUS", nazwa: (d.data?.[0]?.signature) || "?" };
+  return { wynik: "błąd", opis: String(d.query_status || r.status) };
+}
+const werdykt = w => {
+  if (w.blad) return "✗";
+  if (w.clam?.wynik === "ZAGROŻENIE" || w.mb?.wynik === "ZNANY WIRUS" || w.czujnik?.znalezione.some(z => z.poziom === "red")) return "🔴";
+  if (w.czujnik?.znalezione.length || w.clam?.wynik !== "czysty") return "🟡";
+  return "🟢";
+};
+
+// ---------- przebieg ----------
+async function main() {
+  const wyniki = fs.existsSync(PLIK_WYNIKOW) ? JSON.parse(fs.readFileSync(PLIK_WYNIKOW, "utf8")) : { pliki: {} };
+  const r = await fetch(process.env.VET_ADRES || VET_API, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`Vet API HTTP ${r.status}`);
+  const d = await r.json();
+  const lista = (Array.isArray(d) ? d : d.projects || []).map(v => {
+    let linki = v.linki; if (typeof linki === "string") { try { linki = JSON.parse(linki); } catch { linki = []; } }
+    return { id: String(v.id), gra: String(v.gra || "").trim(), wersja: String(v.wersja_tlumaczenia || "").trim(), link: String(v.link || "") || ((Array.isArray(linki) ? linki : []).find(l => l && l.url) || {}).url || "" };
+  }).filter(p => p.id && p.link);
+
+  const teraz = Date.now();
+  const doZrobienia = lista.filter(p => {
+    const w = wyniki.pliki[`vet:${p.id}`];
+    if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
+    if (w.blad && teraz - Date.parse(w.sprawdzono) > 7 * 864e5) return true;              // błąd – spróbuj za tydzień
+    return !w.blad && teraz - Date.parse(w.sprawdzono) > ODNOW_DNI * 864e5;
+  }).slice(0, LIMIT);
+  console.log(`Vet: ${lista.length} projektów z linkiem, w tym przebiegu sprawdzam ${doZrobienia.length}.`);
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skan-"));
+  for (const p of doZrobienia) {
+    const klucz = `vet:${p.id}`, stary = wyniki.pliki[klucz] || {};
+    const w = { gra: p.gra, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString() };
+    try {
+      {
+        const roz = rozwiaz(p.link);
+        if (roz.blad) throw new Error(roz.blad);
+        w.zrodlo = roz.rodzaj;
+        const cel = path.join(tmp, "plik");
+        let s = await sciagnij(roz.adres, cel);
+        if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik
+          const dalej = linkZeStrony(s.html, s.koniec);
+          if (!dalej) throw new Error(`${roz.rodzaj}: strona bez bezpośredniego pliku`);
+          s = await sciagnij(dalej, cel);
+          if (s.html) throw new Error(`${roz.rodzaj}: zamiast pliku znowu strona`);
+        }
+        Object.assign(w, { plik: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
+        w.clam = clam(cel);
+        try { w.czujnik = czujnik(cel, s.nazwa); } catch (e) { w.czujnik = { znalezione: [{ poziom: "yel", opis: "nie udało się zajrzeć do środka: " + String(e.message || e).slice(0, 80) }], opis: [] }; }
+        if (process.env.MB_KLUCZ) try { w.mb = await malwareBazaar(s.sha256); } catch (e) { w.mb = { wynik: "błąd", opis: String(e.message || e).slice(0, 80) }; }
+        fs.rmSync(cel, { force: true });
+      }
+    } catch (e) { w.blad = String(e.message || e).slice(0, 160); }
+    w.werdykt = werdykt(w);
+    wyniki.pliki[klucz] = w;
+    fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
+    console.log(`${w.werdykt} ${p.gra}: ${w.blad || `${w.plik} (${Math.round(w.rozmiar / 1048576)} MB) · ClamAV: ${w.clam?.wynik}${w.clam?.nazwa ? " " + w.clam.nazwa : ""}`
+      + ` · czujnik: ${w.czujnik?.znalezione?.length ? w.czujnik.znalezione.map(z => (z.poziom === "red" ? "‼ " : "") + z.opis).join("; ") : "nic podejrzanego"}`
+      + (w.mb ? ` · MalwareBazaar: ${w.mb.wynik}` : "")
+      + (w.czujnik?.opis?.length ? `\n     co robi: ${w.czujnik.opis.join("; ")}` : "")}`);
+  }
+  fs.rmSync(tmp, { recursive: true, force: true });
+
+  // podsumowanie (widoczne w GitHub → Actions → przebieg)
+  const wsz = Object.entries(wyniki.pliki).filter(([k]) => k.startsWith("vet:")).map(([, w]) => w);
+  const ile = f => wsz.filter(f).length;
+  const md = [`## Skan plików – VetSpolszczenia (${dzis()})`, "",
+    `- sprawdzone pliki: **${ile(w => !w.blad)}** z ${lista.length} projektów z linkiem`,
+    `- 🟢 czysto: ${ile(w => w.werdykt === "🟢")}`,
+    `- 🟡 do sprawdzenia: ${ile(w => w.werdykt === "🟡")}`,
+    `- 🔴 zagrożenie: ${ile(w => w.werdykt === "🔴")}`,
+    `- ✗ nie dało się sprawdzić: ${ile(w => w.blad)}`, "",
+    "| | Gra | Co znaleziono | Co robi instalator |", "|---|---|---|---|",
+    ...wsz.filter(w => w.werdykt !== "🟢").map(w => `| ${w.werdykt} | ${w.gra} | ${w.blad || [w.clam?.wynik !== "czysty" ? "ClamAV: " + w.clam?.wynik + (w.clam?.nazwa ? " " + w.clam.nazwa : "") : "", w.mb?.wynik === "ZNANY WIRUS" ? "MalwareBazaar: " + w.mb.nazwa : "", ...(w.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; ")} | ${(w.czujnik?.opis || []).join("; ")} |`)].join("\n");
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + "\n");
+  console.log("\n" + md);
+}
+
+if (process.argv[1] && process.argv[1].endsWith("skan.mjs")) main().catch(e => { console.error("Skan:", e.message || e); process.exit(1); });
