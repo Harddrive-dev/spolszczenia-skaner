@@ -6,6 +6,12 @@ on:
       limit:
         description: "Ile plików sprawdzić w tym przebiegu"
         default: "25"
+      zrodlo:
+        description: "Skąd brać spolszczenia: vet albo bazarowe"
+        default: "vet"
+      autor:
+        description: "Tylko spolszczenia tego autora (np. bearded1305) – puste = wszystkie"
+        default: ""
 permissions:
   contents: write               # zapis skan-wyniki.json
 concurrency:
@@ -31,6 +37,8 @@ jobs:
         env:
           MB_KLUCZ: ${{ secrets.MB_KLUCZ }}   # opcjonalnie: MalwareBazaar (abuse.ch)
           LIMIT: ${{ inputs.limit }}
+          ZRODLO: ${{ inputs.zrodlo }}
+          AUTOR: ${{ inputs.autor }}
       - name: Zapisz wyniki
         if: always()
         run: |

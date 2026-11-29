@@ -8,7 +8,7 @@
 // VirusTotal świadomie NIE jest używany automatem (darmowy klucz nie wolno używać przy zarabianiu na stronie) –
 // na stronie gry jest tylko podpowiedź, jak każdy może sam sprawdzić plik na virustotal.com.
 // Werdykt: 🔴 zagrożenie (ClamAV / MalwareBazaar / groźne działanie w skrypcie), 🟡 do sprawdzenia, 🟢 czysto.
-// Wyniki: skan-wyniki.json (klucz „vet:<id>”). Plik jest usuwany zaraz po sprawdzeniu.
+// Wyniki: skan-wyniki.json (klucz „vet:<id>” albo „bz:<slug>” dla Bazarowych). Plik jest usuwany zaraz po sprawdzeniu.
 // Ustawienia (zmienne): MB_KLUCZ (opcjonalny sekret), LIMIT (ile plików na przebieg, domyślnie 25), ODNOW_DNI (po ilu dniach sprawdzić ponownie, 30).
 import fs from "node:fs";
 import os from "node:os";
@@ -20,6 +20,7 @@ import { execFileSync } from "node:child_process";
 // nie ma tu nic, co dotyka strony GryPoPolsku.pl ani głównego bota.
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const VET_API = "https://vetspolszczenia.pl/api/projects";
+const BZ_API = "https://bazarowespolszczenia.pl/api/games?sort=date";
 const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
 const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
@@ -237,28 +238,47 @@ const werdykt = w => {
 // ---------- przebieg ----------
 async function main() {
   const wyniki = fs.existsSync(PLIK_WYNIKOW) ? JSON.parse(fs.readFileSync(PLIK_WYNIKOW, "utf8")) : { pliki: {} };
-  const r = await fetch(process.env.VET_ADRES || VET_API, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
-  if (!r.ok) throw new Error(`Vet API HTTP ${r.status}`);
-  const d = await r.json();
-  const lista = (Array.isArray(d) ? d : d.projects || []).map(v => {
-    let linki = v.linki; if (typeof linki === "string") { try { linki = JSON.parse(linki); } catch { linki = []; } }
-    return { id: String(v.id), gra: String(v.gra || "").trim(), wersja: String(v.wersja_tlumaczenia || "").trim(), link: String(v.link || "") || ((Array.isArray(linki) ? linki : []).find(l => l && l.url) || {}).url || "" };
-  }).filter(p => p.id && p.link);
+  // źródło: VetSpolszczenia (domyślnie) albo Bazarowe Spolszczenia (29.11); AUTOR = tylko spolszczenia danego autora (np. bearded1305)
+  const ZRODLO = (process.env.ZRODLO || "vet").toLowerCase().startsWith("baz") ? "bz" : "vet";
+  const AUTOR = String(process.env.AUTOR || "").trim().toLowerCase();
+  const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : "VetSpolszczenia";
+  let lista;
+  if (ZRODLO === "bz") {
+    const r = await fetch(BZ_API, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error(`Bazarowe API HTTP ${r.status}`);
+    const d = await r.json();
+    lista = (Array.isArray(d) ? d : d.games || []).map(v => {
+      let link = String(v.download_url || "").trim();
+      if (link) { try { link = new URL(link, "https://bazarowespolszczenia.pl/").href; } catch { link = ""; } }
+      return { klucz: `bz:${String(v.slug || "").toLowerCase()}`, gra: String(v.title || "").trim(), autor: String(v.author || "").trim(),
+        wersja: String(v.version || v.last_update_at || v.updated_at || "").trim().slice(0, 40), link };
+    }).filter(p => p.klucz !== "bz:" && p.link);
+  } else {
+    const r = await fetch(process.env.VET_ADRES || VET_API, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error(`Vet API HTTP ${r.status}`);
+    const d = await r.json();
+    lista = (Array.isArray(d) ? d : d.projects || []).map(v => {
+      let linki = v.linki; if (typeof linki === "string") { try { linki = JSON.parse(linki); } catch { linki = []; } }
+      return { klucz: `vet:${String(v.id)}`, gra: String(v.gra || "").trim(), autor: String(v.przygotowal?.nick || v.ekipa?.nazwa || "").trim(),
+        wersja: String(v.wersja_tlumaczenia || "").trim(), link: String(v.link || "") || ((Array.isArray(linki) ? linki : []).find(l => l && l.url) || {}).url || "" };
+    }).filter(p => p.klucz !== "vet:" && p.link);
+  }
+  if (AUTOR) lista = lista.filter(p => p.autor.toLowerCase().includes(AUTOR));
 
   const teraz = Date.now();
   const doZrobienia = lista.filter(p => {
-    const w = wyniki.pliki[`vet:${p.id}`];
+    const w = wyniki.pliki[p.klucz];
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
     if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
     if (w.blad && teraz - Date.parse(w.sprawdzono) > 7 * 864e5) return true;              // błąd – spróbuj za tydzień
     return !w.blad && teraz - Date.parse(w.sprawdzono) > ODNOW_DNI * 864e5;
   }).slice(0, LIMIT);
-  console.log(`Vet: ${lista.length} projektów z linkiem, w tym przebiegu sprawdzam ${doZrobienia.length}.`);
+  console.log(`${NAZWA_ZR}${AUTOR ? " (autor: " + AUTOR + ")" : ""}: ${lista.length} projektów z linkiem, w tym przebiegu sprawdzam ${doZrobienia.length}.`);
 
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skan-"));
   for (const p of doZrobienia) {
-    const klucz = `vet:${p.id}`, stary = wyniki.pliki[klucz] || {};
-    const w = { gra: p.gra, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
+    const klucz = p.klucz, stary = wyniki.pliki[klucz] || {};
+    const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
     try {
       {
         const roz = rozwiaz(p.link);
@@ -307,9 +327,10 @@ async function main() {
   fs.rmSync(tmp, { recursive: true, force: true });
 
   // podsumowanie (widoczne w GitHub → Actions → przebieg)
-  const wsz = Object.entries(wyniki.pliki).filter(([k]) => k.startsWith("vet:")).map(([, w]) => w);
+  const klucze = new Set(lista.map(p => p.klucz));
+  const wsz = Object.entries(wyniki.pliki).filter(([k]) => klucze.has(k)).map(([, w]) => w);
   const ile = f => wsz.filter(f).length;
-  const md = [`## Skan plików – VetSpolszczenia (${dzis()})`, "",
+  const md = [`## Skan plików – ${NAZWA_ZR}${AUTOR ? " – " + AUTOR : ""} (${dzis()})`, "",
     `- sprawdzone pliki: **${ile(w => !w.blad)}** z ${lista.length} projektów z linkiem`,
     `- 🟢 czysto: ${ile(w => w.werdykt === "🟢")}`,
     `- 🟡 do sprawdzenia: ${ile(w => w.werdykt === "🟡")}`,
