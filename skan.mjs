@@ -25,7 +25,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 650 * 1024 * 1024;             // większych paczek nie ściągamy
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 2;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 3;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -35,9 +35,8 @@ export function rozwiaz(url) {
   const h = u.hostname.replace(/^www\./, "");
   if (h === "mega.nz" || h === "mega.co.nz") {
     // publiczny link Mega ma klucz do odszyfrowania po „#” – ściągamy go zwykłym, publicznym API (megatools), jak przeglądarka
-    if (/\/folder\/|#F!/.test(url)) return { blad: "folder Mega (nie pojedynczy plik)" };
     if (!/#./.test(url)) return { blad: "link Mega bez klucza (#…) – nie da się otworzyć" };
-    return { adres: url, rodzaj: "Mega", mega: true };
+    return { adres: url, rodzaj: /\/folder\/|#F!/.test(url) ? "Mega (folder)" : "Mega", mega: true };
   }
   if (/(^|\.)drive\.google\.com$/.test(h) || h === "drive.usercontent.google.com") {
     const id = (u.pathname.match(/\/file\/d\/([\w-]{10,})/) || [])[1] || u.searchParams.get("id");
@@ -89,7 +88,12 @@ async function sciagnij(adres, cel) {
   return { nazwa, rozmiar: ile, sha256: skrot.digest("hex") };
 }
 
-// Mega: megatools ściąga i odszyfrowuje plik z publicznego linku; potem liczymy odcisk z gotowego pliku
+// Mega: megatools ściąga i odszyfrowuje plik albo cały folder z publicznego linku; potem liczymy odciski gotowych plików
+const odcisk = plik => {
+  const skrot = crypto.createHash("sha256"), fd = fs.openSync(plik, "r"), buf = Buffer.alloc(1 << 20);
+  try { let n; while ((n = fs.readSync(fd, buf, 0, buf.length, null)) > 0) skrot.update(buf.subarray(0, n)); } finally { fs.closeSync(fd); }
+  return skrot.digest("hex");
+};
 function sciagnijMega(adres, folder) {
   fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
   try { execFileSync("megatools", ["dl", "--no-progress", "--path", folder, adres], { stdio: "pipe", timeout: 20 * 60000 }); }
@@ -97,15 +101,14 @@ function sciagnijMega(adres, folder) {
     if (e.code === "ENOENT") throw new Error("brak programu megatools");
     throw new Error("Mega: " + String(e.stderr || e.message).trim().split("\n").pop().slice(0, 120));
   }
-  const pliki = fs.readdirSync(folder).filter(n => fs.statSync(path.join(folder, n)).isFile());
-  if (pliki.length !== 1) throw new Error(`Mega: zamiast jednego pliku jest ${pliki.length}`);
-  const cel = path.join(folder, pliki[0]);
-  const rozmiar = fs.statSync(cel).size;
-  if (rozmiar > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(rozmiar / 1048576)} MB)`);
-  const skrot = crypto.createHash("sha256");
-  const fd = fs.openSync(cel, "r"), buf = Buffer.alloc(1 << 20);
-  try { let n; while ((n = fs.readSync(fd, buf, 0, buf.length, null)) > 0) skrot.update(buf.subarray(0, n)); } finally { fs.closeSync(fd); }
-  return { nazwa: pliki[0], rozmiar, sha256: skrot.digest("hex"), sciezka: cel };
+  const pliki = [];
+  const przejdz = d => { for (const n of fs.readdirSync(d)) { const p = path.join(d, n); const st = fs.statSync(p); if (st.isDirectory()) przejdz(p); else pliki.push({ sciezka: p, nazwa: path.relative(folder, p), rozmiar: st.size }); } };
+  przejdz(folder);
+  if (!pliki.length) throw new Error("Mega: pusty folder");
+  const razem = pliki.reduce((a, f) => a + f.rozmiar, 0);
+  if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych (${Math.round(razem / 1048576)} MB)`);
+  for (const f of pliki) f.sha256 = odcisk(f.sciezka);
+  return pliki;
 }
 
 // ---------- ClamAV ----------
@@ -248,8 +251,23 @@ async function main() {
         w.zrodlo = roz.rodzaj;
         let cel = path.join(tmp, "plik");
         let s;
-        if (roz.mega) { s = sciagnijMega(roz.adres, path.join(tmp, "mega")); cel = s.sciezka; }
-        else s = await sciagnij(roz.adres, cel);
+        if (roz.mega) {                                        // Mega: jeden plik albo cały folder – sprawdzamy każdy plik
+          const pliki = sciagnijMega(roz.adres, path.join(tmp, "mega"));
+          Object.assign(w, { plik: pliki.length === 1 ? pliki[0].nazwa : `${pliki.length} plików (${pliki.map(f => f.nazwa).slice(0, 3).join(", ")}${pliki.length > 3 ? "…" : ""})`,
+            rozmiar: pliki.reduce((a, f) => a + f.rozmiar, 0), sha256: pliki.length === 1 ? pliki[0].sha256 : "", pliki: pliki.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 })) });
+          const clamy = pliki.map(f => clam(f.sciezka));
+          w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
+          const cz = { znalezione: [], opis: [] };
+          for (const f of pliki) {
+            try { const c = czujnik(f.sciezka, f.nazwa); for (const z of c.znalezione) if (!cz.znalezione.some(y => y.opis === z.opis)) cz.znalezione.push(z); cz.opis.push(...c.opis); }
+            catch (e) { cz.znalezione.push({ poziom: "yel", opis: `nie udało się zajrzeć do ${f.nazwa}` }); }
+          }
+          cz.opis = [...new Set(cz.opis)]; w.czujnik = cz;
+          if (process.env.MB_KLUCZ) for (const f of pliki) { try { const m = await malwareBazaar(f.sha256); if (!w.mb || m.wynik === "ZNANY WIRUS") w.mb = m; } catch { /* pomijamy */ } }
+          fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
+          throw { gotowe: true };                              // koniec dla Mega – reszta poniżej jest dla zwykłych plików
+        }
+        s = await sciagnij(roz.adres, cel);
         if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik
           const dalej = linkZeStrony(s.html, s.koniec);
           if (!dalej) throw new Error(`${roz.rodzaj}: strona bez bezpośredniego pliku`);
@@ -262,7 +280,7 @@ async function main() {
         if (process.env.MB_KLUCZ) try { w.mb = await malwareBazaar(s.sha256); } catch (e) { w.mb = { wynik: "błąd", opis: String(e.message || e).slice(0, 80) }; }
         fs.rmSync(cel, { force: true }); fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
       }
-    } catch (e) { w.blad = String(e.message || e).slice(0, 160); }
+    } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
     wyniki.pliki[klucz] = w;
     fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
