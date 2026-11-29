@@ -26,7 +26,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 4;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 5;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -51,6 +51,10 @@ export function rozwiaz(url) {
   if (h === "dropbox.com" || h === "dl.dropboxusercontent.com") {
     u.searchParams.set("dl", "1");                       // dl=1 = od razu plik (a przy folderze – cały folder jako ZIP) zamiast strony podglądu
     return { adres: u.href, rodzaj: /\/scl\/fo\/|\/sh\//.test(u.pathname) ? "Dropbox (folder)" : "Dropbox" };
+  }
+  if (/(^|\.)pcloud\.(link|com)$/.test(h)) {               // pCloud: publiczne API zwraca adres pliku (jak przycisk „Pobierz”); e.pcloud.link = serwery w UE
+    const code = u.searchParams.get("code");
+    return code ? { pcloud: `https://${h.startsWith("e.") ? "eapi" : "api"}.pcloud.com/getpublinkdownload?code=${encodeURIComponent(code)}`, rodzaj: "pCloud" } : { blad: "pCloud bez kodu linku" };
   }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
@@ -302,6 +306,11 @@ async function main() {
           fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
           throw { gotowe: true };                              // koniec dla Mega – reszta poniżej jest dla zwykłych plików
         }
+        if (roz.pcloud) {
+          const pr = await fetch(roz.pcloud, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(30000) }).then(x => x.json());
+          if (pr.result !== 0 || !pr.hosts?.length || !pr.path) throw new Error(`pCloud: ${pr.error || "brak pliku (może to folder)"}`.slice(0, 120));
+          roz.adres = `https://${pr.hosts[0]}${pr.path}`;
+        }
         s = await sciagnij(roz.adres, cel);
         if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik
           const dalej = linkZeStrony(s.html, s.koniec);
@@ -319,7 +328,7 @@ async function main() {
     w.werdykt = werdykt(w);
     wyniki.pliki[klucz] = w;
     fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
-    console.log(`${w.werdykt} ${p.gra}: ${w.blad || `${w.plik} (${Math.round(w.rozmiar / 1048576)} MB) · ClamAV: ${w.clam?.wynik}${w.clam?.nazwa ? " " + w.clam.nazwa : ""}`
+    console.log(`${w.werdykt} ${p.gra}: ${w.blad || `${w.plik} (${w.rozmiar < 1048576 ? Math.max(1, Math.round(w.rozmiar / 1024)) + " KB" : Math.round(w.rozmiar / 1048576) + " MB"}) · ClamAV: ${w.clam?.wynik}${w.clam?.nazwa ? " " + w.clam.nazwa : ""}`
       + ` · czujnik: ${w.czujnik?.znalezione?.length ? w.czujnik.znalezione.map(z => (z.poziom === "red" ? "‼ " : "") + z.opis).join("; ") : "nic podejrzanego"}`
       + (w.mb ? ` · MalwareBazaar: ${w.mb.wynik}` : "")
       + (w.czujnik?.opis?.length ? `\n     co robi: ${w.czujnik.opis.join("; ")}` : "")}`);
