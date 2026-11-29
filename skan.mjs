@@ -23,9 +23,9 @@ const VET_API = "https://vetspolszczenia.pl/api/projects";
 const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
 const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
-const MAKS_ROZMIAR = 650 * 1024 * 1024;             // większych paczek nie ściągamy
+const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 3;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 4;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -48,9 +48,8 @@ export function rozwiaz(url) {
     return id ? { adres: `https://pixeldrain.com/api/file/${id}?download`, rodzaj: "Pixeldrain" } : { blad: "Pixeldrain bez numeru pliku" };
   }
   if (h === "dropbox.com" || h === "dl.dropboxusercontent.com") {
-    if (/\/scl\/fo\/|\/sh\//.test(u.pathname)) return { blad: "folder Dropbox (nie pojedynczy plik)" };
-    u.searchParams.set("dl", "1");                       // dl=1 = od razu plik zamiast strony podglądu
-    return { adres: u.href, rodzaj: "Dropbox" };
+    u.searchParams.set("dl", "1");                       // dl=1 = od razu plik (a przy folderze – cały folder jako ZIP) zamiast strony podglądu
+    return { adres: u.href, rodzaj: /\/scl\/fo\/|\/sh\//.test(u.pathname) ? "Dropbox (folder)" : "Dropbox" };
   }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
@@ -81,7 +80,7 @@ async function sciagnij(adres, cel) {
   try {
     for await (const k of r.body) {                    // zapis kawałkami, bez trzymania całego pliku w pamięci
       ile += k.length;
-      if (ile > MAKS_ROZMIAR) throw new Error("plik za duży (ponad 650 MB)");
+      if (ile > MAKS_ROZMIAR) throw new Error("plik za duży (ponad 1 GB)");
       skrot.update(k); fs.writeSync(fd, k);
     }
   } finally { fs.closeSync(fd); }
@@ -124,7 +123,7 @@ function clam(plik) {
 
 // ---------- nasz czujnik: co jest w archiwum i co robią skrypty ----------
 const SKRYPTY = /\.(bat|cmd|ps1|psm1|vbs|vbe|js|jse|wsf|hta|py|pyw|reg|sh)$/i;
-const ZAUFANE = /(^|\.)(github\.com|githubusercontent\.com|python\.org|pythonhosted\.org|pypi\.org|grypopolsku\.pl|vetspolszczenia\.pl|grajpopolsku\.pl|bazarowespolszczenia\.pl|bazaspolszczen\.pl|microsoft\.com|steampowered\.com|nexusmods\.com)$/i;
+const ZAUFANE = /(^|\.)(github\.com|githubusercontent\.com|python\.org|pythonhosted\.org|pypi\.org|grypopolsku\.pl|vetspolszczenia\.pl|grajpopolsku\.pl|bazarowespolszczenia\.pl|bazaspolszczen\.pl|microsoft\.com|steampowered\.com|steamstatic\.com|nexusmods\.com|eveonline\.com|gog\.com|epicgames\.com|ea\.com|ubisoft\.com)$/i;
 // [poziom, opis, wzorzec]  –  "red" = groźne działanie, "yel" = do sprawdzenia, "info" = tylko do opisu „co robi instalator”
 const REGULY = [
   ["red", "ukryty, zakodowany kod PowerShella (-EncodedCommand)", /powershell[^\n]*\s-(e|ec|enc|encodedcommand)\s+[A-Za-z0-9+/=]{20,}/i],
@@ -151,6 +150,18 @@ function zawartosc(plik) {
   }
   const out = execFileSync("unzip", ["-Z1", plik], { encoding: "utf8", maxBuffer: 64 << 20 });   // zapas bez 7-Zip (tylko ZIP)
   return out.split("\n").filter(n => n && !n.endsWith("/")).map(n => ({ nazwa: n, rozmiar: 0, haslo: false }));
+}
+function wyciagnijBajty(plik, nazwa) {
+  const args = SZ ? [SZ, ["e", "-so", "-p-", plik, nazwa]] : ["unzip", ["-p", plik, nazwa]];
+  return execFileSync(args[0], args[1], { maxBuffer: 1 << 20, timeout: 60000 });
+}
+// cel skrótu .lnk: ścieżki i argumenty są zapisane jako tekst (ASCII albo UTF-16) – zbieramy czytelne kawałki
+export function celSkrotu(buf) {
+  const kawalki = [];
+  const ascii = buf.toString("latin1").match(/[\x20-\x7e]{4,}/g) || [];
+  const utf16 = buf.toString("utf16le").match(/[\x20-\x7e\u00a0-\u017f]{4,}/g) || [];
+  for (const k of [...utf16, ...ascii]) if (/[\\/.]|powershell|cmd|http/i.test(k) && !kawalki.includes(k)) kawalki.push(k.trim());
+  return kawalki.slice(0, 6).join(" ");
 }
 function wyciagnijTekst(plik, nazwa) {
   const args = SZ ? [SZ, ["e", "-so", "-p-", plik, nazwa]] : ["unzip", ["-p", plik, nazwa]];
@@ -190,7 +201,11 @@ export function czujnik(plik, nazwaPliku) {
     if (/\.(exe|msi|dll|scr|com|pif)$/i.test(n)) wynik.exe++;
     if (/\.(zip|rar|7z)$/i.test(n)) wynik.archiwa++;
     if (/\.(txt|pdf|doc|docx|jpg|png|mp3|mp4)\.(exe|scr|bat|cmd|com|pif|vbs|js)$/i.test(n)) dodajZ([{ poziom: "red", opis: `plik udaje dokument (podwójne rozszerzenie): ${n}` }], n);
-    if (/\.(scr|pif|hta|lnk|jar)$/i.test(n)) dodajZ([{ poziom: "yel", opis: `nietypowy plik w paczce: ${n}` }], n);
+    if (/\.lnk$/i.test(n) && f.rozmiar <= 65536 && !f.haslo) {     // skrót Windows: sprawdzamy, co uruchamia
+      let cel = ""; try { cel = celSkrotu(wyciagnijBajty(plik, f.nazwa)); } catch { /* nieczytelny */ }
+      if (/powershell|cmd(\.exe)?\s*\/c|mshta|wscript|cscript|rundll32|regsvr32|https?:\/\//i.test(cel)) dodajZ([{ poziom: "red", opis: `skrót ${n} uruchamia polecenie: ${cel.slice(0, 120)}` }], n);
+      else wynik.opis.push(`skrót ${n} → ${cel ? cel.slice(0, 100) : "(bez celu)"}`);
+    } else if (/\.(scr|pif|hta|lnk|jar)$/i.test(n)) dodajZ([{ poziom: "yel", opis: `nietypowy plik w paczce: ${n}` }], n);
     if (SKRYPTY.test(n) && f.rozmiar <= 1048576 && !f.haslo) {
       wynik.skrypty++;
       try { const o = ocenSkrypt(wyciagnijTekst(plik, f.nazwa)); dodajZ(o.znalezione, n); wynik.opis.push(...o.opis); } catch { /* nieczytelny – pomijamy */ }
@@ -234,7 +249,7 @@ async function main() {
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[`vet:${p.id}`];
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
-    if (w.blad && (w.skaner || 1) < WERSJA_SKANERA) return true;                          // skaner się poprawił – spróbuj od razu
+    if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
     if (w.blad && teraz - Date.parse(w.sprawdzono) > 7 * 864e5) return true;              // błąd – spróbuj za tydzień
     return !w.blad && teraz - Date.parse(w.sprawdzono) > ODNOW_DNI * 864e5;
   }).slice(0, LIMIT);
