@@ -4,91 +4,281 @@
    "gra": "Across the Obelisk",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/rrZ2yIJa#DmhArJDwVQTrdivr_dS-kw",
-   "sprawdzono": "2026-11-29T14:04:22.067Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:05:32.586Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "AcrossTheObelisk_V1.0_Vetix.zip",
+   "rozmiar": 15021374,
+   "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f",
+   "pliki": [
+    {
+     "nazwa": "AcrossTheObelisk_V1.0_Vetix.zip",
+     "rozmiar": 15021374,
+     "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:amenti": {
    "gra": "Amenti",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/3ngSWA6a#njjDa1kEd340FxRDsF7c0A",
-   "sprawdzono": "2026-11-29T14:04:22.068Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:05:59.227Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Amenti_V1.0_Vetix&Lisa_.zip",
+   "rozmiar": 1932142,
+   "sha256": "bc5913709fc2532714858938a613f63676942697dbb5bfea9833efd87741ca98",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Amenti_V1.0_Vetix&Lisa_.zip",
+     "rozmiar": 1932142,
+     "sha256": "bc5913709fc2532714858938a613f63676942697dbb5bfea9833efd87741ca98"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:asterigos-curse-of-the-stars": {
    "gra": "Asterigos: Curse of the Stars",
    "wersja": "1.2",
    "url": "https://mega.nz/folder/KrhCmazC#lTJqX6JNfEAKuJRUapXXxw",
-   "sprawdzono": "2026-11-29T14:04:22.069Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:06:13.721Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie Asterigos PL V1.2_Vetix.zip",
+   "rozmiar": 1321303,
+   "sha256": "79767dcd8be9da3f050b07dcef7482d32ea2170fbbedc7b972964295e2817ce8",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie Asterigos PL V1.2_Vetix.zip",
+     "rozmiar": 1321303,
+     "sha256": "79767dcd8be9da3f050b07dcef7482d32ea2170fbbedc7b972964295e2817ce8"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:bleach-rebirth-of-souls": {
    "gra": "BLEACH Rebirth Of Souls",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/ynglmQoZ#LyumKDfjjJT9bSe_ln_cKA",
-   "sprawdzono": "2026-11-29T14:04:22.069Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:06:25.528Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (BLEACHRebirthOfSouls_V1.0_Vetix_do_podmiany.zip, BLEACHRebirthOfSouls_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 51416837,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BLEACHRebirthOfSouls_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 33916347,
+     "sha256": "81fc7ae2478101b10630b2cc13c9cccd4ea4a44321c43c0f159d1bce21f3761a"
+    },
+    {
+     "nazwa": "BLEACHRebirthOfSouls_V1.0_Vetix_instalator.zip",
+     "rozmiar": 17500490,
+     "sha256": "5936eb7a169666ec18f51ff54c061c9e17e1e7e1eb1fd1de95ec79eb7ebe7555"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:battlefleet-gothic-armada-2": {
    "gra": "Battlefleet Gothic: Armada 2",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/a7YDGACC#ChLOxy7KXqnHMIiffTLNRQ",
-   "sprawdzono": "2026-11-29T14:04:22.070Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:07:38.780Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (BattlefleetGothicArmada2_V1.0_Vetix.zip, BattlefleetGothicArmada2_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 17407092,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BattlefleetGothicArmada2_V1.0_Vetix.zip",
+     "rozmiar": 14317447,
+     "sha256": "a006b7615155112e39f286d42c49c4c027e29eafeafc132718b11fa36569f721"
+    },
+    {
+     "nazwa": "BattlefleetGothicArmada2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 3089645,
+     "sha256": "f0ec8002bf189466eb9dd8d54e18b08b57fca8633f9d8820bb96306825322eae"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:bayonetta": {
    "gra": "Bayonetta",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/SyonHaZC#uR7IYPlv5sQOdkbAD8oMSg",
-   "sprawdzono": "2026-11-29T14:04:22.070Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:08:14.934Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Bayonetta_PL_V1.0_Vetix_Switch.zip",
+   "rozmiar": 129316307,
+   "sha256": "44807b29b0d2f40b45eb1f3d25b6b9ae1ac699434157ba316a0e1b1ff3d5ec6f",
+   "pliki": [
+    {
+     "nazwa": "Bayonetta_PL_V1.0_Vetix_Switch.zip",
+     "rozmiar": 129316307,
+     "sha256": "44807b29b0d2f40b45eb1f3d25b6b9ae1ac699434157ba316a0e1b1ff3d5ec6f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:bayonetta-2": {
    "gra": "Bayonetta 2 Nintendo Switch",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/SrIVCQqZ#mdEusY_n0opRgnTMkYMbWA",
-   "sprawdzono": "2026-11-29T14:04:22.070Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:09:08.945Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Bayonetta2_Spolszczenie_V1.0_Vetix.zip",
+   "rozmiar": 193045845,
+   "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc",
+   "pliki": [
+    {
+     "nazwa": "Bayonetta2_Spolszczenie_V1.0_Vetix.zip",
+     "rozmiar": 193045845,
+     "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:bayonetta-3-nintendo-switch": {
    "gra": "Bayonetta 3 Nintendo Switch",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/Hm5VnZoR#--M1q4tAyLh3TQ6MrPxdiA",
-   "sprawdzono": "2026-11-29T14:04:22.071Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:10:05.660Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Bayonetta3_PL_Emulator_v1.0_Vetix.zip",
+   "rozmiar": 285166938,
+   "sha256": "cec61704dfb482462961050edb3b40492b7cfde838ac853169cb4029b00459ea",
+   "pliki": [
+    {
+     "nazwa": "Bayonetta3_PL_Emulator_v1.0_Vetix.zip",
+     "rozmiar": 285166938,
+     "sha256": "cec61704dfb482462961050edb3b40492b7cfde838ac853169cb4029b00459ea"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:beast-of-reincarnation": {
    "gra": "Beast of Reincarnation",
    "wersja": "1.5",
    "url": "https://mega.nz/folder/iqBC1T7Y#Daw66UJxFGzTpp2HXFX7Ew",
-   "sprawdzono": "2026-11-29T14:04:22.071Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:11:12.925Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Beast_of_Reincarnation_PL_Vetix_v1.5.zip",
+   "rozmiar": 93444792,
+   "sha256": "b44f0d5f1057f41d7552cd602a0c01cf3829b0d3e0c26f9acba7aa41a507ccdc",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Beast_of_Reincarnation_PL_Vetix_v1.5.zip",
+     "rozmiar": 93444792,
+     "sha256": "b44f0d5f1057f41d7552cd602a0c01cf3829b0d3e0c26f9acba7aa41a507ccdc"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:biped-2": {
    "gra": "Biped 2",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/em5EEKbS#FVv_Sb_aWEHuRYuJKrQFTw",
-   "sprawdzono": "2026-11-29T14:04:22.072Z",
-   "skaner": 2,
-   "blad": "folder Mega (nie pojedynczy plik)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:12:44.536Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Biped2_V1.0_Vetix+Lisa.zip",
+   "rozmiar": 64547842,
+   "sha256": "e76dc9ce92cb57640014683670ad6c20859e7897d2cf6d0282684dbf88a51419",
+   "pliki": [
+    {
+     "nazwa": "Biped2_V1.0_Vetix+Lisa.zip",
+     "rozmiar": 64547842,
+     "sha256": "e76dc9ce92cb57640014683670ad6c20859e7897d2cf6d0282684dbf88a51419"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:black-desert": {
    "gra": "Black Desert",
