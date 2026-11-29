@@ -284,122 +284,1300 @@
    "gra": "Black Desert",
    "wersja": "1.12",
    "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
-   "sprawdzono": "2026-11-29T14:03:00.496Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:15:02.358Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
+   "rozmiar": 36547290,
+   "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
+     "rozmiar": 36547290,
+     "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com, github.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:blades-of-fire": {
    "gra": "Blades of Fire",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/PuhkADYI#InLI_yaJmUJbxIdzSHX9GQ",
-   "sprawdzono": "2026-11-29T14:03:00.497Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:15:38.257Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Blades of Fire V1.1_Vetix.zip",
+   "rozmiar": 956678,
+   "sha256": "313e48be9b2c1d9994e0e2e87773901a9d4924dc2fd35f5ec26251891e6fc3c0",
+   "pliki": [
+    {
+     "nazwa": "Blades of Fire V1.1_Vetix.zip",
+     "rozmiar": 956678,
+     "sha256": "313e48be9b2c1d9994e0e2e87773901a9d4924dc2fd35f5ec26251891e6fc3c0"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:blades-of-time": {
    "gra": "Blades of Time - Limited Edition",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/fyJBQZSB#bVffR9RUhKU18kiY1npCow",
-   "sprawdzono": "2026-11-29T14:03:00.497Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:15:46.986Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "BladesOfTime_V1.0_Vetix+Xionix.zip",
+   "rozmiar": 112103045,
+   "sha256": "e3a2e730b4f7bf65f1943faaa7813f68cd06924445f8279db8100cf2ce2d7b42",
+   "pliki": [
+    {
+     "nazwa": "BladesOfTime_V1.0_Vetix+Xionix.zip",
+     "rozmiar": 112103045,
+     "sha256": "e3a2e730b4f7bf65f1943faaa7813f68cd06924445f8279db8100cf2ce2d7b42"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:bloodstained-ritual-of-the-night": {
    "gra": "Bloodstained: Ritual of the Night",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/i3wwWZLQ#s9OBZ8sJT4s2QJPsrZTnyg",
-   "sprawdzono": "2026-11-29T14:03:00.497Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:16:11.759Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Bloodstained Ritual of the Night spolszczenie V1.0.rar",
+   "rozmiar": 3105419,
+   "sha256": "596fd47fdf3435aff3035f4f211fac96513ca33c23cff9b1e69f3f2da68d8d42",
+   "pliki": [
+    {
+     "nazwa": "Bloodstained Ritual of the Night spolszczenie V1.0.rar",
+     "rozmiar": 3105419,
+     "sha256": "596fd47fdf3435aff3035f4f211fac96513ca33c23cff9b1e69f3f2da68d8d42"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:call-of-duty-2-big-red-one": {
    "gra": "Call of Duty 2: Big Red One",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/fmBSiSTY#8ES6jHsdZAXiEzXad4x4Xw",
-   "sprawdzono": "2026-11-29T14:03:00.498Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:16:21.585Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "COD2_Big_Red_One_Spolszczenie_1.0.11.zip",
+   "rozmiar": 2057531,
+   "sha256": "b0a01695e0073ffbb42669b24639a0fbf5c2455370044d14975a63630a383e0b",
+   "pliki": [
+    {
+     "nazwa": "COD2_Big_Red_One_Spolszczenie_1.0.11.zip",
+     "rozmiar": 2057531,
+     "sha256": "b0a01695e0073ffbb42669b24639a0fbf5c2455370044d14975a63630a383e0b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:carx-street": {
    "gra": "CarX Street",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/jzQEkRxa#NqWFnqbjWYjXahWvKVWxfg",
-   "sprawdzono": "2026-11-29T14:03:00.501Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:16:31.943Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (CarXStreet_V1.0_Vetix_do_podmiany.zip, CarXStreet_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 676820901,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "CarXStreet_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 569908654,
+     "sha256": "9d50bd02f21d6646e52b39fb353c2e2735bc112a5b770223cedb27ac7ee7d4a2"
+    },
+    {
+     "nazwa": "CarXStreet_V1.0_Vetix_instalator.zip",
+     "rozmiar": 106912247,
+     "sha256": "238585edd00727d92d49ed37606367d8279c0cbf3f95b4ab804116a457e1379b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:cat-quest-ii": {
    "gra": "Cat Quest II",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/DvRHTbTQ#h7YhiUnmx7KEJbt1tGSL7w",
-   "sprawdzono": "2026-11-29T14:03:00.501Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:19:38.079Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "CatQuestII_V1.0_Vetix+Lisa+Magik4.zip",
+   "rozmiar": 63271964,
+   "sha256": "f5efb23c39021a8395ec350564e8475965cc0c3af9a04df6e1579c83b6fe823a",
+   "pliki": [
+    {
+     "nazwa": "CatQuestII_V1.0_Vetix+Lisa+Magik4.zip",
+     "rozmiar": 63271964,
+     "sha256": "f5efb23c39021a8395ec350564e8475965cc0c3af9a04df6e1579c83b6fe823a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:cat-quest-iii": {
    "gra": "Cat Quest III",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/mm4AXLba#4OyRVQsWJgBXkADDVJOctw",
-   "sprawdzono": "2026-11-29T14:03:00.502Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:20:42.264Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "CatQuestIII_V1.0_Vetix&Lisa_&Magik_4.zip",
+   "rozmiar": 40153149,
+   "sha256": "84b756e41575e502539907605d3ec4a5905e520b3a3f5ba57a893f1bb3e3834f",
+   "pliki": [
+    {
+     "nazwa": "CatQuestIII_V1.0_Vetix&Lisa_&Magik_4.zip",
+     "rozmiar": 40153149,
+     "sha256": "84b756e41575e502539907605d3ec4a5905e520b3a3f5ba57a893f1bb3e3834f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "vet:catherine-classic": {
    "gra": "Catherine Classic",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/DzIGDagC#JpZ5LewJBJzGx1JhtGtHow",
-   "sprawdzono": "2026-11-29T14:03:00.502Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:22:37.390Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Catherine_Classic_PL_V1.0_Vetix_Instalator.zip, Catherine_Classic_PL_V1.0_Vetix_Podmiana.zip)",
+   "rozmiar": 403653175,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Catherine_Classic_PL_V1.0_Vetix_Instalator.zip",
+     "rozmiar": 201851187,
+     "sha256": "630ed217b456665c8adf46b2a3b8abe94d5e42d0d1b6015808916e0a9a45919f"
+    },
+    {
+     "nazwa": "Catherine_Classic_PL_V1.0_Vetix_Podmiana.zip",
+     "rozmiar": 201801988,
+     "sha256": "805efa95e4faeda94a3820eaa48704d61f31dfcf8479b626d7407ddb1ec400f2"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:core-keeper": {
    "gra": "Core Keeper",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/2vI0QC6Z#ADbmnfTIgq_Df4s1epQwCA",
-   "sprawdzono": "2026-11-29T14:03:00.502Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:25:52.887Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "CoreKeeper_V1.0_Vetix.zip",
+   "rozmiar": 310649,
+   "sha256": "94224403f6b3a38b3008c94b9e600df89d00465fb40caa5322a5307c8abc1bbb",
+   "pliki": [
+    {
+     "nazwa": "CoreKeeper_V1.0_Vetix.zip",
+     "rozmiar": 310649,
+     "sha256": "94224403f6b3a38b3008c94b9e600df89d00465fb40caa5322a5307c8abc1bbb"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:crown-siege": {
    "gra": "Crown Siege",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/uzwzxZpC#hLVdDUijrWSYml4wN59dDQ",
-   "sprawdzono": "2026-11-29T14:03:00.503Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:26:01.656Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "CrownSiege_Spolszczenie_V1.1_Misstgun_g.zip",
+   "rozmiar": 9410307,
+   "sha256": "07375de51c4ac2d36d48937e77468433d94eb90a45472e160311a5c3e7f55a4a",
+   "pliki": [
+    {
+     "nazwa": "CrownSiege_Spolszczenie_V1.1_Misstgun_g.zip",
+     "rozmiar": 9410307,
+     "sha256": "07375de51c4ac2d36d48937e77468433d94eb90a45472e160311a5c3e7f55a4a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:crownhold": {
    "gra": "Crownhold",
    "wersja": "1.0",
    "url": "https://www.dropbox.com/scl/fo/pgc8xh03ab6lzzwdvo6qs/AJCHrESYVNqMEMompYLntTc?rlkey=gyvyq0uhsbej4jvuqis0yhbq8&st=jhl939oc&dl=0",
-   "sprawdzono": "2026-11-29T14:03:00.503Z",
-   "zrodlo": "strona",
-   "blad": "strona: strona bez bezpośredniego pliku",
+   "sprawdzono": "2026-11-29T14:26:21.218Z",
+   "skaner": 3,
+   "blad": "folder Dropbox (nie pojedynczy plik)",
    "werdykt": "✗"
   },
   "vet:dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
    "gra": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
    "wersja": "Alfa",
    "url": "https://mega.nz/folder/L7AzgQDB#M9lzx97lgfKjPm4qmyTS5Q",
-   "sprawdzono": "2026-11-29T14:03:01.527Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
-   "werdykt": "✗"
+   "sprawdzono": "2026-11-29T14:26:21.218Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_DQXI_S_Alfa_Vetix.zip",
+   "rozmiar": 30861313,
+   "sha256": "41aaf226fbac4791240595f956c0698a90e7fd12cfd689b29fc5818dcbaf3c70",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_DQXI_S_Alfa_Vetix.zip",
+     "rozmiar": 30861313,
+     "sha256": "41aaf226fbac4791240595f956c0698a90e7fd12cfd689b29fc5818dcbaf3c70"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:date-everything": {
    "gra": "Date Everything!",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/PiAlUDiT#ofrLcPYZ9VHLknrUSlhaHg",
-   "sprawdzono": "2026-11-29T14:03:01.527Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
+   "sprawdzono": "2026-11-29T14:27:11.448Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (687 MB)",
    "werdykt": "✗"
   },
   "vet:daymare-1998": {
    "gra": "Daymare: 1998",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/S2I3zaRR#eR4P0WShxNG8tqywjKvgBQ",
-   "sprawdzono": "2026-11-29T14:03:01.528Z",
-   "blad": "Mega (pliki szyfrowane – nie da się sprawdzić automatem)",
+   "sprawdzono": "2026-11-29T14:27:42.187Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Daymare1998_Spolszczenie_PL_V1.0_Vetix&Lisa_.zip",
+   "rozmiar": 20711514,
+   "sha256": "52fb824eb4dcd1c71ef97a3b5a97247392e4c53337569a15de3b3c44ec30dae0",
+   "pliki": [
+    {
+     "nazwa": "Daymare1998_Spolszczenie_PL_V1.0_Vetix&Lisa_.zip",
+     "rozmiar": 20711514,
+     "sha256": "52fb824eb4dcd1c71ef97a3b5a97247392e4c53337569a15de3b3c44ec30dae0"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:deathwatchers": {
+   "gra": "DeathWatchers",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/n6I3Ab5D#FZc_81xVSbOvh1UcHN-IfQ",
+   "sprawdzono": "2026-11-29T14:28:13.121Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "DEATHWATCHERS_V1.0_Vetix.zip",
+   "rozmiar": 178277414,
+   "sha256": "82d4925447cec11a436606755ba0b404d760bba7496453590f897383cdd6d030",
+   "pliki": [
+    {
+     "nazwa": "DEATHWATCHERS_V1.0_Vetix.zip",
+     "rozmiar": 178277414,
+     "sha256": "82d4925447cec11a436606755ba0b404d760bba7496453590f897383cdd6d030"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:definitely-not-fried-chicken-2": {
+   "gra": "Definitely Not Fried Chicken",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/76BnGDQK#rTSF0f3GrN9U5RK9g3ji1w",
+   "sprawdzono": "2026-11-29T14:33:08.076Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (DefinitelyNotFriedChicken_V1.1_Vetix_do_podmiany.zip, DefinitelyNotFriedChicken_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 227608557,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DefinitelyNotFriedChicken_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 223168874,
+     "sha256": "aa6a505ef7e83946af0fcdcb115bf25002d418a02aa2ee8db29a73d12658a353"
+    },
+    {
+     "nazwa": "DefinitelyNotFriedChicken_V1.1_Vetix_instalator.zip",
+     "rozmiar": 4439683,
+     "sha256": "6fc448fc6b73a9ed646ac5d62e0f45df66d1f77113cb87894bf907e6e8090f4d"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:dementium-ii": {
+   "gra": "Dementium II HD",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/XnIGCbga#396TG-CcCJLyBqVN5KKVDg",
+   "sprawdzono": "2026-11-29T14:34:59.612Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
+   "rozmiar": 31134670,
+   "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243",
+   "pliki": [
+    {
+     "nazwa": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
+     "rozmiar": 31134670,
+     "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles": {
+   "gra": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/azpzgboI#mLS6GElV1wl0uiEuzAHtkw",
+   "sprawdzono": "2026-11-29T14:35:27.401Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (DemonSlayerTheHinokamiChronicles_V1.0_Vetix_do_podmiany.zip, DemonSlayerTheHinokamiChronicles_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 125672841,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 62834497,
+     "sha256": "54c02c7dc14c1c5af6b9a3421e36bbdc9cade5f4ced5d3e14cbd069f2b1fa548"
+    },
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles_V1.0_Vetix_instalator.zip",
+     "rozmiar": 62838344,
+     "sha256": "2c14d43f40be7200f4a5b64b34de8abfeb885966713a7ddafa5f36536c46eb31"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2": {
+   "gra": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DnwzjAiD#NInag4RiQqxJ9Sd-Kl8-4Q",
+   "sprawdzono": "2026-11-29T14:36:49.837Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_do_podmiany.zip, DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 369693513,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 184844816,
+     "sha256": "147275ebeb04652b03dfd3aeeb7c2bd5368daba135a9f2809c585c5961a17c24"
+    },
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_instalator.zip",
+     "rozmiar": 184848697,
+     "sha256": "da9fd34338e564b9a893957dd5ef8febb6e7117e80c48f25432bedba2bb48446"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:devil-may-cry-4-special-edition": {
+   "gra": "Devil May Cry 4 Special Edition",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/myZEgBZb#11VRh4c4BHshv2tC9Ldr3A",
+   "sprawdzono": "2026-11-29T14:37:25.619Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "DMC4SE_Spolszczenie_V1.0_Vetix.zip",
+   "rozmiar": 154279351,
+   "sha256": "035fe144907e1b6e37f035e0e378337544aa454d2d0780adebfd6c4187e2c6a3",
+   "pliki": [
+    {
+     "nazwa": "DMC4SE_Spolszczenie_V1.0_Vetix.zip",
+     "rozmiar": 154279351,
+     "sha256": "035fe144907e1b6e37f035e0e378337544aa454d2d0780adebfd6c4187e2c6a3"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:digimon-story-time-stranger": {
+   "gra": "Digimon Story Time Stranger",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/PuBjWCyZ#MZctb7u5EAd3o93BaxcGUQ",
+   "sprawdzono": "2026-11-29T14:38:31.716Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Digimon_Story_Time_Stranger_V1.0_Vetix.zip",
+   "rozmiar": 10781748,
+   "sha256": "f12115a80d6eef20b3f131c0ba09b78a10ee467441db489a2fbc569cb74c5d94",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Digimon_Story_Time_Stranger_V1.0_Vetix.zip",
+     "rozmiar": 10781748,
+     "sha256": "f12115a80d6eef20b3f131c0ba09b78a10ee467441db489a2fbc569cb74c5d94"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:dinkum": {
+   "gra": "Dinkum",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/y2xREBpS#rocWo0LeVW7S1hggOzaJtw",
+   "sprawdzono": "2026-11-29T14:38:53.929Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Dinkum_PL_V1.2_Vetix.zip",
+   "rozmiar": 25872621,
+   "sha256": "b6904ea19c4a829615cd1ab0a18fbd1cbc30bee1be7d4389ae3c5b320005c9d0",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Dinkum_PL_V1.2_Vetix.zip",
+     "rozmiar": 25872621,
+     "sha256": "b6904ea19c4a829615cd1ab0a18fbd1cbc30bee1be7d4389ae3c5b320005c9d0"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:dino-crisis-2": {
+   "gra": "Dino Crisis 2",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/GiYgFTaK#_3nKg0S8ZlNh9Ze0raDg8A",
+   "sprawdzono": "2026-11-29T14:39:19.352Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (DinoCrisis2_V1.0_Vetix&Pavlik_do_podmiany.zip, DinoCrisis2_V1.0_Vetix&Pavlik_instalator.zip)",
+   "rozmiar": 103198441,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DinoCrisis2_V1.0_Vetix&Pavlik_do_podmiany.zip",
+     "rozmiar": 51596400,
+     "sha256": "ac8cd86cb2586f44ab897c94fa9dabc054e222dc35026b566b4bfce36513fae6"
+    },
+    {
+     "nazwa": "DinoCrisis2_V1.0_Vetix&Pavlik_instalator.zip",
+     "rozmiar": 51602041,
+     "sha256": "23bb0d338dad488b5a8471a2947527588ba83a13d0a2c89af15f01104d6fb704"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (6) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:drillbound": {
+   "gra": "Drillbound",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/r2wR3ZbC#uuLMp4aJzgoniufnWpeI9g",
+   "sprawdzono": "2026-11-29T14:40:49.278Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Drillbound_Spolszczenie_V1.2_Misstgun.zip",
+   "rozmiar": 9976942,
+   "sha256": "89bbb7c51f351f451d473b608c0ac2ebcc6d018004da6d1b2d129483ad1a8bea",
+   "pliki": [
+    {
+     "nazwa": "Drillbound_Spolszczenie_V1.2_Misstgun.zip",
+     "rozmiar": 9976942,
+     "sha256": "89bbb7c51f351f451d473b608c0ac2ebcc6d018004da6d1b2d129483ad1a8bea"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:dungeons-dragons-dark-alliance": {
+   "gra": "Dungeons & Dragons: Dark Alliance",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/OvQHBAqK#IjieS9tZvaEaOl6ciM1YOw",
+   "sprawdzono": "2026-11-29T14:41:09.705Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "DarkAlliance_V1.0_Vetix+Hektor.zip",
+   "rozmiar": 1248564,
+   "sha256": "2b87055fb173565a4987337ea8ca531260ff70b85e6f5f9d4c41005e3fd964d4",
+   "pliki": [
+    {
+     "nazwa": "DarkAlliance_V1.0_Vetix+Hektor.zip",
+     "rozmiar": 1248564,
+     "sha256": "2b87055fb173565a4987337ea8ca531260ff70b85e6f5f9d4c41005e3fd964d4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:dungeons-3": {
+   "gra": "Dungeons 3",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/iz5AQRCQ#w--GJNdiJiUrEKyJbuwjXA",
+   "sprawdzono": "2026-11-29T14:41:19.235Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Dungeons3_spolszczenie_PL_v1.0_Vetix.zip",
+   "rozmiar": 6093369,
+   "sha256": "63dd19ddcc2bd3807cc6ed5697361d430767ce841489d5ece4fc35715719eb7c",
+   "pliki": [
+    {
+     "nazwa": "Dungeons3_spolszczenie_PL_v1.0_Vetix.zip",
+     "rozmiar": 6093369,
+     "sha256": "63dd19ddcc2bd3807cc6ed5697361d430767ce841489d5ece4fc35715719eb7c"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:e-shop-tycoon": {
+   "gra": "E-Shop Tycoon",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/O6xmRLpA#UbRoCB1YryAHOZc0qU-AXA",
+   "sprawdzono": "2026-11-29T14:41:32.337Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Spolszczenie_E-Shop_Tycoon_PL_v1.2_INSTALATOR.zip, Spolszczenie_E-Shop_Tycoon_PL_v1.2_do_podmiany.zip)",
+   "rozmiar": 186897,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_E-Shop_Tycoon_PL_v1.2_INSTALATOR.zip",
+     "rozmiar": 94582,
+     "sha256": "8a70d6b9fc49a13f8757dffc4dc9f5b5d9b1c915e61d366a67ef60a0794e7dc3"
+    },
+    {
+     "nazwa": "Spolszczenie_E-Shop_Tycoon_PL_v1.2_do_podmiany.zip",
+     "rozmiar": 92315,
+     "sha256": "d1932c5ff27b6d05bc593653f0807192486806b80b02ab6a84af3cbd2b94d8d0"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:eternal-strands": {
+   "gra": "Eternal Strands",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/y3YXhR6Z#Aqvy5cuL4qVr6v7zZrysNA",
+   "sprawdzono": "2026-11-29T14:41:48.264Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Eternal_Strands_PL_Vetix.zip",
+   "rozmiar": 7017064,
+   "sha256": "d2f1e6d300d849670caa624b28dc0a42616f3387f1e3de257df289e6fba291a0",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Eternal_Strands_PL_Vetix.zip",
+     "rozmiar": 7017064,
+     "sha256": "d2f1e6d300d849670caa624b28dc0a42616f3387f1e3de257df289e6fba291a0"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:eve-online": {
+   "gra": "Eve Online",
+   "wersja": "1.4",
+   "url": "https://mega.nz/folder/Gn4z2TRa#4VyaO92tthN9z6M4rSnNEw",
+   "sprawdzono": "2026-11-29T14:42:07.290Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "EVE-Spolszczenie-V1.4_Vetix.zip",
+   "rozmiar": 9481493,
+   "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db",
+   "pliki": [
+    {
+     "nazwa": "EVE-Spolszczenie-V1.4_Vetix.zip",
+     "rozmiar": 9481493,
+     "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "ściąga pliki z mniej znanych stron: binaries.eveonline.com",
+      "plik": "eve.py"
+     }
+    ],
+    "opis": [
+     "ściąga pliki z: api.github.com, github.com",
+     "ściąga pliki z: binaries.eveonline.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟡"
+  },
+  "vet:evil-genius-2-world-domination-2": {
+   "gra": "Evil Genius 2: World Domination",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/zzRCkTRT#MLAlet63iIMpBNY_UG1rtw",
+   "sprawdzono": "2026-11-29T14:42:21.722Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Evil_Genius_2_PL_V1.0_Vetix.zip",
+   "rozmiar": 973403,
+   "sha256": "2e056eca30a44972c5da4f3b01b04ff9de035ba5fbee343177cfa5cf88816aec",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Evil_Genius_2_PL_V1.0_Vetix.zip",
+     "rozmiar": 973403,
+     "sha256": "2e056eca30a44972c5da4f3b01b04ff9de035ba5fbee343177cfa5cf88816aec"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:f-i-s-t-forged-in-shadow-torch": {
+   "gra": "F.I.S.T.: Forged In Shadow Torch",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/uvgkVJaK#vgqkjLFEnUGTWQuBVkZ1EA",
+   "sprawdzono": "2026-11-29T14:42:30.821Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (1849 MB)",
    "werdykt": "✗"
+  },
+  "vet:fantasy-life-i-the-girl-who-steals-time": {
+   "gra": "FANTASY LIFE i: The Girl Who Steals Time",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/iuoUADCB#LS_1kuflTGQH6CaS3xaqlQ",
+   "sprawdzono": "2026-11-29T14:43:09.631Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_FantasyLifei_V1.0_Vetix.zip",
+   "rozmiar": 49834233,
+   "sha256": "e783323a797d2b4b16842bc4562dda4aca55dcd0cc0208818c5797f63ffde287",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_FantasyLifei_V1.0_Vetix.zip",
+     "rozmiar": 49834233,
+     "sha256": "e783323a797d2b4b16842bc4562dda4aca55dcd0cc0208818c5797f63ffde287"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:fatal-frame-project-zero-mask-of-the-lunar-eclipse": {
+   "gra": "FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/D2BSXQhZ#2FaORk_J50_ILkVmMZ9mYg",
+   "sprawdzono": "2026-11-29T14:44:00.071Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Fatal_Frame_MotLE_V1.0_Vetix.zip",
+   "rozmiar": 28034809,
+   "sha256": "b5329f7a27ca396662d2c8385b586a363783354f5de631c4e37a28667e8e2f5f",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Fatal_Frame_MotLE_V1.0_Vetix.zip",
+     "rozmiar": 28034809,
+     "sha256": "b5329f7a27ca396662d2c8385b586a363783354f5de631c4e37a28667e8e2f5f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:1": {
+   "gra": "FATAL FRAME II Crimson Butterfly REMAKE",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Huh3nTTb#6dBRExayUr4aOb_KXsIClA",
+   "sprawdzono": "2026-11-29T14:44:30.682Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip, Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 15006435,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 7503842,
+     "sha256": "472d2af8cdf1ee01bb88853f8575798366b6201a19a9c6bf88975ac5ff329be3"
+    },
+    {
+     "nazwa": "Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 7502593,
+     "sha256": "367c4fd351d59a6763e09b6647b4d2f29227f272fe019d062f0c0d2013cbf461"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "nietypowy plik w paczce: archive_06.lnk",
+      "plik": "archive_06.lnk"
+     }
+    ],
+    "opis": []
+   },
+   "werdykt": "🟡"
+  },
+  "vet:final-fantasy-type-0-hd": {
+   "gra": "FINAL FANTASY TYPE-0 HD",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/Dv4zwaqI#g2zDAk6Qqyw54rUVokIS0w",
+   "sprawdzono": "2026-11-29T14:45:03.252Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_FFType0HD_V1.2_Vetix.zip",
+   "rozmiar": 23221373,
+   "sha256": "7d636c1165360fbe11d04564b0b8cfc63187e631ad3f40cb9fff9b923ca99644",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_FFType0HD_V1.2_Vetix.zip",
+     "rozmiar": 23221373,
+     "sha256": "7d636c1165360fbe11d04564b0b8cfc63187e631ad3f40cb9fff9b923ca99644"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:fell-seal-arbiter-s-mark": {
+   "gra": "Fell Seal: Arbiter's Mark",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/TjpzgBhT#KuhjmbBJmI8U-pGQMQQfAQ",
+   "sprawdzono": "2026-11-29T14:45:37.623Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "FellSeal_V1.0_Vetix+xionix.zip",
+   "rozmiar": 45590162,
+   "sha256": "5e6216caf3626f7ac48f27a7d6e989e588f362190273ef7ee2190e97f7973d39",
+   "pliki": [
+    {
+     "nazwa": "FellSeal_V1.0_Vetix+xionix.zip",
+     "rozmiar": 45590162,
+     "sha256": "5e6216caf3626f7ac48f27a7d6e989e588f362190273ef7ee2190e97f7973d39"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:fire-emblem-engage": {
+   "gra": "Fire Emblem Engage",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/a2IyAbpJ#c0PMqKMqZ6S5qqYTly4Ulg",
+   "sprawdzono": "2026-11-29T14:46:26.726Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Fire_Emblem_Engage_Spolszczenie_V1.0_Vetix&Undertaker.zip",
+   "rozmiar": 50419848,
+   "sha256": "186055b4c027679b4566bb35126d12b984a25e0751ff932dc3bd06fd9e835a28",
+   "pliki": [
+    {
+     "nazwa": "Fire_Emblem_Engage_Spolszczenie_V1.0_Vetix&Undertaker.zip",
+     "rozmiar": 50419848,
+     "sha256": "186055b4c027679b4566bb35126d12b984a25e0751ff932dc3bd06fd9e835a28"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:forager": {
+   "gra": "Forager",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/evAhzDaC#Nu4ibKUCcrMFUM-VgNiJnA",
+   "sprawdzono": "2026-11-29T14:47:11.674Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Forager_PL_V1.0_Vetix.zip",
+   "rozmiar": 666595,
+   "sha256": "a9ed29584f186b9ae1c60a006ee5a1483a9d49f1801df05fcf9b3f592f613282",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Forager_PL_V1.0_Vetix.zip",
+     "rozmiar": 666595,
+     "sha256": "a9ed29584f186b9ae1c60a006ee5a1483a9d49f1801df05fcf9b3f592f613282"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:forspoken": {
+   "gra": "Forspoken",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/mzhU3TKb#IuU4DL15cCCIBziVwI5umw",
+   "sprawdzono": "2026-11-29T14:47:20.581Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_Forspoken_V1.0_Vetix.zip",
+   "rozmiar": 27054341,
+   "sha256": "aa7d3d2436649e9bfcc6486ab47d3068da7f08331e9d05de1c332aa55889dfc6",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Forspoken_V1.0_Vetix.zip",
+     "rozmiar": 27054341,
+     "sha256": "aa7d3d2436649e9bfcc6486ab47d3068da7f08331e9d05de1c332aa55889dfc6"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:grime": {
+   "gra": "GRIME",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yn5SFZrS#KnRttsLzx22oe-uDI3hahg",
+   "sprawdzono": "2026-11-29T14:47:47.305Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_GRIME_PL_V1.0_Vetix.zip",
+   "rozmiar": 96330803,
+   "sha256": "e6c00556ad19232eda1e37381d995b710c99f000d1e716f80809e537cdc40816",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_GRIME_PL_V1.0_Vetix.zip",
+     "rozmiar": 96330803,
+     "sha256": "e6c00556ad19232eda1e37381d995b710c99f000d1e716f80809e537cdc40816"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:grime-ii": {
+   "gra": "GRIME II",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/zrgmxKqY#HHA6K2Q44f2ghTrbVP96Uw",
+   "sprawdzono": "2026-11-29T14:48:53.343Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (GRIMEII_V1.1_Vetix_do_podmiany.zip, GRIMEII_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 15117355,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "GRIMEII_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 14554948,
+     "sha256": "a5066a410164a4c93d37d4a74e78ed675dae2695d4e537ea01b6fb20e540a0ac"
+    },
+    {
+     "nazwa": "GRIMEII_V1.1_Vetix_instalator.zip",
+     "rozmiar": 562407,
+     "sha256": "c01bf142eb7755e0cb13f56c38f9468dccbbcefeaaf2132b9c1ef9fcfe4c6506"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:garfield-escape-from-monday": {
+   "gra": "Garfield - Escape from Monday",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/erAFSCzQ#uDC9ySkEbdbKYQQY00tnvg",
+   "sprawdzono": "2026-11-29T14:49:19.597Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Spolszczenie_MondayDreams_V1.0_Vetix+Lisa_.zip",
+   "rozmiar": 1657022,
+   "sha256": "fff9f7b61e708d779cf466381fa74711f11edbe309779e09555930a253eb1fbd",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_MondayDreams_V1.0_Vetix+Lisa_.zip",
+     "rozmiar": 1657022,
+     "sha256": "fff9f7b61e708d779cf466381fa74711f11edbe309779e09555930a253eb1fbd"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:gears-tactics": {
+   "gra": "Gears tactics",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/r6px3QRQ#a0PE8qCR0QupLh3bd273rg",
+   "sprawdzono": "2026-11-29T14:49:29.010Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (2921 MB)",
+   "werdykt": "✗"
+  },
+  "vet:god-of-war-2005-ps2": {
+   "gra": "God of War (2005) PS2",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
+   "sprawdzono": "2026-11-29T14:52:40.140Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (3456 MB)",
+   "werdykt": "✗"
+  },
+  "vet:god-of-war-ii": {
+   "gra": "God of War II",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
+   "sprawdzono": "2026-11-29T14:53:24.766Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (1823 MB)",
+   "werdykt": "✗"
+  },
+  "vet:golf-with-your-friends": {
+   "gra": "Golf With Your Friends",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CyBQgSYA#zd6hC7JQOj1ktLlMdp8ERw",
+   "sprawdzono": "2026-11-29T15:06:28.825Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (GolfWithYourFriends_V1.0_Vetix_do_podmiany.zip, GolfWithYourFriends_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 389094958,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "GolfWithYourFriends_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 307926352,
+     "sha256": "51ae406e2ee5e795524162e0a02ea992acd81485d0ace5bb463aa56d7fe39167"
+    },
+    {
+     "nazwa": "GolfWithYourFriends_V1.0_Vetix_instalator.zip",
+     "rozmiar": 81168606,
+     "sha256": "3ec3f688fb2b25ff87fe1e45d0b864d36b685500782c2c134b489d013de17072"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:hitman-world-of-assassination": {
+   "gra": "HITMAN World of Assassination",
+   "wersja": "1.7",
+   "url": "https://mega.nz/folder/Tuh1HJZI#K4wyA3Hpfwy5_0rPFMAZgg",
+   "sprawdzono": "2026-11-29T15:08:57.514Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Spolszczenie-Hitman-WoA-1.7_Vetix.zip, Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip)",
+   "rozmiar": 115629037,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix.zip",
+     "rozmiar": 57805118,
+     "sha256": "7a874e3adf848066cf8e8d96899d0fa6ccb24df8ccddfc1929fd0bb8410bf67b"
+    },
+    {
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip",
+     "rozmiar": 57823919,
+     "sha256": "cb013609d8f43b0b3272d4993edb2c7cc7f602f5f7266247951f25cc6dfaa643"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:hearth-and-hamlet": {
+   "gra": "Hearth and Hamlet",
+   "wersja": "1.0",
+   "url": "https://www.dropbox.com/scl/fo/xd123bfliqa0797yaezny/AD56xwkBHr9ho7Imonjuo0M?rlkey=4pitxio8qbhnbp8i44urmkz1k&st=7dngwgi3&dl=0",
+   "sprawdzono": "2026-11-29T15:10:29.294Z",
+   "skaner": 3,
+   "blad": "folder Dropbox (nie pojedynczy plik)",
+   "werdykt": "✗"
+  },
+  "vet:hole-is-mine": {
+   "gra": "Hole Is Mine",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/WmRizDJA#XtlrxSQJGbzfz9PYlOfXZA",
+   "sprawdzono": "2026-11-29T15:10:29.295Z",
+   "skaner": 3,
+   "zrodlo": "Mega (folder)",
+   "plik": "Hole_Is_Mine_PL_V1.0_Vetix.zip",
+   "rozmiar": 67380946,
+   "sha256": "02969236678cdb10666e3fa6ea20f0f144146512784116851f10eca26b575644",
+   "pliki": [
+    {
+     "nazwa": "Hole_Is_Mine_PL_V1.0_Vetix.zip",
+     "rozmiar": 67380946,
+     "sha256": "02969236678cdb10666e3fa6ea20f0f144146512784116851f10eca26b575644"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
