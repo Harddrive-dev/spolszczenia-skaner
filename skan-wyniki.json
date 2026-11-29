@@ -3607,6 +3607,800 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "bz:mindcop": {
+   "gra": "Mindcop",
+   "autor": "bearded1305",
+   "wersja": "2026-11-27 14:57:06",
+   "url": "https://mega.nz/file/4MoUCSKI#qnvzuJuOydUdSL-XS8F9fJsEWkvaexIykBZSHzzUYdU",
+   "sprawdzono": "2026-11-29T19:28:09.157Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "Mindcop_Spolszczenie_v0.9.1.zip",
+   "rozmiar": 120786670,
+   "sha256": "bb5d1e7efdcae2c0d9ed6aaab62748afdcea1a499ed3b5de6423c0d9d21a5bb4",
+   "pliki": [
+    {
+     "nazwa": "Mindcop_Spolszczenie_v0.9.1.zip",
+     "rozmiar": 120786670,
+     "sha256": "bb5d1e7efdcae2c0d9ed6aaab62748afdcea1a499ed3b5de6423c0d9d21a5bb4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:milki_delivery": {
+   "gra": "Milki Delivery",
+   "autor": "bearded1305",
+   "wersja": "2026-11-26 13:16:58",
+   "url": "https://mega.nz/file/NNJXBACK#zbpaUSlJgh8aeTzW3e852GcjXggP-RQlTVQOIrCDq7U",
+   "sprawdzono": "2026-11-29T19:28:38.045Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "MilkiDelivery_PL_0.9.0.zip",
+   "rozmiar": 973662,
+   "sha256": "db24ffcc9d94aa4d61a724992b9a19ac85745da7bcaf63564f21a7083325e390",
+   "pliki": [
+    {
+     "nazwa": "MilkiDelivery_PL_0.9.0.zip",
+     "rozmiar": 973662,
+     "sha256": "db24ffcc9d94aa4d61a724992b9a19ac85745da7bcaf63564f21a7083325e390"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:bloomtown_a_different_story": {
+   "gra": "Bloomtown: A Different Story",
+   "autor": "bearded1305",
+   "wersja": "2026-11-23 16:09:06",
+   "url": "https://mega.nz/file/QNBllTgR#7IJix2p1h5pnRfmqh-U2rDJVRdhFhiIY56eYaQ9XwsI",
+   "sprawdzono": "2026-11-29T19:28:52.678Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "Bloomtown_Spolszczenie_1.0.zip",
+   "rozmiar": 6257910,
+   "sha256": "4b25b1ef55fcbbe2c0771fbe67aeb904687ad44b82d9e30273cbbb13d05b6e27",
+   "pliki": [
+    {
+     "nazwa": "Bloomtown_Spolszczenie_1.0.zip",
+     "rozmiar": 6257910,
+     "sha256": "4b25b1ef55fcbbe2c0771fbe67aeb904687ad44b82d9e30273cbbb13d05b6e27"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:queen_s_domain": {
+   "gra": "Queen's Domain",
+   "autor": "bearded1305",
+   "wersja": "2026-11-23 09:03:24",
+   "url": "https://mega.nz/file/gYgknArT#kq9PmwcXHBn8xZuHILsoZGceviZ6OinbQHU4UOqehGc",
+   "sprawdzono": "2026-11-29T19:29:08.045Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "QueensDomain_PL_1.2.zip",
+   "rozmiar": 220075,
+   "sha256": "ec542c4ce30805f21e4446f7b4aedec1537d67900fc0ea9ffbe217cb6d921e7f",
+   "pliki": [
+    {
+     "nazwa": "QueensDomain_PL_1.2.zip",
+     "rozmiar": 220075,
+     "sha256": "ec542c4ce30805f21e4446f7b4aedec1537d67900fc0ea9ffbe217cb6d921e7f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:eastward": {
+   "gra": "Eastward",
+   "autor": "bearded1305",
+   "wersja": "2026-11-20 07:44:01",
+   "url": "https://mega.nz/file/UM5AzLZJ#XCmD0B0_Nu2OIU7lov12VFTZISj8tqfX6rj8LyAplfM",
+   "sprawdzono": "2026-11-29T19:29:17.692Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "Eastward_spolszczenie_1.0.zip",
+   "rozmiar": 6390837,
+   "sha256": "fffebde17c7e01d55023ed8c8e036fcd4dd3194e8e1d25b77d1e34e0273b5bba",
+   "pliki": [
+    {
+     "nazwa": "Eastward_spolszczenie_1.0.zip",
+     "rozmiar": 6390837,
+     "sha256": "fffebde17c7e01d55023ed8c8e036fcd4dd3194e8e1d25b77d1e34e0273b5bba"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:fran_bow": {
+   "gra": "Fran Bow",
+   "autor": "bearded1305",
+   "wersja": "2026-11-20 07:02:23",
+   "url": "https://mega.nz/file/0Qg0SY6S#pSTCoRViDouow39KSVxmGahZC3ieLSqKaNpqsj10h5k",
+   "sprawdzono": "2026-11-29T19:29:32.061Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "FranBow_PL_1.0.zip",
+   "rozmiar": 11205375,
+   "sha256": "3f5b6b658a62f39a863a68cfbf5837b592f11e094e4dd6f6caf4e2b9a11a3e91",
+   "pliki": [
+    {
+     "nazwa": "FranBow_PL_1.0.zip",
+     "rozmiar": 11205375,
+     "sha256": "3f5b6b658a62f39a863a68cfbf5837b592f11e094e4dd6f6caf4e2b9a11a3e91"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (26) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:coromon": {
+   "gra": "Coromon",
+   "autor": "bearded1305",
+   "wersja": "2026-11-19 09:06:27",
+   "url": "https://mega.nz/file/MEpFzCpK#rF3F0GLa9c6DjIJ0tm2pkzNJ6vuaGoXmpnWMZy3Z6SE",
+   "sprawdzono": "2026-11-29T19:29:54.390Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "Coromon_PL_1.0.zip",
+   "rozmiar": 27752450,
+   "sha256": "fa510c79952ee7a0e0219738bbeb04d9ce88d69af7821b94f7ede2b946d96010",
+   "pliki": [
+    {
+     "nazwa": "Coromon_PL_1.0.zip",
+     "rozmiar": 27752450,
+     "sha256": "fa510c79952ee7a0e0219738bbeb04d9ce88d69af7821b94f7ede2b946d96010"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:monster_sanctuary": {
+   "gra": "Monster Sanctuary",
+   "autor": "bearded1305",
+   "wersja": "2026-11-18 10:53:43",
+   "url": "https://mega.nz/file/UBp1mBoL#EPwIVzlfEzlXcjlvF5RWHGHRZ2o0gh4i-3i4rPE0ClE",
+   "sprawdzono": "2026-11-29T19:30:34.793Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "MonsterSanctuary_PL_1.0.zip",
+   "rozmiar": 1058832,
+   "sha256": "9932bc6aa134ef4a5e4f572d8eb2c023df915d03b4b9637e7df5db2aa85966b4",
+   "pliki": [
+    {
+     "nazwa": "MonsterSanctuary_PL_1.0.zip",
+     "rozmiar": 1058832,
+     "sha256": "9932bc6aa134ef4a5e4f572d8eb2c023df915d03b4b9637e7df5db2aa85966b4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:monster_train_2": {
+   "gra": "Monster Train 2",
+   "autor": "bearded1305",
+   "wersja": "2026-11-16 15:46:03",
+   "url": "https://mega.nz/file/lBYQFLrR#bPgeHBsD6WlbS9QVnWJN2y2O5tvnPAldSorTu6ZnRbs",
+   "sprawdzono": "2026-11-29T19:30:49.813Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "MonsterTrain2_PL_0.3.0-rc2.zip",
+   "rozmiar": 159052694,
+   "sha256": "90b2b4a4b992c14b56497baec0de63e32031183af0de0da296d1791a16a96193",
+   "pliki": [
+    {
+     "nazwa": "MonsterTrain2_PL_0.3.0-rc2.zip",
+     "rozmiar": 159052694,
+     "sha256": "90b2b4a4b992c14b56497baec0de63e32031183af0de0da296d1791a16a96193"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:axiom_verge": {
+   "gra": "Axiom Verge",
+   "autor": "bearded1305",
+   "wersja": "2026-11-16 15:26:57",
+   "url": "https://mega.nz/file/lcpCCbIS#PxM06zoWjpPkffsY3366GDy2P1rBGqaTzpOmtGC3d10",
+   "sprawdzono": "2026-11-29T19:34:37.798Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "AxiomVerge_PL_1.0.1.zip",
+   "rozmiar": 1718624,
+   "sha256": "a656defa46dfc28e1ed1b025afde09b8c7600e9481f0817b4671a88f72b46775",
+   "pliki": [
+    {
+     "nazwa": "AxiomVerge_PL_1.0.1.zip",
+     "rozmiar": 1718624,
+     "sha256": "a656defa46dfc28e1ed1b025afde09b8c7600e9481f0817b4671a88f72b46775"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:crypt_custodian": {
+   "gra": "Crypt Custodian",
+   "autor": "bearded1305",
+   "wersja": "2026-11-11 09:31:38",
+   "url": "https://www.mediafire.com/file/2r7nsn5emm76pez/CryptCustodian_Spolszczenie_v1.1.zip/file",
+   "sprawdzono": "2026-11-29T19:34:52.947Z",
+   "skaner": 4,
+   "zrodlo": "MediaFire",
+   "plik": "CryptCustodian_Spolszczenie_v1.1.zip",
+   "rozmiar": 154767156,
+   "sha256": "013405c68880406329b9f99ad9ae5667c3b555a32955f006de33dc40f860fa19",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ],
+    "pliki": 13,
+    "exe": 0,
+    "skrypty": 8,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:shovel_knight_treasure_trove": {
+   "gra": "Shovel Knight: Treasure Trove",
+   "autor": "bearded1305",
+   "wersja": "2026-11-10 19:28:46",
+   "url": "https://mega.nz/file/kc4WhAzC#3xDdoGQV1HBJV0JJuCWk0dOBlYBMYHA14vZThOpM7L4",
+   "sprawdzono": "2026-11-29T19:35:20.600Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "ShovelKnight_TreasureTrove_PL_v1.0.zip",
+   "rozmiar": 1551310,
+   "sha256": "e22453357f38e094402e78a41fce29c8ea2c211191cb9292d65d8ab136251eca",
+   "pliki": [
+    {
+     "nazwa": "ShovelKnight_TreasureTrove_PL_v1.0.zip",
+     "rozmiar": 1551310,
+     "sha256": "e22453357f38e094402e78a41fce29c8ea2c211191cb9292d65d8ab136251eca"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:death_s_gambit_afterlife": {
+   "gra": "Death's Gambit: Afterlife",
+   "autor": "bearded1305",
+   "wersja": "2026-11-08 21:59:09",
+   "url": "https://e.pcloud.link/publink/show?code=XZrnyV7ZfVbjN0x84TJ7465ad3iRuulOcBSX",
+   "sprawdzono": "2026-11-29T19:35:31.441Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:keep_driving": {
+   "gra": "Keep Driving",
+   "autor": "bearded1305",
+   "wersja": "2026-11-10 18:12:47",
+   "url": "https://mega.nz/file/IYIBlRxA#jmEukoYKR6Cl5QfhCfsgcgK-p5jJh-VGaqf7pJ1tbYw",
+   "sprawdzono": "2026-11-29T19:35:31.820Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "KeepDriving_PL_1.0_Windows.zip",
+   "rozmiar": 292174109,
+   "sha256": "0e1435d0781f9e810593e818e520eda95c7f38e1c0e344afe665a6b32c49124a",
+   "pliki": [
+    {
+     "nazwa": "KeepDriving_PL_1.0_Windows.zip",
+     "rozmiar": 292174109,
+     "sha256": "0e1435d0781f9e810593e818e520eda95c7f38e1c0e344afe665a6b32c49124a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:arco": {
+   "gra": "Arco",
+   "autor": "bearded1305",
+   "wersja": "2026-11-12 19:18:16",
+   "url": "https://mega.nz/file/AFYmVbqb#wNrB5tu4q0afyyG0lfF3AP4qQZYW17fqH1DIlwX099w",
+   "sprawdzono": "2026-11-29T19:36:27.470Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "Arco_PL_1.2-RC2.zip",
+   "rozmiar": 1827946,
+   "sha256": "aa1663f938f400971c77c365b24bbe0961fcb594f16468476034b3a4fc52ef45",
+   "pliki": [
+    {
+     "nazwa": "Arco_PL_1.2-RC2.zip",
+     "rozmiar": 1827946,
+     "sha256": "aa1663f938f400971c77c365b24bbe0961fcb594f16468476034b3a4fc52ef45"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:islets": {
+   "gra": "Islets",
+   "autor": "bearded1305",
+   "wersja": "2026-11-06 22:11:32",
+   "url": "https://e.pcloud.link/publink/show?code=XZDaiX7ZGhcCB7vAd5V50KBeEgqy1JXi1YbX",
+   "sprawdzono": "2026-11-29T19:36:38.848Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:monster_train": {
+   "gra": "Monster Train",
+   "autor": "bearded1305",
+   "wersja": "2026-11-11 16:31:00",
+   "url": "https://mega.nz/file/gF4RmaCR#cKAC3Rd3WSs5xs1j4_PkixXSE3BGnD5PlQPAHxKor0s",
+   "sprawdzono": "2026-11-29T19:36:38.963Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "MonsterTrain_PL_0.9.1.zip",
+   "rozmiar": 166571427,
+   "sha256": "bbd82b598b694f3fdf91f8056d5d6689873e0ba64a93d8467ceadb6ef327ffd9",
+   "pliki": [
+    {
+     "nazwa": "MonsterTrain_PL_0.9.1.zip",
+     "rozmiar": 166571427,
+     "sha256": "bbd82b598b694f3fdf91f8056d5d6689873e0ba64a93d8467ceadb6ef327ffd9"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:metal_slug_tactics": {
+   "gra": "Metal Slug Tactics",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 16:43:24",
+   "url": "https://e.pcloud.link/publink/show?code=XZAEwX7ZKEvQQfl12786CX7iCb3L8SPJFXfV",
+   "sprawdzono": "2026-11-29T19:37:31.001Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:roots_of_pacha": {
+   "gra": "Roots of Pacha",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 16:40:47",
+   "url": "https://e.pcloud.link/publink/show?code=XZNtwX7ZRvW4zfM07iJ1t6OqTM0g2yHmjXqy",
+   "sprawdzono": "2026-11-29T19:37:31.128Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:bug_fables_the_everlasting_sapling": {
+   "gra": "Bug Fables: The Everlasting Sapling",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 15:43:27",
+   "url": "https://e.pcloud.link/publink/show?code=XZDxwX7ZUofRDMraVJYblQoD8VUM2HDgUFpy",
+   "sprawdzono": "2026-11-29T19:37:31.241Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:toem": {
+   "gra": "TOEM",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 15:24:17",
+   "url": "https://e.pcloud.link/publink/show?code=XZ5PwX7ZRhserx8SlgfzGIj9c6NYjHi0XhMk",
+   "sprawdzono": "2026-11-29T19:37:31.355Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:batman_the_enemy_within": {
+   "gra": "Batman: The Enemy Within",
+   "autor": "bearded1305",
+   "wersja": "2026-11-28 16:49:11",
+   "url": "https://mega.nz/file/UEoVSTyJ#iftjaGVJBS3hLcagKOlxmJnjzx1GgtZMBv9atwzvXW8",
+   "sprawdzono": "2026-11-29T19:37:31.470Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "BatmanEnemyWithin_PL_RC9.zip",
+   "rozmiar": 819607333,
+   "sha256": "5a1b9d5167b640ba1892f2932bcc56861f00eb508f0e06b77b88d95b40e28b97",
+   "pliki": [
+    {
+     "nazwa": "BatmanEnemyWithin_PL_RC9.zip",
+     "rozmiar": 819607333,
+     "sha256": "5a1b9d5167b640ba1892f2932bcc56861f00eb508f0e06b77b88d95b40e28b97"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_lion_s_song": {
+   "gra": "The Lion's Song",
+   "autor": "bearded1305",
+   "wersja": "2026-10-23 08:55:32",
+   "url": "https://e.pcloud.link/publink/show?code=XZmRmX7ZXEKONzdWNj5Od19XVnYAMS57yCjy",
+   "sprawdzono": "2026-11-29T19:38:01.828Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:day_of_the_tentacle_remastered": {
+   "gra": "Day of the Tentacle Remastered",
+   "autor": "bearded1305",
+   "wersja": "2026-10-23 09:24:44",
+   "url": "https://e.pcloud.link/publink/show?code=XZbzmX7ZfkO8hQKMKefb5n3OaczTTzJo8DX7",
+   "sprawdzono": "2026-11-29T19:38:01.941Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:slender_threads": {
+   "gra": "Slender Threads",
+   "autor": "bearded1305",
+   "wersja": "2026-10-19 06:04:37",
+   "url": "https://e.pcloud.link/publink/show?code=XZH8JX7ZScWiAYkTxTFWfxnwRWXcUQ3GKMeX",
+   "sprawdzono": "2026-11-29T19:38:02.057Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:party_hard": {
+   "gra": "Party Hard",
+   "autor": "bearded1305",
+   "wersja": "2026-10-16 17:42:13",
+   "url": "https://e.pcloud.link/publink/show?code=XZYdkX7ZRvnwXYgWeOpTbi1Ok1tsrSwqYhKV",
+   "sprawdzono": "2026-11-29T19:38:02.171Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:roadwarden": {
+   "gra": "Roadwarden",
+   "autor": "bearded1305",
+   "wersja": "2026-10-15 13:57:58",
+   "url": "https://e.pcloud.link/publink/show?code=XZbeok7ZHi3yXLaPc1huM6cUQvJBJ7QISTLk",
+   "sprawdzono": "2026-11-29T19:38:02.282Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:simulacra_2": {
+   "gra": "SIMULACRA 2",
+   "autor": "bearded1305",
+   "wersja": "2026-11-13 13:48:08",
+   "url": "https://mega.nz/file/BI5BGKDB#LJ4XzKP445kj8_-MSQ8R2bbl14b3x6Xl9u1t4o4_ZcI",
+   "sprawdzono": "2026-11-29T19:38:02.395Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "SIMULACRA2_PL_0.3.zip",
+   "rozmiar": 38595067,
+   "sha256": "6571a1acd27bc4c572dd8a925bb19db5ac6f889341ebf215fc24822a82d482a9",
+   "pliki": [
+    {
+     "nazwa": "SIMULACRA2_PL_0.3.zip",
+     "rozmiar": 38595067,
+     "sha256": "6571a1acd27bc4c572dd8a925bb19db5ac6f889341ebf215fc24822a82d482a9"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:lil_guardsman": {
+   "gra": "Lil' Guardsman",
+   "autor": "bearded1305",
+   "wersja": "2026-10-15 12:37:09",
+   "url": "https://e.pcloud.link/publink/show?code=XZt5ok7ZxqOSn4Sdk6faWU2ntTqK3pudQnPy",
+   "sprawdzono": "2026-11-29T19:39:21.965Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:anvil_saga": {
+   "gra": "Anvil Saga",
+   "autor": "bearded1305",
+   "wersja": "2026-10-14 10:00:52",
+   "url": "https://e.pcloud.link/publink/show?code=XZn7ik7ZBVIv3TYurMfhjUARy0GlR0KtJKFy",
+   "sprawdzono": "2026-11-29T19:39:22.081Z",
+   "skaner": 4,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez bezpośredniego pliku",
+   "werdykt": "✗"
+  },
+  "bz:simulacra": {
+   "gra": "SIMULACRA",
+   "autor": "bearded1305",
+   "wersja": "2026-11-13 13:43:55",
+   "url": "https://mega.nz/file/8V4xGCbJ#fuSadKonzTIUw3XrNe3Su48dx3oI3rRZiUtH1ohXLV8",
+   "sprawdzono": "2026-11-29T19:39:22.193Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "SIMULACRA_spolszczenie_0.9.0.zip",
+   "rozmiar": 26248531,
+   "sha256": "d18efe0798402c749d7d0ca60c20ce040abf3fad7b4614afad6f7e33b39ebd87",
+   "pliki": [
+    {
+     "nazwa": "SIMULACRA_spolszczenie_0.9.0.zip",
+     "rozmiar": 26248531,
+     "sha256": "d18efe0798402c749d7d0ca60c20ce040abf3fad7b4614afad6f7e33b39ebd87"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:beacon_pines": {
+   "gra": "Beacon Pines",
+   "autor": "bearded1305",
+   "wersja": "2026-11-12 19:23:05",
+   "url": "https://mega.nz/file/VRgj2CDB#4f3tf7WQFjyGgaZjhS4XQgnJYg4jy_OuRKPxQXEdZS4",
+   "sprawdzono": "2026-11-29T19:40:08.645Z",
+   "skaner": 4,
+   "zrodlo": "Mega",
+   "plik": "BeaconPines_PL_v0.9.3.zip",
+   "rozmiar": 122498176,
+   "sha256": "731d0ac91dc4de1d3b8707e2fe24eb17574b661f19b307fcb0a1041e40da1eac",
+   "pliki": [
+    {
+     "nazwa": "BeaconPines_PL_v0.9.3.zip",
+     "rozmiar": 122498176,
+     "sha256": "731d0ac91dc4de1d3b8707e2fe24eb17574b661f19b307fcb0a1041e40da1eac"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:i_was_a_teenage_exocolonist": {
+   "gra": "I Was a Teenage Exocolonist",
+   "autor": "bearded1305",
+   "wersja": "2026-09-30 10:10:30",
+   "url": "https://www.mediafire.com/file/38rxm8h75k3zqa5/IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip/file",
+   "sprawdzono": "2026-11-29T19:40:44.067Z",
+   "skaner": 4,
+   "zrodlo": "MediaFire",
+   "plik": "IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip",
+   "rozmiar": 7772087,
+   "sha256": "9a5b16df6995e078f065846ef47bf33b4196c7231193cb3359a8ad00a30174a6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (16) – sprawdza je ClamAV"
+    ],
+    "pliki": 87,
+    "exe": 16,
+    "skrypty": 5,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:dreams_in_the_witch_house": {
+   "gra": "Dreams in the Witch House",
+   "autor": "bearded1305",
+   "wersja": "2026-09-27 21:14:53",
+   "url": "https://www.mediafire.com/file/x7tuul90l53h853/DreamsInTheWitchHouse_Polish_1.0-rc7.zip/file",
+   "sprawdzono": "2026-11-29T19:41:03.460Z",
+   "skaner": 4,
+   "zrodlo": "MediaFire",
+   "plik": "DreamsInTheWitchHouse_Polish_1.0-rc7.zip",
+   "rozmiar": 171826967,
+   "sha256": "f92400fa32f6ca32afea389f618628e06c34b48da9a7671c8979c56c8b080531",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ],
+    "pliki": 40,
+    "exe": 0,
+    "skrypty": 4,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:ale_abbey": {
+   "gra": "Ale Abbey",
+   "autor": "bearded1305",
+   "wersja": "2026-09-23 14:54:07",
+   "url": "https://www.mediafire.com/file/ucji6rxhzfjllf9/AleAbbey_Spolszczenie_1.0.zip/file",
+   "sprawdzono": "2026-11-29T19:41:37.520Z",
+   "skaner": 4,
+   "zrodlo": "MediaFire",
+   "blad": "HTTP 404",
+   "werdykt": "✗"
+  },
+  "bz:the_seance_of_blake_manor": {
+   "gra": "The Seance of Blake Manor",
+   "autor": "bearded1305",
+   "wersja": "2026-11-02 18:58:57",
+   "url": "https://www.mediafire.com/file/1689gyvl9a8ndwm/TSoBM_Spolszczenie_PL_v1.2.2.zip/file",
+   "sprawdzono": "2026-11-29T19:41:37.736Z",
+   "skaner": 4,
+   "zrodlo": "MediaFire",
+   "plik": "TSoBM_Spolszczenie_PL_v1.2.2.zip",
+   "rozmiar": 4551554,
+   "sha256": "9c313627cea2962b69bfc7ccb36f427a6b5f403c3fbc633f88516103850217ee",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ],
+    "pliki": 78,
+    "exe": 17,
+    "skrypty": 5,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   }
  }
 }
