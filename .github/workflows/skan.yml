@@ -20,10 +20,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: ClamAV (darmowy antywirus) i 7-Zip (zaglądanie do archiwów)
+      - name: ClamAV (antywirus), 7-Zip (zaglądanie do archiwów) i megatools (publiczne linki Mega)
         continue-on-error: true
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq clamav 7zip > /dev/null || sudo apt-get install -y -qq clamav p7zip-full > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq clamav megatools 7zip > /dev/null || sudo apt-get install -y -qq clamav megatools p7zip-full > /dev/null
           sudo systemctl stop clamav-freshclam 2>/dev/null || true
           sudo freshclam --quiet || sudo freshclam
       - name: Skanuj

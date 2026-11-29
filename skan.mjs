@@ -25,6 +25,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 650 * 1024 * 1024;             // większych paczek nie ściągamy
 const spij = ms => new Promise(r => setTimeout(r, ms));
+const WERSJA_SKANERA = 2;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -32,7 +33,12 @@ const ROZSZ = /\.(zip|rar|7z|exe|msi|xdelta|ppf|ips|bps|pak|tar|gz)(\?|#|$)/i;
 export function rozwiaz(url) {
   let u; try { u = new URL(url); } catch { return { blad: "zły adres" }; }
   const h = u.hostname.replace(/^www\./, "");
-  if (h === "mega.nz" || h === "mega.co.nz") return { blad: "Mega (pliki szyfrowane – nie da się sprawdzić automatem)" };
+  if (h === "mega.nz" || h === "mega.co.nz") {
+    // publiczny link Mega ma klucz do odszyfrowania po „#” – ściągamy go zwykłym, publicznym API (megatools), jak przeglądarka
+    if (/\/folder\/|#F!/.test(url)) return { blad: "folder Mega (nie pojedynczy plik)" };
+    if (!/#./.test(url)) return { blad: "link Mega bez klucza (#…) – nie da się otworzyć" };
+    return { adres: url, rodzaj: "Mega", mega: true };
+  }
   if (/(^|\.)drive\.google\.com$/.test(h) || h === "drive.usercontent.google.com") {
     const id = (u.pathname.match(/\/file\/d\/([\w-]{10,})/) || [])[1] || u.searchParams.get("id");
     if (u.pathname.includes("/folders/")) return { blad: "folder Google Drive (nie pojedynczy plik)" };
@@ -41,6 +47,11 @@ export function rozwiaz(url) {
   if (h === "pixeldrain.com") {
     const id = (u.pathname.match(/\/(?:u|api\/file)\/([\w-]+)/) || [])[1];
     return id ? { adres: `https://pixeldrain.com/api/file/${id}?download`, rodzaj: "Pixeldrain" } : { blad: "Pixeldrain bez numeru pliku" };
+  }
+  if (h === "dropbox.com" || h === "dl.dropboxusercontent.com") {
+    if (/\/scl\/fo\/|\/sh\//.test(u.pathname)) return { blad: "folder Dropbox (nie pojedynczy plik)" };
+    u.searchParams.set("dl", "1");                       // dl=1 = od razu plik zamiast strony podglądu
+    return { adres: u.href, rodzaj: "Dropbox" };
   }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
@@ -76,6 +87,25 @@ async function sciagnij(adres, cel) {
     }
   } finally { fs.closeSync(fd); }
   return { nazwa, rozmiar: ile, sha256: skrot.digest("hex") };
+}
+
+// Mega: megatools ściąga i odszyfrowuje plik z publicznego linku; potem liczymy odcisk z gotowego pliku
+function sciagnijMega(adres, folder) {
+  fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
+  try { execFileSync("megatools", ["dl", "--no-progress", "--path", folder, adres], { stdio: "pipe", timeout: 20 * 60000 }); }
+  catch (e) {
+    if (e.code === "ENOENT") throw new Error("brak programu megatools");
+    throw new Error("Mega: " + String(e.stderr || e.message).trim().split("\n").pop().slice(0, 120));
+  }
+  const pliki = fs.readdirSync(folder).filter(n => fs.statSync(path.join(folder, n)).isFile());
+  if (pliki.length !== 1) throw new Error(`Mega: zamiast jednego pliku jest ${pliki.length}`);
+  const cel = path.join(folder, pliki[0]);
+  const rozmiar = fs.statSync(cel).size;
+  if (rozmiar > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(rozmiar / 1048576)} MB)`);
+  const skrot = crypto.createHash("sha256");
+  const fd = fs.openSync(cel, "r"), buf = Buffer.alloc(1 << 20);
+  try { let n; while ((n = fs.readSync(fd, buf, 0, buf.length, null)) > 0) skrot.update(buf.subarray(0, n)); } finally { fs.closeSync(fd); }
+  return { nazwa: pliki[0], rozmiar, sha256: skrot.digest("hex"), sciezka: cel };
 }
 
 // ---------- ClamAV ----------
@@ -201,6 +231,7 @@ async function main() {
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[`vet:${p.id}`];
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
+    if (w.blad && (w.skaner || 1) < WERSJA_SKANERA) return true;                          // skaner się poprawił – spróbuj od razu
     if (w.blad && teraz - Date.parse(w.sprawdzono) > 7 * 864e5) return true;              // błąd – spróbuj za tydzień
     return !w.blad && teraz - Date.parse(w.sprawdzono) > ODNOW_DNI * 864e5;
   }).slice(0, LIMIT);
@@ -209,14 +240,16 @@ async function main() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skan-"));
   for (const p of doZrobienia) {
     const klucz = `vet:${p.id}`, stary = wyniki.pliki[klucz] || {};
-    const w = { gra: p.gra, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString() };
+    const w = { gra: p.gra, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
     try {
       {
         const roz = rozwiaz(p.link);
         if (roz.blad) throw new Error(roz.blad);
         w.zrodlo = roz.rodzaj;
-        const cel = path.join(tmp, "plik");
-        let s = await sciagnij(roz.adres, cel);
+        let cel = path.join(tmp, "plik");
+        let s;
+        if (roz.mega) { s = sciagnijMega(roz.adres, path.join(tmp, "mega")); cel = s.sciezka; }
+        else s = await sciagnij(roz.adres, cel);
         if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik
           const dalej = linkZeStrony(s.html, s.koniec);
           if (!dalej) throw new Error(`${roz.rodzaj}: strona bez bezpośredniego pliku`);
@@ -227,7 +260,7 @@ async function main() {
         w.clam = clam(cel);
         try { w.czujnik = czujnik(cel, s.nazwa); } catch (e) { w.czujnik = { znalezione: [{ poziom: "yel", opis: "nie udało się zajrzeć do środka: " + String(e.message || e).slice(0, 80) }], opis: [] }; }
         if (process.env.MB_KLUCZ) try { w.mb = await malwareBazaar(s.sha256); } catch (e) { w.mb = { wynik: "błąd", opis: String(e.message || e).slice(0, 80) }; }
-        fs.rmSync(cel, { force: true });
+        fs.rmSync(cel, { force: true }); fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
       }
     } catch (e) { w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
