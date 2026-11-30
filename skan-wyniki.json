@@ -5055,11 +5055,25 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/720/",
-   "sprawdzono": "2026-11-30T16:16:00.875Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:05.644Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "720 (U) [!].ips",
+   "rozmiar": 326,
+   "sha256": "c3f42a7709d0e83887e03d70bc7bb271fc0a0527f31aa91aac05b166825a58c3",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:37b60a18b3d1": {
    "gra": "Adventure Time: Explore the Dungeon Because I DON'T KNOW! [PC]",
@@ -5116,11 +5130,25 @@
    "autor": "wasiOo, Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/alice-in-wonderland/",
-   "sprawdzono": "2026-11-30T16:16:16.252Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:14.768Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "alice_pl.zip",
+   "rozmiar": 244671,
+   "sha256": "62c0d657f595da978baff5599dd686b0a5e315d4ea0c39aa8c5fd82c388ece1c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:c8f69306cd9d": {
    "gra": "Alien Shooter TD [PC]",
@@ -5152,11 +5180,38 @@
    "autor": "Manuel Czaszka, twig, Rael, domen16",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
-   "sprawdzono": "2026-11-30T16:16:22.816Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:22.368Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "AlicePLDev.zip",
+   "rozmiar": 446565,
+   "sha256": "082623a9e4bb6b8083e6c1b69649266924bc54bec0991425b05b0af7be35e2a4",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "nietypowy plik w paczce: bind.scr",
+      "plik": "bind.scr"
+     },
+     {
+      "poziom": "yel",
+      "opis": "nietypowy plik w paczce: maplist.scr",
+      "plik": "maplist.scr"
+     }
+    ],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 25,
+    "exe": 2,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟡"
   },
   "u:0d78ca277437": {
    "gra": "Amnesia Rebirth [PC]",
@@ -5238,22 +5293,52 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/argus/",
-   "sprawdzono": "2026-11-30T16:17:00.168Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:30.574Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "Argus (J) [!].ips",
+   "rozmiar": 120,
+   "sha256": "ac85cfafb7c6f2273b4cdef6d2f58483456623022bec9538fd79ef7529430360",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:788cefd8a42f": {
    "gra": "Arx Fatalis [PC]",
    "autor": "—",
    "wersja": "1",
    "url": "https://grajpopolsku.pl/download/arx-fatalis/",
-   "sprawdzono": "2026-11-30T16:17:06.658Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:37.290Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "ArxFatalisPLv1.0.exe",
+   "rozmiar": 883183,
+   "sha256": "94bbcb6fcc663619361d4e51eb0021a93178e1eb3548791a443d00c026692c97",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ],
+    "pliki": 0,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:279c35b82363": {
    "gra": "Asterix & Obelix XXL2 Mission WiFix [Sony PSP]",
@@ -5312,44 +5397,104 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/astro-fang-super-machine/",
-   "sprawdzono": "2026-11-30T16:17:13.154Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:45.343Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "astro_fang_-_super_machine_j_.zip",
+   "rozmiar": 2164,
+   "sha256": "aa931ebdd2296d2413a8a674b06323ee7ea98185e80b352be736ad944444ab44",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:59e18bba7b33": {
    "gra": "Atlantis IV Evolution [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
-   "sprawdzono": "2026-11-30T16:17:19.911Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:21:52.232Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "AtlantisIVPLv1.0b.exe",
+   "rozmiar": 3211074,
+   "sha256": "09c1934b25c65f489f6d3e2fe109b8256af236c955180aeef25c65eff970d805",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ],
+    "pliki": 0,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:777c7dc10e1c": {
    "gra": "Back to the Future [Nintendo NES]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/back-to-the-future/",
-   "sprawdzono": "2026-11-30T16:17:26.683Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:22:01.988Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "back_to_the_future_u_.zip",
+   "rozmiar": 818,
+   "sha256": "3ff86f445d1b967f2f1cb8fa3e28e5f343812723426596c9893e11ee8eee810d",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:68f1a23de4f5": {
    "gra": "Back to the Future: The Game [PC]",
    "autor": "Michał „mziab” Ziąbkowski",
    "wersja": "1.01",
    "url": "https://grajpopolsku.pl/download/bttf/",
-   "sprawdzono": "2026-11-30T16:17:33.305Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:22:09.130Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "Back to the Future The Game PL v1.01.exe",
+   "rozmiar": 21050189,
+   "sha256": "9e4050c5f7870615850a1e6bd0a6e6529456cee2dd36b23ae30c545e053d57d8",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (9) – sprawdza je ClamAV"
+    ],
+    "pliki": 12,
+    "exe": 9,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:87632f4477a7": {
    "gra": "Bad North: Jotunn Edition [PC]",
@@ -5383,44 +5528,104 @@
    "autor": "aRPi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/",
-   "sprawdzono": "2026-11-30T16:17:48.701Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:22:35.395Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "gbc_batman.zip",
+   "rozmiar": 10305,
+   "sha256": "ab964b8af90f0fb7b83fb9a132fb007d1d056ff3db658a615bdf65fc87a427c9",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:b0eba3d73b1d": {
    "gra": "Beneath a Steel Sky [PC]",
    "autor": "Machiner i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/beneath-a-steel-sky/",
-   "sprawdzono": "2026-11-30T16:17:55.253Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:22:42.242Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "bass_pl_100v.zip",
+   "rozmiar": 17902971,
+   "sha256": "090775aff8e2894fa91d16d541621348f5c96b75ccc2f689b7471a3e6b62ba85",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 2,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:8000a08417a6": {
    "gra": "Big Nose the Caveman [Nintendo NES]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/big-nose-the-caveman/",
-   "sprawdzono": "2026-11-30T16:18:01.729Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:23:02.275Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "big_nose_the_caveman_camerica_.zip",
+   "rozmiar": 868,
+   "sha256": "536d6a8dbb6fe17b1e5c879b0f704655f3ecdca9183613b6a261b872019f7b11",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:4d69d3dabdb3": {
    "gra": "BioShock (Steam/GOG) [PC]",
    "autor": "dzaggiel",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-steam/",
-   "sprawdzono": "2026-11-30T16:18:08.206Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:23:09.274Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "BioShock_PL.exe",
+   "rozmiar": 69621893,
+   "sha256": "7a7e07fd037ff8661dfd7ab5b3d866479e3c8fdafb20353c5711826f7a23c208",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 60,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "bz:the_last_gas_station": {
    "gra": "The Last Gas Station",
@@ -13282,33 +13487,81 @@
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/minervas_den/",
-   "sprawdzono": "2026-11-30T16:18:14.698Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:23:20.418Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "Minervas_Den_PL.exe",
+   "rozmiar": 710295413,
+   "sha256": "e9b396705c01243549e9033e5c7a39f700065fbe333b7ab9d37691eed2254b28",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 95,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:0a31698683e2": {
    "gra": "Bioshock 2 Remastered + Minerva's Den (Steam/GOG) [PC]",
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.1",
    "url": "https://grajpopolsku.pl/download/minervas_den_remastered/",
-   "sprawdzono": "2026-11-30T16:18:21.185Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:24:01.697Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "Minervas_Den_Remastered_PL.exe",
+   "rozmiar": 423425341,
+   "sha256": "74bb6ccd6ec50294512c40921aff1995ef879289f440c76ef79b5099e29dd79a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 48,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:e0e3f04524d6": {
    "gra": "BioShock Remastered (Steam oraz GOG) [PC]",
    "autor": "dzaggiel i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-remastered/",
-   "sprawdzono": "2026-11-30T16:18:27.663Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:24:29.621Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "BioShock_Remastered_PL.exe",
+   "rozmiar": 224357724,
+   "sha256": "8d286a13b3001c5054dd44804bf0e7e49f3c34001948fcb172453b13b524a76f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 43,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:797578d50d1c": {
    "gra": "Blacksad: Under the Skin [PC]",
@@ -13340,129 +13593,239 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne/",
-   "sprawdzono": "2026-11-30T16:18:58.292Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:24:47.989Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "BloodRayne Spolszczenie v2.exe",
+   "rozmiar": 35348440,
+   "sha256": "352dea802b9abc6fe697ca7c26b98c493c39aa785d00b5d52ad0365598fbf42e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ],
+    "pliki": 9,
+    "exe": 4,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:629fec108b34": {
    "gra": "Bloodrayne 2 (wersja bez filmów) [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-   "sprawdzono": "2026-11-30T16:19:04.842Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:24:57.481Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "bloodrayne_2_v12_lite.zip",
+   "rozmiar": 2289260,
+   "sha256": "6e76e53e7355931477769cf7183f8a210c503f9daeb73d9a738d7334b0c7abb9",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:0706cd4f5772": {
    "gra": "Bloodrayne 2 (wersja z filmami) [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-   "sprawdzono": "2026-11-30T16:19:11.548Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:25:10.161Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "BloodRayne 2 - Spolszczenie Full v1.2.1.exe",
+   "rozmiar": 313331024,
+   "sha256": "c0f31608863e723a8aaac9a7fb510151dc1b22ee60f0c72cff049f9517ef9b13",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ],
+    "pliki": 20,
+    "exe": 5,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:63d6b854e318": {
    "gra": "BloodRayne 2 Terminal Cut [PC]",
    "autor": "Śledziks, Borsuczyca, Wilq i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/",
-   "sprawdzono": "2026-11-30T16:19:18.107Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:25:32.057Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "BloodRayne-2-Terminal-Cut-PL-v.-1.0.rar",
+   "rozmiar": 1403090,
+   "sha256": "6651cb4d4a5fb82182e8addd7dc4fac0923a512feca84d9493556147f14e1285",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:0fd8694aaa7d": {
    "gra": "Borderlands The Zombie Island of Dr. Ned [PC]",
    "autor": "Norek, Manuel Czaszka i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/",
-   "sprawdzono": "2026-11-30T16:19:24.673Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:25:40.289Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "btziodn_pl.exe",
+   "rozmiar": 7481964,
+   "sha256": "c02f6d9f38e2d849d13375bc0aad6b346ca62f0a70a19ec5817fe9a6514eff9c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 26,
+    "exe": 2,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:5ada71e00415": {
    "gra": "Broken Age [PC]",
    "autor": "Śledziks, sb8gapi i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-age/",
-   "sprawdzono": "2026-11-30T16:19:31.238Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:25:55.817Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "Broken_Age_PL.exe",
+   "rozmiar": 5232511,
+   "sha256": "d14795b1e05614bcd6cb2504d18b9fed272f4ab13e6179e6f539206bd421c271",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ],
+    "pliki": 0,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:3ac764fa88f9": {
    "gra": "Broken Sword 2,5 [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-sword-25/",
-   "sprawdzono": "2026-11-30T16:19:37.803Z",
-   "skaner": 12,
+   "sprawdzono": "2026-11-30T16:26:06.262Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "blad": "HTTP 403",
-   "werdykt": "✗"
+   "plik": "patch.zip",
+   "rozmiar": 7925492,
+   "sha256": "2a458cace53347181ea2b74b8f3e705499398b8f16f0c13b50a70ab1b19705d2",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 9,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:c46ec6801387": {
    "gra": "Broken Sword: Director's Cut [PC]",
    "autor": "Manuel Czaszka, mendosa, goliat i in.",
    "wersja": "1.00",
    "url": "https://grajpopolsku.pl/download/broken-sword-directors-cut/",
-   "sprawdzono": "2026-11-30T15:48:51.723Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T16:26:25.112Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/broken-sword-directors-cut/",
-    "linki": [
-     "https://grajpopolsku.pl/download/broken-sword-directors-cut/",
-     "https://grajpopolsku.pl/download/broken-sword-directors-cut/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-directors-cut%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-directors-cut%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "bsdc_pl_v100.exe",
+   "rozmiar": 114097222,
+   "sha256": "b84e7852d2db56c8926b308725f0a16230b731d6baf9a5c49c75f0759d8ef257",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 4,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:55194f3abd85": {
    "gra": "Broken Sword: The Shadow of the Templars [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/",
-   "sprawdzono": "2026-11-30T15:48:54.169Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T16:26:37.990Z",
+   "skaner": 13,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/",
-    "linki": [
-     "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/",
-     "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "Spolszczenie_BS_1.zip",
+   "rozmiar": 70541053,
+   "sha256": "612faa971581eee0c42293addba8fba325c35765603c90532635ab89205b08c8",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 54,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:b859fe9e3187": {
    "gra": "Bucky O'Hare [Nintendo NES]",
