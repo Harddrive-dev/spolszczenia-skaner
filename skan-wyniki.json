@@ -5028,51 +5028,37 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/12-is-better-than-6/",
-   "sprawdzono": "2026-11-30T16:10:22.371Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:15:49.361Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/12-is-better-than-6/?wpdmdl=2517&refresh=mx3gsegg",
-    "linki": [
-     "https://grajpopolsku.pl/download/12-is-better-than-6/",
-     "https://grajpopolsku.pl/download/12-is-better-than-6/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2F12-is-better-than-6%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2F12-is-better-than-6%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "12-is-better-than-6-pl-v10.exe",
+   "rozmiar": 1660302,
+   "sha256": "e83f3fb32fecc7ca2e76b8cf1fdbd56105e99196e873a4c9b98bf5d176e00e25",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 9,
+    "exe": 2,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:0a7e1499009e": {
    "gra": "720° [Nintendo NES]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/720/",
-   "sprawdzono": "2026-11-30T16:10:28.524Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:00.875Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/720/?wpdmdl=892&refresh=mx3gsizn",
-    "linki": [
-     "https://grajpopolsku.pl/download/720/",
-     "https://grajpopolsku.pl/download/720/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2F720%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2F720%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:37b60a18b3d1": {
@@ -5105,51 +5091,35 @@
    "autor": "Kifer71",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/",
-   "sprawdzono": "2026-11-30T16:10:34.416Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:07.361Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/?wpdmdl=2542&refresh=mx3gsnwm",
-    "linki": [
-     "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/",
-     "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fage-of-empires-definitive-edition%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fage-of-empires-definitive-edition%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "paczka-spolszczenia-aoede.zip",
+   "rozmiar": 45558678,
+   "sha256": "201c08bf08c2d7228fcc975b21746c79a5e5e8a8f48b520dae035bbed1eaeebe",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 56,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:7021ece7dcbf": {
    "gra": "Alice in Wonderland [Nintendo NDS]",
    "autor": "wasiOo, Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/alice-in-wonderland/",
-   "sprawdzono": "2026-11-30T16:10:40.779Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:16.252Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/alice-in-wonderland/?wpdmdl=620&refresh=mx3gssf3",
-    "linki": [
-     "https://grajpopolsku.pl/download/alice-in-wonderland/",
-     "https://grajpopolsku.pl/download/alice-in-wonderland/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Falice-in-wonderland%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Falice-in-wonderland%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:c8f69306cd9d": {
@@ -5182,25 +5152,10 @@
    "autor": "Manuel Czaszka, twig, Rael, domen16",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
-   "sprawdzono": "2026-11-30T16:10:46.662Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:22.816Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/?wpdmdl=677&refresh=mx3gswzw",
-    "linki": [
-     "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
-     "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famerican-mcgees-alice-wersja-lekka%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famerican-mcgees-alice-wersja-lekka%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:0d78ca277437": {
@@ -5208,103 +5163,85 @@
    "autor": "HydeFromT70s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/amnesia-rebirth/",
-   "sprawdzono": "2026-11-30T16:10:52.583Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:29.330Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/amnesia-rebirth/",
-    "linki": [
-     "https://grajpopolsku.pl/download/amnesia-rebirth/",
-     "https://grajpopolsku.pl/download/amnesia-rebirth/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famnesia-rebirth%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famnesia-rebirth%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "amnesia-rebirth-dla-wersji-gry-123.rar",
+   "rozmiar": 1868755,
+   "sha256": "3a9b67b758dc95badd1e6ad6af8c6dc3ba6f88259153570266d7b1d3deccd866",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:4bc9405570ee": {
    "gra": "Amnesia: The Bunker [PC]",
    "autor": "HydeFromT70s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/amnesia-the-bunker/",
-   "sprawdzono": "2026-11-30T16:10:58.032Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:36.789Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/amnesia-the-bunker/",
-    "linki": [
-     "https://grajpopolsku.pl/download/amnesia-the-bunker/",
-     "https://grajpopolsku.pl/download/amnesia-the-bunker/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famnesia-the-bunker%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Famnesia-the-bunker%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "amnesia-the-bunker-pl-v121.zip",
+   "rozmiar": 1939364,
+   "sha256": "97444265b4a76a1e88522c35e42d9637aafd70ae0cc7b9e4cffff289136ff0c0",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:645fdd0ff2a9": {
    "gra": "Ankh 3: Battle of the Gods [PC]",
    "autor": "Raf99, ADV Dream",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/",
-   "sprawdzono": "2026-11-30T16:11:03.475Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:16:47.157Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/?wpdmdl=3472&refresh=mx3gta10",
-    "linki": [
-     "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/",
-     "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fankh-3-battle-of-the-gods%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fankh-3-battle-of-the-gods%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "ankh3-pl.zip",
+   "rozmiar": 2892549,
+   "sha256": "55f44c23eb3138537cd3d37c1d57d1328a5502e8205bf9322bae1235dc902c09",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 41,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:b9dc87476336": {
    "gra": "Argus [Nintendo NES]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/argus/",
-   "sprawdzono": "2026-11-30T16:11:09.439Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:00.168Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/argus/?wpdmdl=893&refresh=mx3gtek2",
-    "linki": [
-     "https://grajpopolsku.pl/download/argus/",
-     "https://grajpopolsku.pl/download/argus/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fargus%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fargus%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:788cefd8a42f": {
@@ -5312,25 +5249,10 @@
    "autor": "—",
    "wersja": "1",
    "url": "https://grajpopolsku.pl/download/arx-fatalis/",
-   "sprawdzono": "2026-11-30T16:11:15.463Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:06.658Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/arx-fatalis/?wpdmdl=678&refresh=mx3gtj79",
-    "linki": [
-     "https://grajpopolsku.pl/download/arx-fatalis/",
-     "https://grajpopolsku.pl/download/arx-fatalis/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Farx-fatalis%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Farx-fatalis%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:279c35b82363": {
@@ -5390,25 +5312,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/astro-fang-super-machine/",
-   "sprawdzono": "2026-11-30T16:11:21.373Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:13.154Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/astro-fang-super-machine/?wpdmdl=894&refresh=mx3gtnus",
-    "linki": [
-     "https://grajpopolsku.pl/download/astro-fang-super-machine/",
-     "https://grajpopolsku.pl/download/astro-fang-super-machine/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fastro-fang-super-machine%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fastro-fang-super-machine%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:59e18bba7b33": {
@@ -5416,25 +5323,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
-   "sprawdzono": "2026-11-30T16:11:27.356Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:19.911Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/atlantis-iv-evolution/?wpdmdl=680&refresh=mx3gtsdn",
-    "linki": [
-     "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
-     "https://grajpopolsku.pl/download/atlantis-iv-evolution/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fatlantis-iv-evolution%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fatlantis-iv-evolution%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:777c7dc10e1c": {
@@ -5442,25 +5334,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/back-to-the-future/",
-   "sprawdzono": "2026-11-30T16:11:33.245Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:26.683Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/back-to-the-future/?wpdmdl=895&refresh=mx3gtwxn",
-    "linki": [
-     "https://grajpopolsku.pl/download/back-to-the-future/",
-     "https://grajpopolsku.pl/download/back-to-the-future/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fback-to-the-future%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fback-to-the-future%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:68f1a23de4f5": {
@@ -5468,25 +5345,10 @@
    "autor": "Michał „mziab” Ziąbkowski",
    "wersja": "1.01",
    "url": "https://grajpopolsku.pl/download/bttf/",
-   "sprawdzono": "2026-11-30T16:11:39.123Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:33.305Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bttf/?wpdmdl=1604&refresh=mx3gu1hu",
-    "linki": [
-     "https://grajpopolsku.pl/download/bttf/",
-     "https://grajpopolsku.pl/download/bttf/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbttf%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbttf%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:87632f4477a7": {
@@ -5494,51 +5356,37 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bad-north-jotunn-edition/",
-   "sprawdzono": "2026-11-30T16:11:45.139Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:39.804Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bad-north-jotunn-edition/?wpdmdl=2522&refresh=mx3gu6g9",
-    "linki": [
-     "https://grajpopolsku.pl/download/bad-north-jotunn-edition/",
-     "https://grajpopolsku.pl/download/bad-north-jotunn-edition/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbad-north-jotunn-edition%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbad-north-jotunn-edition%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "bad-north-jotunn-edition-pl-v10.exe",
+   "rozmiar": 45934057,
+   "sha256": "6260ac0c59a499e5e227f71d4f897499291512c86286f7fdf06437121fe0b9ba",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 5,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:0704cc38ddbd": {
    "gra": "Batman of the Future: Return of the Joker [Game Boy / GBC]",
    "autor": "aRPi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/",
-   "sprawdzono": "2026-11-30T16:11:51.481Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:48.701Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/?wpdmdl=593&refresh=mx3gub09",
-    "linki": [
-     "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/",
-     "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbatman-of-the-future-return-of-the-joker%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbatman-of-the-future-return-of-the-joker%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:b0eba3d73b1d": {
@@ -5546,25 +5394,10 @@
    "autor": "Machiner i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/beneath-a-steel-sky/",
-   "sprawdzono": "2026-11-30T16:11:57.388Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:17:55.253Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/beneath-a-steel-sky/?wpdmdl=684&refresh=mx3gufjo",
-    "linki": [
-     "https://grajpopolsku.pl/download/beneath-a-steel-sky/",
-     "https://grajpopolsku.pl/download/beneath-a-steel-sky/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbeneath-a-steel-sky%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbeneath-a-steel-sky%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:8000a08417a6": {
@@ -5572,25 +5405,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/big-nose-the-caveman/",
-   "sprawdzono": "2026-11-30T16:12:03.263Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:01.729Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/big-nose-the-caveman/?wpdmdl=896&refresh=mx3guk3l",
-    "linki": [
-     "https://grajpopolsku.pl/download/big-nose-the-caveman/",
-     "https://grajpopolsku.pl/download/big-nose-the-caveman/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbig-nose-the-caveman%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbig-nose-the-caveman%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:4d69d3dabdb3": {
@@ -5598,25 +5416,10 @@
    "autor": "dzaggiel",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-steam/",
-   "sprawdzono": "2026-11-30T16:12:09.217Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:08.206Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bioshock-steam/?wpdmdl=2174&refresh=mx3guoph",
-    "linki": [
-     "https://grajpopolsku.pl/download/bioshock-steam/",
-     "https://grajpopolsku.pl/download/bioshock-steam/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbioshock-steam%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbioshock-steam%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "bz:the_last_gas_station": {
@@ -13479,25 +13282,10 @@
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/minervas_den/",
-   "sprawdzono": "2026-11-30T16:12:15.168Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:14.698Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/minervas_den/",
-    "linki": [
-     "https://grajpopolsku.pl/download/minervas_den/",
-     "https://grajpopolsku.pl/download/minervas_den/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fminervas_den%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fminervas_den%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:0a31698683e2": {
@@ -13505,25 +13293,10 @@
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.1",
    "url": "https://grajpopolsku.pl/download/minervas_den_remastered/",
-   "sprawdzono": "2026-11-30T16:12:20.631Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:21.185Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/minervas_den_remastered/",
-    "linki": [
-     "https://grajpopolsku.pl/download/minervas_den_remastered/",
-     "https://grajpopolsku.pl/download/minervas_den_remastered/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fminervas_den_remastered%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fminervas_den_remastered%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:e0e3f04524d6": {
@@ -13531,25 +13304,10 @@
    "autor": "dzaggiel i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-remastered/",
-   "sprawdzono": "2026-11-30T16:12:26.085Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:27.663Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bioshock-remastered/?wpdmdl=2118&refresh=mx3gv1og",
-    "linki": [
-     "https://grajpopolsku.pl/download/bioshock-remastered/",
-     "https://grajpopolsku.pl/download/bioshock-remastered/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbioshock-remastered%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbioshock-remastered%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:797578d50d1c": {
@@ -13557,51 +13315,35 @@
    "autor": "bax001, raf001",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/blacksad-under-the-skin/",
-   "sprawdzono": "2026-11-30T16:12:31.985Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:34.390Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/blacksad-under-the-skin/?wpdmdl=3479&refresh=mx3gv68x",
-    "linki": [
-     "https://grajpopolsku.pl/download/blacksad-under-the-skin/",
-     "https://grajpopolsku.pl/download/blacksad-under-the-skin/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fblacksad-under-the-skin%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fblacksad-under-the-skin%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "spolszczenie-blacksad-v10.zip",
+   "rozmiar": 17201263,
+   "sha256": "5d5e894d2dbf4ac754928bd67b9bf3353766c7ba9434b1832c1ed88e8d1498d7",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:3c0c610a9d29": {
    "gra": "Bloodrayne [PC]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne/",
-   "sprawdzono": "2026-11-30T16:12:37.907Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:18:58.292Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-    "linki": [
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-bez-filmow%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-bez-filmow%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:629fec108b34": {
@@ -13609,25 +13351,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-   "sprawdzono": "2026-11-30T16:12:43.374Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:04.842Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-    "linki": [
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-bez-filmow%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-bez-filmow%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:0706cd4f5772": {
@@ -13635,25 +13362,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-   "sprawdzono": "2026-11-30T16:12:48.835Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:11.548Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-    "linki": [
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-     "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-z-filmami%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-wersja-z-filmami%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:63d6b854e318": {
@@ -13661,25 +13373,10 @@
    "autor": "Śledziks, Borsuczyca, Wilq i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/",
-   "sprawdzono": "2026-11-30T16:12:54.296Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:18.107Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/?wpdmdl=2254&refresh=mx3gvnho",
-    "linki": [
-     "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/",
-     "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-terminal-cut%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbloodrayne-2-terminal-cut%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:0fd8694aaa7d": {
@@ -13687,25 +13384,10 @@
    "autor": "Norek, Manuel Czaszka i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/",
-   "sprawdzono": "2026-11-30T16:13:00.192Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:24.673Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/?wpdmdl=690&refresh=mx3gvrzd",
-    "linki": [
-     "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/",
-     "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fborderlands-the-zombie-island-of-dr-ned%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fborderlands-the-zombie-island-of-dr-ned%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:5ada71e00415": {
@@ -13713,25 +13395,10 @@
    "autor": "Śledziks, sb8gapi i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-age/",
-   "sprawdzono": "2026-11-30T16:13:06.386Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:31.238Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/broken-age/?wpdmdl=2267&refresh=mx3gvwrz",
-    "linki": [
-     "https://grajpopolsku.pl/download/broken-age/",
-     "https://grajpopolsku.pl/download/broken-age/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-age%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-age%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:3ac764fa88f9": {
@@ -13739,25 +13406,10 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-sword-25/",
-   "sprawdzono": "2026-11-30T16:13:12.270Z",
-   "skaner": 10,
+   "sprawdzono": "2026-11-30T16:19:37.803Z",
+   "skaner": 12,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/download/broken-sword-25/",
-    "linki": [
-     "https://grajpopolsku.pl/download/broken-sword-25/",
-     "https://grajpopolsku.pl/download/broken-sword-25/feed/",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-25%2F",
-     "https://grajpopolsku.pl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrajpopolsku.pl%2Fdownload%2Fbroken-sword-25%2F&#038;format=xml",
-     "https://grajpopolsku.pl/downloads/",
-     "/downloads/Nintendo/",
-     "https://grajpopolsku.pl/downloads/gba/",
-     "https://grajpopolsku.pl/downloads/gb-gbc/"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:c46ec6801387": {
