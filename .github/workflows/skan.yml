@@ -32,9 +32,14 @@ jobs:
       - name: ClamAV (antywirus), 7-Zip (zaglądanie do archiwów) i megatools (publiczne linki Mega)
         continue-on-error: true
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq clamav megatools 7zip > /dev/null || sudo apt-get install -y -qq clamav megatools p7zip-full > /dev/null
+          for i in 1 2 3; do
+            sudo apt-get update -qq && (sudo apt-get install -y -qq clamav megatools 7zip > /dev/null || sudo apt-get install -y -qq clamav megatools p7zip-full > /dev/null) && break
+            echo "Instalacja nie wyszła – próba $i, czekam 30 s"; sleep 30
+          done
           sudo systemctl stop clamav-freshclam 2>/dev/null || true
           sudo freshclam --quiet || sudo freshclam
+      - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
+        run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
       - name: Skanuj
         run: node skan.mjs
         env:
@@ -48,9 +53,17 @@ jobs:
         run: |
           git config user.name "spolszczenia-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add skan-wyniki.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "Wyniki skanu plików"
-            git pull --rebase -q || true
-            git push
-          fi
+          [ -f skan-wyniki.json ] || exit 0
+          git diff --quiet -- skan-wyniki.json && exit 0          # nic nowego
+          cp skan-wyniki.json /tmp/moje.json
+          for i in 1 2 3; do                                       # inny przebieg mógł w międzyczasie zapisać swoje – łączymy, nic nie ginie
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            git show origin/main:skan-wyniki.json > /tmp/zdalne.json 2>/dev/null || echo '{"pliki":{}}' > /tmp/zdalne.json
+            cp /tmp/moje.json skan-wyniki.json
+            node skan.mjs --scal /tmp/zdalne.json
+            git add skan-wyniki.json
+            git diff --cached --quiet || git commit -q -m "Wyniki skanu plików"
+            git push -q && break
+            sleep 5
+          done

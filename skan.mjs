@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 6;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 7;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -76,10 +76,15 @@ export function linkZeStrony(html, baza) {
     if (!/^https?:$/.test(u.protocol)) continue;
     linki.push(u);
   }
+  // Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
+  const gd = String(html).match(/<form[^>]+action="(https:\/\/drive\.usercontent\.google\.com\/download)"[^>]*>([\s\S]*?)<\/form>/i);
+  if (gd) { const u = new URL(gd[1]); for (const m of gd[2].matchAll(/<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"/gi)) u.searchParams.set(m[1], m[2]); return u.href; }
   const h = u => u.hostname.replace(/^www\./, "");
+  const zasob = u => /\.(ico|png|jpe?g|gif|svg|webp|css|js|woff2?|ttf|json|xml)$/i.test(u.pathname);   // ikonki, style, skrypty strony – to nie spolszczenie
+  const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl"));
   return (linki.find(u => ROZSZ.test(u.pathname))                                            // 1. link prosto do archiwum
     || linki.find(u => u.searchParams.has("wpdmdl"))                                          // 2. przycisk „Pobierz” WordPress Download Manager
-    || linki.find(u => HOSTY.test(h(u)) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
+    || linki.find(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
     || {}).href || "";
 }
 
@@ -90,6 +95,7 @@ async function sciagnij(adres, cel) {
   const dlugosc = +r.headers.get("content-length") || 0;
   if (dlugosc > MAKS_ROZMIAR) { r.body?.cancel(); throw new Error(`plik za duży (${Math.round(dlugosc / 1048576)} MB)`); }
   if (/text\/html/i.test(typ)) return { html: await r.text(), koniec: r.url };
+  if (/^(image|font)\/|text\/(css|javascript)/i.test(typ) || /favicon/i.test(new URL(r.url).pathname)) { r.body?.cancel(); throw new Error("zamiast spolszczenia przyszedł obrazek albo plik strony"); }
   const nazwa = decodeURIComponent(((r.headers.get("content-disposition") || "").match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i) || [])[1] || new URL(r.url).pathname.split("/").pop() || "plik");
   const skrot = crypto.createHash("sha256");
   let ile = 0;
@@ -383,4 +389,10 @@ async function main() {
   console.log("\n" + md);
 }
 
-if (process.argv[1] && process.argv[1].endsWith("skan.mjs")) main().catch(e => { console.error("Skan:", e.message || e); process.exit(1); });
+function scal(inny) {          // node skan.mjs --scal <plik z GitHuba>: łączy wyniki, przy tym samym kluczu wygrywa nowsze sprawdzenie
+  const a = JSON.parse(fs.readFileSync(PLIK_WYNIKOW, "utf8")), b = JSON.parse(fs.readFileSync(inny, "utf8"));
+  for (const [k, w] of Object.entries(b.pliki || {})) { const m = a.pliki[k]; if (!m || Date.parse(w.sprawdzono || 0) > Date.parse(m.sprawdzono || 0)) a.pliki[k] = w; }
+  fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(a, null, 1) + "\n"); console.log("Scalono wyniki:", Object.keys(a.pliki).length);
+}
+if (process.argv[2] === "--scal") scal(process.argv[3]);
+else if (process.argv[1] && process.argv[1].endsWith("skan.mjs")) main().catch(e => { console.error("Skan:", e.message || e); process.exit(1); });
