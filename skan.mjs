@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 11;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 12;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -110,7 +110,16 @@ function naTejStronie(linki, baza) {
   const h = u => u.hostname.replace(/^www\./, "");
   const zasob = u => /\.(ico|png|jpe?g|gif|svg|webp|css|js|woff2?|ttf|json|xml)$/i.test(u.pathname);   // ikonki, style, skrypty strony – to nie spolszczenie
   const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl"));
-  return (linki.find(u => ROZSZ.test(u.pathname))                                            // 1. link prosto do archiwum
+  // <a href=… download="nazwa pliku"> – przeglądarka traktuje to jako plik do pobrania (np. GPP: /?gppdl=<numer>)
+  const zDownload = [];
+  for (const m of String(html).matchAll(/<a\b[^>]*>/gi)) {
+    const t = m[0]; if (!/\sdownload(\s*=|[\s>])/i.test(t)) continue;
+    const hr = (t.match(/\shref=["']([^"']+)["']/i) || [])[1]; if (!hr || /^(#|javascript:|data:)/i.test(hr)) continue;
+    try { zDownload.push(new URL(hr.replace(/&amp;/g, "&"), baza)); } catch { /* pomijamy */ }
+  }
+  return (linki.find(u => ROZSZ.test(u.pathname))
+    || zDownload[0]                                                                           // 1b. link oznaczony jako plik do pobrania
+    || linki.find(u => u.searchParams.has("gppdl"))                                            // 1. link prosto do archiwum
     || linki.find(u => u.searchParams.has("wpdmdl"))                                          // 2. przycisk „Pobierz” WordPress Download Manager
     || linki.find(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
     || naTejStronie(linki, baza)                                                              // 4. przycisk pobierania na tej samej stronie (Download Monitor, download.php)
