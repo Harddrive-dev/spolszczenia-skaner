@@ -409,12 +409,17 @@ async function main() {
   const AUTOR = String(process.env.AUTOR || "").trim().toLowerCase();
   const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
   let lista;
+  let TOM = null; try { TOM = JSON.parse(fs.readFileSync("tom-dane.json", "utf8")).gry || null; } catch { /* brak danych TalesOfManiac */ }
   if (ZRODLO === "kat") {
     const r = await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`katalog HTTP ${r.status}`);
     const widziane = new Set();
     lista = (await r.json()).map(g => ({ klucz: kluczLinku(g.link), gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(g.author || "").trim(),
       wersja: String(g.ver || g.upd || "").trim().slice(0, 40), link: String(g.link || "").trim() }))
+      .map(p => {                                                           // TalesOfManiac: link do projektu (#projekt-x) → link „Pobierz” z danych strony (tom-dane.json)
+        const t = p.link.match(/talesofmaniac\.pl\/?#projekt-([\w-]+)/i);
+        if (t && TOM) { const g = TOM.find(x => x.id === t[1]); if (g && g.pobierz) p.pobierz = g.pobierz; }
+        return p; })
       .filter(p => { if (!p.link || widziane.has(p.klucz)) return false; widziane.add(p.klucz);
         let h; try { h = new URL(p.link).hostname.replace(/^www\./, ""); } catch { return false; }
         return !POMIN.test(h); });
@@ -459,7 +464,7 @@ async function main() {
     const klucz = p.klucz, stary = wyniki.pliki[klucz] || {};
     const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
     try {
-      await skanuj(p.link, w, tmp, 0);
+      await skanuj(p.pobierz || p.link, w, tmp, 0);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
     await spij(4000);

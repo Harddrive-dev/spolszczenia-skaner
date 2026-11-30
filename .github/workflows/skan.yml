@@ -48,6 +48,10 @@ jobs:
           ls -l /var/run/clamav/ || true
       - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
         run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
+      - name: TalesOfManiac – lista projektów z linkami (skrypty strony w odciętej piaskownicy, bez sekretów)
+        if: inputs.zrodlo == 'katalog'
+        continue-on-error: true
+        run: node --experimental-permission --allow-fs-read="$PWD/tom.mjs" --allow-fs-write="$PWD/tom-dane.json" tom.mjs && node -e 'const d=require("./tom-dane.json");console.log("TOM:",d.blad||((d.gry||[]).length+" projektów"))'
       - name: Skanuj
         run: node skan.mjs
         env:
