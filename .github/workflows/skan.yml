@@ -12,6 +12,9 @@ on:
       autor:
         description: "Tylko spolszczenia tego autora (np. bearded1305) – puste = wszystkie"
         default: ""
+      link:
+        description: "Tylko linki zawierające ten tekst (np. grajpopolsku.pl) – puste = wszystkie"
+        default: ""
 permissions:
   contents: write               # zapis skan-wyniki.json
 concurrency:
@@ -39,6 +42,7 @@ jobs:
           LIMIT: ${{ inputs.limit }}
           ZRODLO: ${{ inputs.zrodlo }}
           AUTOR: ${{ inputs.autor }}
+          LINK: ${{ inputs.link }}
       - name: Zapisz wyniki
         if: always()
         run: |

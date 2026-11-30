@@ -22,15 +22,15 @@ const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const VET_API = "https://vetspolszczenia.pl/api/projects";
 const BZ_API = "https://bazarowespolszczenia.pl/api/games?sort=date";
 const KATALOG = "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
-// katalog: Vet i Bazarowe mają własne źródła; TalesOfManiac ma ochronę przed botami (nie obchodzimy); Steam/YouTube/Nexus/CurseForge to nie pliki albo wymagają logowania
-const POMIN = /^(vetspolszczenia\.pl|bazarowespolszczenia\.pl|talesofmaniac\.pl|steamcommunity\.com|store\.steampowered\.com|youtube\.com|youtu\.be|nexusmods\.com|curseforge\.com)$/;
+// katalog: Vet i Bazarowe mają własne źródła; Steam/YouTube/Nexus/CurseForge to nie pliki albo wymagają logowania
+const POMIN = /^(vetspolszczenia\.pl|bazarowespolszczenia\.pl|steamcommunity\.com|store\.steampowered\.com|youtube\.com|youtu\.be|nexusmods\.com|curseforge\.com)$/;
 export const kluczLinku = u => "u:" + crypto.createHash("sha1").update(String(u || "").trim()).digest("hex").slice(0, 12);
 const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
 const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 5;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 6;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -70,7 +70,8 @@ export function linkZeStrony(html, baza) {
   const mf = String(html).match(/href="(https:\/\/download\d*\.mediafire\.com\/[^"]+)"/i);
   if (mf) return mf[1];
   const linki = [];
-  for (const m of String(html).matchAll(/href=["']([^"']+)["']/gi)) {
+  for (const m of String(html).matchAll(/(?:href|data-downloadurl|data-download-url|data-href|data-url)=["']([^"']+)["']|location(?:\.href)?\s*=\s*["']([^"']+)["']/gi)) {
+    m[1] = m[1] || m[2];
     let u; try { u = new URL(m[1].replace(/&amp;/g, "&"), baza); } catch { continue; }
     if (!/^https?:$/.test(u.protocol)) continue;
     linki.push(u);
@@ -282,7 +283,11 @@ async function skanuj(link, w, tmp, krok) {
   const s = await sciagnij(roz.adres, cel);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
     const dalej = linkZeStrony(s.html, s.koniec);
-    if (!dalej || krok >= 2 || dalej === link) throw new Error(`${roz.rodzaj}: strona bez linku do pliku`);
+    if (!dalej || krok >= 2 || dalej === link) {
+      w.strona = { adres: s.koniec, linki: [...new Set([...String(s.html).matchAll(/(?:href|data-[\w-]*url)=["']([^"'#][^"']*)["']/gi)].map(m => m[1]).filter(x => /download|pobierz|wpdm|plik|file|dl=|mega|drive|dropbox|mediafire|zip|rar|7z/i.test(x)))].slice(0, 8),
+        logowanie: /zaloguj|log ?in to download|please login|wp-login|members only/i.test(s.html), captcha: /captcha|turnstile|g-recaptcha/i.test(s.html) };
+      throw new Error(`${roz.rodzaj}: strona bez linku do pliku${w.strona.logowanie ? " (wymaga logowania?)" : ""}${w.strona.captcha ? " (captcha)" : ""}`);
+    }
     await spij(1500);
     return skanuj(dalej, w, tmp, krok + 1);
   }
@@ -331,6 +336,8 @@ async function main() {
     }).filter(p => p.klucz !== "vet:" && p.link);
   }
   if (AUTOR) lista = lista.filter(p => p.autor.toLowerCase().includes(AUTOR));
+  const TYLKO = String(process.env.LINK || "").trim().toLowerCase();               // np. „grajpopolsku.pl” – tylko linki z tym tekstem
+  if (TYLKO) lista = lista.filter(p => p.link.toLowerCase().includes(TYLKO));
 
   const teraz = Date.now();
   const doZrobienia = lista.filter(p => {
