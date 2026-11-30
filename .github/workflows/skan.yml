@@ -7,7 +7,7 @@ on:
         description: "Ile plików sprawdzić w tym przebiegu"
         default: "25"
       zrodlo:
-        description: "Skąd brać spolszczenia: vet albo bazarowe"
+        description: "Skąd brać spolszczenia: vet, bazarowe albo katalog (wszystkie inne linki z GryPoPolsku.pl)"
         default: "vet"
       autor:
         description: "Tylko spolszczenia tego autora (np. bearded1305) – puste = wszystkie"
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   skan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
