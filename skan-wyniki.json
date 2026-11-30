@@ -4659,9 +4659,18 @@
    "autor": "promptowy",
    "wersja": "1.0",
    "url": "https://promptowy.com/silver-pines/#pobierz",
-   "sprawdzono": "2026-11-30T13:09:03.372Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:44.825Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://promptowy.com/silver-pines/",
+    "linki": [
+     "download.php",
+     "downloads/suma-kontrolna.txt"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4697,9 +4706,24 @@
    "autor": "GameSub",
    "wersja": "1.3",
    "url": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
-   "sprawdzono": "2026-11-30T13:10:27.753Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:47.151Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045568",
+     "https://www.origin.com/pl-pl/store/buy/50391/pc-download/base-game/standard-edition",
+     "http://www.amazon.com/Alice-Madness-Complete-Collection-Download/dp/B00AKILZR4/ref=sr_1_3?ie=UTF8&#038;qid=1410165097&#038;sr=8-3&#038;keywords=Madness+Returns",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045568",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045568",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045568",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045568"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4708,9 +4732,24 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
-   "sprawdzono": "2026-11-30T13:10:30.826Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:50.375Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045571",
+     "http://uploaded.net/file/4yl7ougi",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045571",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045571",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045571",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045571",
+     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796045571"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4719,9 +4758,24 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
-   "sprawdzono": "2026-11-30T13:10:33.563Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:53.818Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796045574",
+     "https://gamesub.pl/pliki/hammerwatch/?tmstv=1796045574"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4730,9 +4784,24 @@
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
-   "sprawdzono": "2026-11-30T13:10:36.006Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:56.818Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045577",
+     "http://steamcommunity.com/sharedfiles/filedetails/?id=189591148",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045577",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045577",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045577",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045577",
+     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796045577"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4741,9 +4810,24 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-costume-quest/",
-   "sprawdzono": "2026-11-30T13:10:38.450Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:32:59.324Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-costume-quest/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796045579",
+     "https://gamesub.pl/pliki/hammerwatch/?tmstv=1796045579"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
@@ -4752,9 +4836,24 @@
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
-   "sprawdzono": "2026-11-30T13:10:40.891Z",
-   "skaner": 5,
+   "sprawdzono": "2026-11-30T13:33:01.854Z",
+   "skaner": 6,
    "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
+    "linki": [
+     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
+     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796045582",
+     "http://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/",
+     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796045582",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796045582",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796045582",
+     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796045582",
+     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796045582"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
    "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
