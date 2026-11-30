@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 8;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 9;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -77,7 +77,25 @@ export function linkZeStrony(html, baza) {
     if (!/^https?:$/.test(u.protocol)) continue;
     linki.push(u);
   }
-  // Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
+  // przycisk pobierania na tej samej stronie (np. gamesub.pl/pliki/<gra>/, promptowy.com/download.php) – tylko gdy nazwa pasuje do tej gry,
+// żeby nie wziąć pliku innej gry z listy obok
+function naTejStronie(linki, baza) {
+  let b; try { b = new URL(baza); } catch { return null; }
+  const slowa = x => new Set(decodeURIComponent(x).toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(spolszczenie|download|pliki|polski|edition|edycja|https?)$/.test(w)));
+  const mojeSlowa = slowa(b.pathname);
+  let naj = null, ile = 0;
+  for (const u of linki) {
+    if (u.hostname !== b.hostname || u.pathname === b.pathname) continue;
+    if (/\/(feed|wp-json|category|tag|author|page)\b|\/downloads?\/?$/i.test(u.pathname)) continue;
+    const pobieranie = /\/pliki\/[^/]+\/?$|\/download\/[^/]+\/?$|download\.php$|\/dl\//i.test(u.pathname) || u.searchParams.has("tmstv") || u.searchParams.has("download");
+    if (!pobieranie) continue;
+    if (/download\.php$/i.test(u.pathname) && !u.search) return u;                // jedyny przycisk strony z jedną grą (promptowy.com)
+    const wsp = [...slowa(u.pathname)].filter(w => mojeSlowa.has(w)).length;
+    if (wsp > ile) { naj = u; ile = wsp; }
+  }
+  return naj;
+}
+// Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
   const gd = String(html).match(/<form[^>]+action="(https:\/\/drive\.usercontent\.google\.com\/download)"[^>]*>([\s\S]*?)<\/form>/i);
   if (gd) { const u = new URL(gd[1]); for (const m of gd[2].matchAll(/<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"/gi)) u.searchParams.set(m[1], m[2]); return u.href; }
   const h = u => u.hostname.replace(/^www\./, "");
@@ -86,6 +104,7 @@ export function linkZeStrony(html, baza) {
   return (linki.find(u => ROZSZ.test(u.pathname))                                            // 1. link prosto do archiwum
     || linki.find(u => u.searchParams.has("wpdmdl"))                                          // 2. przycisk „Pobierz” WordPress Download Manager
     || linki.find(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
+    || naTejStronie(linki, baza)                                                              // 4. przycisk pobierania na tej samej stronie (Download Monitor, download.php)
     || {}).href || "";
 }
 
@@ -398,6 +417,8 @@ async function main() {
   if (AUTOR) lista = lista.filter(p => p.autor.toLowerCase().includes(AUTOR));
   const TYLKO = String(process.env.LINK || "").trim().toLowerCase();               // np. „grajpopolsku.pl” – tylko linki z tym tekstem
   if (TYLKO) lista = lista.filter(p => p.link.toLowerCase().includes(TYLKO));
+  const BEZ = String(process.env.BEZ || "").trim().toLowerCase();                   // np. „grajpopolsku.pl” – pomiń linki z tym tekstem
+  if (BEZ) lista = lista.filter(p => !p.link.toLowerCase().includes(BEZ));
 
   const teraz = Date.now();
   const doZrobienia = lista.filter(p => {
