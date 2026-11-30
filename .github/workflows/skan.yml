@@ -1,6 +1,8 @@
 name: Skan plików (antywirus)
 # Próba 29.11.2026: pliki spolszczeń VetSpolszczenia – ClamAV + nasz czujnik skryptów (+ opcjonalnie MalwareBazaar). Pliki NIGDY nie są uruchamiane.
 on:
+  schedule:
+    - cron: "37 2 * * *"        # codziennie ok. 3:37 w Polsce: nowe spolszczenia, nowe wersje, zmienione linki (+ co 30 dni ponowne sprawdzenie)
   workflow_dispatch:
     inputs:
       limit:
@@ -49,10 +51,19 @@ jobs:
       - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
         run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
       - name: TalesOfManiac – lista projektów z linkami (skrypty strony w odciętej piaskownicy, bez sekretów)
-        if: inputs.zrodlo == 'katalog'
+        if: github.event_name == 'schedule' || inputs.zrodlo == 'katalog'
         continue-on-error: true
         run: node --experimental-permission --allow-fs-read="$PWD/tom.mjs" --allow-fs-write="$PWD/tom-dane.json" tom.mjs && node -e 'const d=require("./tom-dane.json");console.log("TOM:",d.blad||((d.gry||[]).length+" projektów"))'
+      - name: Skanuj (codziennie – wszystkie źródła po kolei, z bezpiecznym limitem)
+        if: github.event_name == 'schedule'
+        env:
+          MB_KLUCZ: ${{ secrets.MB_KLUCZ }}
+        run: |
+          ZRODLO=vet LIMIT=100 node skan.mjs || true
+          ZRODLO=bazarowe LIMIT=100 node skan.mjs || true
+          ZRODLO=katalog LIMIT=200 node skan.mjs || true
       - name: Skanuj
+        if: github.event_name != 'schedule'
         run: node skan.mjs
         env:
           MB_KLUCZ: ${{ secrets.MB_KLUCZ }}   # opcjonalnie: MalwareBazaar (abuse.ch)

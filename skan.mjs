@@ -465,7 +465,8 @@ async function main() {
     const w = wyniki.pliki[p.klucz];
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
     if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
-    if (w.blad && teraz - Date.parse(w.sprawdzono) > 7 * 864e5) return true;              // błąd – spróbuj za tydzień
+    if (w.blad && /za duży|za dużo/.test(w.blad)) return false;                          // ponad 1 GB – to robota dla programu na komputerze, chmura nie próbuje
+    if (w.blad && teraz - Date.parse(w.sprawdzono) > 30 * 864e5) return true;             // inny błąd – spróbuj raz w miesiącu (strona mogła się zmienić)
     return !w.blad && teraz - Date.parse(w.sprawdzono) > ODNOW_DNI * 864e5;
   }).slice(0, LIMIT);
   console.log(`${NAZWA_ZR}${AUTOR ? " (autor: " + AUTOR + ")" : ""}: ${lista.length} projektów z linkiem, w tym przebiegu sprawdzam ${doZrobienia.length}.`);
