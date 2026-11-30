@@ -4598,6 +4598,511 @@
     "haslo": false
    },
    "werdykt": "🟢"
+  },
+  "u:b9cc716e8b4c": {
+   "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1V3Sl-zrqNbT2RgECS18Wk7pKg92kUGI3/view",
+   "sprawdzono": "2026-11-30T13:08:15.416Z",
+   "skaner": 5,
+   "zrodlo": "Google Drive",
+   "plik": "lm3dspl.zip",
+   "rozmiar": 2541071,
+   "sha256": "f89d7c3ee5fd9a8d00450b7c22e7a4bffcd085ad2a605cf846e88d55711bb678",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:38057e934fe3": {
+   "gra": "Final Fantasy VII Rebirth [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0",
+   "url": "https://www.balamb.pl/projekty/final-fantasy-vii-rebirth-pl/",
+   "sprawdzono": "2026-11-30T13:08:31.728Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "plik": "FFVIIRebirthPL_Steam_EGS_v1.0.2_balamb.7z",
+   "rozmiar": 89352199,
+   "sha256": "672ebc19109fd7d4f705155190ced71f74e8b714ac620fe754f2c2d2cd8f321a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 30,
+    "exe": 2,
+    "skrypty": 3,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:55bdd0e88f88": {
+   "gra": "Silver Pines [PC Steam]",
+   "autor": "promptowy",
+   "wersja": "1.0",
+   "url": "https://promptowy.com/silver-pines/#pobierz",
+   "sprawdzono": "2026-11-30T13:09:03.372Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:cc042463a599": {
+   "gra": "Final Fantasy VIII [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0",
+   "url": "https://www.balamb.pl/132-nasze-projekty/spolszczenie-final-fantasy-vii-rebirth/891-final-fantasy-vii-rebirth-po-polsku-premiera-31-pazdziernika",
+   "sprawdzono": "2026-11-30T13:09:05.621Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "plik": "FFVIIRemakePL_Steam_EGS_v1.0.8_balamb.7z",
+   "rozmiar": 290837276,
+   "sha256": "b7bd8ec33bd640b0af93809883b848ba4e47d56ffe103fb049649a8e06ab208c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 24,
+    "exe": 2,
+    "skrypty": 1,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:42eca433507c": {
+   "gra": "Alice: Madness Returns [PC]",
+   "autor": "GameSub",
+   "wersja": "1.3",
+   "url": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
+   "sprawdzono": "2026-11-30T13:10:27.753Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:ea02c3270329": {
+   "gra": "Castlevania: Lords of Shadow [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
+   "sprawdzono": "2026-11-30T13:10:30.826Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:46b5bc468a39": {
+   "gra": "Castlevania: Lords of Shadow – Mirror of Fate HD [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
+   "sprawdzono": "2026-11-30T13:10:33.563Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:9cad1f94e43f": {
+   "gra": "Castlevania: Lords of Shadow 2 [PC]",
+   "autor": "GameSub",
+   "wersja": "1.1",
+   "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
+   "sprawdzono": "2026-11-30T13:10:36.006Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:b2ea8e581988": {
+   "gra": "Costume Quest [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-costume-quest/",
+   "sprawdzono": "2026-11-30T13:10:38.450Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:7b2d0e963644": {
+   "gra": "Enslaved: Odyssey to the West [PC Steam]",
+   "autor": "GameSub",
+   "wersja": "1.1",
+   "url": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
+   "sprawdzono": "2026-11-30T13:10:40.891Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:2f85ffde9ad9": {
+   "gra": "Hammerwatch [PC]",
+   "autor": "GameSub",
+   "wersja": "1.2",
+   "url": "https://gamesub.pl/spolszczenie-hammerwatch/",
+   "sprawdzono": "2026-11-30T13:10:43.425Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:4c9dd6087778": {
+   "gra": "Papers, Please [PC]",
+   "autor": "GameSub",
+   "wersja": "1.2",
+   "url": "https://gamesub.pl/spolszczenie-papers-please/",
+   "sprawdzono": "2026-11-30T13:10:45.888Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "Mega: ERROR: Download failed for 'https://mega.co.nz/#!XQVlVSbB!RIAFklrZUT-ljbvBL3nWCH0dTGxyhBA08lDJG146PZw': API call 'g' fai",
+   "werdykt": "✗"
+  },
+  "u:67cc73957500": {
+   "gra": "Shadow Complex Remastered [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-shadow-complex/",
+   "sprawdzono": "2026-11-30T13:10:50.663Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:3396030568d6": {
+   "gra": "Spelunky [PC Steam]",
+   "autor": "GameSub",
+   "wersja": "1.1",
+   "url": "https://gamesub.pl/spolszczenie-spelunky/",
+   "sprawdzono": "2026-11-30T13:10:53.520Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:2d805e4926e0": {
+   "gra": "The Darkness II [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-darkness-2/",
+   "sprawdzono": "2026-11-30T13:10:55.999Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:326b524c37e7": {
+   "gra": "Vampire: The Masquerade – Bloodlines [PC]",
+   "autor": "GameSub",
+   "wersja": "9.7",
+   "url": "https://gamesub.pl/spolszczenie-vampire-the-masquerade-bloodlines/",
+   "sprawdzono": "2026-11-30T13:10:58.494Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "fetch failed",
+   "werdykt": "✗"
+  },
+  "u:f47e7255ef48": {
+   "gra": "X-Men Origins: Wolverine [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-x-men-origins-wolverine/",
+   "sprawdzono": "2026-11-30T13:11:02.759Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:506b5a61c52c": {
+   "gra": "12 is Better Than 6 [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/12-is-better-than-6/",
+   "sprawdzono": "2026-11-30T13:11:05.570Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:0a7e1499009e": {
+   "gra": "720° [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/720/",
+   "sprawdzono": "2026-11-30T13:11:08.104Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:37b60a18b3d1": {
+   "gra": "Adventure Time: Explore the Dungeon Because I DON'T KNOW! [PC]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/adventure-time-explore-the-dungeon-because-i-dont-know-spolszczenie/",
+   "sprawdzono": "2026-11-30T13:11:10.258Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:59165a0c0a38": {
+   "gra": "Age of Empires: Definitive Edition [PC]",
+   "autor": "Kifer71",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/",
+   "sprawdzono": "2026-11-30T13:11:14.508Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:7021ece7dcbf": {
+   "gra": "Alice in Wonderland [Nintendo NDS]",
+   "autor": "wasiOo, Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/alice-in-wonderland/",
+   "sprawdzono": "2026-11-30T13:11:17.003Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:c8f69306cd9d": {
+   "gra": "Alien Shooter TD [PC]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/pc-alien-shooter-td-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T13:11:19.165Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:9f682b4c29c8": {
+   "gra": "American McGee's Alice – wersja lekka [PC]",
+   "autor": "Manuel Czaszka, twig, Rael, domen16",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
+   "sprawdzono": "2026-11-30T13:11:22.604Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:0d78ca277437": {
+   "gra": "Amnesia Rebirth [PC]",
+   "autor": "HydeFromT70s",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/amnesia-rebirth/",
+   "sprawdzono": "2026-11-30T13:11:25.035Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:4bc9405570ee": {
+   "gra": "Amnesia: The Bunker [PC]",
+   "autor": "HydeFromT70s",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/amnesia-the-bunker/",
+   "sprawdzono": "2026-11-30T13:11:27.192Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:645fdd0ff2a9": {
+   "gra": "Ankh 3: Battle of the Gods [PC]",
+   "autor": "Raf99, ADV Dream",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/",
+   "sprawdzono": "2026-11-30T13:11:29.347Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:b9dc87476336": {
+   "gra": "Argus [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/argus/",
+   "sprawdzono": "2026-11-30T13:11:31.509Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:788cefd8a42f": {
+   "gra": "Arx Fatalis [PC]",
+   "autor": "—",
+   "wersja": "1",
+   "url": "https://grajpopolsku.pl/download/arx-fatalis/",
+   "sprawdzono": "2026-11-30T13:11:33.672Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:279c35b82363": {
+   "gra": "Asterix & Obelix XXL2 Mission WiFix [Sony PSP]",
+   "autor": "kuzo89",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/asterix-obelix-xxl2-mission-wifix/%5BPSP%5DAsterix%26Obelix_PL.zip",
+   "sprawdzono": "2026-11-30T13:11:35.834Z",
+   "skaner": 5,
+   "zrodlo": "bezpośredni link",
+   "plik": "[PSP]Asterix&Obelix_PL.zip",
+   "rozmiar": 956668,
+   "sha256": "5343d00df26ac6c27e6b302850744cedfefcddaf7a167a654dce8921c0cf49b0",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 4,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:cb9abfe1db0a": {
+   "gra": "Astérix: The Gallic War [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psx-asterix-the-gallic-war-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T13:11:47.718Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:05f045c39232": {
+   "gra": "Astro Fang – Super Machine [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/astro-fang-super-machine/",
+   "sprawdzono": "2026-11-30T13:11:50.940Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:59e18bba7b33": {
+   "gra": "Atlantis IV Evolution [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
+   "sprawdzono": "2026-11-30T13:11:53.428Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:777c7dc10e1c": {
+   "gra": "Back to the Future [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/back-to-the-future/",
+   "sprawdzono": "2026-11-30T13:11:55.929Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:68f1a23de4f5": {
+   "gra": "Back to the Future: The Game [PC]",
+   "autor": "Michał „mziab” Ziąbkowski",
+   "wersja": "1.01",
+   "url": "https://grajpopolsku.pl/download/bttf/",
+   "sprawdzono": "2026-11-30T13:11:58.502Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:87632f4477a7": {
+   "gra": "Bad North: Jotunn Edition [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bad-north-jotunn-edition/",
+   "sprawdzono": "2026-11-30T13:12:01.005Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:0704cc38ddbd": {
+   "gra": "Batman of the Future: Return of the Joker [Game Boy / GBC]",
+   "autor": "aRPi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/",
+   "sprawdzono": "2026-11-30T13:12:03.475Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:b0eba3d73b1d": {
+   "gra": "Beneath a Steel Sky [PC]",
+   "autor": "Machiner i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/beneath-a-steel-sky/",
+   "sprawdzono": "2026-11-30T13:12:06.135Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:8000a08417a6": {
+   "gra": "Big Nose the Caveman [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/big-nose-the-caveman/",
+   "sprawdzono": "2026-11-30T13:12:08.294Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:4d69d3dabdb3": {
+   "gra": "BioShock (Steam/GOG) [PC]",
+   "autor": "dzaggiel",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bioshock-steam/",
+   "sprawdzono": "2026-11-30T13:12:10.452Z",
+   "skaner": 5,
+   "zrodlo": "strona",
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
   }
  }
 }
