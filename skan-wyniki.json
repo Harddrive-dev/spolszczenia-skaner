@@ -9021,6 +9021,2370 @@
    },
    "blad": "MediaFire: strona bez linku do pliku (captcha)",
    "werdykt": "✗"
+  },
+  "bz:ender_lilies_quietus_of_the_knights": {
+   "gra": "ENDER LILIES: Quietus of the Knights",
+   "autor": "bearded1305",
+   "wersja": "2026-11-30 14:26:46",
+   "url": "https://mega.nz/file/FFgjGR6Y#nsxzsTgKaFs5RnAHgEB4K4LCu-uQSIn4fkN5FOf41FE",
+   "sprawdzono": "2026-11-30T14:54:31.541Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "EnderLilies_PL_1.0.0.zip",
+   "rozmiar": 2151167,
+   "sha256": "589b82325736a680af25e5cd56a2d0822a4d207d7b581dc226cdcf8384b57f71",
+   "pliki": [
+    {
+     "nazwa": "EnderLilies_PL_1.0.0.zip",
+     "rozmiar": 2151167,
+     "sha256": "589b82325736a680af25e5cd56a2d0822a4d207d7b581dc226cdcf8384b57f71"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:brutal_legend": {
+   "gra": "Brutal Legend",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/w25buosufytt9/Brutal+Legend",
+   "sprawdzono": "2026-11-30T14:54:38.110Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/w25buosufytt9/Brutal+Legend",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:fatal_frame_ii_crimson_butterfly_remake": {
+   "gra": "Fatal Frame II: Crimson Butterfly Remake",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/0usfpc7g53u6q/Fatal+Frame+2+Remake",
+   "sprawdzono": "2026-11-30T14:54:41.779Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/0usfpc7g53u6q/Fatal+Frame+2+Remake",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:tales_of_kenzera_zau": {
+   "gra": "Tales of Kenzera: ZAU",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://drive.google.com/file/d/12x6BMtWLtRSLcn524oQXlqf9QXgTl_XD/view?usp=sharing",
+   "sprawdzono": "2026-11-30T14:54:45.428Z",
+   "skaner": 7,
+   "zrodlo": "Google Drive",
+   "plik": "ZAU_PL_v1.zip",
+   "rozmiar": 676466,
+   "sha256": "abf19d43967c76230aa1062638b762b17941a8a0ccc0c2b7b2997e3757a6a952",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:citizen_sleeper": {
+   "gra": "Citizen Sleeper",
+   "autor": ".niux",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/file/y6rl9rlie1alpjr/Spolszczenie-CitizenSleeper-PC.zip/file",
+   "sprawdzono": "2026-11-30T14:54:50.513Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Spolszczenie-CitizenSleeper-PC.zip",
+   "rozmiar": 92794375,
+   "sha256": "9ce70bde9a0077af5ae5934dbb66afc7f7eeca0cde8b453d37ffae7b1837198f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 2,
+    "exe": 1,
+    "skrypty": 1,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:kill_the_shadow": {
+   "gra": "Kill The Shadow",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://drive.google.com/file/d/12KE_9qPZWo6-sl37jRCDC7HmGWB61kzY/view?usp=sharing",
+   "sprawdzono": "2026-11-30T14:54:54.856Z",
+   "skaner": 7,
+   "zrodlo": "Google Drive",
+   "plik": "kts_pl.zip",
+   "rozmiar": 1504517,
+   "sha256": "e3a64177a349f11f615b8f170e0fc2848e510ea80ea4b7523149f023fd787f16",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ],
+    "pliki": 29,
+    "exe": 14,
+    "skrypty": 2,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:moldrise": {
+   "gra": "MOLDRISE",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://www.mediafire.com/folder/ged35ionim8et/Moldrise",
+   "sprawdzono": "2026-11-30T14:55:03.578Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/ged35ionim8et/Moldrise",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:wuchang_fallen_feathers": {
+   "gra": "Wuchang: Fallen Feathers",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:41",
+   "url": "https://drive.google.com/file/d/1DO_fDxFE6B8g-TMQvJp5yMLLLVpV5su4/view?usp=sharing",
+   "sprawdzono": "2026-11-30T14:55:07.270Z",
+   "skaner": 7,
+   "zrodlo": "Google Drive",
+   "plik": "wuchang_pl.zip",
+   "rozmiar": 1365298,
+   "sha256": "27b3f87450b66b48a30bf65491a37f6a3b1f6cbd43de745721958bce5072d1f3",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 5,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:dragon_quest_viii": {
+   "gra": "Dragon Quest VIII",
+   "autor": ".niux",
+   "wersja": "2026-10-19 08:00:16",
+   "url": "https://mega.nz/file/d5F0lJpI#FDC97-SosROaHKduew72Oq79Jcd1rsZxbH8SC2l7UnM",
+   "sprawdzono": "2026-11-30T14:55:13.396Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "DQ8_Spolszczenie_PL_v1.2.zip",
+   "rozmiar": 3687886,
+   "sha256": "9f3e88e45da6e1f796386d7d5fdd6fcce414b0d8a761af9650e5fe60b8eb5581",
+   "pliki": [
+    {
+     "nazwa": "DQ8_Spolszczenie_PL_v1.2.zip",
+     "rozmiar": 3687886,
+     "sha256": "9f3e88e45da6e1f796386d7d5fdd6fcce414b0d8a761af9650e5fe60b8eb5581"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:foghorns_drown": {
+   "gra": "Foghorns Drown",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/i6wdfjyrxelit/Foghorns+Drown",
+   "sprawdzono": "2026-11-30T14:55:24.170Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/i6wdfjyrxelit/Foghorns+Drown",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:granblue_fantasy_relink": {
+   "gra": "Granblue Fantasy: Relink",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 17:35:41",
+   "url": "https://drive.google.com/file/d/1AsalGB7WjTA3c03E_mrI-e0acdR98BKc/view?usp=sharing",
+   "sprawdzono": "2026-11-30T14:55:27.892Z",
+   "skaner": 7,
+   "zrodlo": "Google Drive",
+   "plik": "granblue_fantasy_relink-2.0.4-korekta.zip",
+   "rozmiar": 45885968,
+   "sha256": "03584ff3e40e9fcf0186a626fc285172c63a8d51945ce0d8d91710bca2d33fc5",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (190) – sprawdza je ClamAV"
+    ],
+    "pliki": 373,
+    "exe": 190,
+    "skrypty": 4,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:kona": {
+   "gra": "Kona",
+   "autor": "kofii12345",
+   "wersja": "2026-11-04 15:37:00",
+   "url": "https://www.mediafire.com/folder/dhzlt9xckmb48/Kona",
+   "sprawdzono": "2026-11-30T14:55:31.655Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/dhzlt9xckmb48/Kona",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:how_many_dudes": {
+   "gra": "How Many Dudes?",
+   "autor": "leonardinio",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://drive.google.com/drive/folders/1T9ykkBE70rNl6Bi-GsMg6jotuGPdZqWR",
+   "sprawdzono": "2026-11-30T14:55:35.522Z",
+   "skaner": 7,
+   "blad": "folder Google Drive (nie pojedynczy plik)",
+   "werdykt": "✗"
+  },
+  "bz:hand_of_fate_hordes": {
+   "gra": "Hand of Fate: Hordes",
+   "autor": "leonardinio",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://drive.google.com/drive/folders/1VNaJW9fOpUUBI8ILPiLzYOhHdyovk0Q9",
+   "sprawdzono": "2026-11-30T14:55:37.525Z",
+   "skaner": 7,
+   "blad": "folder Google Drive (nie pojedynczy plik)",
+   "werdykt": "✗"
+  },
+  "bz:escape_from_duckov": {
+   "gra": "Escape from Duckov",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/bu5zg1uiaobk5/Escape+from+Duckov",
+   "sprawdzono": "2026-11-30T14:55:39.528Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/bu5zg1uiaobk5/Escape+from+Duckov",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:dragon_quest_vii_reimagined": {
+   "gra": "Dragon Quest VII Reimagined",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:24",
+   "url": "https://drive.google.com/file/d/1wLKczW1La73ZWzSTAGA2_37eGTNHi2Nd/view?usp=sharing",
+   "sprawdzono": "2026-11-30T14:55:43.574Z",
+   "skaner": 7,
+   "zrodlo": "Google Drive",
+   "plik": "dq7r_pl.zip",
+   "rozmiar": 2663148,
+   "sha256": "10f88a7ea563e57cc2ef7ea3239614cca1d4a1a7090339432dcf5cfed03b265a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 6,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:tears_of_metal": {
+   "gra": "Tears of Metal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/q0ws82le4yqaj/Tears+of+Metal",
+   "sprawdzono": "2026-11-30T14:55:51.111Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/q0ws82le4yqaj/Tears+of+Metal",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:tormented_souls_2": {
+   "gra": "Tormented Souls 2",
+   "autor": "kofii12345",
+   "wersja": "2026-07-26 07:41:06",
+   "url": "https://www.mediafire.com/folder/20e6kzzdaf3jg/Tormented+Souls+2",
+   "sprawdzono": "2026-11-30T14:55:54.983Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/20e6kzzdaf3jg/Tormented+Souls+2",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:dead_weight": {
+   "gra": "Dead Weight",
+   "autor": "cevsky",
+   "wersja": "2026-08-13 09:21:18",
+   "url": "https://www.mediafire.com/folder/xwc23mv44e6or/Dead_Weight_PL",
+   "sprawdzono": "2026-11-30T14:55:58.840Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/xwc23mv44e6or/Dead_Weight_PL",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:the_alley": {
+   "gra": "The Alley",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/7z2ghwozasvts/The+Alley",
+   "sprawdzono": "2026-11-30T14:56:02.506Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/7z2ghwozasvts/The+Alley",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:the_stanley_parable": {
+   "gra": "The Stanley Parable",
+   "autor": "kofii12345",
+   "wersja": "2026-10-30 10:18:47",
+   "url": "https://mega.nz/folder/OANSmZYL#xPk2BVY5T-xDJomjSbJi2g",
+   "sprawdzono": "2026-11-30T14:56:06.314Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "dubbing.zip",
+   "rozmiar": 317351391,
+   "sha256": "e5d5bf11e5aa131fd63ccf7e05f5d4bb6485d73859ddac5a222a4ae90bf67971",
+   "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 317351391,
+     "sha256": "e5d5bf11e5aa131fd63ccf7e05f5d4bb6485d73859ddac5a222a4ae90bf67971"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:professor_layton_and_pandora_s_box": {
+   "gra": "Professor Layton and Pandora's Box",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://www.mediafire.com/folder/8n9h7wgqfyrib/Professor+Layton+and+Pandora's+Box",
+   "sprawdzono": "2026-11-30T14:56:14.417Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/8n9h7wgqfyrib/Professor+Layton+and+Pandora's+Box",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:tormented_souls": {
+   "gra": "Tormented Souls",
+   "autor": "kofii12345",
+   "wersja": "2026-07-15 07:04:37",
+   "url": "https://www.mediafire.com/folder/3sasarcz932o7/Tormented+Souls",
+   "sprawdzono": "2026-11-30T14:56:18.084Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/3sasarcz932o7/Tormented+Souls",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:dragon_quest_iii_hd_2d_remake": {
+   "gra": "Dragon Quest III HD-2D Remake",
+   "autor": "diablos88xd",
+   "wersja": "2026-07-04 19:13:12",
+   "url": "https://www.mediafire.com/file/yd65au87x1jqeuu/Dragon_Quest_III_HD-2D_Remake_PL.rar/file",
+   "sprawdzono": "2026-11-30T14:56:21.927Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Dragon Quest III HD-2D Remake PL.rar",
+   "rozmiar": 10633885,
+   "sha256": "99b29fdd3545a27967e90905e916dc59745ac88a1cb8feca1423d078885b5ac4",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:shadowrun_returns": {
+   "gra": "Shadowrun Returns",
+   "autor": "robertboomer79",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://drive.google.com/drive/folders/1G6h8LHK3LufNyevdTMlZcFLHOFCjhqyu?usp=sharing",
+   "sprawdzono": "2026-11-30T14:56:26.536Z",
+   "skaner": 7,
+   "blad": "folder Google Drive (nie pojedynczy plik)",
+   "werdykt": "✗"
+  },
+  "bz:the_adventures_of_elliot_the_millennium_tales": {
+   "gra": "The Adventures of Elliot: The Millennium Tales",
+   "autor": "kofii12345",
+   "wersja": "2026-06-20 11:02:45",
+   "url": "https://www.mediafire.com/folder/6o488ttaqpcxf/The+Adventures+of+Elliot",
+   "sprawdzono": "2026-11-30T14:56:28.540Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/6o488ttaqpcxf/The+Adventures+of+Elliot",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:bravely_default_flying_fairy_hd_remaster": {
+   "gra": "Bravely Default Flying Fairy HD Remaster",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/file/n72wnekkbshs1t8/Bravely_Default_Flying_Fairy_HD_Remaster_PL.rar/file",
+   "sprawdzono": "2026-11-30T14:56:32.221Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Bravely Default Flying Fairy HD Remaster PL.rar",
+   "rozmiar": 1466398,
+   "sha256": "26f29783ddbab3c00819b45d8c36d600c082e69b8ccb59f6b7b6b5bc609bc2d7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 419,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:into_the_radius": {
+   "gra": "Into the Radius",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/4cttcfsryhil6/Into+the+Radius",
+   "sprawdzono": "2026-11-30T14:56:36.323Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/4cttcfsryhil6/Into+the+Radius",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:journey_to_foundation": {
+   "gra": "Journey to Foundation",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/rwm6jgxmxqxne/Journey+to+Foundation",
+   "sprawdzono": "2026-11-30T14:56:39.980Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/rwm6jgxmxqxne/Journey+to+Foundation",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:visions_of_mana": {
+   "gra": "Visions of Mana",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://www.mediafire.com/folder/cw8iga2t105oy/Visions+of+Mana",
+   "sprawdzono": "2026-11-30T14:56:43.641Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/cw8iga2t105oy/Visions+of+Mana",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:fatekepeer": {
+   "gra": "Fatekepeer",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/fvdpairmbrszf/Fatekeeper",
+   "sprawdzono": "2026-11-30T14:56:47.290Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/fvdpairmbrszf/Fatekeeper",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:it_reaches": {
+   "gra": "It Reaches",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/7gyfiz9ythuqh/It+Reaches",
+   "sprawdzono": "2026-11-30T14:56:50.949Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/7gyfiz9ythuqh/It+Reaches",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:suikoden_ii_hd_remaster": {
+   "gra": "Suikoden II HD Remaster",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://www.mediafire.com/file/x2ujp3ajdjad3dr/Suikoden_I%2526II_HD_Remaster_Spolszczenie.rar/file",
+   "sprawdzono": "2026-11-30T14:56:54.600Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Suikoden I&II HD Remaster Spolszczenie.rar",
+   "rozmiar": 10973732,
+   "sha256": "06e6b324d5a6e0cbb1b34367cb4f29894fcfa0b700652100a1c77d70b1a11b3d",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:haven": {
+   "gra": "Haven",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/file/1lhq5ilymiizuoi/Haven_Spolszczenie_v.1.1.302s.rar/file",
+   "sprawdzono": "2026-11-30T14:56:59.270Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Haven Spolszczenie v.1.1.302s.rar",
+   "rozmiar": 8173579,
+   "sha256": "4c2fb59a5fe2ca48da286306227d4dead2857534a1698accd1fa60ec9bdaef27",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 4,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:warhammer_40_000_mechanicus": {
+   "gra": "Warhammer 40,000: Mechanicus",
+   "autor": "robertboomer79",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://drive.google.com/drive/folders/1YYIuLxMPuFA-X5lm5y2S3de4ur85k8zZ?usp=sharing",
+   "sprawdzono": "2026-11-30T14:57:03.816Z",
+   "skaner": 7,
+   "blad": "folder Google Drive (nie pojedynczy plik)",
+   "werdykt": "✗"
+  },
+  "bz:subnautica_2": {
+   "gra": "Subnautica 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-23 09:12:17",
+   "url": "https://www.nexusmods.com/subnautica2/mods/464",
+   "sprawdzono": "2026-11-30T14:57:05.820Z",
+   "skaner": 7,
+   "zrodlo": "strona",
+   "blad": "HTTP 403",
+   "werdykt": "✗"
+  },
+  "bz:a_fisherman_s_tale_2": {
+   "gra": "A Fisherman's Tale 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://www.mediafire.com/folder/hyyyud6w9osgb/A+Fisherman's+Tale+2",
+   "sprawdzono": "2026-11-30T14:57:07.853Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/hyyyud6w9osgb/A+Fisherman's+Tale+2",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:a_fisherman_s_tale": {
+   "gra": "A Fisherman's Tale",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://www.mediafire.com/folder/dwojm8iq6jc2q/A+Fisherman's+Tale",
+   "sprawdzono": "2026-11-30T14:57:11.535Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/dwojm8iq6jc2q/A+Fisherman's+Tale",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:goblin_vyke_the_thief_tycoon": {
+   "gra": "Goblin Vyke: The Thief Tycoon",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/folder/g4vqqq5p7d97d/Goblin+Vyke",
+   "sprawdzono": "2026-11-30T14:57:15.230Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/g4vqqq5p7d97d/Goblin+Vyke",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:industria": {
+   "gra": "Industria",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/6gqjuon1i7tsy/Industria",
+   "sprawdzono": "2026-11-30T14:57:18.891Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/6gqjuon1i7tsy/Industria",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:industria_2": {
+   "gra": "Industria 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/59ua3yb3a6zzt/Industria+2",
+   "sprawdzono": "2026-11-30T14:57:22.555Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/59ua3yb3a6zzt/Industria+2",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:dave_the_diver": {
+   "gra": "Dave the Diver",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:18",
+   "url": "https://www.mediafire.com/folder/mqvvstjqyvobl/Dave+the+Diver",
+   "sprawdzono": "2026-11-30T14:57:26.211Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/mqvvstjqyvobl/Dave+the+Diver",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:nocturnal": {
+   "gra": "Nocturnal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://www.mediafire.com/folder/8avmtr5ngjf8c/Nocturnal",
+   "sprawdzono": "2026-11-30T14:57:29.871Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/8avmtr5ngjf8c/Nocturnal",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:opus_prism_peak": {
+   "gra": "OPUS: Prism Peak",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://www.mediafire.com/folder/gd103498dmjtl/Opus+Prism+Peak",
+   "sprawdzono": "2026-11-30T14:57:33.527Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/gd103498dmjtl/Opus+Prism+Peak",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:lisa_the_painful": {
+   "gra": "Lisa: The Painful",
+   "autor": "kofii12345",
+   "wersja": "2026-04-21 13:42:39",
+   "url": "https://www.mediafire.com/folder/pdujdb0y39lbh/Lisa",
+   "sprawdzono": "2026-11-30T14:57:37.372Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/pdujdb0y39lbh/Lisa",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:banquet_for_fools": {
+   "gra": "Banquet for Fools",
+   "autor": "wolf_packwp",
+   "wersja": "2026-11-16 18:21:06",
+   "url": "https://www.mediafire.com/file/liw6nkttmr7czf2/Banquet_for_Fools_PL.zip/file",
+   "sprawdzono": "2026-11-30T14:57:41.032Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "Banquet for Fools_PL.zip",
+   "rozmiar": 31137699,
+   "sha256": "4722d9b276f6e3ad86624ca1de3a1c5913f9d2c7cfe8b73057b0ce602e8dfbb5",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (81) – sprawdza je ClamAV"
+    ],
+    "pliki": 108,
+    "exe": 81,
+    "skrypty": 4,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_expanse_a_telltale_series": {
+   "gra": "The Expanse: A Telltale Series",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/mbixenrmmddqn/The+Expanse+A+Telltale+Series",
+   "sprawdzono": "2026-11-30T14:57:45.377Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/mbixenrmmddqn/The+Expanse+A+Telltale+Series",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:samson": {
+   "gra": "Samson",
+   "autor": "kofii12345",
+   "wersja": "2026-04-09 18:22:42",
+   "url": "https://www.mediafire.com/folder/rrisoel4xqg7a/Samson",
+   "sprawdzono": "2026-11-30T14:57:49.156Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/rrisoel4xqg7a/Samson",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:vader_immortal": {
+   "gra": "Vader Immortal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/folder/6UtwDQYB#0jwf5jFK_XdKLx2hJ5ItPQ",
+   "sprawdzono": "2026-11-30T14:57:52.826Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "3 plików (Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
+   "rozmiar": 559749,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
+     "rozmiar": 196161,
+     "sha256": "7daaeda6889777e8cf464bc4ecc17d98fadafc048b5bee3d85a9263c5af662c5"
+    },
+    {
+     "nazwa": "Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
+     "rozmiar": 164774,
+     "sha256": "85e7147ed098f29e51fceedf3869be056605f621c676763486b3555506abf4f3"
+    },
+    {
+     "nazwa": "Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
+     "rozmiar": 198814,
+     "sha256": "db3438ff5edd5a887c05c4cc12f7c19bdf4f907920e0de53146dc5f91679f41c"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:darwin_s_paradox": {
+   "gra": "Darwin's Paradox!",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/rfqe37olmqjnn/Darwin+Paradox",
+   "sprawdzono": "2026-11-30T14:57:59.366Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/rfqe37olmqjnn/Darwin+Paradox",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:back_to_the_dawn": {
+   "gra": "Back to the Dawn",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://www.mediafire.com/folder/4v8tmdlbipgy7/Back+To+The+Dawn",
+   "sprawdzono": "2026-11-30T14:58:03.401Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/4v8tmdlbipgy7/Back+To+The+Dawn",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:life_is_strange_reunion": {
+   "gra": "Life is Strange: Reunion",
+   "autor": "devdev0294",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/file/upshljh3k9gc9m1/LIS-RE-v3.rar/file",
+   "sprawdzono": "2026-11-30T14:58:07.432Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "LIS-RE-v3.rar",
+   "rozmiar": 3080896,
+   "sha256": "f27a7f5dfac3de29c99548f091ee95275ffd13eba0af4b6f88fd911d76bb9e5f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:norse_oath_of_blood": {
+   "gra": "Norse: Oath of Blood",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://mega.nz/folder/LUdTRTKY#v5xWQ7mZkZDQaeYoPszQvg",
+   "sprawdzono": "2026-11-30T14:58:12.100Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_2026-03-30-10-00.zip",
+   "rozmiar": 1778079,
+   "sha256": "c53ab497e6c4c2f3efdff593336587285d75f74e28c2a01b7ad86f457d8f2fe2",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-03-30-10-00.zip",
+     "rozmiar": 1778079,
+     "sha256": "c53ab497e6c4c2f3efdff593336587285d75f74e28c2a01b7ad86f457d8f2fe2"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:1348_ex_voto": {
+   "gra": "1348 Ex Voto",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://mega.nz/folder/7cUnjBSK#RpdxBCb8lvXGlEBJDDKwnA",
+   "sprawdzono": "2026-11-30T14:58:17.306Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_2026-03-12-16-53_P.pak",
+   "rozmiar": 295404,
+   "sha256": "ae0facc13e84487b78b8c919321faa275805bf92d0bab6613bebe33606d7eca4",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-03-12-16-53_P.pak",
+     "rozmiar": 295404,
+     "sha256": "ae0facc13e84487b78b8c919321faa275805bf92d0bab6613bebe33606d7eca4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:star_wars_tales_from_the_galaxy_s_edge": {
+   "gra": "Star Wars: Tales from the Galaxy's Edge",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://mega.nz/folder/PclhmDxJ#L-CkRm4JDdvXiSpEUGBltg",
+   "sprawdzono": "2026-11-30T14:58:20.756Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "patch.439699.com.ilmxlab.tales.obb",
+   "rozmiar": 1039636,
+   "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2",
+   "pliki": [
+    {
+     "nazwa": "patch.439699.com.ilmxlab.tales.obb",
+     "rozmiar": 1039636,
+     "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:luto": {
+   "gra": "Luto",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/folder/DFthjIYC#paUzxYrCx8jEPpIkTRCEAw",
+   "sprawdzono": "2026-11-30T14:58:26.171Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "spolszczenie_v2.zip",
+   "rozmiar": 474681,
+   "sha256": "eea85b7cf033599368050bbfeda00b0f6c907042361883016eb6914092b45af7",
+   "pliki": [
+    {
+     "nazwa": "spolszczenie_v2.zip",
+     "rozmiar": 474681,
+     "sha256": "eea85b7cf033599368050bbfeda00b0f6c907042361883016eb6914092b45af7"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:icarus": {
+   "gra": "Icarus",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/folder/w49zh778q04ad/Icarus",
+   "sprawdzono": "2026-11-30T14:58:30.571Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/w49zh778q04ad/Icarus",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:romeo_is_a_deadman": {
+   "gra": "Romeo is a DeadMan",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://www.mediafire.com/file/rbqehfekegxueci/RiaDM.zip/file",
+   "sprawdzono": "2026-11-30T14:58:34.236Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "RiaDM.zip",
+   "rozmiar": 22290806,
+   "sha256": "8c1b6612abcf315fce29d5c69e49f5de5ea59138a4da0e2e7a81ec633da2d274",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:ghost_of_a_tale": {
+   "gra": "Ghost of a Tale",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/file/srbmsjduw868cye/GoaT_Data.zip/file",
+   "sprawdzono": "2026-11-30T14:58:52.697Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "plik": "GoaT_Data.zip",
+   "rozmiar": 83655967,
+   "sha256": "680f85b64577ded3e178de6bba9849c6c7007e04dc9b722c6b61a4968cb6beeb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:deadly_premonition": {
+   "gra": "Deadly Premonition",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:24",
+   "url": "https://bazarowespolszczenia.pl/files/1479801007419555854-6fb60e09-dp_A.zip",
+   "sprawdzono": "2026-11-30T14:58:57.134Z",
+   "skaner": 7,
+   "zrodlo": "bezpośredni link",
+   "plik": "1479801007419555854-6fb60e09-dp_A.zip",
+   "rozmiar": 620133,
+   "sha256": "1ed0f6f4e1057dafaba6209b8bb537fe301bcc39fc67655b1af410cefdba6dcc",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "bz:reach": {
+   "gra": "Reach",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/PclwVboS#pGhW3mQ-3DEptzRl_KECSA",
+   "sprawdzono": "2026-11-30T14:58:59.723Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Quest.zip, WINDOWS.zip)",
+   "rozmiar": 2295070,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Quest.zip",
+     "rozmiar": 1681453,
+     "sha256": "e8f393e36579a173d9acf38f81c9a0754b715ab9aeeba6e411bfb1d97a2ee990"
+    },
+    {
+     "nazwa": "WINDOWS.zip",
+     "rozmiar": 613617,
+     "sha256": "4761be33e849525c43d09c8df5d7cb4a14c3256d3a54ac1a2460db48def97bfd"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:octopath_traveler": {
+   "gra": "Octopath Traveler",
+   "autor": "kofii12345",
+   "wersja": "2026-04-20 11:04:27",
+   "url": "https://mega.nz/folder/KYN0XAbB#1t8m-3MyeVl_lgH2pz5HuQ",
+   "sprawdzono": "2026-11-30T14:59:08.215Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_2026-03-06-17-04_P.zip",
+   "rozmiar": 7932163,
+   "sha256": "42fce7f893310fc662de06590218c4049608684b0f439fe80d17b3801632b640",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-03-06-17-04_P.zip",
+     "rozmiar": 7932163,
+     "sha256": "42fce7f893310fc662de06590218c4049608684b0f439fe80d17b3801632b640"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:coral_island": {
+   "gra": "Coral Island",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/0y7lartv5p40j/Coral+Island",
+   "sprawdzono": "2026-11-30T14:59:17.939Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/0y7lartv5p40j/Coral+Island",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:wanderstop": {
+   "gra": "Wanderstop",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/folder/vJ1hjZjJ#nSr7VZvEO9pYyUFkmtgxDw",
+   "sprawdzono": "2026-11-30T14:59:21.639Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (SPOLSZCZENIE_V3.zip, SPOLSZCZENIE_V4.zip)",
+   "rozmiar": 29953563,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_V3.zip",
+     "rozmiar": 14951627,
+     "sha256": "5c5f25dfab73822e877e21651f91bc48eca32b1255ebcace9c9dfae13c03508c"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_V4.zip",
+     "rozmiar": 15001936,
+     "sha256": "b9c6d2b0fbb9ad6dff8290847abffae2cb945cd1c81a6fc79c3e45e967535563"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:home_sweet_home": {
+   "gra": "Home Sweet Home",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://mega.nz/folder/DV0TVbaR#h2oA7B7X5YtM5PDlEYGOtA",
+   "sprawdzono": "2026-11-30T14:59:57.649Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_2026-02-24-07-57_P.pak",
+   "rozmiar": 267609,
+   "sha256": "ac8c26396c9413ca081e1944e316d83d2979140a6982370a399c316e10da69ba",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-24-07-57_P.pak",
+     "rozmiar": 267609,
+     "sha256": "ac8c26396c9413ca081e1944e316d83d2979140a6982370a399c316e10da69ba"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:high_on_life_2": {
+   "gra": "High on Life 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://mega.nz/folder/GdcVxbCJ#U1l0u1kOVAPBEw1SJXfc8Q",
+   "sprawdzono": "2026-11-30T15:00:01.110Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (SPOLSZCZENIE_2026-02-20-18-04_P.pak, SPOLSZCZENIE_2026-02-23-15-46_P.pak)",
+   "rozmiar": 16992043,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-20-18-04_P.pak",
+     "rozmiar": 8496041,
+     "sha256": "f1375955aab0b60ee1eb08e54f7c8f26b60304c9c4d78cefeb7d6429db4b4fe8"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-23-15-46_P.pak",
+     "rozmiar": 8496002,
+     "sha256": "79be7b1b5ffbcf60298557c22814236630934a69f096237f022603224840071e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:a_i_l_a": {
+   "gra": "A.I.L.A",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://mega.nz/folder/DVUQAJ5Q#kwGzo9WYcqkjvaX8A0zSRQ",
+   "sprawdzono": "2026-11-30T15:00:09.325Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_2026-02-11-13-01_P.pak",
+   "rozmiar": 571376,
+   "sha256": "78bfdfa23333642c8ef84f1d871ad7025f4cef8694f37e3d39c305c4ee6c2f44",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-11-13-01_P.pak",
+     "rozmiar": 571376,
+     "sha256": "78bfdfa23333642c8ef84f1d871ad7025f4cef8694f37e3d39c305c4ee6c2f44"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:ninja_gaiden_ragebound": {
+   "gra": "Ninja Gaiden - Ragebound",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://mega.nz/folder/LFFVWKLQ#eNrcNa4aBjXGXZSdyKeLTA",
+   "sprawdzono": "2026-11-30T15:00:12.340Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "4 plików (gamepass/spolszczenie.rar, plikigog/plikigog.rar, plikigog/translations_compiled.json…)",
+   "rozmiar": 30694133,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "gamepass/spolszczenie.rar",
+     "rozmiar": 14782192,
+     "sha256": "81f5ef607e9383f9530e99cef0f459bfc6789d2974c56fd036475900fb7385e8"
+    },
+    {
+     "nazwa": "plikigog/plikigog.rar",
+     "rozmiar": 761232,
+     "sha256": "590c206f554f366376157ab279ea54912006ad8098bd959d90f48f36262a1a87"
+    },
+    {
+     "nazwa": "plikigog/translations_compiled.json",
+     "rozmiar": 358927,
+     "sha256": "d04d68d0e38d1aee512d832b5180d448ee276765171775e08073e22cb038c1f1"
+    },
+    {
+     "nazwa": "steam-gog/spolszczenie.rar",
+     "rozmiar": 14791782,
+     "sha256": "2d6091c3f4d770c83d1a7661a3ba3fe85bdf4d7c7b98dd0bef469ca492610e45"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:marvel_s_iron_man_vr": {
+   "gra": "Marvel's Iron Man VR",
+   "autor": "kofii12345",
+   "wersja": "2026-01-27 17:26:45",
+   "url": "https://mega.nz/folder/DdkHkIJA#bgZh4ZuELbu59YNoDy7YcA",
+   "sprawdzono": "2026-11-30T15:00:21.911Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "3 plików (Audio_en-US.obb, v1/spolszczenie_napisy.rar, v2/spolszczenie_napisy.rar)",
+   "rozmiar": 815827588,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Audio_en-US.obb",
+     "rozmiar": 757454930,
+     "sha256": "3df9e79e9f5b960d1c73effb40e06f9f4a53f09bf069fd297e4cf18a17385a28"
+    },
+    {
+     "nazwa": "v1/spolszczenie_napisy.rar",
+     "rozmiar": 29186597,
+     "sha256": "c020ccd12c2d2ee915f0a2546aa5d26a6c588d8b69cf315de07b4152416a74da"
+    },
+    {
+     "nazwa": "v2/spolszczenie_napisy.rar",
+     "rozmiar": 29186061,
+     "sha256": "2b95431ca78a545ce8fedef283a0bd6764717fb6f38e249066c4c05467c4522e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:this_bed_we_made": {
+   "gra": "This Bed We Made",
+   "autor": "kofii12345",
+   "wersja": "2026-01-23 17:21:43",
+   "url": "https://mega.nz/folder/WNsAER4J#O0TViMFshR18EFKyzQa_rw",
+   "sprawdzono": "2026-11-30T15:00:50.419Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "SPOLSZCZENIE_P.pak",
+   "rozmiar": 2412494,
+   "sha256": "e9a6601533d6dddd6394b63c79efbb532a56268c32771d6e4c749f9e5d66ae28",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_P.pak",
+     "rozmiar": 2412494,
+     "sha256": "e9a6601533d6dddd6394b63c79efbb532a56268c32771d6e4c749f9e5d66ae28"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:still_wakes_the_deep": {
+   "gra": "Still Wakes the Deep",
+   "autor": "kofii12345",
+   "wersja": "2026-01-23 17:11:05",
+   "url": "https://mega.nz/file/XYsh3ZQZ#PbtzvJjCBe6WFrJaX3wYifUbwN7vq7so5pWsLXHr5LQ",
+   "sprawdzono": "2026-11-30T15:00:54.404Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "Habitat-Windows_P.pak",
+   "rozmiar": 1214148,
+   "sha256": "ddfecaaa3a927e6a8f0f24597bfb614203c20c95a70337845b6e137636244ed6",
+   "pliki": [
+    {
+     "nazwa": "Habitat-Windows_P.pak",
+     "rozmiar": 1214148,
+     "sha256": "ddfecaaa3a927e6a8f0f24597bfb614203c20c95a70337845b6e137636244ed6"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:marvel_s_deadpool_vr": {
+   "gra": "Marvel's Deadpool VR",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://www.mediafire.com/folder/t89ixlorvdnb6/Deadpool+VR",
+   "sprawdzono": "2026-11-30T15:00:57.985Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/t89ixlorvdnb6/Deadpool+VR",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:killer_frequency": {
+   "gra": "Killer Frequency",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://mega.nz/folder/6EtWEKDT#lphsub2bwrxa3wV1fcztPg",
+   "sprawdzono": "2026-11-30T15:01:01.693Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (pc/localization-string-tables-english(en)_assets_all_fac3c2d0e1a3abbc2b91aa7aeacf659d.bundle, quest/localization-string-tables-english(en)_assets_all_b1929c02664125b029a9fbfba398eac7.bundle)",
+   "rozmiar": 543528,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc/localization-string-tables-english(en)_assets_all_fac3c2d0e1a3abbc2b91aa7aeacf659d.bundle",
+     "rozmiar": 271773,
+     "sha256": "ff8dd835e72db17e307ddaf85ae6b7144fece130033b4c59808e5db54e0c85a3"
+    },
+    {
+     "nazwa": "quest/localization-string-tables-english(en)_assets_all_b1929c02664125b029a9fbfba398eac7.bundle",
+     "rozmiar": 271755,
+     "sha256": "df2b8ee06bd877f7be9e277097de5cbd2d1d2af8d6687ef777281be731e9b2bb"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:7th_guest_vr": {
+   "gra": "7th Guest VR",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://mega.nz/folder/rZk31KoR#qfgC3iDUoXX7It4vnDKGUA",
+   "sprawdzono": "2026-11-30T15:01:06.203Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "3 plików (Quest/overflow2.66.com.VertigoGames.The7thGuestVR.obb, Windows/SPOLSZCZENIE_2026-01-18-09-56_P.pak, Windows/SigBypasser_v1.1-1416-1-1-0-1763833513.zip)",
+   "rozmiar": 644723,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Quest/overflow2.66.com.VertigoGames.The7thGuestVR.obb",
+     "rozmiar": 190403,
+     "sha256": "7f1152fe75b64beb9877827133bec217a7742c2002bcbb7330586ad3b96defe9"
+    },
+    {
+     "nazwa": "Windows/SPOLSZCZENIE_2026-01-18-09-56_P.pak",
+     "rozmiar": 189697,
+     "sha256": "5e5f5b7ee816d066848fe240437b694010de549b96d90c46db3a9308939f6f5c"
+    },
+    {
+     "nazwa": "Windows/SigBypasser_v1.1-1416-1-1-0-1763833513.zip",
+     "rozmiar": 264623,
+     "sha256": "92d79619dc96d8193b1162104b6c13d799443e82073c03d82fc60eb57d5204f9"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:asgard_s_wrath_2": {
+   "gra": "Asgard’s Wrath 2",
+   "autor": "kofii12345",
+   "wersja": "2026-01-24 16:59:21",
+   "url": "https://mega.nz/folder/HBMCWDxZ#g9A39sGBSO8d4qapRyOssQ",
+   "sprawdzono": "2026-11-30T15:01:11.850Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "5 plików (v0.1/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb, v0.2/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb, v0.3/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb…)",
+   "rozmiar": 21980162,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "v0.1/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
+     "rozmiar": 4543040,
+     "sha256": "93c08692f7b2c606157f307745443a5135a7db235530a6af38ff716bea0df2ba"
+    },
+    {
+     "nazwa": "v0.2/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
+     "rozmiar": 4359024,
+     "sha256": "200dd508412a32c7057389a900ce59a3356c67bc0b033c8d45016e25097f077b"
+    },
+    {
+     "nazwa": "v0.3/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
+     "rozmiar": 4359024,
+     "sha256": "d603a83b24834eb7197e9496da12503b9e8c16adde5135d363d40a9b39bf6189"
+    },
+    {
+     "nazwa": "v0.4/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
+     "rozmiar": 4358916,
+     "sha256": "36644b69efabcef50d726986e6423057c638980f223c002915b364fe0d545b1e"
+    },
+    {
+     "nazwa": "v0.5/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
+     "rozmiar": 4360158,
+     "sha256": "a72ad88fc01d0efca4d3b158552ada852d10769dce28ef29967d29a3dff9c27c"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:ghost_town": {
+   "gra": "Ghost Town",
+   "autor": "kofii12345",
+   "wersja": "2026-06-19 12:15:03",
+   "url": "https://www.mediafire.com/folder/420c0wf74srow/Ghost+Town",
+   "sprawdzono": "2026-11-30T15:01:46.463Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/420c0wf74srow/Ghost+Town",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:trover_saves_the_universe": {
+   "gra": "Trover Saves the Universe",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://www.mediafire.com/folder/d61xwj2s54tbe/Trover+Saves+The+Universe",
+   "sprawdzono": "2026-11-30T15:01:50.139Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/d61xwj2s54tbe/Trover+Saves+The+Universe",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_121967.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_121967.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_121967.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_121967.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:medal_of_honor_above_and_beyond": {
+   "gra": "Medal of Honor: Above and Beyond",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/file/OV0WwAxA#iHnOY-u7F5Lwb07qa3Fkq1ICXNkK6WH6uWvO3nRU-m4",
+   "sprawdzono": "2026-11-30T15:01:53.823Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "patch.20.12297.com.Virtuos.R6DLM.obb",
+   "rozmiar": 1265969,
+   "sha256": "8e02fd1b52acb5326fb3b1cd1d4da8b8df924718915ac98e8ba5d08105330f96",
+   "pliki": [
+    {
+     "nazwa": "patch.20.12297.com.Virtuos.R6DLM.obb",
+     "rozmiar": 1265969,
+     "sha256": "8e02fd1b52acb5326fb3b1cd1d4da8b8df924718915ac98e8ba5d08105330f96"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_walking_dead_saints_sinners": {
+   "gra": "The Walking Dead Saints & Sinners",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://mega.nz/file/7RsE0DhY#sCFe6FMWUNef4rIszrMXVxc1qfDAAGR0ZWTDPZKb4aI",
+   "sprawdzono": "2026-11-30T15:01:58.635Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "v3.rar",
+   "rozmiar": 845915,
+   "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909",
+   "pliki": [
+    {
+     "nazwa": "v3.rar",
+     "rozmiar": 845915,
+     "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_midnight_walk": {
+   "gra": "The Midnight Walk",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/xudr3fnf3333k/The+Midnight+Walk",
+   "sprawdzono": "2026-11-30T15:02:03.578Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/xudr3fnf3333k/The+Midnight+Walk",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:the_walking_dead_saints_sinners_chapter_2_retribution": {
+   "gra": "The Walking Dead: Saints & Sinners - Chapter 2: Retribution",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://mega.nz/file/XZ9mlDqJ#3IWtZwxBGV3WXRe2mLm8R7w25X4bpYTm8E9-JjuQ-c0",
+   "sprawdzono": "2026-11-30T15:02:07.346Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "v3.rar",
+   "rozmiar": 665281,
+   "sha256": "8dc01ae71c60faf77f196e781fb3175c6e6859b053254e3af565cf28f85930f5",
+   "pliki": [
+    {
+     "nazwa": "v3.rar",
+     "rozmiar": 665281,
+     "sha256": "8dc01ae71c60faf77f196e781fb3175c6e6859b053254e3af565cf28f85930f5"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:skydance_s_behemoth": {
+   "gra": "Skydance's Behemoth",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://mega.nz/file/OdFXUAaY#jHrtlHunLolmEhQhNP767Pj5quyy5jQiczGZCoZzsS8",
+   "sprawdzono": "2026-11-30T15:02:10.776Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "overflow7.55911500.com.SDI.BHM.obb",
+   "rozmiar": 655892,
+   "sha256": "2e01148581ed54bdf926f7cdbb21da2190b85700c124121d997102b4f9125731",
+   "pliki": [
+    {
+     "nazwa": "overflow7.55911500.com.SDI.BHM.obb",
+     "rozmiar": 655892,
+     "sha256": "2e01148581ed54bdf926f7cdbb21da2190b85700c124121d997102b4f9125731"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:moss_2": {
+   "gra": "Moss 2",
+   "autor": "kofii12345",
+   "wersja": "2026-06-29 10:48:57",
+   "url": "https://www.mediafire.com/folder/vgy2kz0kips84/Moss+2",
+   "sprawdzono": "2026-11-30T15:02:13.901Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/vgy2kz0kips84/Moss+2",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:maestro": {
+   "gra": "Maestro",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/folder/vRUEDbrD#jUiBPBjUQIevO5qYa5fayQ",
+   "sprawdzono": "2026-11-30T15:02:17.574Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "patch.384.io.doublejack.maestro.obb",
+   "rozmiar": 200036,
+   "sha256": "b8536aab1be32f89d2603e14a0f51cd5e82e5cd9d4f53bb5bcfacc70af65d326",
+   "pliki": [
+    {
+     "nazwa": "patch.384.io.doublejack.maestro.obb",
+     "rozmiar": 200036,
+     "sha256": "b8536aab1be32f89d2603e14a0f51cd5e82e5cd9d4f53bb5bcfacc70af65d326"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:red_matter_2": {
+   "gra": "Red Matter 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/LMFzBBCb#Bs7i71-pvqMN28C_ItzADw",
+   "sprawdzono": "2026-11-30T15:02:20.859Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (PC_POLSKA_CZCIONKA.rar, overflow2.com.VerticalRobot.RedMatter2.obb)",
+   "rozmiar": 3552800,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "PC_POLSKA_CZCIONKA.rar",
+     "rozmiar": 163635,
+     "sha256": "3478ce882b6c4a67b6cb038a08da5cc89913efe5485331bdf8e6f9b1354e010d"
+    },
+    {
+     "nazwa": "overflow2.com.VerticalRobot.RedMatter2.obb",
+     "rozmiar": 3389165,
+     "sha256": "32d10186712c3ebb1f25402310d24be10705f527aca81cc5a9a9bcdc42c03c0f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:moss": {
+   "gra": "Moss",
+   "autor": "kofii12345",
+   "wersja": "2026-06-25 13:14:55",
+   "url": "https://www.mediafire.com/folder/amg02soevzcbz/Moss",
+   "sprawdzono": "2026-11-30T15:02:28.964Z",
+   "skaner": 7,
+   "zrodlo": "MediaFire",
+   "strona": {
+    "adres": "https://www.mediafire.com/folder/amg02soevzcbz/Moss",
+    "linki": [
+     "//static.mediafire.com/css/mfv3_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/mfv4_20261125204019.php?ver=ssl&date=2026-11-30",
+     "//static.mediafire.com/css/myfiles.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie6.css_20261125204019.php?ver=ssl",
+     "//static.mediafire.com/css/ie7.css_20261125204019.php?ver=ssl",
+     "https://www.mediafire.com",
+     "https://www.mediafire.com/?asdfasdf/filename.zip"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "bz:red_matter": {
+   "gra": "Red Matter",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/rYESiYyR#BQPkhQcbQksnKl9AK-_0hg",
+   "sprawdzono": "2026-11-30T15:02:32.653Z",
+   "skaner": 7,
+   "zrodlo": "Mega (folder)",
+   "plik": "3 plików (PC_ALL_IN_ONE/hypnos-WindowsNoEditor_P.pak, PC_POLSKA_CZCIONKA.rar, patch.0.com.VerticalRobot.RedMatter.obb)",
+   "rozmiar": 9542431,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "PC_ALL_IN_ONE/hypnos-WindowsNoEditor_P.pak",
+     "rozmiar": 6061340,
+     "sha256": "78d44461e1dcfa1c1997c397c9ffd6b5f0a40e4f4f91b7857882b68fb91fd730"
+    },
+    {
+     "nazwa": "PC_POLSKA_CZCIONKA.rar",
+     "rozmiar": 163635,
+     "sha256": "3478ce882b6c4a67b6cb038a08da5cc89913efe5485331bdf8e6f9b1354e010d"
+    },
+    {
+     "nazwa": "patch.0.com.VerticalRobot.RedMatter.obb",
+     "rozmiar": 3317456,
+     "sha256": "da87801a6aa2ae7bc893585691573e0a3865ba036ccbfa95e41d51fdd26a2da3"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:wanderer_the_fragments_of_fate": {
+   "gra": "Wanderer: The Fragments of Fate",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/file/KMNxGIJJ#bKYoEwHt4buLMRQR1k9FGQl_P7FSgu8xuFK-iKi4Lt8",
+   "sprawdzono": "2026-11-30T15:02:43.358Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "overflow5.2060001.com.MightyEyes.Wanderer.obb",
+   "rozmiar": 946059,
+   "sha256": "08f7f87927559106c3ab2a483beb53370f037d8fdf57411613fe577c615137b4",
+   "pliki": [
+    {
+     "nazwa": "overflow5.2060001.com.MightyEyes.Wanderer.obb",
+     "rozmiar": 946059,
+     "sha256": "08f7f87927559106c3ab2a483beb53370f037d8fdf57411613fe577c615137b4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:asgard_s_wrath": {
+   "gra": "Asgard's Wrath",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://mega.nz/file/KV0XWTLJ#pfuOf-D-HJAUZZ33fpW-Z6FvrrpHnWjFpUl6worgdZI",
+   "sprawdzono": "2026-11-30T15:02:46.878Z",
+   "skaner": 7,
+   "zrodlo": "Mega",
+   "plik": "WindowsNoEditor_P.pak",
+   "rozmiar": 746089,
+   "sha256": "7de43db9ba52fb9afd7890e7899a99859e17d1fb0c9e293d674f53322ff44eb6",
+   "pliki": [
+    {
+     "nazwa": "WindowsNoEditor_P.pak",
+     "rozmiar": 746089,
+     "sha256": "7de43db9ba52fb9afd7890e7899a99859e17d1fb0c9e293d674f53322ff44eb6"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
