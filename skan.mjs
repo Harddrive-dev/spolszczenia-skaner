@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 12;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 13;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -127,11 +127,12 @@ function naTejStronie(linki, baza) {
     || {}).href || "";
 }
 
-async function sciagnij(adres, cel) {
-  let r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+async function sciagnij(adres, cel, skad) {
+  const naglowki = { "user-agent": UA, ...(skad ? { referer: skad } : {}) };     // referer = strona, z której kliknięto „Pobierz” (jak w przeglądarce)
+  let r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
   if (r.status === 429 || r.status === 503) {                 // serwer prosi o wolniejsze tempo – czekamy i próbujemy jeszcze raz
     r.body?.cancel(); await spij(Math.min(120, +r.headers.get("retry-after") || 30) * 1000);
-    r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+    r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
   }
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const typ = r.headers.get("content-type") || "";
@@ -356,7 +357,7 @@ const werdykt = w => {
 // ---------- przebieg ----------
 
 // pobiera i sprawdza plik spod linku; strona → szukamy na niej linku (najwyżej 2 przejścia)
-async function skanuj(link, w, tmp, krok) {
+async function skanuj(link, w, tmp, krok, skad) {
   const roz = rozwiaz(link);
   if (roz.blad) throw new Error(roz.blad);
   if (!w.zrodlo) w.zrodlo = roz.rodzaj;
@@ -382,7 +383,7 @@ async function skanuj(link, w, tmp, krok) {
     if (pr.result !== 0 || !pr.hosts?.length || !pr.path) throw new Error(`pCloud: ${pr.error || "brak pliku (może to folder)"}`.slice(0, 120));
     roz.adres = `https://${pr.hosts[0]}${pr.path}`;
   }
-  const s = await sciagnij(roz.adres, cel);
+  const s = await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
     const dalej = linkZeStrony(s.html, s.koniec);
     if (!dalej || krok >= 2 || dalej === link) {
@@ -391,7 +392,7 @@ async function skanuj(link, w, tmp, krok) {
       throw new Error(`${roz.rodzaj}: strona bez linku do pliku${w.strona.logowanie ? " (wymaga logowania?)" : ""}${w.strona.captcha ? " (captcha)" : ""}`);
     }
     await spij(1500);
-    return skanuj(dalej, w, tmp, krok + 1);
+    return skanuj(dalej, w, tmp, krok + 1, s.koniec);
   }
   Object.assign(w, { plik: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
   w.clam = clam(cel);
