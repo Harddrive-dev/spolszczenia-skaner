@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 14;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 15;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -67,17 +67,7 @@ export function rozwiaz(url) {
 }
 // strona (np. MediaFire albo strona autora) – szukamy na niej linku do archiwum
 const HOSTY = /^(mega\.nz|mega\.co\.nz|drive\.google\.com|drive\.usercontent\.google\.com|dropbox\.com|dl\.dropboxusercontent\.com|mediafire\.com|pixeldrain\.com|e?\.?pcloud\.link|u\.pcloud\.link|cdn\.grypopolsku\.pl)$/;
-export function linkZeStrony(html, baza) {
-  const mf = String(html).match(/href="(https:\/\/download\d*\.mediafire\.com\/[^"]+)"/i);
-  if (mf) return mf[1];
-  const linki = [];
-  for (const m of String(html).matchAll(/(?:href|data-downloadurl|data-download-url|data-href|data-url)=["']([^"']+)["']|location(?:\.href)?\s*=\s*["']([^"']+)["']/gi)) {
-    m[1] = m[1] || m[2];
-    let u; try { u = new URL(m[1].replace(/&amp;/g, "&"), baza); } catch { continue; }
-    if (!/^https?:$/.test(u.protocol)) continue;
-    linki.push(u);
-  }
-  // WordPress Download Manager (np. grajpopolsku.pl/download/<gra>/): przycisk „Pobierz” prowadzi do <strona>?wpdmdl=<numer wpisu>
+// WordPress Download Manager (np. grajpopolsku.pl/download/<gra>/): przycisk „Pobierz” prowadzi do <strona>?wpdmdl=<numer wpisu>
 function wpdmPrzycisk(html, baza) {
   let b; try { b = new URL(baza); } catch { return null; }
   if (!/^\/download\/[^/]+\/?$/.test(b.pathname) || !/wpdm/i.test(html)) return null;
@@ -104,28 +94,43 @@ function naTejStronie(linki, baza) {
   }
   return naj;
 }
-// Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
-  const gd = String(html).match(/<form[^>]+action="(https:\/\/drive\.usercontent\.google\.com\/download)"[^>]*>([\s\S]*?)<\/form>/i);
-  if (gd) { const u = new URL(gd[1]); for (const m of gd[2].matchAll(/<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"/gi)) u.searchParams.set(m[1], m[2]); return u.href; }
+// strona (np. MediaFire, GPP, strona autora) → lista linków, które mogą prowadzić do pliku, od najbardziej pewnego
+export function linkiZeStrony(html, baza) {
+  html = String(html);
+  const mf = html.match(/href="(https:\/\/download\d*\.mediafire\.com\/[^"]+)"/i);
+  if (mf) return [mf[1]];
+  // Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
+  const gd = html.match(/<form[^>]+action="(https:\/\/drive\.usercontent\.google\.com\/download)"[^>]*>([\s\S]*?)<\/form>/i);
+  if (gd) { const u = new URL(gd[1]); for (const m of gd[2].matchAll(/<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"/gi)) u.searchParams.set(m[1], m[2]); return [u.href]; }
+  const linki = [];
+  for (const m of html.matchAll(/(?:href|data-downloadurl|data-download-url|data-href|data-url)=["']([^"']+)["']|location(?:\.href)?\s*=\s*["']([^"']+)["']/gi)) {
+    let u; try { u = new URL((m[1] || m[2]).replace(/&amp;/g, "&"), baza); } catch { continue; }
+    if (/^https?:$/.test(u.protocol)) linki.push(u);
+  }
   const h = u => u.hostname.replace(/^www\./, "");
   const zasob = u => /\.(ico|png|jpe?g|gif|svg|webp|css|js|woff2?|ttf|json|xml)$/i.test(u.pathname);   // ikonki, style, skrypty strony – to nie spolszczenie
   const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl"));
-  // <a href=… download="nazwa pliku"> – przeglądarka traktuje to jako plik do pobrania (np. GPP: /?gppdl=<numer>)
-  const zDownload = [];
-  for (const m of String(html).matchAll(/<a\b[^>]*>/gi)) {
-    const t = m[0]; if (!/\sdownload(\s*=|[\s>])/i.test(t)) continue;
-    const hr = (t.match(/\shref=["']([^"']+)["']/i) || [])[1]; if (!hr || /^(#|javascript:|data:)/i.test(hr)) continue;
-    try { zDownload.push(new URL(hr.replace(/&amp;/g, "&"), baza)); } catch { /* pomijamy */ }
+  // <a …> z atrybutem download albo z nazwą archiwum w treści (np. GPP /?gppdl=<numer>, załączniki forum phpBB)
+  const zDownload = [], zNazwy = [];
+  for (const m of html.matchAll(/<a\b([^>]*)>([\s\S]{0,200}?)<\/a>/gi)) {
+    const hr = (m[1].match(/\shref=["']([^"']+)["']/i) || m[1].match(/^href=["']([^"']+)["']/i) || [])[1];
+    if (!hr || /^(#|javascript:|data:)/i.test(hr)) continue;
+    let u; try { u = new URL(hr.replace(/&amp;/g, "&"), baza); } catch { continue; }
+    if (/\sdownload(\s*=|\s|$)/i.test(" " + m[1])) zDownload.push(u);
+    else if (ROZSZ.test(m[2].replace(/<[^>]*>/g, "").trim())) zNazwy.push(u);
   }
-  return (linki.find(u => ROZSZ.test(u.pathname))
-    || zDownload[0]                                                                           // 1b. link oznaczony jako plik do pobrania
-    || linki.find(u => u.searchParams.has("gppdl"))                                            // 1. link prosto do archiwum
-    || linki.find(u => u.searchParams.has("wpdmdl"))                                          // 2. przycisk „Pobierz” WordPress Download Manager
-    || linki.find(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
-    || naTejStronie(linki, baza)                                                              // 4. przycisk pobierania na tej samej stronie (Download Monitor, download.php)
-    || wpdmPrzycisk(html, baza)                                                               // 5. WordPress Download Manager bez przycisku w HTML (rysowany skryptem)
-    || {}).href || "";
+  const kandydaci = [
+    ...linki.filter(u => ROZSZ.test(u.pathname)),                                           // 1. link prosto do archiwum
+    ...zDownload,                                                                           // 2. link oznaczony jako plik do pobrania
+    ...linki.filter(u => u.searchParams.has("gppdl") || u.searchParams.has("wpdmdl")),       // 3. przyciski „Pobierz” GPP / WordPress Download Manager
+    ...linki.filter(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname))),  // 4. znany hosting plików
+    ...zNazwy,                                                                              // 5. link z nazwą archiwum w treści (załącznik forum)
+    naTejStronie(linki, baza),                                                              // 6. przycisk pobierania na tej samej stronie
+    wpdmPrzycisk(html, baza),                                                               // 7. WordPress Download Manager rysowany skryptem
+  ].filter(Boolean).filter(u => !zasob(u) || ROZSZ.test(u.pathname));
+  return [...new Set(kandydaci.map(u => u.href))];
 }
+export const linkZeStrony = (html, baza) => linkiZeStrony(html, baza)[0] || "";
 
 async function sciagnij(adres, cel, skad) {
   const naglowki = { "user-agent": UA, ...(skad ? { referer: skad } : {}) };     // referer = strona, z której kliknięto „Pobierz” (jak w przeglądarce)
@@ -385,14 +390,20 @@ async function skanuj(link, w, tmp, krok, skad) {
   }
   const s = await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
-    const dalej = linkZeStrony(s.html, s.koniec);
-    if (!dalej || krok >= 2 || dalej === link) {
+    const kandydaci = linkiZeStrony(s.html, s.koniec).filter(x => x !== link && x !== s.koniec);
+    const dalej = kandydaci[0];
+    if (!dalej || krok >= 2) {
       w.strona = { adres: s.koniec, linki: [...new Set([...String(s.html).matchAll(/(?:href|data-[\w-]*url)=["']([^"'#][^"']*)["']/gi)].map(m => m[1]).filter(x => /download|pobierz|wpdm|plik|file|dl=|mega|drive|dropbox|mediafire|zip|rar|7z/i.test(x)))].slice(0, 8),
         logowanie: /zaloguj|log ?in to download|please login|wp-login|members only/i.test(s.html), captcha: /captcha|turnstile|g-recaptcha/i.test(s.html) };
       throw new Error(`${roz.rodzaj}: strona bez linku do pliku${w.strona.logowanie ? " (wymaga logowania?)" : ""}${w.strona.captcha ? " (captcha)" : ""}`);
     }
-    await spij(1500);
-    return skanuj(dalej, w, tmp, krok + 1, s.koniec);
+    let blad = null;
+    for (const k of kandydaci.slice(0, 3)) {                       // gdy pierwszy link okaże się obrazkiem albo stroną – spróbuj następnego
+      await spij(1500);
+      try { return await skanuj(k, w, tmp, krok + 1, s.koniec); }
+      catch (e) { blad = e; if (!/obrazek|strona bez linku|zamiast pliku|HTTP 4/.test(String(e.message || e))) throw e; }
+    }
+    throw blad;
   }
   Object.assign(w, { plik: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
   w.clam = clam(cel);
