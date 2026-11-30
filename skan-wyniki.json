@@ -4675,20 +4675,27 @@
    "autor": "promptowy",
    "wersja": "1.0",
    "url": "https://promptowy.com/silver-pines/#pobierz",
-   "sprawdzono": "2026-11-30T15:46:37.921Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:54:23.755Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://promptowy.com/silver-pines/",
-    "linki": [
-     "download.php",
-     "downloads/suma-kontrolna.txt"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "SilverPines-PL-v0.1.2-build25964535.zip",
+   "rozmiar": 108363,
+   "sha256": "6f897681f9e656fc719ea0124a0b75ed1cb5277d158210cf3a150714701fb6db",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ],
+    "pliki": 7,
+    "exe": 0,
+    "skrypty": 4,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:cc042463a599": {
    "gra": "Final Fantasy VIII [PC Steam]",
@@ -4722,190 +4729,183 @@
    "autor": "GameSub",
    "wersja": "1.3",
    "url": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
-   "sprawdzono": "2026-11-30T15:46:40.158Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:54:31.924Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053601",
-     "https://www.origin.com/pl-pl/store/buy/50391/pc-download/base-game/standard-edition",
-     "http://www.amazon.com/Alice-Madness-Complete-Collection-Download/dp/B00AKILZR4/ref=sr_1_3?ie=UTF8&#038;qid=1410165097&#038;sr=8-3&#038;keywords=Madness+Returns",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053601",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053601",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053601",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053601"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Alice-Madness-Returns-PL-v1.3.zip",
+   "rozmiar": 10731377,
+   "sha256": "5536f1c2ead78e6eb7183f56c9a809b1a0a24c1e40fc95f7e474cfe5328def7f",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:ea02c3270329": {
    "gra": "Castlevania: Lords of Shadow [PC]",
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
-   "sprawdzono": "2026-11-30T15:46:43.400Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:54:49.104Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053603",
-     "http://uploaded.net/file/4yl7ougi",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053603",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053603",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053603",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053603",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053603"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Castlevania-Lords-of-Shadow-UE-PL-v1.0.rar",
+   "rozmiar": 2868891,
+   "sha256": "36de12dcce5b92e6cf648355383c259e38ae6a3421271b2a542bf8116ee3ec12",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:46b5bc468a39": {
    "gra": "Castlevania: Lords of Shadow – Mirror of Fate HD [PC]",
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
-   "sprawdzono": "2026-11-30T15:46:45.749Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:54:54.862Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053605",
-     "https://gamesub.pl/pliki/hammerwatch/?tmstv=1796053605"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Castlevania-LoS-Mirror-of-Fate-HD-PL-v1.0.rar",
+   "rozmiar": 636333,
+   "sha256": "108cb8e35f3219c79bda4a8a4829e0d0edad9ef4630d8afa7ecbd30f8bfe0fd9",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:9cad1f94e43f": {
    "gra": "Castlevania: Lords of Shadow 2 [PC]",
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
-   "sprawdzono": "2026-11-30T15:46:47.973Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:54:59.570Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053608",
-     "http://steamcommunity.com/sharedfiles/filedetails/?id=189591148",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053608",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053608",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053608",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053608",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053608"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Castlevania-Lords-of-Shadow-2-PL-v1.1.rar",
+   "rozmiar": 2379345,
+   "sha256": "f12e902544a9bcd946935a69738a5e0587dfe76ab9814a4509d536f84b0c0202",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:b2ea8e581988": {
    "gra": "Costume Quest [PC]",
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-costume-quest/",
-   "sprawdzono": "2026-11-30T15:46:50.228Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:55:04.730Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-costume-quest/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053610",
-     "https://gamesub.pl/pliki/hammerwatch/?tmstv=1796053610"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Costume-Quest-PL-v1.0.zip",
+   "rozmiar": 5362927,
+   "sha256": "7a6dbedb8a68b0ba3f6466162f1854e319bc200295581f7151b98c13596c9efa",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:7b2d0e963644": {
    "gra": "Enslaved: Odyssey to the West [PC Steam]",
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
-   "sprawdzono": "2026-11-30T15:46:52.454Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:55:18.084Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053612",
-     "http://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053612",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053612",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053612",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053612",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053612"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Enslaved-OttW-PE-PL-v1.1.zip",
+   "rozmiar": 11858786,
+   "sha256": "810aee8319a43850189696a6ba8c7362be05ebcc1407c9a4e11b914036c46210",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:2f85ffde9ad9": {
    "gra": "Hammerwatch [PC]",
    "autor": "GameSub",
    "wersja": "1.2",
    "url": "https://gamesub.pl/spolszczenie-hammerwatch/",
-   "sprawdzono": "2026-11-30T15:46:54.691Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:55:41.277Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-hammerwatch/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/hammerwatch/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053614",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053614"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Hammerwatch-PL-v1.2.zip",
+   "rozmiar": 998866,
+   "sha256": "0e511fa8125f4d5354050f9ce4113ae4baf29a08607a50d10eb7639f71dc514c",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:4c9dd6087778": {
    "gra": "Papers, Please [PC]",
    "autor": "GameSub",
    "wersja": "1.2",
    "url": "https://gamesub.pl/spolszczenie-papers-please/",
-   "sprawdzono": "2026-11-30T15:46:56.921Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:55:50.891Z",
+   "skaner": 9,
    "zrodlo": "strona",
    "blad": "Mega: ERROR: Download failed for 'https://mega.co.nz/#!XQVlVSbB!RIAFklrZUT-ljbvBL3nWCH0dTGxyhBA08lDJG146PZw': API call 'g' fai",
    "werdykt": "✗"
@@ -4915,86 +4915,83 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-shadow-complex/",
-   "sprawdzono": "2026-11-30T15:47:01.228Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:55:55.311Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-shadow-complex/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/shadow-complex-remastered/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053621",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053621"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Shadow-Complex-Remastered-PL-v1.0.zip",
+   "rozmiar": 1452012,
+   "sha256": "09c5087fdbd12a5851134c79bc8d2bd40e28b6d10793c9fe13b2a0344468f1b1",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:3396030568d6": {
    "gra": "Spelunky [PC Steam]",
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-spelunky/",
-   "sprawdzono": "2026-11-30T15:47:03.917Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:56:05.117Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-spelunky/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/spelunky-zip/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053624",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053624"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "Spelunky-PL-v1.1.zip",
+   "rozmiar": 1341240,
+   "sha256": "e00449b29c10aecd87e1b0c9b769b9c4bb93534aefb3f99b71cd3fafe7064c69",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:2d805e4926e0": {
    "gra": "The Darkness II [PC]",
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-darkness-2/",
-   "sprawdzono": "2026-11-30T15:47:06.164Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:56:13.404Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-darkness-2/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/the-darkness-ii/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053626",
-     "https://gamesub.pl/pliki/enslaved-odyssey-the-west-premium-edition/?tmstv=1796053626"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "The-Darkness-II-PL-v1.0.zip",
+   "rozmiar": 665240,
+   "sha256": "61499a5beb41faa2d68ad03d164eb1d9fa9028e04963d866a53ffd52e6556eb9",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:326b524c37e7": {
    "gra": "Vampire: The Masquerade – Bloodlines [PC]",
    "autor": "GameSub",
    "wersja": "9.7",
    "url": "https://gamesub.pl/spolszczenie-vampire-the-masquerade-bloodlines/",
-   "sprawdzono": "2026-11-30T15:47:08.394Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:56:20.315Z",
+   "skaner": 9,
    "zrodlo": "strona",
    "blad": "fetch failed",
    "werdykt": "✗"
@@ -5004,26 +5001,27 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-x-men-origins-wolverine/",
-   "sprawdzono": "2026-11-30T15:47:12.551Z",
-   "skaner": 8,
+   "sprawdzono": "2026-11-30T15:56:24.733Z",
+   "skaner": 9,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gamesub.pl/spolszczenie-x-men-origins-wolverine/",
-    "linki": [
-     "https://gamesub.pl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.1.7",
-     "https://gamesub.pl/pliki/x-men-origins-wolverine/?tmstv=1796053633",
-     "http://myanimelist.net/profile/Szantix",
-     "https://gamesub.pl/pliki/alice-madness-returns/?tmstv=1796053633",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow/?tmstv=1796053633",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-2/?tmstv=1796053633",
-     "https://gamesub.pl/pliki/castlevania-lords-of-shadow-mirror-of-fate/?tmstv=1796053633",
-     "https://gamesub.pl/pliki/costume-quest/?tmstv=1796053633"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "X-Men-Origins-Wolverine-PL-v1.0.zip",
+   "rozmiar": 19985856,
+   "sha256": "d24b92e2b1ae7e67df35a046e4c87ea7e64cfe6f12ac5f2be2ccd16b5ca817d3",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 1,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "u:506b5a61c52c": {
    "gra": "12 is Better Than 6 [PC]",
@@ -15651,6 +15649,2704 @@
     "captcha": false
    },
    "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:84c7c4c7e6c4": {
+   "gra": "Fist of Jesus [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/fist-of-jesus-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:56:50.934Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Fist of Jesus - spolszczenie.rar",
+   "rozmiar": 20274447,
+   "sha256": "f8c7ef434c6da54639d2528f76c16d4842516d5925a1a41c00dd7f5d0b987467",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:5ceb4455b01f": {
+   "gra": "Furi [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/furi-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:57:00.299Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Furi - spolszczenie.zip",
+   "rozmiar": 3450110,
+   "sha256": "55f16075e7e309fb0df1a0d63dc692e1fe3ee058a5b74e20fb2640dc500f24d9",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:ca93b1db383a": {
+   "gra": "MediEvil [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/medievil-spolszczenie-napisy/",
+   "sprawdzono": "2026-11-30T15:57:08.869Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "medievil_pl.rar",
+   "rozmiar": 751593,
+   "sha256": "3fe72faf53208a1a38c4bc7fbd7de8bbfc730f9213521f58ea393bc160b24759",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 3,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:a586f6449bbe": {
+   "gra": "MediEvil 2 [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/medievil-2-spolszczenie-napisy/",
+   "sprawdzono": "2026-11-30T15:57:14.335Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "MediEvil 2 PL.rar",
+   "rozmiar": 45293414,
+   "sha256": "3d72e861a5ea2be3b12e3beab5ed2de274e4aa52f39d808eac3b263860fab6f7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 2,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:095e07335568": {
+   "gra": "MediEvil Resurrection [Sony PSP]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/medievil-resurrection-spolszczenie-1-0/",
+   "sprawdzono": "2026-11-30T15:57:23.149Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "MediEvil_Resurrection_spolszczenie_1.0.zip",
+   "rozmiar": 390824460,
+   "sha256": "9d4b66555123ba5bda6e3583ae7d76de3a1aba0ad3b196f273ad689dfe092e27",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 5,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:a9baccaae5da": {
+   "gra": "Mental Repairs Inc [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/mental-repairs-inc-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:57:52.544Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "mental_repairs_inc_-_spolszczenie.zip",
+   "rozmiar": 5375505,
+   "sha256": "fcb719ede10481624826dca55abefc1b7d2e1d3479aa6079e5f2c5fd8d0a2818",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 4,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:e21f1d57e76f": {
+   "gra": "Metal Gear [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/metal-gear/grzybdev",
+   "sprawdzono": "2026-11-30T15:58:02.846Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/metal-gear/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:0547b4de377e": {
+   "gra": "OneShot [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/oneshot/grupa-karambola",
+   "sprawdzono": "2026-11-30T15:58:06.450Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie OneShot 3.0.zip",
+   "rozmiar": 25247787,
+   "sha256": "a830e1ea2461d0426d6a4f9a73f8376f011d1d806344abc1a21fde0507a23721",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 104,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:a7af65c7f424": {
+   "gra": "OneShot: World Machine Edition [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/oneshot-world-machine-edition/grupa-karambola",
+   "sprawdzono": "2026-11-30T15:58:30.271Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/oneshot-world-machine-edition/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:8e07c6bf69d5": {
+   "gra": "Papo & Yo [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/papo-yo-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:58:33.527Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Papo & Yo spolszczenie.zip",
+   "rozmiar": 387958,
+   "sha256": "e939ca0d073e038a6f0eea1f337fa09d4de9dcab74925a4441ac7e50971ec9fb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 4,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:8fa50856d595": {
+   "gra": "Quantum Break [PC]",
+   "autor": "GrzybDev i inni",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/quantum-break/grzybdev",
+   "sprawdzono": "2026-11-30T15:58:39.599Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/quantum-break/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:4dec356971df": {
+   "gra": "Silent Hill: Shattered Memories [Sony PSP]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psp-silent-hill-shattered-memories-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T15:58:42.968Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Silent_Hill_SM_Spolszczenie_v1.0.zip",
+   "rozmiar": 2164983,
+   "sha256": "8fb983479f3b85a89b16b36ede4552953e46a784ffd2477b70518ccb13ecde15",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:79aa5d6b0f40": {
+   "gra": "Snake Pass [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-snake-pass-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:58:50.554Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Snake_Pass_spolszczenie_v1.0.zip",
+   "rozmiar": 311959,
+   "sha256": "271cfa6a760f93ffaadbd22d8093f834933f0c6305b7a991c07b0d7dab59b33a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:4dfc67742fad": {
+   "gra": "Super Space Pug [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-super-space-pug-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T15:58:57.071Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Super-Space-Pug-spolszczenie-v1.0.zip",
+   "rozmiar": 2349457,
+   "sha256": "3a307c72d3734337332aa633d3f152b239aa137d06a41b8fdfbebf495851f6ea",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:d4d3af82537c": {
+   "gra": "Tekken 3 [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psx-tekken-3-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T15:59:05.712Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Tekken_3_spolszczenie_v1.0.zip",
+   "rozmiar": 82513,
+   "sha256": "b264e7a6eaa99263e8b728c6fcef9b97413f57e8e2cc8aac9d7236a33bcc31f6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:c9704cf0baa2": {
+   "gra": "The Dark Pictures Anthology: House of Ashes [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-house-of-ashes/grzybdev",
+   "sprawdzono": "2026-11-30T15:59:11.258Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-house-of-ashes/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:7c1a2d386a75": {
+   "gra": "The Dark Pictures Anthology: Little Hope [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-little-hope/grzybdev",
+   "sprawdzono": "2026-11-30T15:59:14.255Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-little-hope/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:391a0cb132b0": {
+   "gra": "The Dark Pictures Anthology: Man of Medan [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-man-of-medan/grzybdev",
+   "sprawdzono": "2026-11-30T15:59:17.132Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-man-of-medan/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:7b798f6d4e04": {
+   "gra": "The Dark Pictures Anthology: The Devil in Me [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-the-devil-in-me/grzybdev",
+   "sprawdzono": "2026-11-30T15:59:19.987Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-the-devil-in-me/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:cd494a5019c7": {
+   "gra": "The Silent Age [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/the-silent-age-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:59:22.841Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 429",
+   "werdykt": "✗"
+  },
+  "u:ab5687366114": {
+   "gra": "The Simpsons Hit & Run [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/the-simpsons-hit-run-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:59:27.636Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 429",
+   "werdykt": "✗"
+  },
+  "u:1ba60810806a": {
+   "gra": "Tony Hawk's Pro Skater HD [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-tony-hawks-pro-skater-hd-spolszczenie-1-0/",
+   "sprawdzono": "2026-11-30T15:59:29.785Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 429",
+   "werdykt": "✗"
+  },
+  "u:4c9babf5914b": {
+   "gra": "Toy Story 3 The Video Game [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/toy-story-3-the-video-game/Toy-Story-3-%5BPSP%5D-PL.rar",
+   "sprawdzono": "2026-11-30T15:59:34.790Z",
+   "skaner": 9,
+   "zrodlo": "bezpośredni link",
+   "plik": "Toy-Story-3-[PSP]-PL.rar",
+   "rozmiar": 273805,
+   "sha256": "c9047f507d699e9dc72b8bf830f0666e85b2d1450be00ab058d7801fcd4811e5",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 5,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:d78c7f044607": {
+   "gra": "Urban Chaos [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/urban-chaos-spolszczenie-1-0/",
+   "sprawdzono": "2026-11-30T15:59:37.596Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 429",
+   "werdykt": "✗"
+  },
+  "u:148ae405508d": {
+   "gra": "Waking Mars [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-waking-mars-spolszczenie/",
+   "sprawdzono": "2026-11-30T15:59:39.791Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 429",
+   "werdykt": "✗"
+  },
+  "u:faac56bcf758": {
+   "gra": "Tormented Souls 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://www.mediafire.com/folder/20e6kzzdaf3jg/Tormented+Souls+2",
+   "sprawdzono": "2026-11-30T15:59:41.947Z",
+   "skaner": 9,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "v1.zip",
+   "rozmiar": 1011569,
+   "sha256": "bb9be3be3cbba6b284039dba58080867dcff3e0277ecf64525bd1ebfeb4bf6f1",
+   "pliki": [
+    {
+     "nazwa": "v1.zip",
+     "rozmiar": 1011569,
+     "sha256": "bb9be3be3cbba6b284039dba58080867dcff3e0277ecf64525bd1ebfeb4bf6f1"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:3d8cd388445f": {
+   "gra": "Hitman: Blood Money [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1NLrriwqsieKU4ANmXuw8nzDcaGvu4jMq/view?usp=sharing",
+   "sprawdzono": "2026-11-30T15:59:46.606Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "blad": "plik za duży (1025 MB)",
+   "werdykt": "✗"
+  },
+  "u:faa24be902a4": {
+   "gra": "The Wolf Among Us [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1udGrAGlF_MYfWQYMmxLTLfO--UyQQZQ2/view?usp=sharing",
+   "sprawdzono": "2026-11-30T15:59:49.236Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "WPN_PL.exe",
+   "rozmiar": 58698900,
+   "sha256": "a0a877f8aa3ad10d0663b5f7a4c891f326f6b79b1a993e3d280bc7dfb3d461bf",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 90,
+    "exe": 3,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:4e1214ff1c94": {
+   "gra": "Hollow Knight: Silksong [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1CF2LbEecgbpGx1VccvfqJnvQq9HqZ03M/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:00:07.676Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Silksong_PL_1.2_windows.zip",
+   "rozmiar": 14455659,
+   "sha256": "b8ff9a49bf88d2ac71a153a27cbaa4d982cabe971004c194a8ebe07dd403328e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:dd6b1244c716": {
+   "gra": "Legacy of Kain Soul Reaver 1&2 Remastered [PC]",
+   "autor": "Nosgothica",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1Rj6jTYr4rFqaq4g6ksA8Y2gUY_iEodAd/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:00:21.147Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "sr-remaster-pl-1.3.2.zip",
+   "rozmiar": 4571382,
+   "sha256": "1cd12b831239530735ac55d284d000bf0371e1214237dcaf14b9110438694a8d",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1724,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:b5b0aff02266": {
+   "gra": "Prototype [PC]",
+   "autor": "Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1hcVxKN0B2c93GPFlz_nKpRtSo0lYYopJ/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:00:37.897Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "PROTOTYPE - Spolszczenie.7z",
+   "rozmiar": 137568241,
+   "sha256": "a8e11b483bce553658dbafb97a86425fe9c9dd2301ab82b1234aa66dd7045cb6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (5) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 6,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 5,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:17193fc5fb07": {
+   "gra": "Just Cause 4 Complete Edition [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://spolszczenia.pl/gry/just-cause/",
+   "sprawdzono": "2026-11-30T16:00:43.838Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 403",
+   "werdykt": "✗"
+  },
+  "u:71b0f3eaa45b": {
+   "gra": "Just Cause [PC]",
+   "autor": "Patrxgt",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1Ap2TXpZvt8vYxHm2muYcbrLUTGJFKXWY/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:00:46.081Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Just Cause Spolszczenie.7z",
+   "rozmiar": 17958557,
+   "sha256": "420cfae65c901f6cb4e7231a492e38c675ae449cab21d444778665df701490a6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ],
+    "pliki": 15,
+    "exe": 3,
+    "skrypty": 2,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:49548c196643": {
+   "gra": "Project I.G.I [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://1drv.ms/u/c/014275b5e2fb6d98/IQBp8MyI-NBJTKMoTY3IoFi8ARf2HfgN5B82WX6HG1Zmg8c?e=UcKd6T",
+   "sprawdzono": "2026-11-30T16:01:02.261Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://onedrive.live.com/?id=14275B5E2FB6D98%21s88ccf069d0f84c49a3284d8dc8a058bc&cid=014275B5E2FB6D98&spopath=014275B5E2FB6D98%21s88ccf069d0f84c49a3284d8dc8a058bc&listurl=%2Fpersonal%2F014275b5e2fb6d98%2FDocuments&e=UcKd6T&parent=%2Fpersonal%2F014275b5e2fb6d98%2FDocuments%2F%2ESHARED&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy8wMTQyNzViNWUyZmI2ZDk4L0lRQnA4TXlJLU5CSlRLTW9UWTNJb0ZpOEFSZjJIZmdONUI4MldYNkhHMVptZzhjP2U9VWNLZDZU&reauth=1&ga=1",
+    "linki": [
+     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-13.013/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-13.013/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-13.013/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:bce1f146c679": {
+   "gra": "Grand Theft Auto IV: The Complete Edition [PC]",
+   "autor": "IronSquad",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1wTfYVMW9MkOdJUjCm4BsI3TZSk1_QEn1/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:01:06.104Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "GTA IV CE Spolszczenie 1.8.zip",
+   "rozmiar": 29056779,
+   "sha256": "38d35dedcf037e5aa55668eca869f0c6a661ac2bfa6e8ee08186c378f58bd269",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 51,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:340f039a597d": {
+   "gra": "METAL GEAR SOLID Δ: SNAKE EATER [PC]",
+   "autor": "ozonek",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1yJ6oHSRzBt7G7iSdUU5lZGTTZjTl2FMl/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:01:09.678Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "MGS DELTA - Spolszczenie.rar",
+   "rozmiar": 2270620,
+   "sha256": "0cba22deecc0a65f52dfb39a8d8c5826c07971bbe659611aa04df51fb204dd3f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:aaa2f25b15c3": {
+   "gra": "Styx: Master of Shadows [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1kOxBcxnEufu-2gLNutu8awQlvnOUKrex/view?usp=sharing",
+   "sprawdzono": "2026-11-30T16:01:19.815Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Styxspolszczenie.7z",
+   "rozmiar": 71180,
+   "sha256": "39fb0d49c587f0fad7e0a52806a828fd43677e68d8fb7eef12362ebbade224ac",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:9be88190d528": {
+   "gra": "Spec Ops: The Line [PC]",
+   "autor": "IronSquad",
+   "wersja": "—",
+   "url": "https://spolszczenia.pl/gry/spec-ops-the-line/",
+   "sprawdzono": "2026-11-30T16:01:23.156Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "blad": "HTTP 403",
+   "werdykt": "✗"
+  },
+  "u:ed3659dd4be4": {
+   "gra": "Far Cry 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "http://ow.ly/8Lts305kwog",
+   "sprawdzono": "2026-11-30T16:01:25.201Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "http://www.mediafire.com/file/3i6hufbfdl7t5jb/Spolszczenie+Far+Cry+2.zip",
+    "linki": [
+     "https://plus.google.com/+mediafire",
+     "https://www.mediafire.com/file/3i6hufbfdl7t5jb/Spolszczenie_Far_Cry_2.zip/file",
+     "http://download1326.mediafire.com/qciu06x1vqrgmJryBsE97kvP13ENJPtnaOiFOPH9kyzvdfFDA6hW0UUw2nVdurie6qeQs97D1zSnf6arwtWvNTv-UP_YAxV7TrHwkTmVvww5OhoS12NR2jkTCVhazFWosib39cD-VbULssJ2kRx1duT8PZ4gjBmZCN54dmUWMJuT/3i6hufbfdl7t5jb/Spolszczenie+Far+Cry+2.zip",
+     "http://www.mediafire.com/download_repair.php?qkey=3i6hufbfdl7t5jb&amp;dkey=qciu06x1vqr&amp;template=59&amp;origin=click_button",
+     "/customer_diagnosis/questionnaire.php?url=https%3A%2F%2Fwww.mediafire.com%2Ffile%2F3i6hufbfdl7t5jb%2FSpolszczenie_Far_Cry_2.zip%2Ffile",
+     "https://facebook.com/share.php?u=https://www.mediafire.com/file/3i6hufbfdl7t5jb/Spolszczenie_Far_Cry_2.zip/file",
+     "http://www.mediafire.com/dynamic/af_link.php?a=11",
+     "http://blog.mediafire.com/"
+    ],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "MediaFire: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "u:320118d3b27d": {
+   "gra": "Getting Over It with Bennett Foddy [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/getting-over-it-with-bennett-foddy/grzybdev",
+   "sprawdzono": "2026-11-30T16:01:29.299Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/getting-over-it-with-bennett-foddy/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:776df272ea00": {
+   "gra": "Five Nights at Freddy's 4 [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-4/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:32.339Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/five-nights-at-freddys-4/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:e15f2232c31a": {
+   "gra": "ULTRAKILL [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/ultrakill/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:35.201Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Ultrakill spolszczenie.zip",
+   "rozmiar": 69419528,
+   "sha256": "5e5d60912cf5052776c50dc1c19e95984f938147841b48d26a0c5736047b03f4",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ],
+    "pliki": 143,
+    "exe": 17,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:88c6270c8910": {
+   "gra": "Touhou Luna Nights [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/touhou-luna-nights/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:42.346Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/touhou-luna-nights/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:343896b456b4": {
+   "gra": "Five Nights at Freddy's 3 [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-3/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:45.589Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/five-nights-at-freddys-3/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:e9e59c20c10b": {
+   "gra": "Five Nights at Freddy's 2 [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-2/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:48.543Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/five-nights-at-freddys-2/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:84f594f93e7c": {
+   "gra": "Five Nights at Freddy's [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:51.371Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/five-nights-at-freddys/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:511f79496ea4": {
+   "gra": "Five Nights at Freddy's: Sister Location [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-sister-location/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:54.356Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/five-nights-at-freddys-sister-location/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:0880944224d2": {
+   "gra": "Baldi's Basics Classic Remastered [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/baldis-basics-classic-remastered/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:01:57.209Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/baldis-basics-classic-remastered/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:ab3f6ed823d0": {
+   "gra": "START AGAIN: a prologue [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/start-again-a-prologue/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:02:00.070Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/start-again-a-prologue/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:bcd6ba5ee105": {
+   "gra": "METAL GEAR & METAL GEAR 2: Solid Snake [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/metal-gear-metal-gear-2-solid-snake/grzybdev",
+   "sprawdzono": "2026-11-30T16:02:02.917Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/metal-gear-metal-gear-2-solid-snake/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:e65b192e7d89": {
+   "gra": "Alisa [PC]",
+   "autor": "Nimbostratus",
+   "wersja": "1.0",
+   "url": "https://bazaspolszczen.pl/games/alisa/nimbostratus",
+   "sprawdzono": "2026-11-30T16:02:05.675Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/alisa/nimbostratus",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:a4e9e1340ed9": {
+   "gra": "Cult of the Lamb [PC]",
+   "autor": "Nimbostratus",
+   "wersja": "1.0",
+   "url": "https://bazaspolszczen.pl/games/cult-of-the-lamb/nimbostratus",
+   "sprawdzono": "2026-11-30T16:02:08.472Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/cult-of-the-lamb/nimbostratus",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:65418b5c42ce": {
+   "gra": "Life is Strange 2 [PC]",
+   "autor": "S3rafin i inni",
+   "wersja": "1.2.2",
+   "url": "https://bazaspolszczen.pl/games/life-is-strange-2/s3rafin",
+   "sprawdzono": "2026-11-30T16:02:11.358Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/life-is-strange-2/s3rafin",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:6fba0805858d": {
+   "gra": "Life is Strange: Double Exposure [PC]",
+   "autor": "S3rafin i inni",
+   "wersja": "1.0.1",
+   "url": "https://bazaspolszczen.pl/games/life-is-strange-double-exposure/s3rafin",
+   "sprawdzono": "2026-11-30T16:02:14.146Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/life-is-strange-double-exposure/s3rafin",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:320850cb0478": {
+   "gra": "Tell Me Why [PC]",
+   "autor": "S3rafin i inni",
+   "wersja": "1.1",
+   "url": "https://bazaspolszczen.pl/games/tell-me-why/s3rafin",
+   "sprawdzono": "2026-11-30T16:02:16.972Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/tell-me-why/s3rafin",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:13f77af66f85": {
+   "gra": "Dead Age 2: The Zombie Survival RPG [PC]",
+   "autor": "Grupa Baxa",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/dead-age-2-the-zombie-survival-rpg/grupa-baxa",
+   "sprawdzono": "2026-11-30T16:02:19.806Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/dead-age-2-the-zombie-survival-rpg/grupa-baxa",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:20c7c35d02b7": {
+   "gra": "Grand Theft Auto [PC]",
+   "autor": "TheLaughingMan",
+   "wersja": "—",
+   "url": "https://www.gta-mods.pl/pliki/444/spolszczenie-do-gta-1#google_vignette",
+   "sprawdzono": "2026-11-30T16:02:22.734Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://www.gta-mods.pl/pliki/444/spolszczenie-do-gta-1",
+    "linki": [
+     "http://www.gta-mods.pl/pliki/444/spolszczenie-do-gta-1",
+     "/pliki",
+     "/pliki/kategoria/130",
+     "/pliki/kategoria/131",
+     "/pliki/kategoria/36",
+     "/pliki/kategoria/37",
+     "/pliki/kategoria/38",
+     "/pliki/kategoria/39"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:ea9285eec08f": {
+   "gra": "Call of Duty (2003) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
+   "sprawdzono": "2026-11-30T16:02:26.675Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
+    "linki": [
+     "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
+     "/download/",
+     "/download/mody-i-dodatki/",
+     "/download/patche/",
+     "/download/gry-i-dema/",
+     "/download/trainery/",
+     "/download/cheat-engine/",
+     "/download/najlepsze/"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:7355e3c6467b": {
+   "gra": "Call of Duty 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
+   "sprawdzono": "2026-11-30T16:02:29.119Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
+    "linki": [
+     "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
+     "/download/",
+     "/download/mody-i-dodatki/",
+     "/download/patche/",
+     "/download/gry-i-dema/",
+     "/download/trainery/",
+     "/download/cheat-engine/",
+     "/download/najlepsze/"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:d91c23a336e3": {
+   "gra": "Pathfinder: Kingmaker [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/pathfinder-kingmaker",
+   "sprawdzono": "2026-11-30T16:02:31.491Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/pathfinder-kingmaker",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/pathfinder-kingmaker"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:68e37bad7381": {
+   "gra": "Trials of Mana [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.2",
+   "url": "https://dykugierkuje.pl/spolszczenie/trials-of-mana",
+   "sprawdzono": "2026-11-30T16:02:34.442Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/trials-of-mana",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/trials-of-mana"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:a3335cc3600f": {
+   "gra": "Scavland [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/scavland",
+   "sprawdzono": "2026-11-30T16:02:36.723Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/scavland",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/scavland"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:18dcabad39c3": {
+   "gra": "Incursion Red River [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.5",
+   "url": "https://dykugierkuje.pl/spolszczenie/incursion-red-river",
+   "sprawdzono": "2026-11-30T16:02:39.028Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/incursion-red-river",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/incursion-red-river"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:619a13d0e830": {
+   "gra": "TEKKEN 7 [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/tekken-7",
+   "sprawdzono": "2026-11-30T16:02:41.293Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/tekken-7",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/tekken-7"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:e1f888102f0f": {
+   "gra": "Valkyrie Elysium [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/valkyrie-elysium",
+   "sprawdzono": "2026-11-30T16:02:43.561Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/valkyrie-elysium",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/valkyrie-elysium"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:11d13c6f7e78": {
+   "gra": "Forsaken Realms: Vahrin's Call [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/vahrins-call",
+   "sprawdzono": "2026-11-30T16:02:45.830Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/vahrins-call",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/vahrins-call"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:d283c6f2305e": {
+   "gra": "Harvestella [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/harvestella",
+   "sprawdzono": "2026-11-30T16:02:48.098Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/harvestella",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/harvestella"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:de7c69bff735": {
+   "gra": "Wo Long: Fallen Dynasty [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.6",
+   "url": "https://dykugierkuje.pl/spolszczenie/wo-long",
+   "sprawdzono": "2026-11-30T16:02:50.364Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/wo-long",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/wo-long"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:6e07e96c2c47": {
+   "gra": "The Relic: First Guardian [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-relic-first-guardian",
+   "sprawdzono": "2026-11-30T16:02:52.629Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/the-relic-first-guardian",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/the-relic-first-guardian"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:ad2ed97c8bb2": {
+   "gra": "Road to Vostok [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/road-to-vostok",
+   "sprawdzono": "2026-11-30T16:02:54.895Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/road-to-vostok",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/road-to-vostok"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:5380412a124e": {
+   "gra": "IXION [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "3.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/ixion",
+   "sprawdzono": "2026-11-30T16:02:57.169Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/ixion",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/ixion"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:ab23c175c389": {
+   "gra": "Mark of the Deep [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "2.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/mark-of-the-deep",
+   "sprawdzono": "2026-11-30T16:02:59.436Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/mark-of-the-deep",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/mark-of-the-deep"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:359867a00143": {
+   "gra": "New Arc Line [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "2.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/new-arc-line",
+   "sprawdzono": "2026-11-30T16:03:01.697Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/new-arc-line",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/new-arc-line"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:ff50215d280b": {
+   "gra": "Six Days in Fallujah [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.3",
+   "url": "https://dykugierkuje.pl/spolszczenie/six-days-in-fallujah",
+   "sprawdzono": "2026-11-30T16:03:04.286Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/six-days-in-fallujah",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/six-days-in-fallujah"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:65027a2079b1": {
+   "gra": "Zanzarah – The Hidden Portal [PC]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/spolszczenie-do-zanzarah-the-hidden-portal/",
+   "sprawdzono": "2026-11-30T16:03:06.593Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie do Zanzarah.zip",
+   "rozmiar": 103609623,
+   "sha256": "4c156fea79299dcee5bd7f2226b73fd77df8a83a331e86441df6dd4b1a5d29cb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 25,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:403bcdd0167a": {
+   "gra": "Fallout 4 [PC]",
+   "autor": "VOXALTER",
+   "wersja": "2025-05-12",
+   "url": "https://voxalter.io/games/fallout4",
+   "sprawdzono": "2026-11-30T16:03:20.395Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/fallout4",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:88f702887175": {
+   "gra": "Fallout: New Vegas [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/fallout-nv",
+   "sprawdzono": "2026-11-30T16:03:23.006Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/fallout-nv",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:752336bc1ebb": {
+   "gra": "Star Wars: Knights of the Old Republic [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/kotor",
+   "sprawdzono": "2026-11-30T16:03:25.184Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/kotor",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:e0244a2f560f": {
+   "gra": "Portal 2 [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/portal2",
+   "sprawdzono": "2026-11-30T16:03:27.371Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/portal2",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:7ef4415b8474": {
+   "gra": "Gothic II Returning: New Balance [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/gothic2nb",
+   "sprawdzono": "2026-11-30T16:03:29.548Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/gothic2nb",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:81e7a1631a02": {
+   "gra": "Divinity: Original Sin 2 [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/dos2",
+   "sprawdzono": "2026-11-30T16:03:31.727Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/dos2",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:244a83c3910c": {
+   "gra": "Enderal: Forgotten Stories [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/enderal",
+   "sprawdzono": "2026-11-30T16:03:33.906Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/enderal",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:072728d2c057": {
+   "gra": "The Elder Scrolls IV: Oblivion [PC]",
+   "autor": "VOXALTER",
+   "wersja": "—",
+   "url": "https://voxalter.io/games/oblivion",
+   "sprawdzono": "2026-11-30T16:03:36.085Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/oblivion",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:7c382fa0384d": {
+   "gra": "South Park: The Stick of Truth [PC]",
+   "autor": "VOXALTER",
+   "wersja": "2025-05-12",
+   "url": "https://voxalter.io/games/southpark",
+   "sprawdzono": "2026-11-30T16:03:38.263Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/southpark",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:fb07fc21b82d": {
+   "gra": "The Elder Scrolls IV: Oblivion Remastered [PC]",
+   "autor": "VOXALTER",
+   "wersja": "2025-05-31",
+   "url": "https://voxalter.io/games/oblivion-remastered",
+   "sprawdzono": "2026-11-30T16:03:40.445Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://voxalter.io/games/oblivion-remastered",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:c8d35cc7559d": {
+   "gra": "HumanitZ [PC]",
+   "autor": "Grupa Baxa",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/humanitz/grupa-baxa",
+   "sprawdzono": "2026-11-30T16:03:42.624Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/humanitz/grupa-baxa",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:45f12beb2fe2": {
+   "gra": "Lost Records: Bloom & Rage [PC]",
+   "autor": "S3rafin i inni",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/lost-records-bloom-rage/s3rafin",
+   "sprawdzono": "2026-11-30T16:03:45.562Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/lost-records-bloom-rage/s3rafin",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:6bb49eebc3d1": {
+   "gra": "Grand Theft Auto San Andreas: Dosłowne Tłumaczenie (Edycja Parodystyczna) [PC]",
+   "autor": "ArtKoval",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1Cq1NrFnznoXRNUdKLZtIAgcqAxnKJHQL/view",
+   "sprawdzono": "2026-11-30T16:03:48.205Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "spanish.gxt",
+   "rozmiar": 820344,
+   "sha256": "f66a5b1d5b8102783ec45a032390a6bf5baf0a45d5dac70d58d679121d182336",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:dcb2fabadf3c": {
+   "gra": "The Elder Scrolls Online [PC]",
+   "autor": "Skrybowie Tamriel",
+   "wersja": "—",
+   "url": "https://eso-spolszczenie.eu/",
+   "sprawdzono": "2026-11-30T16:03:51.665Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://eso-spolszczenie.eu/",
+    "linki": [
+     "https://eso-spolszczenie.eu/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.3.10"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:a9d0350491e1": {
+   "gra": "METAL GEAR SOLID - Master Collection Version [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/metal-gear-solid-master-collection-version/grzybdev",
+   "sprawdzono": "2026-11-30T16:03:54.645Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/metal-gear-solid-master-collection-version/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:7f17232a6e11": {
+   "gra": "METAL GEAR SOLID [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/metal-gear-solid/grzybdev",
+   "sprawdzono": "2026-11-30T16:03:57.447Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/metal-gear-solid/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:4fea0d6cded7": {
+   "gra": "White Whisper [PC]",
+   "autor": "GrzybDev",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/white-whisper/grzybdev",
+   "sprawdzono": "2026-11-30T16:04:00.131Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/white-whisper/grzybdev",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:ac06ab79457d": {
+   "gra": "Sonic Rivals [Sony PSP]",
+   "autor": "Studio Zielone Wzgorza",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/sonic-rivals/Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "sprawdzono": "2026-11-30T16:04:02.989Z",
+   "skaner": 9,
+   "zrodlo": "bezpośredni link",
+   "plik": "Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "rozmiar": 4052109,
+   "sha256": "9b37c0945a284fe2db0b5185b1203fcf5fa2879970d8667975a280d58fb961ce",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 15,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:8c2f6363f18d": {
+   "gra": "Dante's Inferno [Sony PS3]",
+   "autor": "Inferno-PL",
+   "wersja": "1.0",
+   "url": "https://inferno-pl.pl/index.php/pobierz-patch/",
+   "sprawdzono": "2026-11-30T16:04:08.065Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "DantesPatcher.rar",
+   "rozmiar": 56830461,
+   "sha256": "1a4c05a5d644c408277cb3bd2ddc73ef0a90c16eee4e43e8c4d417de7814558c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (145) – sprawdza je ClamAV"
+    ],
+    "pliki": 437,
+    "exe": 145,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:5b60ecbadd4f": {
+   "gra": "Manhunt 2 [PC]",
+   "autor": "TomaszDoki i inni",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/manhunt-2/Manhunt_2_PL.rar",
+   "sprawdzono": "2026-11-30T16:04:56.819Z",
+   "skaner": 9,
+   "zrodlo": "bezpośredni link",
+   "plik": "Manhunt_2_PL.rar",
+   "rozmiar": 8190746,
+   "sha256": "247fa42ab0e8bcb1e16c5b6b89ec93ccbe1e48cbc72940c8ebbff8b8f94b7649",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:3b3b735d8b51": {
+   "gra": "Ballance [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-ballance-spolszczenie/",
+   "sprawdzono": "2026-11-30T16:04:59.906Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Ballance-PC-spolszczenie.zip",
+   "rozmiar": 293411,
+   "sha256": "e3ed93fc0b48c743605ff484f0abdaf0b3afe2587438be89866ff0cadf3e755e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 5,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:f1fa5db85324": {
+   "gra": "Blade Runner [PC]",
+   "autor": "Rysław",
+   "wersja": "0.91",
+   "url": "https://ryslaw.pl/bladerunner/",
+   "sprawdzono": "2026-11-30T16:05:06.776Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "BladeRunnerPL-0.91.zip",
+   "rozmiar": 205281575,
+   "sha256": "b511d45e3030ccc37e081a91841ec42b4ff282f399aac524c0bd072d6898cdc0",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
+    ],
+    "pliki": 17,
+    "exe": 15,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:389a9788bf61": {
+   "gra": "Silent Hill: Orphan [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/java-silent-hill-orphan-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T16:05:38.148Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Silent_Hill_Orphan_Spolszczenie_v1.0.zip",
+   "rozmiar": 63996,
+   "sha256": "061c0eed800d45f48db3aaacb024eb080f835f8c02fa41943f10d54b894b8f6a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:ba1447331dba": {
+   "gra": "Tekken Mobile [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/java-tekken-mobile-spolszczenie-pl-dubbing/",
+   "sprawdzono": "2026-11-30T16:05:43.812Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Tekken_Mobile_Java_spolszczenie_v1.0_PL_DUBBING.zip",
+   "rozmiar": 551113,
+   "sha256": "438f737984a57551200edc18ce7f30fa400f2c5e3db480d68ae3cdcd8b9bfb35",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 11,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:0265927b642e": {
+   "gra": "Crash Bandicoot: Mutant Island [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/crash-bandicoot-mutant-island-spolszczenie-download/",
+   "sprawdzono": "2026-11-30T16:05:49.927Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Crash_Bandicoot_Mutant_Island_spolszczenie_1.0.zip",
+   "rozmiar": 116381,
+   "sha256": "791fa40a7a7147c2fb5a50b4a0fdef7c9db9393fef680ae51946023c9809f571",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 12,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:e5c1d23b30a8": {
+   "gra": "DISTRAINT [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/distraint-spolszczenie/",
+   "sprawdzono": "2026-11-30T16:05:55.549Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "DISTRAINT - spolszczenie.zip",
+   "rozmiar": 231727,
+   "sha256": "b7fd31b4ca7291d7aded971db3c9a42a3737bb5e2d8d5ec2a901611ab40aa884",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:4f2a677e7584": {
+   "gra": "Twin Mirror [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/twin-mirror",
+   "sprawdzono": "2026-11-30T16:06:01.311Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/twin-mirror",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/twin-mirror"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:39c6e56a7096": {
+   "gra": "Forsaken Remastered [PC]",
+   "autor": "SneakiestDuke68, Mr.Blue Phantom",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/11G416zrCPpHJgB7OJy-8wHgWBVhHMBKN/view",
+   "sprawdzono": "2026-11-30T16:06:05.235Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Forsaken_PL.7z",
+   "rozmiar": 260446639,
+   "sha256": "ec35b02b62b0cede144c0a458c65433fa625b8dea8b5cca3df65d55e13930433",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:a5e974c5720a": {
+   "gra": "Crimson Moon [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/crimson-moon",
+   "sprawdzono": "2026-11-30T16:06:11.872Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/crimson-moon",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/crimson-moon"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:8dc3703f4319": {
+   "gra": "Life is Strange Remastered [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/life-is-strange-remastered/LiS-Remastered-Spolszczenie.zip",
+   "sprawdzono": "2026-11-30T16:06:14.683Z",
+   "skaner": 9,
+   "zrodlo": "bezpośredni link",
+   "plik": "LiS-Remastered-Spolszczenie.zip",
+   "rozmiar": 12316566,
+   "sha256": "241aa6c71b9026cf1f80888144c08de4b71fd8e2dc03ad1c8578cd1bb7c53278",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:afc5cc2222ab": {
+   "gra": "The Path Into The Abyss (demo) [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
+   "sprawdzono": "2026-11-30T16:06:24.928Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/the-path-into-the-abyss"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:a25d29aa39ea": {
+   "gra": "The First Berserker: Khazan [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-first-berserker-khazan",
+   "sprawdzono": "2026-11-30T16:06:27.782Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/the-first-berserker-khazan",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/the-first-berserker-khazan"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:d1a3a036c4c3": {
+   "gra": "Remnant II [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/remnant-2",
+   "sprawdzono": "2026-11-30T16:06:30.038Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/remnant-2",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/remnant-2"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:2235647db6c6": {
+   "gra": "Kunitsu-Gami: Path of the Goddess [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/kunitsu-gami-path-of-the-goddess#opis",
+   "sprawdzono": "2026-11-30T16:06:32.300Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dykugierkuje.pl/spolszczenie/kunitsu-gami-path-of-the-goddess",
+    "linki": [
+     "https://dykugierkuje.pl/pobierz/kunitsu-gami-path-of-the-goddess"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:e0809f8055c2": {
+   "gra": "Adventure Time: Heroes of Ooo [Android]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/adventure-time-heroes-of-ooo-spolszczenie/",
+   "sprawdzono": "2026-11-30T16:06:34.562Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Adventure Time Heroes of Ooo - spolszczenie.zip",
+   "rozmiar": 8622914,
+   "sha256": "1c9f8af0f52521a6a22c73d904c2f320d1c53ddc03ea904744a64181b0b73ba6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 6,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 1,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:305062422d1f": {
+   "gra": "Regular Show: Best Park In The Universe [Android]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/regular-show-best-park-in-the-universe-spolszczenie/",
+   "sprawdzono": "2026-11-30T16:06:46.319Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Zwyczajny serial - spolszczenie.zip",
+   "rozmiar": 17451649,
+   "sha256": "9616da9719ce237756b66a0d8ca0330d7963ddf3a3610c1a2aafae8a589a93ae",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 30,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 1,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:bfdc8cb75cf0": {
+   "gra": "Contract J.A.C.K. [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1K3-Xm3mWsBodKkAPDgjH-KOtuObul8xH/view",
+   "sprawdzono": "2026-11-30T16:07:07.882Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Spolszczenie do Contract JACK.7z",
+   "rozmiar": 201211957,
+   "sha256": "4fceb8f020b4b8a15da7bb3760afc392ecaebfef0872545d82aee8d64ed3fb98",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:729ed6efa2a5": {
+   "gra": "Test Drive Unlimited (TDU Platinum mod) [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "2.1",
+   "url": "https://drive.google.com/file/d/1Tr6asHGv1l0FV2yfwer8wyR3TZKUnaB_/view",
+   "sprawdzono": "2026-11-30T16:07:13.348Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "TDU Platinum 1.21 PL & Patch 2.00A.7z",
+   "rozmiar": 42924391,
+   "sha256": "2e2773ad401c3793dc557835717af23608e5fe484cc126cefae208b8870a483b",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 589,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:e5ca2ea403aa": {
+   "gra": "Bandits: Phoenix Rising [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1ylHczooVm9kysu5Uqj3OmS8fI478-7PX/view",
+   "sprawdzono": "2026-11-30T16:07:27.478Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Bandits Phoenix Rising v1.1.1 PL.7z",
+   "rozmiar": 81771616,
+   "sha256": "26eef3fc1653c71226257c77ca73ebee1ac6f6511119d8ec3a15a08b700fb691",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 73,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:8b3f3b8dd3ff": {
+   "gra": "Soldier of Fortune II: Double Helix – Gold Edition [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1VCD0Dt0boIE00k_bsCdBEEDMArrpR-mT/view",
+   "sprawdzono": "2026-11-30T16:07:43.133Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "SOF2_Gold-PL.7z",
+   "rozmiar": 1948085,
+   "sha256": "2c54b4c7d30f96d568efe228da4565551da18ace93c8ff1e9835d9ff1d16e7cd",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 104,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:5f40e684cef8": {
+   "gra": "Turok 3: Shadow of Oblivion [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1rO_g73ZjGaSewMYIIbfYswwX0BPIaXeV/view",
+   "sprawdzono": "2026-11-30T16:07:57.832Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Turok3_PL.7z",
+   "rozmiar": 27712940,
+   "sha256": "2b438cbfe358dd2382f4a0b07e2e5fc93a192150b841ffaa3a1b732eaae98f13",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:9766e022100b": {
+   "gra": "Doom 64 [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1B6zkLduM-Jvf0dQR1sVJTsON9afL7qpI/view",
+   "sprawdzono": "2026-11-30T16:08:07.307Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Doom64_PL.7z",
+   "rozmiar": 35483207,
+   "sha256": "2b9960431d0a8485a7691dfb40a1259edd4f5a6c448b61000c2c2d0921eb7f01",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 7,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:dad0fdb19a95": {
+   "gra": "Quake (Enhanced) [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1rk2Az6trU00e9CYVhVLHfSQkXcTL_xP6/view",
+   "sprawdzono": "2026-11-30T16:08:15.155Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Quake1e_PL.7z",
+   "rozmiar": 88148587,
+   "sha256": "ed638b0dcea2ba5e2c650b6c5247e5156ecc6bf6ad0cce0a350c8f8f11f8a5a6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 3,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:198337c7cf81": {
+   "gra": "LEGO Indiana Jones: The Original Adventures [Sony PSP]",
+   "autor": "P.G, seraf5",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1mjvFM2iKJhQeI25KYxW_Lzyho8rOmSmm/view",
+   "sprawdzono": "2026-11-30T16:08:33.200Z",
+   "skaner": 9,
+   "zrodlo": "Google Drive",
+   "plik": "Spolszczenie.zip",
+   "rozmiar": 295871598,
+   "sha256": "9ad9865e08ed1a018bb91879e47bb8d581b360edfde7916f80fb57107791a427",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:1125a56ec1cd": {
+   "gra": "NTE: Neverness to Everness [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "1.5.4",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/NEVERNESS-TO-EVERNESS-PL/releases/download/1.0/SPOLSZCZENIE.-.NTE.1.5.4.rar",
+   "sprawdzono": "2026-11-30T16:08:39.658Z",
+   "skaner": 9,
+   "zrodlo": "GitHub",
+   "plik": "SPOLSZCZENIE.-.NTE.1.5.4.rar",
+   "rozmiar": 34963018,
+   "sha256": "e1a66a61d41ecba690bd1100b7ce3b46cde37ca6538ecd04e223635935995e6b",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 14,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:eac371becc95": {
+   "gra": "WUTHERING WAVES [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "6.0",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/WUTHERING_WAVES_PL/releases/download/v1.0.0/WUTHERING.WAVES.-.Launcher.6.0.zip",
+   "sprawdzono": "2026-11-30T16:08:42.992Z",
+   "skaner": 9,
+   "zrodlo": "GitHub",
+   "plik": "WUTHERING.WAVES.-.Launcher.6.0.zip",
+   "rozmiar": 413519426,
+   "sha256": "b76198c8dee3283de030892208ad7e30ad3eff2af42e1f044c24b02c1e8225d0",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: github.com, python.org",
+     "instaluje Pythona z oficjalnej strony python.org",
+     "instaluje program po cichu (bez okienek)",
+     "zawiera programy .exe/.dll (8) – sprawdza je ClamAV"
+    ],
+    "pliki": 75,
+    "exe": 8,
+    "skrypty": 2,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:923f11cca991": {
+   "gra": "ANIIMO [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "7.0",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/WUWA_PL/releases/download/1.0/Animo.Launcher.7.0.PL.zip",
+   "sprawdzono": "2026-11-30T16:08:58.660Z",
+   "skaner": 9,
+   "zrodlo": "GitHub",
+   "plik": "Animo.Launcher.7.0.PL.zip",
+   "rozmiar": 597303693,
+   "sha256": "a5d949343313f24c13e96c44a98e5a707c97dd7671b25958179580d1bd7ada02",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "szuka folderu gry w bibliotece Steam",
+     "rozpakowuje archiwum",
+     "ściąga pliki z: github.com",
+     "ściąga pliki z: python.org",
+     "instaluje Pythona z oficjalnej strony python.org",
+     "instaluje program po cichu (bez okienek)",
+     "zawiera programy .exe/.dll (8) – sprawdza je ClamAV"
+    ],
+    "pliki": 99,
+    "exe": 8,
+    "skrypty": 12,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:e36ce73563e8": {
+   "gra": "Tales of Graces f Remastered [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.4",
+   "url": "https://talesofmaniac.pl/#projekt-graces",
+   "sprawdzono": "2026-11-30T16:09:14.591Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:82b6ba13bedb": {
+   "gra": "Tales of Zestiria [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.5",
+   "url": "https://talesofmaniac.pl/#projekt-zestiria",
+   "sprawdzono": "2026-11-30T16:09:17.619Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:ac35bb565c08": {
+   "gra": "CHRONO CROSS: THE RADICAL DREAMERS EDITION [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.4",
+   "url": "https://talesofmaniac.pl/#projekt-chrono-cross",
+   "sprawdzono": "2026-11-30T16:09:19.803Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:ac3948f14ad5": {
+   "gra": "Anubis II [PC]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/pc-anubis-ii-spolszczenie-v1-0/",
+   "sprawdzono": "2026-11-30T16:09:21.988Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "plik": "Anubis-II-PC-spolszczenie-v1.0.zip",
+   "rozmiar": 16473712,
+   "sha256": "a6c6946d686542fdff3bb2da57b020247e22347cdeca0ee34f98f2998c9fb8b7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 2,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:0d18fe9b2824": {
+   "gra": "Tales of Symphonia [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-symphonia",
+   "sprawdzono": "2026-11-30T16:09:41.397Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:78164e90a3bc": {
+   "gra": "Tales of Eternia Remastered [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-eternia-remastered",
+   "sprawdzono": "2026-11-30T16:09:44.070Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:a6fef1ea99a3": {
+   "gra": "Tales of the World: Summoner's Lineage [Game Boy Advance]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-summoners-lineage",
+   "sprawdzono": "2026-11-30T16:09:46.255Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://talesofmaniac.pl/",
+    "linki": [],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:be3116fbf89e": {
+   "gra": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-d/grupa-karambola",
+   "sprawdzono": "2026-11-30T16:09:48.440Z",
+   "skaner": 9,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-d/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
    "werdykt": "✗"
   }
  }
