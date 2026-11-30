@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 9;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 10;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -77,7 +77,16 @@ export function linkZeStrony(html, baza) {
     if (!/^https?:$/.test(u.protocol)) continue;
     linki.push(u);
   }
-  // przycisk pobierania na tej samej stronie (np. gamesub.pl/pliki/<gra>/, promptowy.com/download.php) – tylko gdy nazwa pasuje do tej gry,
+  // WordPress Download Manager (np. grajpopolsku.pl/download/<gra>/): przycisk „Pobierz” prowadzi do <strona>?wpdmdl=<numer wpisu>
+function wpdmPrzycisk(html, baza) {
+  let b; try { b = new URL(baza); } catch { return null; }
+  if (!/^\/download\/[^/]+\/?$/.test(b.pathname) || !/wpdm/i.test(html)) return null;
+  const id = (String(html).match(/[?&]p=(\d+)["'&]/) || String(html).match(/\bpostid-(\d+)\b/) || String(html).match(/data-(?:package-)?id=["'](\d+)["']/) || [])[1];
+  if (!id) return null;
+  const u = new URL(b.origin + b.pathname); u.searchParams.set("wpdmdl", id); u.searchParams.set("refresh", Date.now().toString(36));
+  return u;
+}
+// przycisk pobierania na tej samej stronie (np. gamesub.pl/pliki/<gra>/, promptowy.com/download.php) – tylko gdy nazwa pasuje do tej gry,
 // żeby nie wziąć pliku innej gry z listy obok
 function naTejStronie(linki, baza) {
   let b; try { b = new URL(baza); } catch { return null; }
@@ -105,6 +114,7 @@ function naTejStronie(linki, baza) {
     || linki.find(u => u.searchParams.has("wpdmdl"))                                          // 2. przycisk „Pobierz” WordPress Download Manager
     || linki.find(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname)))  // 3. znany hosting plików
     || naTejStronie(linki, baza)                                                              // 4. przycisk pobierania na tej samej stronie (Download Monitor, download.php)
+    || wpdmPrzycisk(html, baza)                                                               // 5. WordPress Download Manager bez przycisku w HTML (rysowany skryptem)
     || {}).href || "";
 }
 
