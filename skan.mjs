@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 7;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 8;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -45,7 +45,7 @@ export function rozwiaz(url) {
   }
   if (/(^|\.)drive\.google\.com$/.test(h) || h === "drive.usercontent.google.com") {
     const id = (u.pathname.match(/\/file\/d\/([\w-]{10,})/) || [])[1] || u.searchParams.get("id");
-    if (u.pathname.includes("/folders/")) return { blad: "folder Google Drive (nie pojedynczy plik)" };
+    if (u.pathname.includes("/folders/")) { const f = (u.pathname.match(/\/folders\/([\w-]{10,})/) || [])[1]; return f ? { folder: "gd", id: f, rodzaj: "Google Drive (folder)" } : { blad: "folder Google Drive bez numeru" }; }
     return id ? { adres: `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`, rodzaj: "Google Drive" } : { blad: "Google Drive bez numeru pliku" };
   }
   if (h === "pixeldrain.com") {
@@ -60,6 +60,7 @@ export function rozwiaz(url) {
     const code = u.searchParams.get("code");
     return code ? { pcloud: `https://${h.startsWith("e.") ? "eapi" : "api"}.pcloud.com/getpublinkdownload?code=${encodeURIComponent(code)}`, rodzaj: "pCloud" } : { blad: "pCloud bez kodu linku" };
   }
+  if (h === "mediafire.com" && /^\/folder\//.test(u.pathname)) { const f = (u.pathname.match(/^\/folder\/(\w+)/) || [])[1]; return f ? { folder: "mf", id: f, rodzaj: "MediaFire (folder)" } : { blad: "folder MediaFire bez numeru" }; }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
   return { adres: url, rodzaj: ROZSZ.test(u.pathname) ? "bezpośredni link" : "strona", strona: !ROZSZ.test(u.pathname) };
@@ -130,6 +131,46 @@ function sciagnijMega(adres, folder) {
   const razem = pliki.reduce((a, f) => a + f.rozmiar, 0);
   if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych (${Math.round(razem / 1048576)} MB)`);
   for (const f of pliki) f.sha256 = odcisk(f.sciezka);
+  return pliki;
+}
+
+
+// folder Google Drive / MediaFire: publiczna lista plików (jak w przeglądarce), każdy plik pobierany osobno do jednego katalogu
+async function listaFolderu(roz, glebokosc = 0) {
+  const pliki = [];
+  if (roz.folder === "gd") {
+    const r = await fetch(`https://drive.google.com/embeddedfolderview?id=${roz.id}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error(`Google Drive (folder): HTTP ${r.status}`);
+    const html = await r.text();
+    for (const m of html.matchAll(/href="https:\/\/drive\.google\.com\/file\/d\/([\w-]{10,})\/[^"]*"[\s\S]*?class="flip-entry-title">([^<]*)</g)) pliki.push({ adres: `https://drive.usercontent.google.com/download?id=${m[1]}&export=download&confirm=t`, nazwa: m[2].trim() || m[1] });
+    if (glebokosc < 2) for (const m of html.matchAll(/href="https:\/\/drive\.google\.com\/drive\/folders\/([\w-]{10,})"/g)) if (m[1] !== roz.id) pliki.push(...(await listaFolderu({ folder: "gd", id: m[1] }, glebokosc + 1)));
+  } else {
+    for (const typ of ["files", "folders"]) {
+      const r = await fetch(`https://www.mediafire.com/api/1.5/folder/get_content.php?folder_key=${roz.id}&content_type=${typ}&chunk=1&response_format=json`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+      const d = await r.json().catch(() => ({}));
+      const fc = d?.response?.folder_content;
+      if (!fc) { if (typ === "files") throw new Error("MediaFire (folder): nie udało się pobrać listy plików"); continue; }
+      if (typ === "files") for (const f of fc.files || []) pliki.push({ adres: `https://www.mediafire.com/file/${f.quickkey}/`, nazwa: f.filename, rozmiar: +f.size || 0, strona: true });
+      else if (glebokosc < 2) for (const f of fc.folders || []) pliki.push(...(await listaFolderu({ folder: "mf", id: f.folderkey }, glebokosc + 1)));
+    }
+  }
+  return pliki;
+}
+async function sciagnijFolder(roz, folder) {
+  fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
+  const lista = await listaFolderu(roz);
+  if (!lista.length) throw new Error(`${roz.rodzaj}: pusty folder albo brak dostępu`);
+  if (lista.length > 40) throw new Error(`${roz.rodzaj}: za dużo plików (${lista.length})`);
+  if (lista.reduce((a, f) => a + (f.rozmiar || 0), 0) > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze`);
+  const pliki = []; let razem = 0;
+  for (const [i, f] of lista.entries()) {
+    const cel = path.join(folder, `${i}-` + String(f.nazwa || "plik").replace(/[^\w.\- ]+/g, "_").slice(0, 80));
+    let s = await sciagnij(f.adres, cel);
+    if (s.html) { const dalej = linkZeStrony(s.html, s.koniec); if (!dalej) throw new Error(`${roz.rodzaj}: nie da się pobrać pliku ${f.nazwa}`); s = await sciagnij(dalej, cel); if (s.html) throw new Error(`${roz.rodzaj}: zamiast pliku ${f.nazwa} strona`); }
+    razem += s.rozmiar; if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze (ponad 1 GB)`);
+    pliki.push({ sciezka: cel, nazwa: f.nazwa || s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
+    await spij(1000);
+  }
   return pliki;
 }
 
@@ -278,8 +319,8 @@ async function skanuj(link, w, tmp, krok) {
   if (roz.blad) throw new Error(roz.blad);
   if (!w.zrodlo) w.zrodlo = roz.rodzaj;
   const cel = path.join(tmp, "plik");
-  if (roz.mega) {                                        // Mega: jeden plik albo cały folder – sprawdzamy każdy plik
-    const pliki = sciagnijMega(roz.adres, path.join(tmp, "mega"));
+  if (roz.mega || roz.folder) {                          // Mega / folder Drive / folder MediaFire: sprawdzamy każdy plik
+    const pliki = roz.mega ? sciagnijMega(roz.adres, path.join(tmp, "mega")) : await sciagnijFolder(roz, path.join(tmp, "mega"));
     Object.assign(w, { plik: pliki.length === 1 ? pliki[0].nazwa : `${pliki.length} plików (${pliki.map(f => f.nazwa).slice(0, 3).join(", ")}${pliki.length > 3 ? "…" : ""})`,
       rozmiar: pliki.reduce((a, f) => a + f.rozmiar, 0), sha256: pliki.length === 1 ? pliki[0].sha256 : "", pliki: pliki.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 })) });
     const clamy = pliki.map(f => clam(f.sciezka));
