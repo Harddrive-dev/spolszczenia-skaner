@@ -134,7 +134,20 @@ function sciagnijMega(adres, folder) {
 }
 
 // ---------- ClamAV ----------
+// clamd (demon) ma bazę wirusów w pamięci – sprawdzenie trwa chwilę, a nie ~30 s ładowania bazy przy każdym pliku jak clamscan
+let DEMON = null;
+function demonDziala() {
+  if (DEMON === null) { try { execFileSync("clamdscan", ["--version"], { stdio: "pipe", timeout: 20000 }); execFileSync("clamdscan", ["--no-summary", "--fdpass", "/etc/hostname"], { stdio: "pipe", timeout: 120000 }); DEMON = true; } catch { DEMON = false; } }
+  return DEMON;
+}
 function clam(plik) {
+  if (demonDziala()) {
+    try { execFileSync("clamdscan", ["--no-summary", "--infected", "--fdpass", plik], { stdio: "pipe", timeout: 10 * 60000 }); return { wynik: "czysty" }; }
+    catch (e) {
+      if (e.status === 1) return { wynik: "ZAGROŻENIE", nazwa: (String(e.stdout || "").match(/:\s*(.+?)\s+FOUND/) || [])[1] || "?" };
+      // błąd demona (np. plik za duży dla jego limitów) – spróbuj zwykłym clamscan poniżej
+    }
+  }
   try { execFileSync("clamscan", ["--no-summary", "--infected", "--max-filesize=700M", "--max-scansize=2000M", plik], { stdio: "pipe", timeout: 10 * 60000 }); return { wynik: "czysty" }; }
   catch (e) {
     if (e.code === "ENOENT") return { wynik: "brak ClamAV" };

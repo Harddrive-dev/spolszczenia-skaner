@@ -33,11 +33,16 @@ jobs:
         continue-on-error: true
         run: |
           for i in 1 2 3; do
-            sudo apt-get update -qq && (sudo apt-get install -y -qq clamav megatools 7zip > /dev/null || sudo apt-get install -y -qq clamav megatools p7zip-full > /dev/null) && break
+            sudo apt-get update -qq && (sudo apt-get install -y -qq clamav clamav-daemon megatools 7zip > /dev/null || sudo apt-get install -y -qq clamav clamav-daemon megatools p7zip-full > /dev/null) && break
             echo "Instalacja nie wyszła – próba $i, czekam 30 s"; sleep 30
           done
           sudo systemctl stop clamav-freshclam 2>/dev/null || true
           sudo freshclam --quiet || sudo freshclam
+          # demon ClamAV: większe limity (paczki spolszczeń bywają duże) i start – baza wczytuje się raz na cały przebieg
+          printf 'MaxFileSize 700M\nMaxScanSize 2000M\nStreamMaxLength 1000M\nMaxRecursion 20\nMaxFiles 50000\n' | sudo tee -a /etc/clamav/clamd.conf > /dev/null
+          sudo systemctl restart clamav-daemon || sudo systemctl start clamav-daemon || true
+          for i in $(seq 1 60); do [ -S /var/run/clamav/clamd.ctl ] && break; sleep 3; done
+          ls -l /var/run/clamav/ || true
       - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
         run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
       - name: Skanuj
