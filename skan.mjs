@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 10;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 11;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -90,13 +90,13 @@ function wpdmPrzycisk(html, baza) {
 // żeby nie wziąć pliku innej gry z listy obok
 function naTejStronie(linki, baza) {
   let b; try { b = new URL(baza); } catch { return null; }
-  const slowa = x => new Set(decodeURIComponent(x).toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(spolszczenie|download|pliki|polski|edition|edycja|https?)$/.test(w)));
+  const slowa = x => new Set(decodeURIComponent(x).toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(spolszczenie|download|pliki|pobierz|polski|edition|edycja|https?)$/.test(w)));
   const mojeSlowa = slowa(b.pathname);
   let naj = null, ile = 0;
   for (const u of linki) {
     if (u.hostname !== b.hostname || u.pathname === b.pathname) continue;
     if (/\/(feed|wp-json|category|tag|author|page)\b|\/downloads?\/?$/i.test(u.pathname)) continue;
-    const pobieranie = /\/pliki\/[^/]+\/?$|\/download\/[^/]+\/?$|download\.php$|\/dl\//i.test(u.pathname) || u.searchParams.has("tmstv") || u.searchParams.has("download");
+    const pobieranie = /\/pliki\/[^/]+\/?$|\/download\/[^/]+\/?$|\/pobierz\/[^/]+\/?$|download\.php$|\/dl\//i.test(u.pathname) || u.searchParams.has("tmstv") || u.searchParams.has("download");
     if (!pobieranie) continue;
     if (/download\.php$/i.test(u.pathname) && !u.search) return u;                // jedyny przycisk strony z jedną grą (promptowy.com)
     const wsp = [...slowa(u.pathname)].filter(w => mojeSlowa.has(w)).length;
@@ -119,7 +119,11 @@ function naTejStronie(linki, baza) {
 }
 
 async function sciagnij(adres, cel) {
-  const r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+  let r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+  if (r.status === 429 || r.status === 503) {                 // serwer prosi o wolniejsze tempo – czekamy i próbujemy jeszcze raz
+    r.body?.cancel(); await spij(Math.min(120, +r.headers.get("retry-after") || 30) * 1000);
+    r = await fetch(adres, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+  }
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const typ = r.headers.get("content-type") || "";
   const dlugosc = +r.headers.get("content-length") || 0;
@@ -448,7 +452,7 @@ async function main() {
       await skanuj(p.link, w, tmp, 0);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
-    await spij(2000);
+    await spij(4000);
     wyniki.pliki[klucz] = w;
     fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
     console.log(`${w.werdykt} ${p.gra}: ${w.blad || `${w.plik} (${w.rozmiar < 1048576 ? Math.max(1, Math.round(w.rozmiar / 1024)) + " KB" : Math.round(w.rozmiar / 1048576) + " MB"}) · ClamAV: ${w.clam?.wynik}${w.clam?.nazwa ? " " + w.clam.nazwa : ""}`
