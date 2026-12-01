@@ -3,6 +3,7 @@ name: Skan plików (antywirus)
 on:
   schedule:
     - cron: "37 2 * * *"        # codziennie ok. 3:37 w Polsce: nowe spolszczenia, nowe wersje, zmienione linki (+ co 30 dni ponowne sprawdzenie)
+    - cron: "23 13 * * *"       # zapas ok. 14:23 – GitHub potrafi pominąć nocny przebieg (1.12 pominął); drugi przebieg sprawdza tylko to, czego nie zrobił pierwszy
   workflow_dispatch:
     inputs:
       limit:

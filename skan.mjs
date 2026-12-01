@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 15;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 16;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -326,7 +326,16 @@ export function czujnik(plik, nazwaPliku) {
     if (/\.(exe|msi|dll|scr|com|pif)$/i.test(n)) wynik.exe++;
     if (/\.(zip|rar|7z)$/i.test(n)) wynik.archiwa++;
     if (/\.(txt|pdf|doc|docx|jpg|png|mp3|mp4)\.(exe|scr|bat|cmd|com|pif|vbs|js)$/i.test(n)) dodajZ([{ poziom: "red", opis: `plik udaje dokument (podwójne rozszerzenie): ${n}` }], n);
-    if (/\.lnk$/i.test(n) && f.rozmiar <= 65536 && !f.haslo) {     // skrót Windows: sprawdzamy, co uruchamia
+    // .lnk: prawdziwy skrót Windows zaczyna się od bajtów 4C 00 00 00 01 14 02 00 i ma kilka KB; duży plik .lnk to dane gry
+    // (np. archiwa Koei Tecmo – Fatal Frame II Remake „archive_06.lnk”), nie skrót – wtedy nic nie zgłaszamy
+    let lnkDane = false;
+    if (/\.lnk$/i.test(n) && !f.haslo) {
+      if (f.rozmiar > 1048576) lnkDane = true;
+      else { try { const b = wyciagnijBajty(plik, f.nazwa); lnkDane = !(b.length >= 8 && b.readUInt32LE(0) === 0x4c && b[4] === 0x01 && b[5] === 0x14 && b[6] === 0x02); } catch { /* nieczytelny – zostaje jak skrót */ } }
+      if (lnkDane) wynik.opis.push(`${n} to plik danych gry (nie skrót Windows)`);
+    }
+    if (lnkDane) { /* dane gry – pomijamy */ }
+    else if (/\.lnk$/i.test(n) && f.rozmiar <= 65536 && !f.haslo) {     // skrót Windows: sprawdzamy, co uruchamia
       let cel = ""; try { cel = celSkrotu(wyciagnijBajty(plik, f.nazwa)); } catch { /* nieczytelny */ }
       if (/powershell|cmd(\.exe)?\s*\/c|mshta|wscript|cscript|rundll32|regsvr32|https?:\/\//i.test(cel)) dodajZ([{ poziom: "red", opis: `skrót ${n} uruchamia polecenie: ${cel.slice(0, 120)}` }], n);
       else wynik.opis.push(`skrót ${n} → ${cel ? cel.slice(0, 100) : "(bez celu)"}`);
