@@ -1161,10 +1161,11 @@
   },
   "vet:f-i-s-t-forged-in-shadow-torch": {
    "gra": "F.I.S.T.: Forged In Shadow Torch",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/uvgkVJaK#vgqkjLFEnUGTWQuBVkZ1EA",
-   "sprawdzono": "2026-11-29T15:22:38.937Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:50:01.245Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1849 MB)",
    "werdykt": "✗"
@@ -1225,10 +1226,11 @@
   },
   "vet:1": {
    "gra": "FATAL FRAME II Crimson Butterfly REMAKE",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/Huh3nTTb#6dBRExayUr4aOb_KXsIClA",
-   "sprawdzono": "2026-11-29T15:24:01.025Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:50:49.834Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip, Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip)",
    "rozmiar": 15006435,
@@ -1485,30 +1487,33 @@
   },
   "vet:gears-tactics": {
    "gra": "Gears tactics",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/r6px3QRQ#a0PE8qCR0QupLh3bd273rg",
-   "sprawdzono": "2026-11-29T15:24:28.178Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:51:09.165Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (2921 MB)",
    "werdykt": "✗"
   },
   "vet:god-of-war-2005-ps2": {
    "gra": "God of War (2005) PS2",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
-   "sprawdzono": "2026-11-29T15:26:19.186Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:52:10.820Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (3456 MB)",
    "werdykt": "✗"
   },
   "vet:god-of-war-ii": {
    "gra": "God of War II",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
-   "sprawdzono": "2026-11-29T15:26:45.047Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:52:39.086Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1823 MB)",
    "werdykt": "✗"
@@ -1579,13 +1584,30 @@
   },
   "vet:hearth-and-hamlet": {
    "gra": "Hearth and Hamlet",
+   "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://www.dropbox.com/scl/fo/xd123bfliqa0797yaezny/AD56xwkBHr9ho7Imonjuo0M?rlkey=4pitxio8qbhnbp8i44urmkz1k&st=7dngwgi3&dl=0",
-   "sprawdzono": "2026-11-29T15:27:07.079Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:53:05.264Z",
+   "skaner": 15,
    "zrodlo": "Dropbox (folder)",
-   "blad": "fetch failed",
-   "werdykt": "✗"
+   "plik": "Hearth-.zip",
+   "rozmiar": 823477959,
+   "sha256": "a197ac8e4915be7ba18f0fdb5512ee363a022bf170bf1c3328345f05156b9855",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 1,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   },
   "vet:hole-is-mine": {
    "gra": "Hole Is Mine",
@@ -2913,10 +2935,11 @@
   },
   "vet:starsector": {
    "gra": "Starsector",
+   "autor": "Vetix",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
-   "sprawdzono": "2026-11-29T15:58:57.997Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:53:18.819Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Starsector_V1.1_Vetix_do_podmiany.zip, Starsector_V1.1_Vetix_instalator.zip)",
    "rozmiar": 36418739,
@@ -3324,10 +3347,11 @@
   },
   "vet:the-thing-that-happened": {
    "gra": "The Thing That Happened",
-   "wersja": "1.0",
+   "autor": "Vetix",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/jzJVCa7S#Kw3Vg7owhV7CCM13vPacxA",
-   "sprawdzono": "2026-11-29T16:04:53.430Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-01T10:54:38.709Z",
+   "skaner": 15,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (TheThingThatHappened_V1.1_Vetix_do_podmiany.zip, TheThingThatHappened_V1.1_Vetix_instalator.zip)",
    "rozmiar": 2133288,
@@ -34471,6 +34495,40 @@
     "skrypty": 1,
     "archiwa": 0,
     "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "vet:aragami-2": {
+   "gra": "Aragami 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/W2JmRb7S#Mu19DgCozaAe9j0fiznKhw",
+   "sprawdzono": "2026-12-01T10:49:52.244Z",
+   "skaner": 15,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Aragami2_V1.0_Vetix+Lisa_do_podmiany.zip, Aragami2_V1.0_Vetix+Lisa_instalator.zip)",
+   "rozmiar": 144908078,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Aragami2_V1.0_Vetix+Lisa_do_podmiany.zip",
+     "rozmiar": 98316124,
+     "sha256": "fc5cee5d0613e3a092004fb994109be1d418e766b910c03ed8432262a1dff737"
+    },
+    {
+     "nazwa": "Aragami2_V1.0_Vetix+Lisa_instalator.zip",
+     "rozmiar": 46591954,
+     "sha256": "a1673e3bed480f43ef1c52f93c6807015f765007d26d7a5a20192258a67e18a5"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   }
