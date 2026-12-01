@@ -1,4 +1,5 @@
 name: Skan plików (antywirus)
+run-name: ${{ (github.event_name == 'schedule' || inputs.nocny) && 'Codzienny skan' || 'Skan ręczny' }}
 # Próba 29.11.2026: pliki spolszczeń VetSpolszczenia – ClamAV + nasz czujnik skryptów (+ opcjonalnie MalwareBazaar). Pliki NIGDY nie są uruchamiane.
 on:
   schedule:
@@ -6,6 +7,10 @@ on:
     - cron: "23 13 * * *"       # zapas ok. 14:23 – GitHub potrafi pominąć nocny przebieg (1.12 pominął); drugi przebieg sprawdza tylko to, czego nie zrobił pierwszy
   workflow_dispatch:
     inputs:
+      nocny:
+        description: "Pełny codzienny skan (jak w nocy: Vet 100 + Bazarowe 100 + katalog 200) – tak uruchamia go zegar w Supabase"
+        type: boolean
+        default: false
       limit:
         description: "Ile plików sprawdzić w tym przebiegu"
         default: "25"
@@ -23,11 +28,31 @@ on:
         default: ""
 permissions:
   contents: write               # zapis skan-wyniki.json
+  actions: read                 # sprawdzenie, czy dzisiejszy codzienny skan już był
 concurrency:
   group: skan
   cancel-in-progress: false
 jobs:
+  straz:
+    # GitHub potrafi uruchomić zaplanowany przebieg z wielogodzinnym opóźnieniem. Codzienny przebieg startuje punktualnie z zegara w Supabase
+    # (funkcja „uruchom-boty”), a zaplanowany tutaj jest tylko zapasem: pomijamy go, jeśli „Codzienny skan” był już w ostatnich 18 godzinach.
+    runs-on: ubuntu-latest
+    outputs:
+      pomin: ${{ steps.s.outputs.pomin }}
+    steps:
+      - id: s
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "pomin=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          od=$(date -u -d '-18 hours' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/skan.yml/runs?created=%3E%3D$od&per_page=50" \
+               --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and .display_title == "Codzienny skan" and .conclusion != "cancelled")] | length' || echo 0)
+          echo "Codziennych przebiegów w ostatnich 18 h: $n"
+          if [ "${n:-0}" -gt 0 ]; then echo "pomin=1" >> "$GITHUB_OUTPUT"; else echo "pomin=0" >> "$GITHUB_OUTPUT"; fi
   skan:
+    needs: straz
+    if: needs.straz.outputs.pomin != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -52,11 +77,11 @@ jobs:
       - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
         run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
       - name: TalesOfManiac – lista projektów z linkami (skrypty strony w odciętej piaskownicy, bez sekretów)
-        if: github.event_name == 'schedule' || inputs.zrodlo == 'katalog'
+        if: github.event_name == 'schedule' || inputs.nocny || inputs.zrodlo == 'katalog'
         continue-on-error: true
         run: node --experimental-permission --allow-fs-read="$PWD/tom.mjs" --allow-fs-write="$PWD/tom-dane.json" tom.mjs && node -e 'const d=require("./tom-dane.json");console.log("TOM:",d.blad||((d.gry||[]).length+" projektów"))'
       - name: Skanuj (codziennie – wszystkie źródła po kolei, z bezpiecznym limitem)
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.nocny
         env:
           MB_KLUCZ: ${{ secrets.MB_KLUCZ }}
         run: |
@@ -64,7 +89,7 @@ jobs:
           ZRODLO=bazarowe LIMIT=100 node skan.mjs || true
           ZRODLO=katalog LIMIT=200 node skan.mjs || true
       - name: Skanuj
-        if: github.event_name != 'schedule'
+        if: github.event_name != 'schedule' && !inputs.nocny
         run: node skan.mjs
         env:
           MB_KLUCZ: ${{ secrets.MB_KLUCZ }}   # opcjonalnie: MalwareBazaar (abuse.ch)
