@@ -1164,8 +1164,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/uvgkVJaK#vgqkjLFEnUGTWQuBVkZ1EA",
-   "sprawdzono": "2026-12-01T10:50:01.245Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:05:22.321Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1849 MB)",
    "werdykt": "✗"
@@ -1229,8 +1229,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/Huh3nTTb#6dBRExayUr4aOb_KXsIClA",
-   "sprawdzono": "2026-12-01T10:50:49.834Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:06:05.646Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip, Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip)",
    "rozmiar": 15006435,
@@ -1251,16 +1251,12 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: archive_06.lnk",
-      "plik": "archive_06.lnk"
-     }
-    ],
-    "opis": []
+    "znalezione": [],
+    "opis": [
+     "archive_06.lnk to plik danych gry (nie skrót Windows)"
+    ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "vet:final-fantasy-type-0-hd": {
    "gra": "FINAL FANTASY TYPE-0 HD",
@@ -1490,8 +1486,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/r6px3QRQ#a0PE8qCR0QupLh3bd273rg",
-   "sprawdzono": "2026-12-01T10:51:09.165Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:06:27.638Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (2921 MB)",
    "werdykt": "✗"
@@ -1501,8 +1497,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
-   "sprawdzono": "2026-12-01T10:52:10.820Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:07:44.627Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (3456 MB)",
    "werdykt": "✗"
@@ -1512,8 +1508,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
-   "sprawdzono": "2026-12-01T10:52:39.086Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:09:14.420Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1823 MB)",
    "werdykt": "✗"
@@ -2938,8 +2934,8 @@
    "autor": "Vetix",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
-   "sprawdzono": "2026-12-01T10:53:18.819Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-01T11:09:47.644Z",
+   "skaner": 16,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Starsector_V1.1_Vetix_do_podmiany.zip, Starsector_V1.1_Vetix_instalator.zip)",
    "rozmiar": 36418739,
