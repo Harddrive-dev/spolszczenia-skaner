@@ -1164,8 +1164,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/uvgkVJaK#vgqkjLFEnUGTWQuBVkZ1EA",
-   "sprawdzono": "2026-12-01T11:05:22.321Z",
-   "skaner": 16,
+   "sprawdzono": "2026-12-01T15:30:48.975Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1849 MB)",
    "werdykt": "✗"
@@ -1486,8 +1486,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/r6px3QRQ#a0PE8qCR0QupLh3bd273rg",
-   "sprawdzono": "2026-12-01T11:06:27.638Z",
-   "skaner": 16,
+   "sprawdzono": "2026-12-01T15:31:31.716Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (2921 MB)",
    "werdykt": "✗"
@@ -1497,8 +1497,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
-   "sprawdzono": "2026-12-01T11:07:44.627Z",
-   "skaner": 16,
+   "sprawdzono": "2026-12-01T15:32:36.581Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (3456 MB)",
    "werdykt": "✗"
@@ -1508,8 +1508,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
-   "sprawdzono": "2026-12-01T11:09:14.420Z",
-   "skaner": 16,
+   "sprawdzono": "2026-12-01T15:34:15.917Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (1823 MB)",
    "werdykt": "✗"
@@ -2934,8 +2934,8 @@
    "autor": "Vetix",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
-   "sprawdzono": "2026-12-01T11:09:47.644Z",
-   "skaner": 16,
+   "sprawdzono": "2026-12-01T15:34:49.833Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Starsector_V1.1_Vetix_do_podmiany.zip, Starsector_V1.1_Vetix_instalator.zip)",
    "rozmiar": 36418739,
@@ -2956,20 +2956,15 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: starfarer.api.jar",
-      "plik": "starfarer.api.jar"
-     }
-    ],
+    "znalezione": [],
     "opis": [
+     "program Java w paczce: starfarer.api.jar (sprawdza go ClamAV)",
      "prosi o uprawnienia administratora",
      "rozpakowuje archiwum",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "vet:stranger-of-paradise-final-fantasy-origin": {
    "gra": "Stranger Of Paradise Final Fantasy Origin",
@@ -26105,9 +26100,9 @@
   "u:9db1858e8677": {
    "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
    "autor": "Na100procent",
-   "wersja": "1.7.1",
+   "wersja": "1.9",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4931",
-   "sprawdzono": "2026-12-01T11:52:34.563Z",
+   "sprawdzono": "2026-12-01T15:36:05.127Z",
    "skaner": 17,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -31652,9 +31647,9 @@
   "u:ed19d6ab2f61": {
    "gra": "GTA 2: Definitive Retro Edition [PC]",
    "autor": "Na100procent",
-   "wersja": "—",
+   "wersja": "1.13",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5014",
-   "sprawdzono": "2026-12-01T12:03:18.850Z",
+   "sprawdzono": "2026-12-01T15:36:11.343Z",
    "skaner": 17,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -31739,6 +31734,149 @@
     "pliki": 7,
     "exe": 0,
     "skrypty": 2,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "vet:persona-5-strikers": {
+   "gra": "Persona 5 Strikers",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/2ygk3KqJ#rnec3c_wrI58jH0T9MZ9Sw",
+   "sprawdzono": "2026-12-01T15:34:40.938Z",
+   "skaner": 17,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Persona5StrikersPodmiana_V1.0_Vetix.zip, Persona5Strikers_V1.0_Vetix.zip)",
+   "rozmiar": 181519272,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Persona5StrikersPodmiana_V1.0_Vetix.zip",
+     "rozmiar": 90758361,
+     "sha256": "ca6c069e63575f7c64c58eb134ee958d01c7914d7cee60a34165f77a5d9e5ab0"
+    },
+    {
+     "nazwa": "Persona5Strikers_V1.0_Vetix.zip",
+     "rozmiar": 90760911,
+     "sha256": "a77a27c5ea10f6440f3db9345eb03e8026b6388c3f1269cc3be34b79e82bec44"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:51351d6dd1c4": {
+   "gra": "KULT: HERETIC KINGDOMS [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=50025#p50025",
+   "sprawdzono": "2026-12-01T15:36:17.480Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "werdykt": "✗"
+  },
+  "u:63d942ec3cc7": {
+   "gra": "MDK – Polish Edition [PC]",
+   "autor": "pleban23",
+   "wersja": "2.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5039",
+   "sprawdzono": "2026-12-01T15:36:23.700Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://gofile.io/d/CyLCgUsM",
+    "linki": [
+     "https://gofile.io/d/CyLCgUsM",
+     "/myfiles",
+     "https://x.com/Gofile_io"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:bbc37c4e210a": {
+   "gra": "Deck of Ashes [PC]",
+   "autor": "ghs",
+   "wersja": "1.1",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5036",
+   "sprawdzono": "2026-12-01T15:36:31.435Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "Deck_of_Ashes_LOC_PL_v.1.1.zip",
+   "rozmiar": 69105958,
+   "sha256": "14237cc61c74a620945788ca5bf022b2704e08e102c92c1d27e65f1e940645e5",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:f9753f9a3273": {
+   "gra": "Pokémon FireRed [Game Boy Advance]",
+   "autor": "Voxar",
+   "wersja": "0.4",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=49963#p49963",
+   "sprawdzono": "2026-12-01T15:36:40.807Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "fr0.4pl.7z",
+   "rozmiar": 1243704,
+   "sha256": "5ac3cc9f5d6d448e5812fd0690b405d8baabd9b1b82efee56992160139a798e6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 4,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:2ca045d01c72": {
+   "gra": "Jeż Mgiełka 2 Kłujący Kosmos / Туманный Ёж 2 Колючий Космос [PC]",
+   "autor": "Itami",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5029",
+   "sprawdzono": "2026-12-01T15:36:48.031Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "JeÅ¼ MgieÅka 2 Spolszczenie.zip",
+   "rozmiar": 389967113,
+   "sha256": "74bfdbd5f89b146dc32cf1dbc879b58518a99be107757bf18a06ff8b30934080",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 3,
+    "exe": 1,
+    "skrypty": 0,
     "archiwa": 0,
     "haslo": false
    },
