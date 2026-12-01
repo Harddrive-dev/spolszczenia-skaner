@@ -30,7 +30,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 16;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 17;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
@@ -248,7 +248,7 @@ function clam(plik) {
 
 // ---------- nasz czujnik: co jest w archiwum i co robią skrypty ----------
 const SKRYPTY = /\.(bat|cmd|ps1|psm1|vbs|vbe|js|jse|wsf|hta|py|pyw|reg|sh)$/i;
-const ZAUFANE = /(^|\.)(github\.com|githubusercontent\.com|python\.org|pythonhosted\.org|pypi\.org|grypopolsku\.pl|vetspolszczenia\.pl|grajpopolsku\.pl|bazarowespolszczenia\.pl|bazaspolszczen\.pl|microsoft\.com|steampowered\.com|steamstatic\.com|nexusmods\.com|eveonline\.com|gog\.com|epicgames\.com|ea\.com|ubisoft\.com)$/i;
+const ZAUFANE = /(^|\.)(drive\.google\.com|drive\.usercontent\.google\.com|docs\.google\.com|googleapis\.com|github\.com|githubusercontent\.com|python\.org|pythonhosted\.org|pypi\.org|grypopolsku\.pl|vetspolszczenia\.pl|grajpopolsku\.pl|bazarowespolszczenia\.pl|bazaspolszczen\.pl|microsoft\.com|steampowered\.com|steamstatic\.com|nexusmods\.com|eveonline\.com|gog\.com|epicgames\.com|ea\.com|ubisoft\.com)$/i;
 // [poziom, opis, wzorzec]  –  "red" = groźne działanie, "yel" = do sprawdzenia, "info" = tylko do opisu „co robi instalator”
 const REGULY = [
   ["red", "ukryty, zakodowany kod PowerShella (-EncodedCommand)", /powershell[^\n]*\s-(e|ec|enc|encodedcommand)\s+[A-Za-z0-9+/=]{20,}/i],
@@ -276,6 +276,11 @@ function zawartosc(plik) {
   const out = execFileSync("unzip", ["-Z1", plik], { encoding: "utf8", maxBuffer: 64 << 20 });   // zapas bez 7-Zip (tylko ZIP)
   return out.split("\n").filter(n => n && !n.endsWith("/")).map(n => ({ nazwa: n, rozmiar: 0, haslo: false }));
 }
+function czytajPoczatek(plik, nazwa) {                     // pierwsze bajty pliku z archiwum (bez czytania całego dużego pliku)
+  const args = SZ ? [SZ, ["e", "-so", "-p-", plik, nazwa]] : ["unzip", ["-p", plik, nazwa]];
+  try { return execFileSync(args[0], args[1], { maxBuffer: 4096, timeout: 60000 }); }
+  catch (e) { if (e.stdout && e.stdout.length) return e.stdout; throw e; }
+}
 function wyciagnijBajty(plik, nazwa) {
   const args = SZ ? [SZ, ["e", "-so", "-p-", plik, nazwa]] : ["unzip", ["-p", plik, nazwa]];
   return execFileSync(args[0], args[1], { maxBuffer: 1 << 20, timeout: 60000 });
@@ -298,7 +303,7 @@ export function ocenSkrypt(tekst) {
   for (const [poziom, opis, wz] of REGULY) if (wz.test(tekst)) (poziom === "info" ? info : znalezione).push({ poziom, opis });
   const hosty = [...new Set([...tekst.matchAll(ADRES_W_KODZIE)].map(m => { try { return new URL(m[0]).hostname.replace(/^www\./, ""); } catch { return ""; } }).filter(Boolean))];
   const sciaga = /Invoke-WebRequest|\biwr\b|curl(\.exe)?\s|wget\s|urlretrieve|urlopen|requests\.get|WebClient|Start-BitsTransfer/i.test(tekst);
-  const obce = hosty.filter(h => !ZAUFANE.test(h) && !/^(127\.|localhost)/.test(h));
+  const obce = hosty.filter(h => h.includes(".") && !ZAUFANE.test(h) && !/^(127\.|localhost)/.test(h));
   if (sciaga && obce.length) znalezione.push({ poziom: "yel", opis: `ściąga pliki z mniej znanych stron: ${obce.slice(0, 3).join(", ")}` });
   const opis = [];
   if (sciaga) opis.push(`ściąga pliki${hosty.length ? " z: " + hosty.slice(0, 3).join(", ") : ""}`);
@@ -339,13 +344,17 @@ export function czujnik(plik, nazwaPliku) {
       let cel = ""; try { cel = celSkrotu(wyciagnijBajty(plik, f.nazwa)); } catch { /* nieczytelny */ }
       if (/powershell|cmd(\.exe)?\s*\/c|mshta|wscript|cscript|rundll32|regsvr32|https?:\/\//i.test(cel)) dodajZ([{ poziom: "red", opis: `skrót ${n} uruchamia polecenie: ${cel.slice(0, 120)}` }], n);
       else wynik.opis.push(`skrót ${n} → ${cel ? cel.slice(0, 100) : "(bez celu)"}`);
-    } else if (/\.(scr|pif|hta|lnk|jar)$/i.test(n)) dodajZ([{ poziom: "yel", opis: `nietypowy plik w paczce: ${n}` }], n);
+    } else if (/\.(scr|pif)$/i.test(n) && !f.haslo) {          // .scr bywa plikiem ustawień (Quake, Source) albo danych gry (Sierra) – groźny tylko jako program (MZ)
+      let mz = false; try { mz = czytajPoczatek(plik, f.nazwa).slice(0, 2).toString("latin1") === "MZ"; } catch { mz = true; }
+      if (mz) dodajZ([{ poziom: "yel", opis: `program udający wygaszacz ekranu: ${n}` }], n);
+    } else if (/\.hta$/i.test(n)) dodajZ([{ poziom: "yel", opis: `nietypowy plik w paczce: ${n}` }], n);
+    else if (/\.jar$/i.test(n)) wynik.opis.push(`program Java w paczce: ${n} (sprawdza go ClamAV)`);
     if (SKRYPTY.test(n) && f.rozmiar <= 1048576 && !f.haslo) {
       wynik.skrypty++;
       try { const o = ocenSkrypt(wyciagnijTekst(plik, f.nazwa)); dodajZ(o.znalezione, n); wynik.opis.push(...o.opis); } catch { /* nieczytelny – pomijamy */ }
     }
   }
-  if (wynik.haslo) wynik.znalezione.push({ poziom: "yel", opis: "archiwum na hasło – zawartości nie dało się sprawdzić" });
+  if (wynik.haslo) wynik.opis.push("archiwum na hasło – zawartości nie dało się sprawdzić");
   if (wynik.archiwa) wynik.opis.push(`w środku są kolejne archiwa (${wynik.archiwa}) – ich zawartość sprawdza tylko ClamAV`);
   if (wynik.exe) wynik.opis.push(`zawiera programy .exe/.dll (${wynik.exe}) – sprawdza je ClamAV`);
   wynik.opis = [...new Set(wynik.opis)];
@@ -488,6 +497,7 @@ async function main() {
       await skanuj(p.pobierz || p.link, w, tmp, 0);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
+    if (w.werdykt !== "🔴" && w.werdykt !== "✗" && (w.czujnik?.haslo || (w.czujnik?.opis || []).some(o => /archiwum na hasło/.test(o)))) { w.blad = "archiwum na hasło – nie da się zajrzeć do środka"; delete w.werdykt; }
     await spij(4000);
     wyniki.pliki[klucz] = w;
     fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
