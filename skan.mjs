@@ -535,7 +535,7 @@ async function main() {
       await skanuj(p.pobierz || p.link, w, tmp);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
-    if (w.werdykt !== "🔴" && w.werdykt !== "✗" && (w.czujnik?.haslo || (w.czujnik?.opis || []).some(o => /archiwum na hasło/.test(o)))) { w.blad = "archiwum na hasło – nie da się zajrzeć do środka"; delete w.werdykt; }
+    if (w.werdykt !== "🔴" && w.werdykt !== "✗" && (w.czujnik?.haslo || (w.czujnik?.opis || []).some(o => /archiwum na hasło/.test(o)))) { w.blad = "archiwum na hasło – nie da się zajrzeć do środka"; w.werdykt = "✗"; }
     await spij(4000);
     wyniki.pliki[klucz] = w;
     fs.writeFileSync(PLIK_WYNIKOW, JSON.stringify(wyniki, null, 1) + "\n");      // zapis po każdym pliku – przerwany przebieg nic nie traci
