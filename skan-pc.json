@@ -9890,6 +9890,244 @@
    "rozmiar": 5628002,
    "sha256": "b2051af1e24bdfbbbde2b8aeb834d52d5822174f14de7e7e9d4655fc488c3ebe",
    "werdykt": "🟢"
+  },
+  "u:5e32e7574776": {
+   "gra": "Zak McKracken and the Alien Mindbenders [PC]",
+   "autor": "Johnny i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/zak-mckracken-and-the-alien-mindbenders/",
+   "sprawdzono": "2026-12-02T18:33:31.662Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "McKracken_FM-TOWNS_PL_v0.99.zip",
+   "rozmiar": 188362,
+   "sha256": "b5e19138d74b5897a4222d79360239b5a9c4b3acba47caec21d25df981d748e9",
+   "werdykt": "🟢"
+  },
+  "u:963021b83d6c": {
+   "gra": "Zelda II – The Adventure of Link [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/zelda-ii-the-adventure-of-link/",
+   "sprawdzono": "2026-12-02T18:33:37.065Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Zelda II - The Adventure of Link (U) [!].ips",
+   "rozmiar": 4636,
+   "sha256": "7cd46aa475def05ee2993da232ac388e0ca11d422b262f9f06dbfe45826bff52",
+   "werdykt": "🟢"
+  },
+  "u:3a49e0a8b89d": {
+   "gra": "Zero Wing [Sega Mega Drive]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/zero-wing/",
+   "sprawdzono": "2026-12-02T18:33:41.913Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zerowingpl.zip",
+   "rozmiar": 1225,
+   "sha256": "d1dae3138bd0e29ecfe2aa83ffa81a65e0e8b91f06337ea501e3b3326952065d",
+   "werdykt": "🟢"
+  },
+  "u:8621ab1dab98": {
+   "gra": "Zombiez Seeker [Nintendo NDS]",
+   "autor": "minDStorm",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/zombiez-seeker/",
+   "sprawdzono": "2026-12-02T18:33:46.779Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zombiez_seeker_pl.zip",
+   "rozmiar": 59058,
+   "sha256": "42c8dc7f91f4b4b7079014f8f8f8af2a4e711a193ae2ec04e109b8b9063d3c2c",
+   "werdykt": "🟢"
+  },
+  "u:9b446f5e83e2": {
+   "gra": "Silent Hill 2 [Sony PS2]",
+   "autor": "Silent Hill po polsku",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-2-ps2/",
+   "sprawdzono": "2026-12-02T18:33:51.691Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "[PS2]SilentHill2PL.zip",
+   "rozmiar": 80623400,
+   "sha256": "311a2b5fdc3751be5ff0b87f64dfae9bba5383e257b097108564f9b7db9ab313",
+   "werdykt": "🟢"
+  },
+  "u:4b0847e287ae": {
+   "gra": "Silent Hill 2: Director's Cut [Sony PS2]",
+   "autor": "Silent Hill po polsku",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-2-directors-cut/",
+   "sprawdzono": "2026-12-02T18:34:53.290Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "[PS2]SilentHill2DCPL.zip",
+   "rozmiar": 82470094,
+   "sha256": "78a1e0d62f6c0a81c15ebe43c330c6139651d03d3e927714d326b5d79e65babc",
+   "werdykt": "🟢"
+  },
+  "u:de007a7a2b6b": {
+   "gra": "Phantom Blade Zero [PC]",
+   "autor": "promptowy",
+   "wersja": "—",
+   "url": "https://promptowy.com/phantom/",
+   "sprawdzono": "2026-12-02T18:35:55.809Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PBZ-PL-Promptowy-0.1-beta-Setup.exe",
+   "rozmiar": 2834944,
+   "sha256": "056d59f4fce73e31c89bd309a448881d8a0c43d4bfd7adb082647747d14874b7",
+   "werdykt": "🟢"
+  },
+  "u:f1ec25311579": {
+   "gra": "Nioh 3 [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/nioh-3",
+   "sprawdzono": "2026-12-02T18:36:02.199Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Nioh-3-PL-v1.4.zip",
+   "rozmiar": 15780736,
+   "sha256": "cd9052bcc71d404a1efe641f11f958d7ddc753aff5a71956b138f91e88f837b6",
+   "werdykt": "🟢"
+  },
+  "u:8782a2bbe9c6": {
+   "gra": "The Walking Dead: The Telltale Definitive Series [PC]",
+   "autor": "Prawy",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3771",
+   "sprawdzono": "2026-12-02T18:36:18.743Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TWD.TTDS.-.Port.Spolszczenia.od.GPP.part.1.zip",
+   "rozmiar": 9861153,
+   "sha256": "7dead7a2527b41b211b5a1c749e1e0bba828f9b2d5f6b02c2950b9736cffc071",
+   "werdykt": "🟢"
+  },
+  "u:3cd75fc3fbb7": {
+   "gra": "Metal Gear Solid The Twin Snakes [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4806",
+   "sprawdzono": "2026-12-02T18:36:31.591Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MGS_Twin_Snakes_PL_Installer_v1.4.zip",
+   "rozmiar": 9262103,
+   "sha256": "617619b45cbe234bb63c36c640bb40bbb0172f92d4ffc1fb94ad87602154edd2",
+   "werdykt": "🟢"
   }
  }
 }
