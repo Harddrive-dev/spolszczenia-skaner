@@ -12522,6 +12522,240 @@
    "rozmiar": 38309410,
    "sha256": "b2a7a6ead2d0a96495cbd3199e2c2355985304e4187fb2eef391119cabc049ac",
    "werdykt": "🟢"
+  },
+  "u:f786db067deb": {
+   "gra": "Pikuniku [PC]",
+   "autor": "ValthemarPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4347",
+   "sprawdzono": "2026-12-02T19:16:29.841Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Pikuniku PL v.1.2.exe",
+   "rozmiar": 1153310,
+   "sha256": "5dfd6bf936d99e24001b9a27514b627de006574bd4e5598de82c074793da1824",
+   "werdykt": "🟢"
+  },
+  "u:141ece870e4e": {
+   "gra": "Transformers: Fall of Cybertron [PC, Sony PS3]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4227",
+   "sprawdzono": "2026-12-02T19:16:48.887Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Transformers FoC - Spolszczenie 0.94.zip",
+   "rozmiar": 7682053,
+   "sha256": "cf7cf48acb02db70c5d4a60b0e72109d68e40e4cf0555142c5be06c377ecf27c",
+   "werdykt": "🟢"
+  },
+  "u:53ef626b7bd4": {
+   "gra": "God of War: Betrayal [Java (telefony)]",
+   "autor": "P.G",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4377",
+   "sprawdzono": "2026-12-02T19:17:00.465Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "God of War Betrayal spolszczenie V1.4.rar",
+   "rozmiar": 12039,
+   "sha256": "0233764db12641facd0808bbfe4d2ca6016656bd9cff3620a19d57e2267f1eaa",
+   "werdykt": "🟢"
+  },
+  "u:2df88002da0f": {
+   "gra": "Donkey Kong Jungle Beat [Nintendo Wii]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3812",
+   "sprawdzono": "2026-12-02T19:17:05.439Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DK-Wii (pl).rar",
+   "rozmiar": 5686292,
+   "sha256": "ac0a661da6703d6e3eb8ea34eee83371d21aaf5e27ec237148f1a52a71e29cc0",
+   "werdykt": "🟢"
+  },
+  "u:19296d3285a0": {
+   "gra": "The Dark Crystal: Age of Resistance Tactics [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4244",
+   "sprawdzono": "2026-12-02T19:17:13.271Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "StringTable-resources.assets-463.zip",
+   "rozmiar": 83018,
+   "sha256": "c9924e897ed5e539d67e0a7d932e4d885d49559fd590529f279dca63f6c3ecc8",
+   "werdykt": "🟢"
+  },
+  "u:b04d3c2ce6c4": {
+   "gra": "Star Wars: Republic Commando [PC]",
+   "autor": "Serech Sken",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1259",
+   "sprawdzono": "2026-12-02T19:17:18.357Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RCPL1.2a.7z",
+   "rozmiar": 755436,
+   "sha256": "0090d3054ba187b061dd46e4ee6b34249c047f4332cb15aca92cf470f3fec087",
+   "werdykt": "🟢"
+  },
+  "u:f61321d4d154": {
+   "gra": "Star Wars Jedi Knight: Jedi Academy [PC]",
+   "autor": "Serech Sken",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1260",
+   "sprawdzono": "2026-12-02T19:17:28.808Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "AkademiaJedi-Install.zip",
+   "rozmiar": 1789692,
+   "sha256": "94017de6e306249c075fee803daff7da6423b714bbe35844fff30b023e38b9d7",
+   "werdykt": "🟢"
+  },
+  "u:5067919575e8": {
+   "gra": "Redemption Reapers [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4340",
+   "sprawdzono": "2026-12-02T19:17:35.717Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Redemption_Reapers_PL.zip",
+   "rozmiar": 290650,
+   "sha256": "34c2e8dc8e87ee15075f6f54bf72670bf8473d0ee851a7f44cc5a170b9173778",
+   "werdykt": "🟢"
+  },
+  "u:799ae499a846": {
+   "gra": "Army of Two [Sony PS3]",
+   "autor": "mateu990",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4338",
+   "sprawdzono": "2026-12-02T19:17:41.058Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Army of Two  - Spolszczenie.zip",
+   "rozmiar": 162300,
+   "sha256": "ead87d529e78fc5238e35b35dcb6f7a102626a679c01938ef28ea4473acfe430",
+   "werdykt": "🟢"
+  },
+  "u:4479e9b947d8": {
+   "gra": "The Legend of Zelda: A Link Between Worlds [Nintendo 3DS]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3715",
+   "sprawdzono": "2026-12-02T19:17:47.452Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "zeldaalbwpl.rar",
+   "rozmiar": 6850529,
+   "sha256": "e827e4decd832d403996e960b885a4ca0bdaacf2550e0c936d79dc623173f8ab",
+   "werdykt": "🟢"
   }
  }
 }
