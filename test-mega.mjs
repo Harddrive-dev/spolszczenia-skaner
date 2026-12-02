@@ -9,7 +9,7 @@ for (const [k, v] of Object.entries(W)) {
   if (v.zrodlo === "Mega" && wybrane.filter(x => x.typ === "plik").length < 3) wybrane.push({ typ: "plik", k, v, link });
   if (v.zrodlo === "Mega (folder)" && wybrane.filter(x => x.typ === "folder").length < 3) wybrane.push({ typ: "folder", k, v, link });
 }
-const kao = Object.values(W).find(v => /Kao Challengers/.test(v.gra || "")); if (kao) wybrane.push({ typ: "plik", k: "kao", v: kao, link: kao.pobierz });
+const kao = Object.values(W).find(v => /Kao Challengers/.test(v.gra || "") && v.pobierz); if (kao) wybrane.push({ typ: "plik", k: "kao", v: kao, link: kao.pobierz });
 let ok = 0, zle = 0;
 for (const x of wybrane) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "m-"));

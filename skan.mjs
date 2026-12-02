@@ -249,10 +249,15 @@ export async function sciagnijMegaNode(adres, folder) {
   const lista = await megaApi({ a: "f", c: 1, ca: 1, r: 1 }, fid);
   const wezly = {}, pliki = [];
   for (const n of lista.f || []) {
-    const kz = String(n.k || "").split("/").map(x => x.split(":").pop()).find(Boolean); if (!kz) continue;
-    const kd = ecb(b64u(kz).subarray(0, n.t === 0 ? 32 : 16));
-    const klucz = n.t === 0 ? megaKluczPliku(a32(kd)) : { aes: kd };
-    wezly[n.h] = { ...n, klucz, nazwa: megaAttr(n.a, klucz.aes).n || n.h };
+    // pole k może mieć kilka par „właściciel:klucz” – bierzemy tę, która odszyfrowuje nazwę (klucz folderu z linku)
+    let klucz = null, nazwa = "";
+    for (const kz of String(n.k || "").split("/").map(x => x.split(":").pop()).filter(Boolean)) {
+      const kb = b64u(kz); if (kb.length < (n.t === 0 ? 32 : 16)) continue;
+      const kd = ecb(kb.subarray(0, n.t === 0 ? 32 : 16)), kk = n.t === 0 ? megaKluczPliku(a32(kd)) : { aes: kd }, at = megaAttr(n.a, kk.aes);
+      if (at.n) { klucz = kk; nazwa = at.n; break; }
+    }
+    if (!klucz) continue;
+    wezly[n.h] = { ...n, klucz, nazwa };
   }
   const sciezka = n => { const cz = []; let x = n, g = 0; while (x && g++ < 20) { cz.unshift(bezpiecznaNazwa(x.nazwa)); x = wezly[x.p]; } cz.shift(); return cz; };   // bez nazwy głównego folderu
   const doPobrania = Object.values(wezly).filter(n => n.t === 0);
