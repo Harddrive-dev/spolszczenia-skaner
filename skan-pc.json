@@ -7249,6 +7249,250 @@
    "rozmiar": 267568,
    "sha256": "f2bf6809d7354003237c4626a2c17deb30b01e67fd1221dd0742c179ee266291",
    "werdykt": "🟢"
+  },
+  "u:333bcdc9f29b": {
+   "gra": "Sailor Venus Dating Sim [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sailor-venus-dating-sim/",
+   "sprawdzono": "2026-12-02T17:51:38.441Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "tlumaczenie-pl-sailor_venus_dating_sim.zip",
+   "rozmiar": 3313980,
+   "sha256": "6c6e883aeefd263cd4629ea9b2c4e60e7658084aeee775ff94d112737e477e82",
+   "werdykt": "🟢"
+  },
+  "u:7eb3272195eb": {
+   "gra": "Sam & Max 201: Ice Station Santa [PC]",
+   "autor": "Zagadka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sam-max-201-ice-station-santa/",
+   "sprawdzono": "2026-12-02T17:51:49.750Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SamMax201_PL.exe",
+   "rozmiar": 4882205,
+   "sha256": "2cfd709032c462ac5d1eecb64ef67e8e426208f8a51ee8c67c858828d35132b8",
+   "werdykt": "🟢"
+  },
+  "u:72f988c9f874": {
+   "gra": "Sam & Max 202: Czarny Blues Moai (Moai Better Blues) [PC]",
+   "autor": "Zagadka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sam-max-202/",
+   "sprawdzono": "2026-12-02T17:52:01.200Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SamMax202_PL.exe",
+   "rozmiar": 2427777,
+   "sha256": "5ad7b82b93a547f79c21d63822cc487cda688723da65c6b02539e1bbd87424c3",
+   "werdykt": "🟢"
+  },
+  "u:4b66f414bb6c": {
+   "gra": "Sam & Max 203: Noc żwawych trupów (Night of the Raving Dead) [PC]",
+   "autor": "Zagadka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sam-max-203/",
+   "sprawdzono": "2026-12-02T17:52:09.483Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SamMax203_PL.exe",
+   "rozmiar": 2502759,
+   "sha256": "d50068406ebf71ea826a7a773dec4c886e8b8dbebddf135826291ab4279f5070",
+   "werdykt": "🟢"
+  },
+  "u:7d346faf7b37": {
+   "gra": "Sam & Max 204: Powrót do teraźniejszości (Chariots of the Dogs) [PC]",
+   "autor": "Zagadka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sam-max-204/",
+   "sprawdzono": "2026-12-02T17:52:17.845Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SamMax204_PL.exe",
+   "rozmiar": 2841134,
+   "sha256": "a377a10017cdf272bd4f316be27e54369de4dc3b87636812e3301d5237218509",
+   "werdykt": "🟢"
+  },
+  "u:e2f451bc08cc": {
+   "gra": "Sam & Max: Season 2 – What's New, Beelzebub? [PC]",
+   "autor": "Zagadka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sam-max-season-2-whats-new-beelzebub/",
+   "sprawdzono": "2026-12-02T17:52:26.112Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "sm205pl.rar",
+   "rozmiar": 333914,
+   "sha256": "2618ccf855f9255f675160462f5af8711529c59eb75e9d19e9a3a9335448559c",
+   "werdykt": "🟢"
+  },
+  "u:0c6c2eaada0a": {
+   "gra": "Sanitarium [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sanitarium/",
+   "sprawdzono": "2026-12-02T17:52:31.638Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "sanipl.rar",
+   "rozmiar": 492653,
+   "sha256": "76ddb65c0804be4d21dfc8280fb302beb7b936d2dc5d3cf04b4f1f86651c9f0d",
+   "werdykt": "🟢"
+  },
+  "u:518d5d6a28dd": {
+   "gra": "Serious Sam 2 [PC]",
+   "autor": "Rotanimret i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/serious-sam-2/",
+   "sprawdzono": "2026-12-02T17:52:37.263Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie-do-serious-sam-2-v102.zip",
+   "rozmiar": 1586543,
+   "sha256": "024ea394251b038062874a2897e4d4e92523e220c95a1502a563cf4e39889d59",
+   "werdykt": "🟢"
+  },
+  "u:3a9fcce8d382": {
+   "gra": "Shadow of Comet [PC]",
+   "autor": "goliat i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/shadow-of-comet/",
+   "sprawdzono": "2026-12-02T17:52:44.997Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "spolszczenie-shadow-of-comet.rar",
+   "rozmiar": 145338,
+   "sha256": "47a7af4b1a114a0cc71693486e3f70bfb39be022c3d70588078b5401f99bcafb",
+   "werdykt": "🟢"
+  },
+  "u:c824e3d00584": {
+   "gra": "Silent Hill [Sony PSX]",
+   "autor": "Abaddon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill/",
+   "sprawdzono": "2026-12-02T17:52:50.385Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "silent_hill_pl_1.1.rar",
+   "rozmiar": 2495097,
+   "sha256": "e8934828781792e844d08877225eccb25c00b6d3aab14bb63c8ed280f703c8d3",
+   "werdykt": "🟢"
   }
  }
 }
