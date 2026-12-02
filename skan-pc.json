@@ -1647,6 +1647,240 @@
    "rozmiar": 112558979,
    "sha256": "abb655ad92d85926a5be35fd121924cdaf300f94b9fdc30d276c7583953ecc32",
    "werdykt": "🟢"
+  },
+  "u:4eb53f45978f": {
+   "gra": "Condemned: Criminal Origins [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/condemned-criminal-origins/",
+   "sprawdzono": "2026-12-02T15:38:25.319Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "CondemnedPLv1.0.exe",
+   "rozmiar": 1004699,
+   "sha256": "006f6ded77e882e3f1f7a78b817ede40102aa703c1e3f4688562abd97e7b2013",
+   "werdykt": "🟢"
+  },
+  "u:69346bcb29b8": {
+   "gra": "Constructor [PC]",
+   "autor": "BuTcHeR i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/constructor/",
+   "sprawdzono": "2026-12-02T15:38:31.333Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "constructor_spolszczenie_pc.zip",
+   "rozmiar": 4671230,
+   "sha256": "2e5cd03bbfa09d14416a6d6b551062fe7cf75da0fa46a4d3f5f684d7795a26da",
+   "werdykt": "🟢"
+  },
+  "u:b7b6e6f52500": {
+   "gra": "Contra [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/contra/",
+   "sprawdzono": "2026-12-02T15:38:40.251Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Contra (J).ips",
+   "rozmiar": 515,
+   "sha256": "449f00fb99d37bb759334ce99d1d5efee8b0552eedd47ae5c917c87a3d65b9f9",
+   "werdykt": "🟢"
+  },
+  "u:1047663a2a3d": {
+   "gra": "Contra Force [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/contra-force/",
+   "sprawdzono": "2026-12-02T15:38:45.248Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Contra Force (U) [!].ips",
+   "rozmiar": 1384,
+   "sha256": "664195026867e9f184288eb26282e23369b73484fb105a1502a805733d1bec1f",
+   "werdykt": "🟢"
+  },
+  "u:74c8ce17f120": {
+   "gra": "Crash Bandicoot Fusion [Game Boy Advance]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/crash-bandicoot-fusion-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:38:50.356Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "crash_bandicoot_fusion_pl.rar",
+   "rozmiar": 9781,
+   "sha256": "eb403476dccc4a90c46844b70c3eab666ad18ee00fa3ce12c4fb9be0f4584809",
+   "werdykt": "🟢"
+  },
+  "u:74fe0965d046": {
+   "gra": "Crash Team Racing [PSX] [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/psx-crash-team-racing-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:38:56.679Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Crash_Team_Racing_spolszczenie_v1.0.zip",
+   "rozmiar": 163976,
+   "sha256": "dd777c8d27522953b55ebd8d014feb5cfa800177fa0701fca0bb6572860fce81",
+   "werdykt": "🟢"
+  },
+  "u:57e8b6caedbe": {
+   "gra": "CS: Source [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cs-source/",
+   "sprawdzono": "2026-12-02T15:39:03.201Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "CSSourcePLv1.4.exe",
+   "rozmiar": 3099212,
+   "sha256": "08b0a12724d92210a80f4d4c2245824bfd4e190f2f6ba0e2f242b4cd5b5cf155",
+   "werdykt": "🟢"
+  },
+  "u:d4e585b261b8": {
+   "gra": "Cyber Knight [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cyber-knight/",
+   "sprawdzono": "2026-12-02T15:39:11.306Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ck_pl_v100.zip",
+   "rozmiar": 49057,
+   "sha256": "0538a0949ce8223b9fcb80a64290f89849786da627b95b4429465b23149d6f5b",
+   "werdykt": "🟢"
+  },
+  "u:0be5e4bec02f": {
+   "gra": "Cyber Knight II [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cyber-knight-ii/",
+   "sprawdzono": "2026-12-02T15:39:16.391Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ck2pl_v100.zip",
+   "rozmiar": 299121,
+   "sha256": "ec24ea22cbb3e37fe831020d2b24bbf11e0880eb3c26264bb68a7c50d32aaba8",
+   "werdykt": "🟢"
+  },
+  "u:792b28f9e883": {
+   "gra": "Darkwing Duck [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/darkwing-duck/",
+   "sprawdzono": "2026-12-02T15:39:21.558Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Darkwing Duck (U) [!].ips",
+   "rozmiar": 3140,
+   "sha256": "e3de3b9d6b1eb6d49408adfa62bf51799e799cf1fb442b519b9196cd10c3c61e",
+   "werdykt": "🟢"
   }
  }
 }
