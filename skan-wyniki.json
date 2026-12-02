@@ -32329,6 +32329,34 @@
     "haslo": false
    },
    "werdykt": "🟢"
+  },
+  "u:b83d9d086bab": {
+   "gra": "Kao Challengers [Sony PSP]",
+   "autor": "Pixel the Retro",
+   "wersja": "—",
+   "url": "https://www.youtube.com/watch?v=a3HNd7W2MPk",
+   "pobierz": "https://mega.nz/file/Kg0RUKrD#k5wxowGnB3BY3Q9Fs3Vr0vv9N1VMHqwpMnwE6tlD_Fg",
+   "sprawdzono": "2026-12-02T09:53:37.078Z",
+   "skaner": 17,
+   "zrodlo": "Mega",
+   "plik": "Glosy.zip",
+   "rozmiar": 8520164,
+   "sha256": "fde33924cfa0362ea0bbf478d1e5d7b2abce8b677dfa19f351e0413e129d4c10",
+   "pliki": [
+    {
+     "nazwa": "Glosy.zip",
+     "rozmiar": 8520164,
+     "sha256": "fde33924cfa0362ea0bbf478d1e5d7b2abce8b677dfa19f351e0413e129d4c10"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
