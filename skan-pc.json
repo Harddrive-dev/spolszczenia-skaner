@@ -4555,6 +4555,246 @@
    "rozmiar": 330943,
    "sha256": "cef039366623ebf049d667aad9099c7f39c31a3b57313b88dc7fa4f9e5d20eb4",
    "werdykt": "🟢"
+  },
+  "u:8b8bf809f418": {
+   "gra": "I Have No Mouth, and I Must Scream (STEAM) [PC]",
+   "autor": "Izzie i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/i-have-no-mouth-and-i-must-scream-steam/",
+   "sprawdzono": "2026-12-02T16:26:01.229Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ihnm-pl.exe",
+   "rozmiar": 330943,
+   "sha256": "cef039366623ebf049d667aad9099c7f39c31a3b57313b88dc7fa4f9e5d20eb4",
+   "werdykt": "🟢"
+  },
+  "u:a59af3ff24a9": {
+   "gra": "Igneous [PC]",
+   "autor": "Johnny",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/igneous/",
+   "sprawdzono": "2026-12-02T16:26:06.463Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Igneous PL.zip",
+   "rozmiar": 893945,
+   "sha256": "f691b76a33d5ed979a939f932c709f12e7bd239fde284e55b0a85e4f6d4db3ba",
+   "werdykt": "🟢"
+  },
+  "u:f5863dac367c": {
+   "gra": "Ike Ike! Nekketsu Hockey Bu – Subette Koronde Dai Rantou [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ike-ike-nekketsu-hockey-bu-subette-koronde-dai-rantou/",
+   "sprawdzono": "2026-12-02T16:26:13.672Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (J).ips",
+   "rozmiar": 12747,
+   "sha256": "e06ac6d2d23e52137d07aed6a934bff114b40f8af20f0b85a458445ed524a37f",
+   "werdykt": "🟢"
+  },
+  "u:94e1b5dcd3ec": {
+   "gra": "Inkheart [Nintendo NDS]",
+   "autor": "vigo i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/inkheart/",
+   "sprawdzono": "2026-12-02T16:26:18.689Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Inkheart_v1.0_patch.zip",
+   "rozmiar": 84075,
+   "sha256": "6d9db9d54aac43bdbebd53921281c5e3a06f0cb2c5f11d0c6222c083261778d0",
+   "werdykt": "🟢"
+  },
+  "u:843d2bb3cec3": {
+   "gra": "Inspector Gadget Crazy Maze [PSX] [Sony PSX]",
+   "autor": "krzys837 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/inspector-gadget-crazy-maze-psx/",
+   "sprawdzono": "2026-12-02T16:26:23.957Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gadgets-crazy-maze-ps1-polska-wersja.rar",
+   "rozmiar": 6400943,
+   "sha256": "7c349145ea26f03bcbb74f330493831c01a74a3a455b042fd1c1f4b538a1db25",
+   "werdykt": "🟢"
+  },
+  "u:ad1c2fb4e5d4": {
+   "gra": "Inversion [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/inversion/",
+   "sprawdzono": "2026-12-02T16:26:31.369Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "pc-inversion-nieoficjalne-spolszczenie-131.zip",
+   "rozmiar": 2138562,
+   "sha256": "ae274c77ad9f931760319d241d5b48231eb15fdf724aec1b04458766debbfd10",
+   "werdykt": "🟢"
+  },
+  "u:d826700e2296": {
+   "gra": "Inversion [PS3] [Sony PS3]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/inversion-ps3/",
+   "sprawdzono": "2026-12-02T16:26:39.195Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ps3-inversion-nieoficjalne-spolszczenie-131.zip",
+   "rozmiar": 193876,
+   "sha256": "236785db1eb24207faf8958f59e45f7a43648bda6327e4bee775e28e83086b65",
+   "werdykt": "🟢"
+  },
+  "u:c35ee87387e1": {
+   "gra": "Jagged Alliance 2’005 [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jagged-alliance-2005/",
+   "sprawdzono": "2026-12-02T16:26:44.464Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ja2_005_pl.7z",
+   "rozmiar": 6343794,
+   "sha256": "a3e5a01a8907a374bf1d06a6aaed4cbde003b65adf98eaf3cada8e1243cb7c6a",
+   "werdykt": "🟢"
+  },
+  "u:79d02ce7773e": {
+   "gra": "Jagged Alliance 2: Renegade Republic [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jagged-alliance-2-renegade-republic/",
+   "sprawdzono": "2026-12-02T16:26:54.752Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "renegade_republic_1.2.7z",
+   "rozmiar": 11150296,
+   "sha256": "8f7900a184ef51d4f777a09f2bce74a0ca8ab023d73d0f852f4245d83a1badf5",
+   "werdykt": "🟢"
+  },
+  "u:10b69a7b80dc": {
+   "gra": "Jagged Alliance 2: Shady Job [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jagged-alliance-2-shady-job/",
+   "sprawdzono": "2026-12-02T16:27:07.296Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "ja2_shadyjob_spolszczenie.exe",
+   "rozmiar": 3526310,
+   "sha256": "90c0787cb1562199bdd691e1aa559a63fe25c9412144bcd0df19733f81a7c7fa",
+   "werdykt": "🟢"
   }
  }
 }
