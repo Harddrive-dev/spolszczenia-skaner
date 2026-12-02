@@ -14125,6 +14125,238 @@
    "rozmiar": 18600,
    "sha256": "ca4d73f39a75944ce9a8186fe7c790272cfafea68c0866486ef3f6cd1b922401",
    "werdykt": "🟢"
+  },
+  "u:e1fcd415f03b": {
+   "gra": "Evolva [PC]",
+   "autor": "Ziemas",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2361",
+   "sprawdzono": "2026-12-02T19:38:32.598Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "EvolvaLang.rar",
+   "rozmiar": 23018,
+   "sha256": "5cd384d925c5e03768ce614721106afc054cb00fa3dfeafc22140710e5e7cf31",
+   "werdykt": "🟢"
+  },
+  "u:e6f64edb2f92": {
+   "gra": "Brothers: A Tale of Two Sons [PC]",
+   "autor": "filu23",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2066",
+   "sprawdzono": "2026-12-02T19:38:37.810Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "P13.rar",
+   "rozmiar": 2653,
+   "sha256": "79802b70571e7d9531dbef932f62ddf7a7f9ffb3f29030a102990a46de283151",
+   "werdykt": "🟢"
+  },
+  "u:ea487defdf0e": {
+   "gra": "Cave Story [Dreamcast]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2179",
+   "sprawdzono": "2026-12-02T19:38:42.665Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "PATCH-CAVE STORY DC.PL.rar",
+   "rozmiar": 1490177,
+   "sha256": "b12e2a865e740df896524c44776d4b5c750033bd0bc87d48f3e31798214204c6",
+   "werdykt": "🟢"
+  },
+  "u:30156058819b": {
+   "gra": "Yoshi's Island [Nintendo SNES]",
+   "autor": "Piotrek1113",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1805",
+   "sprawdzono": "2026-12-02T19:39:03.135Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Yoshis Island PL.rar",
+   "rozmiar": 1235353,
+   "sha256": "5b9f4112f068b50a000e3cb3230cea354419644c87e110b88c3faddac66c3252",
+   "werdykt": "🟢"
+  },
+  "u:26d46bae0f23": {
+   "gra": "Gun Nac [Nintendo NES]",
+   "autor": "batter86",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1713",
+   "sprawdzono": "2026-12-02T19:39:09.698Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie Gun Nac [NES] by batter86.rar",
+   "rozmiar": 2796,
+   "sha256": "c914408b04e61092ceeb9652b1e04232b5465487173be5f296d1188d158d0c5f",
+   "werdykt": "🟢"
+  },
+  "u:93360557a6b7": {
+   "gra": "Heaven and Hell: Live and Let Die [PC]",
+   "autor": "witekgreg",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1417",
+   "sprawdzono": "2026-12-02T19:39:14.685Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Heaven_and_Hell.rar",
+   "rozmiar": 46764,
+   "sha256": "03114920de417a387cfa5cf12b686625f39b97e9fe12a9ee6efdcec494fa3392",
+   "werdykt": "🟢"
+  },
+  "u:636d43b96759": {
+   "gra": "Drawn: Trail of Shadows [PC]",
+   "autor": "Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1324",
+   "sprawdzono": "2026-12-02T19:39:19.674Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "drawn3pl.zip",
+   "rozmiar": 15882518,
+   "sha256": "95f8784a994af12a5e01fd96b3d595ce085bc53ecee4f72d0f99a376cf2a35ff",
+   "werdykt": "🟢"
+  },
+  "u:0fb084cc791a": {
+   "gra": "Race Driver: GRID [PC]",
+   "autor": "Bigdevil",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1213",
+   "sprawdzono": "2026-12-02T19:39:35.754Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GRID.rar",
+   "rozmiar": 145580,
+   "sha256": "f3a972a4c21971b045f519b426089654527d59cc0e47900d2387be3040c5c3d5",
+   "werdykt": "🟢"
+  },
+  "u:b4bfda5e4abc": {
+   "gra": "Worms 2: Armageddon [Sony PS3]",
+   "autor": "Berion",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1183",
+   "sprawdzono": "2026-12-02T19:39:47.909Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "kula_v1_by_berion.zip",
+   "rozmiar": 536086,
+   "sha256": "b04a39afbd0b00d2cc99278b099def2b02f6007c664511fcc05a93f6c1172fe7",
+   "werdykt": "🟢"
+  },
+  "u:d3800defb330": {
+   "gra": "Red Faction: Guerrilla [Java (telefony)]",
+   "autor": "Shorty",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=692",
+   "sprawdzono": "2026-12-02T19:39:53.732Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FONT.rar",
+   "rozmiar": 2170,
+   "sha256": "119401e65e163f32763b138e95b806c7670675f3aecef57befbeac0d16713a62",
+   "werdykt": "🟢"
   }
  }
 }
