@@ -1,0 +1,29 @@
+{
+ "pliki": {
+  "u:b9cc716e8b4c": {
+   "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1V3Sl-zrqNbT2RgECS18Wk7pKg92kUGI3/view",
+   "sprawdzono": "2026-12-02T14:57:45.668Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "lm3dspl.zip",
+   "rozmiar": 2541071,
+   "sha256": "f89d7c3ee5fd9a8d00450b7c22e7a4bffcd085ad2a605cf846e88d55711bb678",
+   "werdykt": "🟢"
+  }
+ }
+}
