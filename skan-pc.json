@@ -11822,6 +11822,242 @@
    "rozmiar": 34475,
    "sha256": "1693339921cd3a7181765cd9ed8688f1d6667ffccda44508084f0539eee56b99",
    "werdykt": "🟢"
+  },
+  "u:1ec3541b752b": {
+   "gra": "The Room 3 [PC]",
+   "autor": "DonVip",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4256",
+   "sprawdzono": "2026-12-02T19:05:36.285Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The Room 3 - Spolszczenie v0.9.rar",
+   "rozmiar": 132294063,
+   "sha256": "6829e9c2727a808bb0a39cb3a9bf3505a2e746ab1e5d93a1170a7a93428ebaa6",
+   "werdykt": "🟢"
+  },
+  "u:67494d1e12ef": {
+   "gra": "Legend of Grimrock [PC]",
+   "autor": "karhorus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4862",
+   "sprawdzono": "2026-12-02T19:06:19.982Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "instalator_spolszczenia_LoG_1_3_7_v1_02_steam.zip",
+   "rozmiar": 8547308,
+   "sha256": "33e6a60798dff99da6690228f3073de24efd93d3724b96ec039d6a16756edbe4",
+   "werdykt": "🟢"
+  },
+  "u:f9f5a895fc42": {
+   "gra": "Card Survival: Tropical Island [PC]",
+   "autor": "edward",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4585",
+   "sprawdzono": "2026-12-02T19:06:40.848Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Secret_Ending.zip",
+   "rozmiar": 9317,
+   "sha256": "1197ed422b154230e946c444ff5cf45614e5b2dc9722d726231d4a0ff4052732",
+   "werdykt": "🟢"
+  },
+  "u:3320b1b84bee": {
+   "gra": "Capes [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4839",
+   "sprawdzono": "2026-12-02T19:06:45.848Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Capes_PL.zip",
+   "rozmiar": 1532923,
+   "sha256": "71f70874e2e6feaf76b97a76d389df8a5f1f7b95fe1d85b3f550eedf22abc69c",
+   "werdykt": "🟢"
+  },
+  "u:f1fa5db85324": {
+   "gra": "Blade Runner [PC]",
+   "autor": "Rysław",
+   "wersja": "0.91",
+   "url": "https://ryslaw.pl/bladerunner/",
+   "sprawdzono": "2026-12-02T19:06:51.909Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BladeRunnerPL-0.91.zip",
+   "rozmiar": 205281575,
+   "sha256": "b511d45e3030ccc37e081a91841ec42b4ff282f399aac524c0bd072d6898cdc0",
+   "werdykt": "🟢"
+  },
+  "u:079de1cbf374": {
+   "gra": "POSTAL 2 [PC]",
+   "autor": "Pan Szatan",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3344",
+   "sprawdzono": "2026-12-02T19:08:25.804Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_v2.66.6_Final.rar",
+   "rozmiar": 383805048,
+   "sha256": "37f524193462775fe68afb53724018ec83be2537d6843e93102f2b2f0073b99f",
+   "werdykt": "🟢"
+  },
+  "u:c0f64bd89ce7": {
+   "gra": "Postal 3 [PC]",
+   "autor": "ArtekXDPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2419",
+   "sprawdzono": "2026-12-02T19:09:38.888Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Postal III - Spolszczenie (28.10.2014).rar",
+   "rozmiar": 4496326,
+   "sha256": "244349015188770b84ad0e5fb331034698ed5af46ca05f3e5db87541c3b9fa2e",
+   "werdykt": "🟢"
+  },
+  "u:571c23c80142": {
+   "gra": "Freedom Fighters [PC]",
+   "autor": "p.m.",
+   "wersja": "1.01",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3465",
+   "sprawdzono": "2026-12-02T19:09:45.592Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF-PL_pm.zip",
+   "rozmiar": 70291,
+   "sha256": "29515cb99f0c25eb551a89fd7ec0d8ee83e6ac03ce79f290b83b4cbc8f8d85fd",
+   "werdykt": "🟢"
+  },
+  "u:01702d0cf3ea": {
+   "gra": "Banjo-Kazooie [Nintendo 64]",
+   "autor": "Migot",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3371",
+   "sprawdzono": "2026-12-02T19:09:51.752Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Banjo-Kazooie PL 1.0.zip",
+   "rozmiar": 516228,
+   "sha256": "3c191be498effba78c2779bd000f2e0a769ae4eda60f4c98c77f20266580fe41",
+   "werdykt": "🟢"
+  },
+  "u:b90313e14902": {
+   "gra": "Pokémon Ranger: Shadows of Almia [Nintendo NDS]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4815",
+   "sprawdzono": "2026-12-02T19:09:57.771Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ranger2plv101.rar",
+   "rozmiar": 4665108,
+   "sha256": "5940eac19b7df7833ae49dd1806840f0b1220c7ff2b114dcabf097f4f4545364",
+   "werdykt": "🟢"
   }
  }
 }
