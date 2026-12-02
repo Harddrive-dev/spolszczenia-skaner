@@ -7013,6 +7013,242 @@
    "rozmiar": 3884317,
    "sha256": "aec1f8cccb17790e9a7b2a04315bd92fe1add1e5ee0b73ca9a93749666b8a8a0",
    "werdykt": "🟢"
+  },
+  "u:07bc32e70d4b": {
+   "gra": "Revelations, The Demon Slayer [Game Boy / GBC]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/revelations-the-demon-slayer/",
+   "sprawdzono": "2026-12-02T17:50:32.132Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "revelations_gbc_1.0pl.zip",
+   "rozmiar": 22563,
+   "sha256": "f2c6760b19ba784c2161653c5070a2b27a348fa4c713e3942e73b39e2bdcd2fe",
+   "werdykt": "🟢"
+  },
+  "u:daa57121a946": {
+   "gra": "Road Fighter [Nintendo NES]",
+   "autor": "sparks",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/road-fighter/",
+   "sprawdzono": "2026-12-02T17:50:37.181Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "roadfighter.rar",
+   "rozmiar": 2679,
+   "sha256": "ddfef94d7666cc9a5a5129ed8fe96015259dec8a883b9cd48a779d0e17b7d3bc",
+   "werdykt": "🟢"
+  },
+  "u:7854142c160f": {
+   "gra": "Rockin' Kats [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/rockin-kats/",
+   "sprawdzono": "2026-12-02T17:50:42.052Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "rockin_kats_u_.zip",
+   "rozmiar": 2703,
+   "sha256": "9a1ba53e72a2e4668f1b12ccaa4a0f5d587cb77f5732a479ad03482c37336133",
+   "werdykt": "🟢"
+  },
+  "u:c0a9aa905bc5": {
+   "gra": "ROX [PSX] [Sony PSX]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/rox-psx/",
+   "sprawdzono": "2026-12-02T17:50:46.905Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "rox-ps1-polska-wersja.rar",
+   "rozmiar": 366659,
+   "sha256": "263cc32db55169df816d15340d2fc980d4388af2274b1a69350b6b22246fa056",
+   "werdykt": "🟢"
+  },
+  "u:2c29c236266b": {
+   "gra": "Rune [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/rune/",
+   "sprawdzono": "2026-12-02T17:50:51.943Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "rune_pl.rar",
+   "rozmiar": 11671,
+   "sha256": "74fb4eb7c1f2adafba82ea6b4f87f0ebdd1361070f4a642a2919a9240f1b4655",
+   "werdykt": "🟢"
+  },
+  "u:9797ab53b28d": {
+   "gra": "Ryse: Son of Rome [PC]",
+   "autor": "goliat i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ryse-son-of-rome/",
+   "sprawdzono": "2026-12-02T17:50:56.860Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "instalator-ryse-son-of-rome-polska-lokalizacja-v101.exe",
+   "rozmiar": 3515571,
+   "sha256": "bb26b3f0121877c05013f752bab92163a800f8c48e419042b866fda8b70986f8",
+   "werdykt": "🟢"
+  },
+  "u:32bbf4354010": {
+   "gra": "Safecracker [Nintendo NDS]",
+   "autor": "twig",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/safecracker/",
+   "sprawdzono": "2026-12-02T17:51:04.644Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Safecracker_PL(1.0).7z",
+   "rozmiar": 341012,
+   "sha256": "d3ea99b243f4e10dbbe38df17bf255f1ad6b34b029d56d80c0f29a8d39344c1b",
+   "werdykt": "🟢"
+  },
+  "u:4d665c9cec0d": {
+   "gra": "Sailor Moon Dating Sim [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sailor-moon-dating-sim/",
+   "sprawdzono": "2026-12-02T17:51:09.889Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "tlumaczenie-pl-sailor_moon_dating_sim.zip",
+   "rozmiar": 181968,
+   "sha256": "185e77eca8fc4d47604a632f125e8dfc89b8177181d8dc28f48e4b2a872f296c",
+   "werdykt": "🟢"
+  },
+  "u:9208da5b94c6": {
+   "gra": "Sailor Moon Dating Simulator: Sailor Saturn [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sailor-moon-dating-simulator-sailor-saturn/",
+   "sprawdzono": "2026-12-02T17:51:14.953Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "smds-ss11-pl.zip",
+   "rozmiar": 7656958,
+   "sha256": "836f0e185a6e9999c06cccf1dbe392348f19d890e14fe340d8c740cc2753b08f",
+   "werdykt": "🟢"
+  },
+  "u:438543b81fed": {
+   "gra": "Sailor Moon: Another Story [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sailor-moon-another-story/",
+   "sprawdzono": "2026-12-02T17:51:31.312Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "smaspl_0996.zip",
+   "rozmiar": 267568,
+   "sha256": "f2bf6809d7354003237c4626a2c17deb30b01e67fd1221dd0742c179ee266291",
+   "werdykt": "🟢"
   }
  }
 }
