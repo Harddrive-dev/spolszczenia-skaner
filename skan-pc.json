@@ -8434,6 +8434,238 @@
    "rozmiar": 128857,
    "sha256": "4687a8c0f111650fa36174cf224a3759b80819df086af715075c427875d188a7",
    "werdykt": "🟢"
+  },
+  "u:abfae5d0a4f1": {
+   "gra": "Tetris [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tetris/",
+   "sprawdzono": "2026-12-02T18:02:26.911Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tetris (U) [!].ips",
+   "rozmiar": 348,
+   "sha256": "a0bf3c124e73d9ae47641d1017c0756c4b12033317e4dae5c93a980c3f910f93",
+   "werdykt": "🟢"
+  },
+  "u:3ce736287577": {
+   "gra": "The Addams Family [Nintendo NES]",
+   "autor": "Markiz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-addams-family/",
+   "sprawdzono": "2026-12-02T18:02:31.896Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Addams_Family_The_(U)pl1.1.zip",
+   "rozmiar": 2179,
+   "sha256": "571c2dd7594c95200547d7b59d1a9bf4f67eda6a0c3289230c105c8b38d5958f",
+   "werdykt": "🟢"
+  },
+  "u:d1ab0d456d74": {
+   "gra": "The Adventures of Rad Gravity [Nintendo NES]",
+   "autor": "Markiz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-adventures-of-rad-gravity/",
+   "sprawdzono": "2026-12-02T18:02:36.735Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Adventures_of_Rad_Gravity_The_(U)PL.zip",
+   "rozmiar": 2749,
+   "sha256": "7613ec681842ca188bc2bef156e73899f7651792455fae383c00da2c1a3b64a3",
+   "werdykt": "🟢"
+  },
+  "u:e5399ce4f72b": {
+   "gra": "The Awesome Adventures of Captain Spirit [PC]",
+   "autor": "bax001 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-awesome-adventures-of-captain-spirit/",
+   "sprawdzono": "2026-12-02T18:02:41.609Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "captainspirit-spolszczenie-12.zip",
+   "rozmiar": 334578,
+   "sha256": "c7e978c301b3ef65ac2d829f4a6a56e8bf50d265f9d126d73574a0cb610cd1e9",
+   "werdykt": "🟢"
+  },
+  "u:9fbff810a709": {
+   "gra": "The Awesome Adventures of Captain Spirit [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-awesome-adventures-of-captain-spirit",
+   "sprawdzono": "2026-12-02T18:02:46.834Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Captain-Spirit-PL-v1.0.zip",
+   "rozmiar": 504380,
+   "sha256": "7dc82f43c5fd97e4b7d4e2ff76984dd4fbac5edb856404dc7b1bd5e9a63dd297",
+   "werdykt": "🟢"
+  },
+  "u:10e8ac313089": {
+   "gra": "The Beast Within: A Gabriel Knight Mystery [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-beast-within-a-gabriel-knight-mystery/",
+   "sprawdzono": "2026-12-02T18:02:52.258Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (551) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "gk2pl.zip",
+   "rozmiar": 11756459,
+   "sha256": "ecffd2bee5d97a767c74c565b6ad74e8ef51f6e4c31e2d304f05827d1831d442",
+   "werdykt": "🟢"
+  },
+  "u:dbdfa92e229b": {
+   "gra": "The Count Lucanor [PC]",
+   "autor": "senmou i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-count-lucanor/",
+   "sprawdzono": "2026-12-02T18:03:21.723Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "the-count-lucanor-pl-16.zip",
+   "rozmiar": 33945012,
+   "sha256": "a0091cafebcd3feb478aedd9b7e00841b2e7be8dd6721c6249ccab8b416f32c0",
+   "werdykt": "🟢"
+  },
+  "u:6eeac84df195": {
+   "gra": "The Dark Eye: Demonicon [PC]",
+   "autor": "Mateu990",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-dark-eye-demonicon/",
+   "sprawdzono": "2026-12-02T18:03:50.905Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "demonicon-spolszczenie-10.zip",
+   "rozmiar": 725984,
+   "sha256": "e5df5738346d7149fe2c70c9e8d0018e1ecdfd6ae35544c88a6f50e9f3cfcd27",
+   "werdykt": "🟢"
+  },
+  "u:d60f4f1d3acf": {
+   "gra": "The Dark Pictures Anthology: House of Ashes [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-dark-pictures-house-of-ashes",
+   "sprawdzono": "2026-12-02T18:03:56.773Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-House-of-Ashes-PL-v1.0.zip",
+   "rozmiar": 135450202,
+   "sha256": "70bee89d00f8c61c0306e358a269531dceb9ac47123c771490da41d64a0cfebe",
+   "werdykt": "🟢"
+  },
+  "u:b8f032c0ae5a": {
+   "gra": "The Dig [PC]",
+   "autor": "bemberg i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-dig/",
+   "sprawdzono": "2026-12-02T18:06:16.705Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "the_dig_spolszczenie.rar",
+   "rozmiar": 42907804,
+   "sha256": "2cd348aec5018a9274e9b594c4cf3ac117d6ef5081f8527b8b94a2b4bb387108",
+   "werdykt": "🟢"
   }
  }
 }
