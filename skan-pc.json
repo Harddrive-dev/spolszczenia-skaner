@@ -8927,6 +8927,248 @@
    "rozmiar": 11805900,
    "sha256": "b583581a125db29210ea1d5a42334b2899f0a8b57f08360c8e607a8a6e3d6a52",
    "werdykt": "🟢"
+  },
+  "u:cd494a5019c7": {
+   "gra": "The Silent Age [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/the-silent-age-spolszczenie/",
+   "sprawdzono": "2026-12-02T18:21:01.517Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The Silent Age - spolszczenie.zip",
+   "rozmiar": 15355526,
+   "sha256": "adc40df3ab28dfe1796dbb3ae5c6c573673accc60b4a3b6d05a8a8adf85fac8c",
+   "werdykt": "🟢"
+  },
+  "u:04e5a21ba3cb": {
+   "gra": "The Silent Age [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-the-silent-age-polski-dubbing-v1-0/",
+   "sprawdzono": "2026-12-02T18:21:25.046Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The_Silent_Age_PL_dubbing_v1.0.zip",
+   "rozmiar": 421151576,
+   "sha256": "aa2d82a953cb17ada4d3a643cb078280dc159d02a84fc45ecf4e5332ada25e75",
+   "werdykt": "🟢"
+  },
+  "u:ab5687366114": {
+   "gra": "The Simpsons Hit & Run [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/the-simpsons-hit-run-spolszczenie/",
+   "sprawdzono": "2026-12-02T18:23:20.767Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "The Simpsons Hit & Run - spolszczenie.zip",
+   "rozmiar": 280067947,
+   "sha256": "540c30ee03df06b3033529d74b7f355b245a763f7f17fb85157ce722a171cdac",
+   "werdykt": "🟢"
+  },
+  "u:8512dc667d0e": {
+   "gra": "The Walking Dead Season 1 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-walking-dead-season-1/",
+   "sprawdzono": "2026-12-02T18:24:44.928Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "TWDS1_400.zip",
+   "rozmiar": 25672401,
+   "sha256": "d91be5dafca06d079eecb31ee542d2ed2e91ecc1fa1921b3aa1ee3fe02c3745f",
+   "werdykt": "🟢"
+  },
+  "u:3b9510799db6": {
+   "gra": "The Walking Dead Season 2 [PC]",
+   "autor": "GimmyBreaker i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-walking-dead-season-2/",
+   "sprawdzono": "2026-12-02T18:25:23.223Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ZT_S2_PL.exe",
+   "rozmiar": 5149189,
+   "sha256": "253f031f201070e1eba899681514e9df8194e2e99092cab53c9a4ba25695f295",
+   "werdykt": "🟢"
+  },
+  "u:64c9f3ea3180": {
+   "gra": "The Walking Dead: A New Frontier [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-walking-dead-a-new-frontier/",
+   "sprawdzono": "2026-12-02T18:25:34.635Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TWDANF_PL.exe",
+   "rozmiar": 2113725,
+   "sha256": "45a4c322b449aa13e96049b1b84e8d134247c992294244d10b4aed56ed3e37f4",
+   "werdykt": "🟢"
+  },
+  "u:a3e216f83246": {
+   "gra": "The Walking Dead: Michonne [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-walking-dead-michonne/",
+   "sprawdzono": "2026-12-02T18:25:42.791Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TWDM_PL.exe",
+   "rozmiar": 5737708,
+   "sha256": "d942a87b8336a327742e32e71b91106f2ec1c8ed427a1ba893f4749c93107fee",
+   "werdykt": "🟢"
+  },
+  "u:969fc731564f": {
+   "gra": "The Walking Dead: Survival Instinct [PC]",
+   "autor": "Winegar i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-walking-dead-survival-instinct/",
+   "sprawdzono": "2026-12-02T18:25:55.880Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "polonizacja_the_walking_dead_survival_instinct_10.rar",
+   "rozmiar": 702429,
+   "sha256": "b718ee898125cfc7b6681d4afd41bb829abf6f5378557dc87ba19040a13a4446",
+   "werdykt": "🟢"
+  },
+  "u:1d2180adffe0": {
+   "gra": "The Walking Dead: The Final Season [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/twdtfs/",
+   "sprawdzono": "2026-12-02T18:26:02.675Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TWDTFS_PL.exe",
+   "rozmiar": 982690,
+   "sha256": "1614f730a3ec83c42105ef09f0201796f2c648e9f7e118ec5067b16ceff1e3f3",
+   "werdykt": "🟢"
+  },
+  "u:d6c262f40e68": {
+   "gra": "The Yakyuuken Special [PSX] [Sony PSX]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-yakyuuken-special-psx/",
+   "sprawdzono": "2026-12-02T18:26:09.305Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "the-yakyuuken-special-ps1-polska-wersja.rar",
+   "rozmiar": 212374,
+   "sha256": "3fd71cf3d4960649f64954ea362e2e5654a1e6c003512b07fd87f994de26abea",
+   "werdykt": "🟢"
   }
  }
 }
