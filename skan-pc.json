@@ -8691,6 +8691,242 @@
    "rozmiar": 908856585,
    "sha256": "863d07dff68dfe48874f5803a6936c1fae7c202abe5d20d59fc4e26e1bc591f9",
    "werdykt": "🟢"
+  },
+  "u:53e24dbc1b7c": {
+   "gra": "The Legend of Zelda [Nintendo NES]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/948/",
+   "sprawdzono": "2026-12-02T18:16:28.937Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zelda_nes_1.0pl.zip",
+   "rozmiar": 2257,
+   "sha256": "a18895463ad725e752d7f2595c933b9c5b3a3068e8bc54aeef2c9a12ad8058d2",
+   "werdykt": "🟢"
+  },
+  "u:ad78570b1bd4": {
+   "gra": "The Legend of Zelda Majora's Mask [Nintendo 64]",
+   "autor": "RPG i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/616/",
+   "sprawdzono": "2026-12-02T18:16:33.892Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "ZeldaMM64_PL.zip",
+   "rozmiar": 1835560,
+   "sha256": "f8615a79ace41ad68a473c84bd5cd5cef0bd97336de7395ccfeebbc576813b30",
+   "werdykt": "🟢"
+  },
+  "u:2ff459ccf368": {
+   "gra": "The Legend of Zelda Ocarina of Time [Nintendo 64]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-ocarina-of-time/",
+   "sprawdzono": "2026-12-02T18:16:41.232Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "ZeldaOOT_64.zip",
+   "rozmiar": 2092941,
+   "sha256": "98d398113114db55b2147e69d32a438284fa9ebaefb604849cbe480989bc5859",
+   "werdykt": "🟢"
+  },
+  "u:40914b55b470": {
+   "gra": "The Legend of Zelda, Link's Awakening DX [Game Boy / GBC]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-links-awakening-dx/",
+   "sprawdzono": "2026-12-02T18:16:48.823Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zeldadx_gbc_1.0pl.zip",
+   "rozmiar": 28045,
+   "sha256": "6980d57477386626584007a9609c90caaca5873a6a1d898ade641b317ec14f1d",
+   "werdykt": "🟢"
+  },
+  "u:4c8cae38b335": {
+   "gra": "The Legend of Zelda: The Minish Cap [Game Boy Advance]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-the-minish-cap/",
+   "sprawdzono": "2026-12-02T18:16:53.832Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zelda_minish_cap (1).zip",
+   "rozmiar": 113675,
+   "sha256": "c3e2bbd6998d09d6bf9f26b0b90e60aa3ad55e7785735f00d3425e29c00b1ef6",
+   "werdykt": "🟢"
+  },
+  "u:1fd0e46ec987": {
+   "gra": "The Little Mermaid [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-little-mermaid/",
+   "sprawdzono": "2026-12-02T18:16:58.830Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Little Mermaid, The (U) [!].ips",
+   "rozmiar": 2134,
+   "sha256": "2431dc4c07097a7765b3f2835d1ec996d0cfa87964fe8737254b381a9c478c4d",
+   "werdykt": "🟢"
+  },
+  "u:96c1bd7e461a": {
+   "gra": "The Room [PC]",
+   "autor": "DonVip",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-room/",
+   "sprawdzono": "2026-12-02T18:17:03.721Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The_Room_Spolszczenie_v0.95.rar",
+   "rozmiar": 406620960,
+   "sha256": "51ac97dd5a5f0bd84caca0b50f1b4fdc06bd05f9f4d8caf83ae003bf597ff395",
+   "werdykt": "🟢"
+  },
+  "u:9782265bddf5": {
+   "gra": "The Room 2 [PC]",
+   "autor": "DonVip",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-room-2/",
+   "sprawdzono": "2026-12-02T18:19:48.293Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "the-room-2-spolszczenie-v091.rar",
+   "rozmiar": 98307409,
+   "sha256": "7cc7172d59a47eafb60240a38621126639947204f44c0f2d6f05820ac746e00e",
+   "werdykt": "🟢"
+  },
+  "u:4c51757e2d79": {
+   "gra": "The Secret of Monkey Island [PC]",
+   "autor": "SCUMMPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-secret-of-monkey-island/",
+   "sprawdzono": "2026-12-02T18:20:35.714Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "TSoMI_PL.exe",
+   "rozmiar": 692916,
+   "sha256": "590971034b3cedc2fb194e7990eb784e888bb165e1730e537699e310be32e306",
+   "werdykt": "🟢"
+  },
+  "u:f5efb2afe890": {
+   "gra": "The Secret of Monkey Island: Special Edition [PC]",
+   "autor": "damiannos i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/the-secret-of-monkey-island-special-edition/",
+   "sprawdzono": "2026-12-02T18:20:41.552Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mi1sepla.zip",
+   "rozmiar": 11805900,
+   "sha256": "b583581a125db29210ea1d5a42334b2899f0a8b57f08360c8e607a8a6e3d6a52",
+   "werdykt": "🟢"
   }
  }
 }
