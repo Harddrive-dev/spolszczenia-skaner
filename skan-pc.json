@@ -10845,6 +10845,242 @@
    "rozmiar": 15312020,
    "sha256": "5bb26e603f018eabfca20bdea8d544e7086040d01545fc77608d4a2130698f77",
    "werdykt": "🟢"
+  },
+  "u:d283c6f2305e": {
+   "gra": "Harvestella [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/harvestella",
+   "sprawdzono": "2026-12-02T18:49:17.217Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Harvestella-PL-v1.1.zip",
+   "rozmiar": 2271101,
+   "sha256": "c40233d2d4c5185e2dfbc8f52660bb5ba963ec2ee09130281e1418eb121850da",
+   "werdykt": "🟢"
+  },
+  "u:de7c69bff735": {
+   "gra": "Wo Long: Fallen Dynasty [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.6",
+   "url": "https://dykugierkuje.pl/spolszczenie/wo-long",
+   "sprawdzono": "2026-12-02T18:49:23.639Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "archive_06.lnk to plik danych gry (nie skrót Windows)"
+    ]
+   },
+   "plik": "Spolszczenie-Wo-Long-PL-v1.6.zip",
+   "rozmiar": 6086743,
+   "sha256": "a8ab9f026a0e93ff36549c86cbeaff329d01de94e86a477ea0ec3dd5ae43dfd7",
+   "werdykt": "🟢"
+  },
+  "u:6e07e96c2c47": {
+   "gra": "The Relic: First Guardian [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-relic-first-guardian",
+   "sprawdzono": "2026-12-02T18:49:33.090Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-The-Relic-First-Guardian-PL-v1.1.zip",
+   "rozmiar": 6385560,
+   "sha256": "9d3b48c3c62dcc542278bdf08792f35a6f80386d85c62d56169048bc0c05b7d2",
+   "werdykt": "🟢"
+  },
+  "u:ad2ed97c8bb2": {
+   "gra": "Road to Vostok [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/road-to-vostok",
+   "sprawdzono": "2026-12-02T18:49:42.074Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Road-to-Vostok-PL-v1.4.zip",
+   "rozmiar": 115670,
+   "sha256": "c1f78d3f394d27c96da1d92f18a44035dc17de9096d3e9460c6deed4b0fc6bf6",
+   "werdykt": "🟢"
+  },
+  "u:5380412a124e": {
+   "gra": "IXION [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "3.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/ixion",
+   "sprawdzono": "2026-12-02T18:49:47.108Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "IXION-PL-v3.1.zip",
+   "rozmiar": 34269144,
+   "sha256": "862474fd526ab8441882a9ac29733c184a54fbc1a866e8ccd7aa845b8f4cd5b8",
+   "werdykt": "🟢"
+  },
+  "u:ab23c175c389": {
+   "gra": "Mark of the Deep [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "2.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/mark-of-the-deep",
+   "sprawdzono": "2026-12-02T18:51:55.871Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Mark-of-the-Deep-PL-v2.1.zip",
+   "rozmiar": 182347,
+   "sha256": "8ef2509d9041ae20bf3fd3efa7b3944cae15f5b9820238d5e7269867ecc98dee",
+   "werdykt": "🟢"
+  },
+  "u:359867a00143": {
+   "gra": "New Arc Line [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "2.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/new-arc-line",
+   "sprawdzono": "2026-12-02T18:52:01.071Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-New-Arc-Line-PL-v2.1.zip",
+   "rozmiar": 1041181,
+   "sha256": "89ceff65befc893f2be88d1c510c773e1f74cb1dbe5864fc146a958f740a82c6",
+   "werdykt": "🟢"
+  },
+  "u:ff50215d280b": {
+   "gra": "Six Days in Fallujah [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.3",
+   "url": "https://dykugierkuje.pl/spolszczenie/six-days-in-fallujah",
+   "sprawdzono": "2026-12-02T18:52:06.773Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Six-Days-in-Fallujah-PL-v1.3.zip",
+   "rozmiar": 156806,
+   "sha256": "c809bb1e0157bb56172936a15a1d24192645a87e9bbc3e2bae6fe4aba593871f",
+   "werdykt": "🟢"
+  },
+  "u:65027a2079b1": {
+   "gra": "Zanzarah – The Hidden Portal [PC]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/spolszczenie-do-zanzarah-the-hidden-portal/",
+   "sprawdzono": "2026-12-02T18:52:11.786Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie do Zanzarah.zip",
+   "rozmiar": 103609623,
+   "sha256": "4c156fea79299dcee5bd7f2226b73fd77df8a83a331e86441df6dd4b1a5d29cb",
+   "werdykt": "🟢"
+  },
+  "u:c808a7071b38": {
+   "gra": "Metal Gear NES [Nintendo NES]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/metal-gear/",
+   "sprawdzono": "2026-12-02T18:53:17.445Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mg_nes_1.0pl.zip",
+   "rozmiar": 6960,
+   "sha256": "279d7853f79a0c65960dd81edf8c6a13146df3ca88a73b18fb11d12e8ea32a8d",
+   "werdykt": "🟢"
   }
  }
 }
