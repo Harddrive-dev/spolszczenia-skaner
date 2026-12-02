@@ -5464,6 +5464,31 @@
    "rozmiar": 64762382,
    "sha256": "35e30d0caafed1510b826ae9f2a7b1357368ddd44cd2d711376d7afee953e98a",
    "werdykt": "🟢"
+  },
+  "u:a586f6449bbe": {
+   "gra": "MediEvil 2 [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/medievil-2-spolszczenie-napisy/",
+   "sprawdzono": "2026-12-02T17:18:31.745Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MediEvil 2 PL.rar",
+   "rozmiar": 45293414,
+   "sha256": "3d72e861a5ea2be3b12e3beab5ed2de274e4aa52f39d808eac3b263860fab6f7",
+   "werdykt": "🟢"
   }
  }
 }
