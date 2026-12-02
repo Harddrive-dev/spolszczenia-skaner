@@ -5796,6 +5796,29 @@
    "rozmiar": 8520164,
    "sha256": "fde33924cfa0362ea0bbf478d1e5d7b2abce8b677dfa19f351e0413e129d4c10",
    "werdykt": "🟢"
+  },
+  "u:cabb4989f904": {
+   "gra": "Call of Duty 3 [PC]",
+   "autor": "GryPoPolsku",
+   "wersja": "1.1",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/call-of-duty-3/CoD3_Spolszczenie_v1.1.zip",
+   "sprawdzono": "2026-12-02T17:28:26.638Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CoD3_Spolszczenie_v1.1.zip",
+   "rozmiar": 256533,
+   "sha256": "78352d9c8bc7e10a8489cdbc6632a9c4c8444d1309d50cc2ad50afd82de2ef32",
+   "werdykt": "🟢"
   }
  }
 }
