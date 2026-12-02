@@ -6781,6 +6781,238 @@
    "rozmiar": 10540385,
    "sha256": "25504fea7d60c229b7e1b4cba5b5e534a6c5cb8b8c2dc416c6ae345939d8c49f",
    "werdykt": "🟢"
+  },
+  "u:a106318287ed": {
+   "gra": "Real Kanojo [PC]",
+   "autor": "Frey79",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/real-kanojo/",
+   "sprawdzono": "2026-12-02T17:41:53.608Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "tlumaczenie-pl-real_kanojo.zip",
+   "rozmiar": 2691201,
+   "sha256": "e16f937b2a1b4f90be3b4f95244f94c8124e5ddf3660c2c3c4df5b7d34861160",
+   "werdykt": "🟢"
+  },
+  "u:6b1b0dc2d253": {
+   "gra": "RealRTCW [PC]",
+   "autor": "SneakiestDuke68 i inni",
+   "wersja": "1.7",
+   "url": "https://grajpopolsku.pl/download/realrtcw/",
+   "sprawdzono": "2026-12-02T17:42:02.114Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "realrtcw-plzip.7z",
+   "rozmiar": 41669836,
+   "sha256": "d0708b05a8e43900e240be3f5373674dfe54d9d7c5a4be62d7eaf5cb61a35072",
+   "werdykt": "🟢"
+  },
+  "u:9ef2a1c95b01": {
+   "gra": "Resident Evil 0 HD Remaster [PC]",
+   "autor": "Hiko i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-0-hd-remaster/",
+   "sprawdzono": "2026-12-02T17:43:11.076Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "re0hd-nieoficjalne-spolszczenie-wer-133.zip",
+   "rozmiar": 253667507,
+   "sha256": "84a0ce4b3a5ffeb1c178866266693c6eb97e303474ca7820c8b7c1b4f12e8cd1",
+   "werdykt": "🟢"
+  },
+  "u:2da9ea68d165": {
+   "gra": "Resident Evil Code: Veronica [PS2] [Sony PS2]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-code-veronica-ps2/",
+   "sprawdzono": "2026-12-02T17:44:46.777Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Resident_Evil_Code_Veronica_Polska_Wersja_PS2.rar",
+   "rozmiar": 405914228,
+   "sha256": "ffa515fd2c8c1778c69875536a1bcf58246b36f3e3bdbc0d2d4313478bb2146e",
+   "werdykt": "🟢"
+  },
+  "u:269e9fad7db2": {
+   "gra": "Resident Evil HD Remaster [PC]",
+   "autor": "goliat i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-hd-remaster/",
+   "sprawdzono": "2026-12-02T17:47:17.867Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Resident_Evil_HD_Remaster_PL.rar",
+   "rozmiar": 293805362,
+   "sha256": "235d81de63e76cf9397bc51a64b34784ea4a35eb2ebff52c32628c51f99dcb99",
+   "werdykt": "🟢"
+  },
+  "u:56f835f6f6f1": {
+   "gra": "Resident Evil Mercenaries 3D [3DS] [Nintendo 3DS]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-mercenaries-3d-3ds/",
+   "sprawdzono": "2026-12-02T17:49:19.468Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "resident-evil-mercenaries-3d-3ds-polska-wersja.rar",
+   "rozmiar": 14467793,
+   "sha256": "e05a51419ab33904287e504ee215fdc69aa356c3d74984f82a0757ad2a89aad0",
+   "werdykt": "🟢"
+  },
+  "u:9a1dc05d1cb2": {
+   "gra": "Resident Evil Outbreak File 2 [PS2] [Sony PS2]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-outbreak-file-2-ps2/",
+   "sprawdzono": "2026-12-02T17:49:30.050Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "resident-evil-outbreak-files-2-ps2-polska-wersja.rar",
+   "rozmiar": 7366695,
+   "sha256": "38d552eebdb6549fc494e8b092f11ef7d18dd3aaf74d6fd852151e2deacf6179",
+   "werdykt": "🟢"
+  },
+  "u:7b3805ffc5f4": {
+   "gra": "Resident Evil Survivor 2: Code Veronica [PS2] [Sony PS2]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-survivor-2-code-veronica-ps2/",
+   "sprawdzono": "2026-12-02T17:49:37.862Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "resident-evil-survivor-2-code-veronica-ps2-polska-wersja.rar",
+   "rozmiar": 4051173,
+   "sha256": "f370947206c753f2a7406214f06811b370e97de3f735a0525f68504e461686e5",
+   "werdykt": "🟢"
+  },
+  "u:0b645995e14e": {
+   "gra": "Resident Evil Survivor [PSX] [Sony PSX]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/resident-evil-survivor-psx/",
+   "sprawdzono": "2026-12-02T17:49:44.298Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "resident-evil-survivor-ps1-polska-wersja.rar",
+   "rozmiar": 90219875,
+   "sha256": "b7fc40443154fe66d47ef175b21b1db2ae3969c550673c4d11466f69f26478c8",
+   "werdykt": "🟢"
+  },
+  "u:b6d5254fdc11": {
+   "gra": "Return to Monkey Island [PC]",
+   "autor": "tirey93 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/return-to-monkey-island/",
+   "sprawdzono": "2026-12-02T17:50:22.615Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "returntomonkeyisland.zip",
+   "rozmiar": 3884317,
+   "sha256": "aec1f8cccb17790e9a7b2a04315bd92fe1add1e5ee0b73ca9a93749666b8a8a0",
+   "werdykt": "🟢"
   }
  }
 }
