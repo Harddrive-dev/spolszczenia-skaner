@@ -14,7 +14,9 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
-import { execFileSync } from "node:child_process";
+import { execFileSync, execFile } from "node:child_process";
+import { promisify } from "node:util";
+const execFileP = promisify(execFile);
 
 // Osobne, publiczne repozytorium bez żadnych kluczy (29.11): nawet gdyby złośliwe archiwum wykorzystało błąd w 7-Zip / ClamAV,
 // nie ma tu nic, co dotyka strony GryPoPolsku.pl ani głównego bota.
@@ -23,12 +25,15 @@ const VET_API = "https://vetspolszczenia.pl/api/projects";
 const BZ_API = "https://bazarowespolszczenia.pl/api/games?sort=date";
 const KATALOG = "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
 // katalog: Vet i Bazarowe mają własne źródła; Steam/YouTube/Nexus/CurseForge to nie pliki albo wymagają logowania
-const POMIN = /^(vetspolszczenia\.pl|bazarowespolszczenia\.pl|steamcommunity\.com|store\.steampowered\.com|youtube\.com|youtu\.be|nexusmods\.com|curseforge\.com)$/;
+export const POMIN = /^(vetspolszczenia\.pl|bazarowespolszczenia\.pl|steamcommunity\.com|store\.steampowered\.com|youtube\.com|youtu\.be|nexusmods\.com|curseforge\.com)$/;
 export const kluczLinku = u => "u:" + crypto.createHash("sha1").update(String(u || "").trim()).digest("hex").slice(0, 12);
 const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
 const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
-const MAKS_ROZMIAR = 1024 * 1024 * 1024;            // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
+let MAKS_ROZMIAR = 1024 * 1024 * 1024;              // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
+let CZAS_POBIERANIA = 15 * 60000;
+// (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
+export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; }
 const spij = ms => new Promise(r => setTimeout(r, ms));
 const WERSJA_SKANERA = 17;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
@@ -132,12 +137,12 @@ export function linkiZeStrony(html, baza) {
 }
 export const linkZeStrony = (html, baza) => linkiZeStrony(html, baza)[0] || "";
 
-async function sciagnij(adres, cel, skad) {
+export async function sciagnij(adres, cel, skad) {
   const naglowki = { "user-agent": UA, ...(skad ? { referer: skad } : {}) };     // referer = strona, z której kliknięto „Pobierz” (jak w przeglądarce)
-  let r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+  let r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(CZAS_POBIERANIA) });
   if (r.status === 429 || r.status === 503) {                 // serwer prosi o wolniejsze tempo – czekamy i próbujemy jeszcze raz
     r.body?.cancel(); await spij(Math.min(120, +r.headers.get("retry-after") || 30) * 1000);
-    r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(15 * 60000) });
+    r = await fetch(adres, { headers: naglowki, redirect: "follow", signal: AbortSignal.timeout(CZAS_POBIERANIA) });
   }
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const typ = r.headers.get("content-type") || "";
@@ -152,7 +157,7 @@ async function sciagnij(adres, cel, skad) {
   try {
     for await (const k of r.body) {                    // zapis kawałkami, bez trzymania całego pliku w pamięci
       ile += k.length;
-      if (ile > MAKS_ROZMIAR) throw new Error("plik za duży (ponad 1 GB)");
+      if (ile > MAKS_ROZMIAR) throw new Error(`plik za duży (ponad ${Math.round(MAKS_ROZMIAR / 1073741824)} GB)`);
       skrot.update(k); fs.writeSync(fd, k);
     }
   } finally { fs.closeSync(fd); }
@@ -160,14 +165,14 @@ async function sciagnij(adres, cel, skad) {
 }
 
 // Mega: megatools ściąga i odszyfrowuje plik albo cały folder z publicznego linku; potem liczymy odciski gotowych plików
-const odcisk = plik => {
+export const odcisk = plik => {
   const skrot = crypto.createHash("sha256"), fd = fs.openSync(plik, "r"), buf = Buffer.alloc(1 << 20);
   try { let n; while ((n = fs.readSync(fd, buf, 0, buf.length, null)) > 0) skrot.update(buf.subarray(0, n)); } finally { fs.closeSync(fd); }
   return skrot.digest("hex");
 };
-function sciagnijMega(adres, folder) {
+export async function sciagnijMega(adres, folder) {      // (2.12) bez blokowania – program na komputerze w tym czasie odpowiada w oknie
   fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
-  try { execFileSync("megatools", ["dl", "--no-progress", "--path", folder, adres], { stdio: "pipe", timeout: 20 * 60000 }); }
+  try { await execFileP("megatools", ["dl", "--no-progress", "--path", folder, adres], { timeout: Math.max(20 * 60000, CZAS_POBIERANIA), maxBuffer: 16 << 20, windowsHide: true }); }
   catch (e) {
     if (e.code === "ENOENT") throw new Error("brak programu megatools");
     throw new Error("Mega: " + String(e.stderr || e.message).trim().split("\n").pop().slice(0, 120));
@@ -184,7 +189,7 @@ function sciagnijMega(adres, folder) {
 
 
 // folder Google Drive / MediaFire: publiczna lista plików (jak w przeglądarce), każdy plik pobierany osobno do jednego katalogu
-async function listaFolderu(roz, glebokosc = 0) {
+export async function listaFolderu(roz, glebokosc = 0) {
   const pliki = [];
   if (roz.folder === "gd") {
     const r = await fetch(`https://drive.google.com/embeddedfolderview?id=${roz.id}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
@@ -204,18 +209,18 @@ async function listaFolderu(roz, glebokosc = 0) {
   }
   return pliki;
 }
-async function sciagnijFolder(roz, folder) {
+export async function sciagnijFolder(roz, folder) {
   fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
   const lista = await listaFolderu(roz);
   if (!lista.length) throw new Error(`${roz.rodzaj}: pusty folder albo brak dostępu`);
   if (lista.length > 40) throw new Error(`${roz.rodzaj}: za dużo plików (${lista.length})`);
-  if (lista.reduce((a, f) => a + (f.rozmiar || 0), 0) > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze`);
+  if (lista.reduce((a, f) => a + (f.rozmiar || 0), 0) > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze (${Math.round(lista.reduce((a, f) => a + (f.rozmiar || 0), 0) / 1048576)} MB)`);
   const pliki = []; let razem = 0;
   for (const [i, f] of lista.entries()) {
     const cel = path.join(folder, `${i}-` + String(f.nazwa || "plik").replace(/[^\w.\- ]+/g, "_").slice(0, 80));
     let s = await sciagnij(f.adres, cel);
     if (s.html) { const dalej = linkZeStrony(s.html, s.koniec); if (!dalej) throw new Error(`${roz.rodzaj}: nie da się pobrać pliku ${f.nazwa}`); s = await sciagnij(dalej, cel); if (s.html) throw new Error(`${roz.rodzaj}: zamiast pliku ${f.nazwa} strona`); }
-    razem += s.rozmiar; if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze (ponad 1 GB)`);
+    razem += s.rozmiar; if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze (ponad ${Math.round(MAKS_ROZMIAR / 1073741824)} GB)`);
     pliki.push({ sciezka: cel, nazwa: f.nazwa || s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
     await spij(1000);
   }
@@ -268,7 +273,7 @@ function siedem() { for (const k of ["7zz", "7z"]) { try { execFileSync(k, ["i"]
 const SZ = siedem();
 function zawartosc(plik) {
   if (SZ) {
-    const out = execFileSync(SZ, ["l", "-slt", "-p-", plik], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 120000 });
+    const out = execFileSync(SZ, ["l", "-slt", "-p-", ...(process.platform === "win32" ? ["-sccUTF-8"] : []), plik], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 120000 }).replace(/\r/g, "");   // Windows: \r\n
     const wpisy = out.split(/\n\n/).map(b => Object.fromEntries(b.split("\n").map(l => l.split(" = ")).filter(x => x.length === 2)))
       .filter(w => w.Path && w.Size !== undefined && w.Folder !== "+");
     return wpisy.slice(1).map(w => ({ nazwa: w.Path, rozmiar: +w.Size || 0, haslo: w.Encrypted === "+" }));
@@ -370,7 +375,7 @@ async function malwareBazaar(sha) {
   if (d.query_status === "ok") return { wynik: "ZNANY WIRUS", nazwa: (d.data?.[0]?.signature) || "?" };
   return { wynik: "błąd", opis: String(d.query_status || r.status) };
 }
-const werdykt = w => {
+export const werdykt = w => {
   if (w.blad) return "✗";
   if (w.clam?.wynik === "ZAGROŻENIE" || w.mb?.wynik === "ZNANY WIRUS" || w.czujnik?.znalezione.some(z => z.poziom === "red")) return "🔴";
   if (w.czujnik?.znalezione.length || w.clam?.wynik !== "czysty") return "🟡";
@@ -379,69 +384,79 @@ const werdykt = w => {
 
 // ---------- przebieg ----------
 
-// pobiera i sprawdza plik spod linku; strona → szukamy na niej linku (najwyżej 2 przejścia)
-async function skanuj(link, w, tmp, krok, skad) {
+// (2.12) samo pobieranie (wspólne dla chmury i programu na komputerze): pliki lądują w „folder”, nic nie jest uruchamiane.
+// Zwraca { zrodlo, pliki: [{ sciezka, nazwa, rozmiar, sha256 }] }. Strona → szukamy na niej linku (najwyżej 2 przejścia).
+// Błąd „strona bez linku” ma w e.strona opis strony (logowanie / captcha / linki), żeby było wiadomo, co zrobić ręcznie.
+export async function pobierzPliki(link, folder, krok = 0, skad = undefined, info = {}) {
   const roz = rozwiaz(link);
   if (roz.blad) throw new Error(roz.blad);
-  if (!w.zrodlo) w.zrodlo = roz.rodzaj;
-  const cel = path.join(tmp, "plik");
-  if (roz.mega || roz.folder) {                          // Mega / folder Drive / folder MediaFire: sprawdzamy każdy plik
-    const pliki = roz.mega ? sciagnijMega(roz.adres, path.join(tmp, "mega")) : await sciagnijFolder(roz, path.join(tmp, "mega"));
-    Object.assign(w, { plik: pliki.length === 1 ? pliki[0].nazwa : `${pliki.length} plików (${pliki.map(f => f.nazwa).slice(0, 3).join(", ")}${pliki.length > 3 ? "…" : ""})`,
-      rozmiar: pliki.reduce((a, f) => a + f.rozmiar, 0), sha256: pliki.length === 1 ? pliki[0].sha256 : "", pliki: pliki.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 })) });
-    const clamy = pliki.map(f => clam(f.sciezka));
-    w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
-    const cz = { znalezione: [], opis: [] };
-    for (const f of pliki) {
-      try { const c = czujnik(f.sciezka, f.nazwa); for (const z of c.znalezione) if (!cz.znalezione.some(y => y.opis === z.opis)) cz.znalezione.push(z); cz.opis.push(...c.opis); }
-      catch (e) { cz.znalezione.push({ poziom: "yel", opis: `nie udało się zajrzeć do ${f.nazwa}` }); }
-    }
-    cz.opis = [...new Set(cz.opis)]; w.czujnik = cz;
-    if (process.env.MB_KLUCZ) for (const f of pliki) { try { const m = await malwareBazaar(f.sha256); if (!w.mb || m.wynik === "ZNANY WIRUS") w.mb = m; } catch { /* pomijamy */ } }
-    fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
-    return;
+  if (!info.zrodlo) info.zrodlo = roz.rodzaj;
+  fs.mkdirSync(folder, { recursive: true });
+  if (roz.mega || roz.folder) {                          // Mega / folder Drive / folder MediaFire: każdy plik osobno
+    const pliki = roz.mega ? await sciagnijMega(roz.adres, folder) : await sciagnijFolder(roz, folder);
+    return { zrodlo: info.zrodlo, pliki };
   }
   if (roz.pcloud) {
     const pr = await fetch(roz.pcloud, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(30000) }).then(x => x.json());
     if (pr.result !== 0 || !pr.hosts?.length || !pr.path) throw new Error(`pCloud: ${pr.error || "brak pliku (może to folder)"}`.slice(0, 120));
     roz.adres = `https://${pr.hosts[0]}${pr.path}`;
   }
+  const cel = path.join(folder, "plik");
   const s = await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
+    fs.rmSync(cel, { force: true });
     const kandydaci = linkiZeStrony(s.html, s.koniec).filter(x => x !== link && x !== s.koniec);
     const dalej = kandydaci[0];
     if (!dalej || krok >= 2) {
-      w.strona = { adres: s.koniec, linki: [...new Set([...String(s.html).matchAll(/(?:href|data-[\w-]*url)=["']([^"'#][^"']*)["']/gi)].map(m => m[1]).filter(x => /download|pobierz|wpdm|plik|file|dl=|mega|drive|dropbox|mediafire|zip|rar|7z/i.test(x)))].slice(0, 8),
+      const strona = { adres: s.koniec, linki: [...new Set([...String(s.html).matchAll(/(?:href|data-[\w-]*url)=["']([^"'#][^"']*)["']/gi)].map(m => m[1]).filter(x => /download|pobierz|wpdm|plik|file|dl=|mega|drive|dropbox|mediafire|zip|rar|7z/i.test(x)))].slice(0, 8),
         logowanie: /zaloguj|log ?in to download|please login|wp-login|members only/i.test(s.html), captcha: /captcha|turnstile|g-recaptcha/i.test(s.html) };
-      throw new Error(`${roz.rodzaj}: strona bez linku do pliku${w.strona.logowanie ? " (wymaga logowania?)" : ""}${w.strona.captcha ? " (captcha)" : ""}`);
+      const e = new Error(`${roz.rodzaj}: strona bez linku do pliku${strona.logowanie ? " (wymaga logowania?)" : ""}${strona.captcha ? " (captcha)" : ""}`);
+      e.strona = strona; throw e;
     }
     let blad = null;
     for (const k of kandydaci.slice(0, 3)) {                       // gdy pierwszy link okaże się obrazkiem albo stroną – spróbuj następnego
       await spij(1500);
-      try { return await skanuj(k, w, tmp, krok + 1, s.koniec); }
+      try { return await pobierzPliki(k, folder, krok + 1, s.koniec, info); }
       catch (e) { blad = e; if (!/obrazek|strona bez linku|zamiast pliku|HTTP 4/.test(String(e.message || e))) throw e; }
     }
     throw blad;
   }
-  Object.assign(w, { plik: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 });
-  w.clam = clam(cel);
-  try { w.czujnik = czujnik(cel, s.nazwa); } catch (e) { w.czujnik = { znalezione: [{ poziom: "yel", opis: "nie udało się zajrzeć do środka: " + String(e.message || e).slice(0, 80) }], opis: [] }; }
-  if (process.env.MB_KLUCZ) try { w.mb = await malwareBazaar(s.sha256); } catch (e) { w.mb = { wynik: "błąd", opis: String(e.message || e).slice(0, 80) }; }
-  fs.rmSync(cel, { force: true }); fs.rmSync(path.join(tmp, "mega"), { recursive: true, force: true });
+  // nazwa z serwera (bez znaków niedozwolonych w Windows) – w chmurze plik i tak jest od razu usuwany
+  const nazwa = String(s.nazwa || "plik").replace(/[<>:"/\\|?*\x00-\x1f]+/g, "_").replace(/[. ]+$/, "").slice(0, 120) || "plik";
+  const docel = path.join(folder, nazwa);
+  if (docel !== cel) fs.renameSync(cel, docel);
+  return { zrodlo: info.zrodlo, pliki: [{ sciezka: docel, nazwa: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 }] };
 }
 
-async function main() {
-  const wyniki = fs.existsSync(PLIK_WYNIKOW) ? JSON.parse(fs.readFileSync(PLIK_WYNIKOW, "utf8")) : { pliki: {} };
-  // źródło: VetSpolszczenia (domyślnie) albo Bazarowe Spolszczenia (29.11); AUTOR = tylko spolszczenia danego autora (np. bearded1305)
-  const zr = (process.env.ZRODLO || "vet").toLowerCase();
-  const ZRODLO = zr.startsWith("baz") ? "bz" : zr.startsWith("kat") ? "kat" : "vet";
-  const AUTOR = String(process.env.AUTOR || "").trim().toLowerCase();
-  const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
+// pobiera i sprawdza plik spod linku (chmura): ClamAV + czujnik, potem plik jest usuwany
+async function skanuj(link, w, tmp) {
+  const folder = path.join(tmp, "mega");
+  try {
+    const info = {};
+    let wynik;
+    try { wynik = await pobierzPliki(link, folder, 0, undefined, info); }
+    catch (e) { if (!w.zrodlo && info.zrodlo) w.zrodlo = info.zrodlo; if (e.strona) w.strona = e.strona; throw e; }
+    if (!w.zrodlo) w.zrodlo = wynik.zrodlo;
+    const pliki = wynik.pliki;
+    Object.assign(w, { plik: pliki.length === 1 ? pliki[0].nazwa : `${pliki.length} plików (${pliki.map(f => f.nazwa).slice(0, 3).join(", ")}${pliki.length > 3 ? "…" : ""})`,
+      rozmiar: pliki.reduce((a, f) => a + f.rozmiar, 0), sha256: pliki.length === 1 ? pliki[0].sha256 : "" });
+    if (pliki.length > 1 || /Mega|folder/.test(wynik.zrodlo)) w.pliki = pliki.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 }));   // jak dotąd: Mega i foldery zawsze z listą plików
+    const clamy = pliki.map(f => clam(f.sciezka));
+    w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
+    const cz = { znalezione: [], opis: [] };
+    for (const f of pliki) {
+      try { const c = czujnik(f.sciezka, f.nazwa); for (const z of c.znalezione) if (!cz.znalezione.some(y => y.opis === z.opis)) cz.znalezione.push(z); cz.opis.push(...c.opis); if (c.haslo) cz.haslo = true; }
+      catch (e) { cz.znalezione.push({ poziom: "yel", opis: pliki.length > 1 ? `nie udało się zajrzeć do ${f.nazwa}` : "nie udało się zajrzeć do środka: " + String(e.message || e).slice(0, 80) }); }
+    }
+    cz.opis = [...new Set(cz.opis)]; w.czujnik = cz;
+    if (process.env.MB_KLUCZ) for (const f of pliki) { try { const m = await malwareBazaar(f.sha256); if (!w.mb || m.wynik === "ZNANY WIRUS") w.mb = m; } catch (e) { if (!w.mb) w.mb = { wynik: "błąd", opis: String(e.message || e).slice(0, 80) }; } }
+  } finally { fs.rmSync(folder, { recursive: true, force: true }); }
+}
+
+// (2.12) lista spolszczeń do sprawdzenia – wspólna dla chmury (main) i programu na komputerze (pc/app.mjs)
+// zrodlo: "vet" | "bz" | "kat"; zwraca [{ klucz, gra, autor, wersja, link, pobierz?, zamiast? }]
+export async function zbierzListe(ZRODLO, { TOM = null, ZAMIAST = {} } = {}) {
   let lista;
-  let TOM = null; try { TOM = JSON.parse(fs.readFileSync("tom-dane.json", "utf8")).gry || null; } catch { /* brak danych TalesOfManiac */ }
-  // (2.12) pliki-zamiast.json: { "<link w katalogu, np. film na YouTube>": "<link do samego pliku>" } – gdy w katalogu musi zostać
-  // strona/film, a plik leży gdzie indziej. Ściągamy plik spod drugiego linku, wynik zapisujemy pod linkiem z katalogu (plakietka na stronie).
-  let ZAMIAST = {}; try { ZAMIAST = JSON.parse(fs.readFileSync("pliki-zamiast.json", "utf8")) || {}; } catch { /* brak pliku */ }
   if (ZRODLO === "kat") {
     const r = await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`katalog HTTP ${r.status}`);
@@ -479,6 +494,21 @@ async function main() {
         wersja: String(v.wersja_tlumaczenia || "").trim(), link: String(v.link || "") || ((Array.isArray(linki) ? linki : []).find(l => l && l.url) || {}).url || "" };
     }).filter(p => p.klucz !== "vet:" && p.link);
   }
+  return lista;
+}
+
+async function main() {
+  const wyniki = fs.existsSync(PLIK_WYNIKOW) ? JSON.parse(fs.readFileSync(PLIK_WYNIKOW, "utf8")) : { pliki: {} };
+  // źródło: VetSpolszczenia (domyślnie) albo Bazarowe Spolszczenia (29.11); AUTOR = tylko spolszczenia danego autora (np. bearded1305)
+  const zr = (process.env.ZRODLO || "vet").toLowerCase();
+  const ZRODLO = zr.startsWith("baz") ? "bz" : zr.startsWith("kat") ? "kat" : "vet";
+  const AUTOR = String(process.env.AUTOR || "").trim().toLowerCase();
+  const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
+  let TOM = null; try { TOM = JSON.parse(fs.readFileSync("tom-dane.json", "utf8")).gry || null; } catch { /* brak danych TalesOfManiac */ }
+  // (2.12) pliki-zamiast.json: { "<link w katalogu, np. film na YouTube>": "<link do samego pliku>" } – gdy w katalogu musi zostać
+  // strona/film, a plik leży gdzie indziej. Ściągamy plik spod drugiego linku, wynik zapisujemy pod linkiem z katalogu (plakietka na stronie).
+  let ZAMIAST = {}; try { ZAMIAST = JSON.parse(fs.readFileSync("pliki-zamiast.json", "utf8")) || {}; } catch { /* brak pliku */ }
+  let lista = await zbierzListe(ZRODLO, { TOM, ZAMIAST });
   if (AUTOR) lista = lista.filter(p => p.autor.toLowerCase().includes(AUTOR));
   const TYLKO = String(process.env.LINK || "").trim().toLowerCase();               // np. „grajpopolsku.pl” – tylko linki z tym tekstem
   if (TYLKO) lista = lista.filter(p => p.link.toLowerCase().includes(TYLKO));
@@ -502,7 +532,7 @@ async function main() {
     const klucz = p.klucz, stary = wyniki.pliki[klucz] || {};
     const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, ...(p.zamiast ? { pobierz: p.pobierz } : {}), sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
     try {
-      await skanuj(p.pobierz || p.link, w, tmp, 0);
+      await skanuj(p.pobierz || p.link, w, tmp);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }
     w.werdykt = werdykt(w);
     if (w.werdykt !== "🔴" && w.werdykt !== "✗" && (w.czujnik?.haslo || (w.czujnik?.opis || []).some(o => /archiwum na hasło/.test(o)))) { w.blad = "archiwum na hasło – nie da się zajrzeć do środka"; delete w.werdykt; }

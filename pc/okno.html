@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kopia i skaner spolszczeń – GryPoPolsku.pl</title>
+<style>
+:root{--bg:#17100e;--card:#221815;--card2:#2b1f1b;--line:#3a2b26;--tx:#f4ebe6;--mut:#b9a69d;--acc:#ff8a3d;--ok:#4cc38a;--uw:#f2c14e;--zl:#ef5b5b;--info:#6aa9ff}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+a{color:var(--acc)}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--tx);padding:8px 14px;transition:transform .12s,border-color .12s,box-shadow .12s,background .12s}
+button:hover:not(:disabled){transform:translateY(-1px);border-color:var(--acc);box-shadow:0 4px 14px rgba(255,138,61,.18)}
+button:disabled{opacity:.45;cursor:default}
+button.gl{background:var(--acc);border-color:var(--acc);color:#1f1513;font-weight:700}
+button.gl:hover:not(:disabled){background:#ff9c59}
+button.mal{padding:5px 10px;font-size:13px}
+input[type=text],input[type=password],input[type=search]{font:inherit;background:#120c0a;border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:8px 12px;min-width:0}
+input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 60px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+header .logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#ff8a3d,#c2410c);display:grid;place-items:center;font-size:24px}
+header h1{font-size:21px;margin:0}
+header small{color:var(--mut)}
+header .sp{flex:1}
+.karta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.narz{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.nz{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:10px;align-items:flex-start}
+.nz b{display:block;font-size:14px}
+.nz span{color:var(--mut);font-size:13px}
+.kr{width:11px;height:11px;border-radius:50%;margin-top:5px;flex:none;background:var(--mut)}
+.kr.ok{background:var(--ok)}.kr.praca{background:var(--uw);animation:pul 1s infinite alternate}.kr.blad,.kr.brak{background:var(--zl)}
+@keyframes pul{to{opacity:.35}}
+.gl-row{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.liczby{display:flex;gap:26px;flex-wrap:wrap;flex:1}
+.liczby div b{display:block;font-size:26px;line-height:1.1}
+.liczby div span{color:var(--mut);font-size:13px}
+.pasek{height:10px;background:#120c0a;border-radius:6px;overflow:hidden;margin:14px 0 4px}
+.pasek i{display:block;height:100%;background:linear-gradient(90deg,#c2410c,var(--acc));transition:width .6s}
+.teraz{margin-top:12px;padding:10px 14px;background:#120c0a;border-radius:12px;display:flex;gap:12px;align-items:center}
+.teraz .spn{width:18px;height:18px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:obr 1s linear infinite;flex:none}
+@keyframes obr{to{transform:rotate(360deg)}}
+.czek{border:2px solid var(--acc);box-shadow:0 0 0 4px rgba(255,138,61,.12)}
+.czek h3{margin:0 0 6px}
+.czek ul{list-style:none;padding:0;margin:10px 0}
+.czek li{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tab{border-radius:999px;padding:7px 14px;font-size:14px}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#1f1513;font-weight:700}
+.tab em{font-style:normal;opacity:.75;margin-left:4px}
+.szuk{display:flex;gap:10px;margin-bottom:10px}
+.szuk input{flex:1}
+table{width:100%;border-collapse:collapse}
+td,th{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+th{color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+tr:hover td{background:rgba(255,255,255,.02)}
+td .d{color:var(--mut);font-size:12.5px;display:block;margin-top:2px;word-break:break-word}
+td.ak{white-space:nowrap;text-align:right}
+td.ak button{margin-left:6px}
+.wd{font-size:18px}
+.pusto{color:var(--mut);text-align:center;padding:30px}
+.ust{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ust h3{margin:0 0 6px;font-size:16px}
+.ust p{margin:0 0 10px;color:var(--mut);font-size:13.5px}
+.rz{display:flex;gap:8px}
+.rz input{flex:1}
+.dyski{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.dysk{padding:6px 10px;font-size:13px}
+.log{max-height:260px;overflow:auto;font:13px/1.5 Consolas,monospace;background:#120c0a;border-radius:12px;padding:10px 12px}
+.log div{white-space:pre-wrap}
+.log .ok{color:var(--ok)}.log .uw{color:var(--uw)}.log .zl{color:var(--zl)}
+.log i{color:var(--mut);font-style:normal}
+.blad{color:var(--zl);margin-top:6px;font-size:13.5px}
+.ok-t{color:var(--ok);margin-top:6px;font-size:13.5px}
+details summary{cursor:pointer;color:var(--acc)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:9}
+.modal .karta{max-width:640px;width:calc(100% - 40px)}
+@media (max-width:860px){.narz{grid-template-columns:1fr 1fr}.ust{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">🛡️</div>
+    <div><h1>Kopia i skaner spolszczeń</h1><small>GryPoPolsku.pl · pobiera spolszczenia, sprawdza ClamAV + Microsoft Defender i odkłada do kopii · <span id="wer"></span></small></div>
+    <div class="sp"></div>
+    <button id="bKoniec" title="Zamyka program i ClamAV">Zamknij program</button>
+  </header>
+
+  <div class="narz">
+    <div class="nz"><i class="kr" id="kClam"></i><div><b>ClamAV</b><span id="tClam">…</span></div></div>
+    <div class="nz"><i class="kr" id="kDef"></i><div><b>Microsoft Defender</b><span id="tDef">…</span></div></div>
+    <div class="nz"><i class="kr" id="kGh"></i><div><b>Wyniki na stronę</b><span id="tGh">…</span></div></div>
+    <div class="nz"><i class="kr" id="kKop"></i><div><b>Folder kopii</b><span id="tKop">…</span></div></div>
+  </div>
+
+  <div class="karta">
+    <div class="gl-row">
+      <div class="liczby">
+        <div><b id="lKopia">–</b><span>w kopii</span></div>
+        <div><b id="lCzeka">–</b><span>czeka na pobranie</span></div>
+        <div><b id="lReczne">–</b><span>do pobrania ręcznie</span></div>
+        <div><b id="lGB">–</b><span>zajmuje kopia</span></div>
+        <div><b id="lUw">–</b><span>🔴 / 🟡 do sprawdzenia</span></div>
+      </div>
+      <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button></div>
+    </div>
+    <div class="pasek"><i id="pasek" style="width:0"></i></div>
+    <small style="color:var(--mut)" id="tPasek"></small>
+    <div class="teraz" id="teraz" hidden><div class="spn"></div><div><b id="tGra"></b><div style="color:var(--mut);font-size:13.5px" id="tEtap"></div></div></div>
+  </div>
+
+  <div class="karta czek" id="czek" hidden>
+    <h3>⬇ Pobierz plik w przeglądarce: <span id="czGra"></span></h3>
+    <div style="color:var(--mut)">Strona otworzyła się w przeglądarce. Kliknij tam „Pobierz” (captchę rozwiąż sam) i zapisz plik w folderze <b id="czPob"></b>.
+      Program sam go zauważy – potem kliknij „Dodaj do kopii”.</div>
+    <ul id="czPliki"></ul>
+    <button class="gl" id="bCzDodaj" disabled>✔ Dodaj do kopii i sprawdź</button> <button id="bCzAnuluj">Anuluj</button>
+  </div>
+
+  <div class="karta">
+    <div class="tabs" id="tabs"></div>
+    <div class="szuk"><input type="search" id="szukaj" placeholder="Szukaj gry albo autora…"><button id="bOdswiez" title="Pobierz listę jeszcze raz (nowe spolszczenia z katalogu)">↻ Odśwież listę</button></div>
+    <div id="opisKat" style="color:var(--mut);font-size:13.5px;margin-bottom:8px"></div>
+    <table><thead><tr><th style="width:34px"></th><th>Gra</th><th>Autor · wersja</th><th>Stan</th><th></th></tr></thead><tbody id="lista"></tbody></table>
+    <div id="wiecej" style="color:var(--mut);font-size:13px;margin-top:8px"></div>
+  </div>
+
+  <div class="karta ust">
+    <div>
+      <h3>📁 Folder kopii</h3>
+      <p>Tu program odkłada wszystkie spolszczenia (każda gra w swoim folderze, oryginalne pliki od autorów). Potrzeba ok. 70–100 GB.</p>
+      <div class="rz"><input type="text" id="iFolder" placeholder="np. D:\Kopia spolszczeń"><button id="bFolder">Zapisz</button></div>
+      <div class="dyski" id="dyski"></div>
+      <div id="mFolder"></div>
+    </div>
+    <div>
+      <h3>💽 Skopiuj kopię na inny dysk</h3>
+      <p>Np. na dysk zewnętrzny, który potem odłączasz (kopia offline). Kopiuje tylko to, czego tam jeszcze nie ma.</p>
+      <div class="rz"><input type="text" id="iCel" placeholder="np. E:\Kopia spolszczeń"><button id="bKopiuj">Kopiuj</button></div>
+      <div id="mKopiuj"></div>
+    </div>
+    <div>
+      <h3>🌐 Wyniki na stronę (klucz GitHub)</h3>
+      <p>Wyniki skanu trafiają do pliku skan-pc.json w repozytorium spolszczenia-skaner, a strona pokazuje je przy spolszczeniach (plakietka „Bezpieczeństwo pliku”).
+        Klucz jest zapisany zaszyfrowany kontem Windows – nie wklejaj go nigdzie indziej.</p>
+      <details><summary>Jak zrobić klucz (2 minuty)</summary>
+        <ol style="color:var(--mut);font-size:13.5px;padding-left:18px">
+          <li>Otwórz <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Fine-grained tokens → Generate new token</a>.</li>
+          <li>Nazwa: <b>Skaner PC</b>. Expiration: <b>No expiration</b> (albo rok).</li>
+          <li>Repository access: <b>Only select repositories</b> → <b>spolszczenia-skaner</b> (tylko to jedno!).</li>
+          <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nic więcej.</li>
+          <li>Generate token → skopiuj (zaczyna się od <code>github_pat_</code>) i wklej poniżej.</li>
+        </ol></details>
+      <div class="rz" style="margin-top:8px"><input type="password" id="iKlucz" placeholder="github_pat_…" autocomplete="off"><button id="bKlucz">Zapisz klucz</button></div>
+      <div id="mKlucz"></div>
+      <div style="margin-top:8px"><button class="mal" id="bWyslij">Wyślij wyniki teraz</button> <small style="color:var(--mut)" id="tWyslij"></small></div>
+    </div>
+    <div>
+      <h3>🔒 Bezpieczeństwo</h3>
+      <p>Program <b>nigdy nie uruchamia</b> pobranych plików – tylko je zapisuje i daje do sprawdzenia antywirusom (ClamAV, Microsoft Defender) i naszemu czujnikowi skryptów.
+        Defender sprawdza bez usuwania (o zagrożeniu decydujesz Ty). Pliki 🔴 zostają w kopii, ale na stronie przycisk „Pobierz” jest wstrzymany do ręcznego sprawdzenia.
+        HackTool / PUA i wykrycia „uczenia maszynowego” (!ml) to częste fałszywe alarmy przy łatkach gier – program daje im 🟡, nie 🔴.</p>
+    </div>
+  </div>
+
+  <div class="karta">
+    <h3 style="margin:0 0 8px;font-size:16px">📜 Dziennik</h3>
+    <div class="log" id="log"></div>
+  </div>
+</div>
+
+<div class="modal" id="mStart" hidden><div class="karta">
+  <h2 style="margin-top:0">Witaj! Gdzie zapisać kopię spolszczeń?</h2>
+  <p style="color:var(--mut)">Wybierz dysk z największą ilością wolnego miejsca (potrzeba ok. 70–100 GB). Folder można później zmienić, a kopię skopiować na dysk zewnętrzny.</p>
+  <div class="dyski" id="dyski2"></div>
+  <div class="rz"><input type="text" id="iFolder2" placeholder="np. D:\Kopia spolszczeń"><button class="gl" id="bFolder2">Zapisz i dalej</button></div>
+  <div id="mFolder2"></div>
+</div></div>
+
+<script>
+"use strict";
+var T="__TOKEN__",KAT="czeka",STAN=null,LISTA_T=0,ZAZN={};
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function rozm(b){b=+b||0;return b>=1073741824?(b/1073741824).toFixed(1).replace(".",",")+" GB":b>=1048576?Math.round(b/1048576)+" MB":Math.max(1,Math.round(b/1024))+" KB"}
+function api(a,body){return fetch("/api/"+a,{method:body?"POST":"GET",headers:{"x-gp":T,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.blad||("błąd "+r.status));return d})})}
+function msg(el,t,ok){$(el).innerHTML=t?'<div class="'+(ok?"ok-t":"blad")+'">'+esc(t)+'</div>':""}
+var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
+var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start”.",
+ reczne:"Captcha, strona bez linku do pliku albo logowanie. Kliknij „Otwórz”, pobierz plik w przeglądarce – program sam go weźmie z folderu Pobrane.",
+ duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
+ nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
+ uwagi:"Pliki, w których antywirus albo nasz czujnik coś znalazł. 🔴 = na stronie „Pobierz” jest wstrzymane.",
+ kopia:"Spolszczenia, które już są w kopii.",blad:"Inne błędy – program spróbuje jeszcze raz przy następnym uruchomieniu (albo kliknij „Spróbuj”).","":"Wszystko z katalogu, VetSpolszczenia i Bazarowych."};
+function narz(k,t,o){$(k).className="kr "+(o.stan||"");$(t).textContent=o.opis||""}
+function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
+  $("wer").textContent="wersja "+s.wersja;
+  narz("kClam","tClam",s.clam);narz("kDef","tDef",s.defender);narz("kGh","tGh",s.github);
+  narz("kKop","tKop",s.kopia?{stan:s.wolne<5*1073741824?"blad":"ok",opis:s.kopia+" · wolne "+rozm(s.wolne)}:{stan:"brak",opis:"nie wybrano"});
+  $("lKopia").textContent=(ile.kopia||0)+" / "+p.razem;$("lCzeka").textContent=ile.czeka||0;$("lReczne").textContent=(ile.reczne||0)+(ile.duze?" + "+ile.duze+" duże":"");
+  $("lGB").textContent=rozm(p.wKopiiBajty);$("lUw").textContent=p.zagrozenia+" / "+p.uwagi;
+  $("pasek").style.width=(p.razem?Math.round((ile.kopia||0)/p.razem*100):0)+"%";
+  $("tPasek").textContent=s.lista.blad?"Uwaga: "+s.lista.blad:(s.lista.ile?"Lista: "+s.lista.ile+" spolszczeń":"Pobieram listę spolszczeń…");
+  $("bStart").disabled=s.dziala||!s.kopia||!s.lista.ile;$("bStop").disabled=!s.dziala||s.stop;
+  $("bStart").textContent=s.dziala?"⏳ Pracuję…":"▶ Start";
+  var pr=s.praca||(s.kopiowanie?{gra:"Kopiowanie na "+s.kopiowanie.cel,etap:s.kopiowanie.zrobione+" / "+s.kopiowanie.pliki+" plików · "+rozm(s.kopiowanie.bajty)+" z "+rozm(s.kopiowanie.razem)}:null);
+  $("teraz").hidden=!pr;if(pr){$("tGra").textContent=pr.gra+(pr.autor?" · "+pr.autor:"");$("tEtap").textContent=pr.etap+(pr.bajty?" · "+rozm(pr.bajty):"")}
+  var r=s.reczne;$("czek").hidden=!r;
+  if(r){$("czGra").textContent=r.gra||"";$("czPob").textContent=s.pobrane;var n=Object.keys(r.pliki);
+    $("czPliki").innerHTML=n.length?n.map(function(x){var f=r.pliki[x];if(ZAZN[x]===undefined)ZAZN[x]=true;return '<li><input type="checkbox" data-pl="'+esc(x)+'"'+(ZAZN[x]?" checked":"")+'> <b>'+esc(x)+'</b> <span style="color:var(--mut)">'+rozm(f.rozmiar)+(f.stabilny?" · gotowy":" · pobiera się…")+'</span></li>'}).join(""):'<li style="color:var(--mut)">Czekam na nowy plik w folderze Pobrane…</li>';
+    $("bCzDodaj").disabled=!n.some(function(x){return ZAZN[x]&&r.pliki[x].stabilny})||!!s.praca}
+  else ZAZN={};
+  $("tWyslij").textContent=s.doWyslania?("czeka "+s.doWyslania+" wyników"):(s.wyslano?"wysłano "+s.wyslano+" w tej sesji":"");
+  var lg=s.log.map(function(l){return '<div class="'+l.rodzaj+'"><i>'+esc(l.t)+'</i> '+esc(l.tekst)+'</div>'}).join("");if($("log").innerHTML!==lg)$("log").innerHTML=lg;
+  var dk=s.dyski.map(function(d){return '<button class="dysk" data-dysk="'+esc(d.dysk)+'">'+esc(d.dysk)+' · wolne '+rozm(d.wolne)+'</button>'}).join("");
+  if($("dyski").innerHTML!==dk){$("dyski").innerHTML=dk;$("dyski2").innerHTML=dk}
+  if(!s.kopia&&$("mStart").hidden){$("mStart").hidden=false;var naj=s.dyski.slice().sort(function(a,b){return b.wolne-a.wolne})[0];if(naj&&!$("iFolder2").value)$("iFolder2").value=naj.dysk.replace(/\\$/,"")+"\\Kopia spolszczeń"}
+  if(s.kopia&&!$("iFolder").value)$("iFolder").value=s.kopia;
+  rysujTaby()}
+function rysujTaby(){var ile=(STAN&&STAN.podsumowanie.ile)||{},p=STAN&&STAN.podsumowanie;
+  var h=KATS.map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");
+  if($("tabs").innerHTML!==h)$("tabs").innerHTML=h;$("opisKat").textContent=OPISY[KAT]||""}
+var STANY={czeka:"czeka",praca:"⏳ pobieram…",kopia:"w kopii",reczne:"ręcznie",duze:"duży plik",nie_dziala:"link nie działa",blad:"błąd"};
+function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"&q="+encodeURIComponent($("szukaj").value)).then(function(d){if(t!==LISTA_T)return;
+  $("lista").innerHTML=d.wpisy.length?d.wpisy.map(function(w){var ak=[];
+    if(w.stan==="reczne"||w.stan==="nie_dziala"||w.stan==="blad"||w.stan==="duze")ak.push('<button class="mal" data-a="otworz" data-k="'+esc(w.klucz)+'" title="Otwiera stronę w przeglądarce i czeka na plik w folderze Pobrane">↗ Otwórz i pobierz</button>');
+    if(w.stan==="duze")ak.push('<button class="mal gl" data-a="duzy" data-k="'+esc(w.klucz)+'">⬇ Pobierz duży</button>');
+    if(w.stan==="nie_dziala"||w.stan==="blad"||w.stan==="reczne")ak.push('<button class="mal" data-a="ponow" data-k="'+esc(w.klucz)+'" title="Spróbuj pobrać automatycznie jeszcze raz">↻ Spróbuj</button>');
+    if(w.stan==="czeka")ak.push('<button class="mal" data-a="recznie" data-k="'+esc(w.klucz)+'" title="Przenieś na listę „Do pobrania ręcznie”">Pobiorę sam</button>');
+    if(w.stan==="kopia")ak.push('<button class="mal" data-a="pokaz" data-k="'+esc(w.klucz)+'">📁 Pokaż</button>');
+    return '<tr><td class="wd">'+esc(w.werdykt||"")+'</td><td><b>'+esc(w.gra)+'</b><span class="d">'+esc(w.plik?w.plik+" · "+rozm(w.rozmiar):"")+'</span>'+(w.wykryto?'<span class="d" style="color:var(--uw)">'+esc(w.wykryto)+'</span>':'')+'</td>'+
+      '<td>'+esc(w.autor||"–")+'<span class="d">'+esc(w.wersja||"")+'</span></td><td>'+esc(STANY[w.stan]||w.stan)+(w.blad?'<span class="d">'+esc(w.blad)+'</span>':'')+'</td><td class="ak">'+ak.join("")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="pusto">Nic tu nie ma 🎉</td></tr>';
+  $("wiecej").textContent=d.ile>d.wpisy.length?"Pokazuję "+d.wpisy.length+" z "+d.ile+" – użyj wyszukiwania.":""}).catch(function(){})}
+function odswiez(){api("stan").then(rysujStan).catch(function(){$("tPasek").textContent="Program nie odpowiada – czy czarne okno jest otwarte?"})}
+setInterval(odswiez,1000);setInterval(function(){if(!document.hidden)rysujListe()},5000);odswiez();rysujListe();
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+  if(b.dataset.kat!==undefined){KAT=b.dataset.kat;rysujTaby();rysujListe();return}
+  if(b.dataset.dysk){var f=b.dataset.dysk.replace(/\\$/,"")+"\\Kopia spolszczeń";$("iFolder").value=f;$("iFolder2").value=f;return}
+  if(b.dataset.a){b.disabled=true;api(b.dataset.a,{klucz:b.dataset.k}).then(function(){odswiez();rysujListe()}).catch(function(x){alertowo(x.message)}).then(function(){b.disabled=false});return}});
+function alertowo(t){var d=document.createElement("div");d.className="modal";d.innerHTML='<div class="karta"><p>'+esc(t)+'</p><button class="gl">OK</button></div>';d.onclick=function(e){if(e.target.tagName==="BUTTON"||e.target===d)d.remove()};document.body.appendChild(d)}
+document.addEventListener("change",function(e){if(e.target.dataset.pl!==undefined){ZAZN[e.target.dataset.pl]=e.target.checked;if(STAN)rysujStan(STAN)}});
+$("bStart").onclick=function(){api("start",{}).then(odswiez)};
+$("bStop").onclick=function(){api("stop",{}).then(odswiez)};
+$("bKoniec").onclick=function(){if(confirm("Zamknąć program? (pobieranie zatrzyma się, zrobione pliki zostają)"))api("koniec",{}).then(function(){document.body.innerHTML='<p style="padding:40px;font-size:18px">Program zamknięty. Możesz zamknąć tę kartę.</p>'})};
+function zapiszFolder(i,m){api("folder",{sciezka:$(i).value}).then(function(){msg(m,"Zapisano.",true);$("mStart").hidden=true;odswiez();rysujListe()}).catch(function(x){msg(m,x.message)})}
+$("bFolder").onclick=function(){zapiszFolder("iFolder","mFolder")};$("bFolder2").onclick=function(){zapiszFolder("iFolder2","mFolder2")};
+$("bKopiuj").onclick=function(){api("kopiuj",{cel:$("iCel").value}).then(function(){msg("mKopiuj","Kopiowanie ruszyło – postęp u góry.",true)}).catch(function(x){msg("mKopiuj",x.message)})};
+$("bKlucz").onclick=function(){var b=this;b.disabled=true;api("klucz",{klucz:$("iKlucz").value}).then(function(){$("iKlucz").value="";msg("mKlucz","Klucz działa i jest zapisany.",true);odswiez()}).catch(function(x){msg("mKlucz",x.message)}).then(function(){b.disabled=false})};
+$("bWyslij").onclick=function(){api("wyslij",{}).then(odswiez)};
+$("bOdswiez").onclick=function(){var b=this;b.disabled=true;api("odswiez",{}).then(function(){odswiez();rysujListe()}).catch(function(x){alertowo(x.message)}).then(function(){b.disabled=false})};
+$("szukaj").oninput=function(){clearTimeout(this._t);this._t=setTimeout(rysujListe,250)};
+$("bCzAnuluj").onclick=function(){api("reczne-anuluj",{}).then(odswiez)};
+$("bCzDodaj").onclick=function(){var r=STAN&&STAN.reczne;if(!r)return;var n=Object.keys(r.pliki).filter(function(x){return ZAZN[x]&&r.pliki[x].stabilny});
+  api("reczne-dodaj",{pliki:n}).then(function(){ZAZN={};odswiez();rysujListe()}).catch(function(x){alertowo(x.message)})};
+</script>
+</body>
+</html>

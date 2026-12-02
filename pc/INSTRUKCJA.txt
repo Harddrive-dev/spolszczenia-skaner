@@ -1,0 +1,42 @@
+﻿KOPIA I SKANER SPOLSZCZEŃ – GryPoPolsku.pl
+==========================================
+
+CO ROBI
+- Pobiera wszystkie spolszczenia z katalogu GryPoPolsku.pl (oraz VetSpolszczenia i Bazarowe) do folderu kopii.
+- Każdy plik sprawdza: ClamAV + Microsoft Defender + nasz czujnik skryptów (ten sam co w chmurze).
+- Wyniki wysyła na stronę (plakietka „Bezpieczeństwo pliku” przy spolszczeniu).
+- Pobranych plików NIGDY nie uruchamia.
+
+JAK URUCHOMIĆ
+1. Kliknij dwa razy „Uruchom.bat”.
+   Pierwszy raz program sam pobierze narzędzia (Node.js, 7-Zip, megatools, ClamAV + bazę wirusów) –
+   to trwa kilka–kilkanaście minut. Następne uruchomienia są szybkie.
+2. Otworzy się czarne okno (silnik programu – NIE zamykaj go) i okno programu w przeglądarce.
+3. Za pierwszym razem wybierz folder kopii (dysk z ok. 100 GB wolnego miejsca).
+4. Wklej klucz GitHub (instrukcja w oknie programu: „Jak zrobić klucz”) – wtedy wyniki idą na stronę.
+5. Kliknij „Start”. Program pobiera po kolei wszystko, co da się pobrać automatycznie.
+   Można zatrzymać w każdej chwili – przy następnym „Start” zacznie od miejsca, w którym skończył.
+
+CZEGO NIE DA SIĘ AUTOMATYCZNIE
+- Zakładka „Do pobrania ręcznie” (captcha, strona bez linku, logowanie):
+  kliknij „Otwórz i pobierz” → w przeglądarce pobierz plik normalnie (captchę rozwiązujesz sam)
+  → program zauważy nowy plik w folderze Pobrane → kliknij „Dodaj do kopii i sprawdź”.
+- Zakładka „Duże pliki” (ponad 1 GB): pobierane dopiero po kliknięciu „Pobierz duży”.
+  Najpierw sprawdź, czy to na pewno spolszczenie, a nie cała gra.
+
+KOPIA NA DYSK ZEWNĘTRZNY (OFFLINE)
+- W oknie programu: „Skopiuj kopię na inny dysk” → wpisz np. E:\Kopia spolszczeń → „Kopiuj”.
+  Kopiuje tylko nowe pliki, więc kolejne razy idą szybko.
+- Folder kopii można też przenieść ręcznie – potem wpisz nowe miejsce w „Folder kopii”.
+
+ZAMYKANIE
+- Przycisk „Zamknij program” w oknie (zamyka też ClamAV). Zamknięcie czarnego okna też działa.
+
+AKTUALIZACJE
+- Przy każdym uruchomieniu program sam pobiera najnowszą wersję z GitHuba (repozytorium spolszczenia-skaner).
+
+PLIKI W TYM FOLDERZE
+- Uruchom.bat, start.ps1, app.mjs, okno.html, skan.mjs – program
+- narzedzia\ – pobrane narzędzia i baza wirusów ClamAV
+- ustawienia.json – folder kopii i klucz GitHub (zaszyfrowany Twoim kontem Windows)
+- skan-pc.json – wyniki skanu z tego komputera (to samo, co idzie na stronę)

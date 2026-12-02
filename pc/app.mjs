@@ -1,0 +1,596 @@
+// GryPoPolsku.pl – „Kopia i skaner spolszczeń” (program na komputer z Windows, 2.12.2026)
+// Robi kopię zapasową wszystkich spolszczeń z katalogu (+ VetSpolszczenia i Bazarowe) na dysku i sprawdza każdy plik:
+//   ClamAV (lokalny demon clamd) + Microsoft Defender (MpCmdRun) + nasz czujnik skryptów (ten sam co w chmurze, skan.mjs).
+// Wyniki idą na stronę: plik skan-pc.json w publicznym repozytorium spolszczenia-skaner (klucz GitHub tylko do tego repozytorium,
+// zapisany zaszyfrowany przez Windows – DPAPI). Okno programu = strona w przeglądarce pod adresem 127.0.0.1 (tylko ten komputer).
+// Pobranych plików NIGDY nie uruchamiamy – są tylko zapisywane, czytane przez antywirusy i odkładane do kopii.
+import fs from "node:fs";
+import fsp from "node:fs/promises";
+import path from "node:path";
+import os from "node:os";
+import http from "node:http";
+import net from "node:net";
+import crypto from "node:crypto";
+import { spawn, execFile, execFileSync } from "node:child_process";
+import { promisify } from "node:util";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const execFileP = promisify(execFile);
+const KAT = path.dirname(fileURLToPath(import.meta.url));
+const WIN = process.platform === "win32";
+const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
+const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
+const S = await import(pathToFileURL(SKAN_MJS).href);
+const WERSJA = "1.0 (2.12.2026)";
+const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
+const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
+const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
+const REPO = "Harddrive-dev/spolszczenia-skaner";
+const PLIK_USTAWIEN = path.join(KAT, "ustawienia.json");
+const PLIK_PC = path.join(KAT, "skan-pc.json");          // wyniki z tego komputera (kopia lokalna tego, co idzie na stronę)
+const POBRANE = process.env.GP_POBRANE || path.join(os.homedir(), "Downloads");
+const PORT = +process.env.GP_PORT || 47123;
+const CLAM_PORT = +process.env.GP_CLAM_PORT || 3310;
+const GB = 1073741824, MB = 1048576;
+const spij = ms => new Promise(r => setTimeout(r, ms));
+const teraz = () => new Date().toISOString();
+const czytajJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return d; } };
+const zapiszJson = (p, o) => { const t = p + ".tmp"; fs.writeFileSync(t, JSON.stringify(o, null, 1) + "\n"); fs.renameSync(t, p); };
+// nazwa folderu bez znaków, których Windows nie pozwala użyć
+const bezpieczna = (t, d = "bez nazwy") => String(t || "").replace(/[<>:"/\\|?*\x00-\x1f]+/g, " ").replace(/\s+/g, " ").trim().replace(/[. ]+$/, "").slice(0, 80) || d;
+const rozm = b => b >= GB ? (b / GB).toFixed(1).replace(".", ",") + " GB" : b >= MB ? Math.round(b / MB) + " MB" : Math.max(1, Math.round((b || 0) / 1024)) + " KB";
+
+// ---------- stan programu ----------
+const UST = czytajJson(PLIK_USTAWIEN, {});                 // { kopia: "D:\\Kopia spolszczeń", klucz: "<zaszyfrowany>" }
+const ST = {
+  lista: [], listaBlad: "", listaKiedy: 0,
+  chmura: {},                                                // wyniki skanera w chmurze (skan-wyniki.json) – podpowiedź, co trzeba robić ręcznie
+  pc: czytajJson(PLIK_PC, { pliki: {} }),                    // wyniki z tego komputera
+  kopia: { wpisy: {}, proby: {} },                          // indeks kopii (kopia.json w folderze kopii)
+  dziala: false, stop: false, praca: null, sesja: new Set(),
+  reczne: null,                                              // { klucz, od, pliki: { nazwa: { rozmiar, stabilny } } }
+  clam: { stan: "przygotowanie", opis: "Czekam…" }, defender: { stan: "?", opis: "" }, github: { stan: "?", opis: "" },
+  kopiowanie: null, log: [], doWyslania: 0, wyslano: 0, ostatnieWyslanie: 0,
+};
+function log(t, rodzaj = "") { const w = { t: new Date().toLocaleTimeString("pl-PL"), tekst: t, rodzaj }; ST.log.unshift(w); ST.log.length = Math.min(ST.log.length, 300); console.log(`[${w.t}] ${t}`); }
+const zapiszUst = () => zapiszJson(PLIK_USTAWIEN, UST);
+const folderKopii = () => UST.kopia || "";
+const plikKopii = () => path.join(folderKopii(), "kopia.json");
+function wczytajKopie() { ST.kopia = folderKopii() ? czytajJson(plikKopii(), { wersja: 1, wpisy: {}, proby: {} }) : { wpisy: {}, proby: {} }; ST.kopia.wpisy ||= {}; ST.kopia.proby ||= {}; }
+function zapiszKopie() {
+  if (!folderKopii()) return;
+  zapiszJson(plikKopii(), ST.kopia);
+  const opis = path.join(folderKopii(), "Co to jest.txt");
+  if (!fs.existsSync(opis)) fs.writeFileSync(opis, "Kopia zapasowa spolszczeń z katalogu GryPoPolsku.pl\r\nZrobiona programem „Kopia i skaner spolszczeń”.\r\n\r\n" +
+    "Każda gra ma swój folder, w nim folder „autor – wersja” z oryginalnymi plikami (tak jak udostępnił je autor).\r\n" +
+    "Spis wszystkiego: kopia.json. Folder można przenieść na inny dysk – program tylko trzeba wtedy wskazać nowe miejsce.\r\n" +
+    "Te pliki są tylko do kopii – nie udostępniamy ich bez zgody autorów.\r\n");
+}
+
+// ---------- DPAPI: klucz GitHub zaszyfrowany kontem Windows (nie da się go odczytać na innym komputerze ani innym koncie) ----------
+function dpapi(tryb, tekst) {
+  if (!WIN) return tryb === "chron" ? "plain:" + Buffer.from(tekst).toString("base64") : Buffer.from(String(tekst).replace(/^plain:/, ""), "base64").toString();
+  const ps = tryb === "chron"
+    ? "[Convert]::ToBase64String([Security.Cryptography.ProtectedData]::Protect([Text.Encoding]::UTF8.GetBytes($env:GP_T),$null,'CurrentUser'))"
+    : "[Text.Encoding]::UTF8.GetString([Security.Cryptography.ProtectedData]::Unprotect([Convert]::FromBase64String($env:GP_T),$null,'CurrentUser'))";
+  return execFileSync("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command", "Add-Type -AssemblyName System.Security; " + ps],
+    { env: { ...process.env, GP_T: tekst }, encoding: "utf8", windowsHide: true }).trim();
+}
+let KLUCZ = "";
+try { if (UST.klucz) KLUCZ = dpapi("odkryj", UST.klucz); } catch { KLUCZ = ""; }
+
+// ---------- lista spolszczeń (to samo co w chmurze: katalog + VetSpolszczenia + Bazarowe) ----------
+const RECZNE_HOSTY = /(^|\.)(nexusmods\.com|curseforge\.com)$/i;    // tylko po zalogowaniu – zawsze ręcznie
+async function wczytajListe() {
+  log("Pobieram listę spolszczeń (katalog, VetSpolszczenia, Bazarowe)…");
+  let ZAMIAST = {}; try { const r = await fetch(RAW + "/pliki-zamiast.json", { signal: AbortSignal.timeout(30000) }); if (r.ok) ZAMIAST = await r.json(); } catch { /* bez */ }
+  const lista = [], bledy = [];
+  for (const zr of ["kat", "vet", "bz"]) {
+    try { lista.push(...(await S.zbierzListe(zr, { ZAMIAST })).map(p => ({ ...p, zr }))); }
+    catch (e) { bledy.push(`${zr === "kat" ? "katalog" : zr === "vet" ? "VetSpolszczenia" : "Bazarowe"}: ${e.message || e}`); }
+  }
+  // Nexus Mods / CurseForge: w chmurze pomijane (logowanie) – tu na liście „ręcznie”
+  try {
+    const kat = await (await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) })).json();
+    const juz = new Set(lista.map(p => p.klucz));
+    for (const g of kat) for (const s of [g, ...(Array.isArray(g.spolszczenia) ? g.spolszczenia : [])]) {
+      const link = String(s && s.link || "").trim(); let h = ""; try { h = new URL(link).hostname; } catch { continue; }
+      const k = S.kluczLinku(link);
+      if (RECZNE_HOSTY.test(h) && !juz.has(k)) { juz.add(k); lista.push({ klucz: k, gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(s.author || "").trim(), wersja: String(s.ver || s.upd || "").trim().slice(0, 40), link, zr: "kat", tylkoRecznie: true }); }
+    }
+  } catch { /* bez Nexusa */ }
+  if (!lista.length) throw new Error(bledy.join("; ") || "pusta lista");
+  ST.lista = lista; ST.listaBlad = bledy.join("; "); ST.listaKiedy = Date.now();
+  try { const r = await fetch(RAW + "/skan-wyniki.json", { signal: AbortSignal.timeout(60000) }); if (r.ok) ST.chmura = (await r.json()).pliki || {}; } catch { /* bez podpowiedzi z chmury */ }
+  log(`Lista gotowa: ${lista.length} spolszczeń.${bledy.length ? " Uwaga: " + bledy.join("; ") : ""}`);
+}
+
+// ---------- w jakim stanie jest spolszczenie ----------
+// kopia = jest w kopii (ta sama wersja i link); czeka = do pobrania automatycznie; reczne = trzeba pobrać w przeglądarce;
+// duze = ponad 1 GB (czeka na zgodę); nie_dziala = martwy link; blad = inny błąd (program spróbuje jeszcze raz przy następnym starcie)
+const BLAD_RECZNE = /strona bez linku|captcha|logowania|HTTP 403|obrazek|zamiast pliku|nie da się pobrać pliku|link Mega bez klucza/i;
+const BLAD_DUZE = /za duży|za dużo danych/i;
+const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|Download failed|File not found|ENOTFOUND|zły adres/i;
+function wersjaWKopii(p) {
+  const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
+  return (k.wersje || []).find(v => v.url === p.link && v.wersja === p.wersja) || null;
+}
+function stan(p) {
+  if (ST.praca && ST.praca.klucz === p.klucz) return "praca";
+  const v = wersjaWKopii(p);
+  if (v && !v.brakPlikow) return "kopia";
+  const pr = ST.kopia.proby[p.klucz];
+  if (pr && pr.url === p.link && pr.wersja === p.wersja) {
+    if (pr.recznie) return "reczne";
+    if (BLAD_DUZE.test(pr.blad)) return "duze";
+    if (BLAD_RECZNE.test(pr.blad)) return "reczne";
+    if (BLAD_MARTWY.test(pr.blad)) return "nie_dziala";
+    return ST.sesja.has(p.klucz) ? "blad" : "czeka";            // inny błąd – jedna próba na uruchomienie programu
+  }
+  if (p.tylkoRecznie) return "reczne";
+  const c = ST.chmura[p.klucz];
+  if (c && c.url === p.link && c.blad && /captcha|logowania/i.test(c.blad)) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
+  return "czeka";
+}
+function werdyktPc(w) {
+  if (w.blad) return "✗";
+  const av = [w.clam, w.defender].filter(x => x && (x.wynik === "czysty" || x.wynik === "ZAGROŻENIE"));
+  if (!av.length) return "✗";                                   // żaden antywirus nie zadziałał – nie ma czego pokazać
+  if (w.clam?.wynik === "ZAGROŻENIE" || (w.defender?.wynik === "ZAGROŻENIE" && !w.defender.lagodne) || w.czujnik?.znalezione?.some(z => z.poziom === "red")) return "🔴";
+  if (w.defender?.wynik === "ZAGROŻENIE" || w.czujnik?.znalezione?.length || (w.clam && w.clam.wynik !== "czysty") || (w.defender && w.defender.wynik !== "czysty")) return "🟡";
+  return "🟢";
+}
+
+// ---------- ClamAV: własny demon clamd na tym komputerze (baza wirusów wczytana raz) ----------
+const CLAM_DIR = path.join(NARZ, "clamav"), CLAM_BAZA = path.join(NARZ, "clamav-baza");
+let CLAMD = null;
+function clamPing() {
+  return new Promise(res => {
+    const s = net.connect(CLAM_PORT, "127.0.0.1"); let out = "";
+    const kon = v => { s.destroy(); res(v); };
+    s.setTimeout(3000, () => kon(false)); s.on("error", () => kon(false));
+    s.on("connect", () => s.write("zPING\0")); s.on("data", d => { out += d; if (/PONG/.test(out)) kon(true); }); s.on("end", () => kon(/PONG/.test(out)));
+  });
+}
+async function przygotujClam() {
+  if (await clamPing()) { ST.clam = { stan: "ok", opis: "działa" }; return; }
+  const exe = n => path.join(CLAM_DIR, n + (WIN ? ".exe" : ""));
+  if (!fs.existsSync(exe("clamd"))) { ST.clam = { stan: "brak", opis: "brak ClamAV w folderze narzedzia – uruchom program przez Uruchom.bat" }; return; }
+  fs.mkdirSync(CLAM_BAZA, { recursive: true });
+  const fc = path.join(NARZ, "freshclam.conf"), cd = path.join(NARZ, "clamd.conf");
+  fs.writeFileSync(fc, `DatabaseDirectory ${CLAM_BAZA}\nDatabaseMirror database.clamav.net\nUpdateLogFile ${path.join(NARZ, "freshclam.log")}\n`);
+  fs.writeFileSync(cd, `TCPSocket ${CLAM_PORT}\nTCPAddr 127.0.0.1\nDatabaseDirectory ${CLAM_BAZA}\nLogFile ${path.join(NARZ, "clamd.log")}\n` +
+    "MaxFileSize 2000M\nMaxScanSize 4000M\nStreamMaxLength 2000M\nMaxRecursion 20\nMaxFiles 50000\nMaxThreads 2\n");
+  const baza = fs.readdirSync(CLAM_BAZA).filter(n => /\.(cvd|cld)$/.test(n));
+  const stara = !baza.length || Date.now() - Math.max(...baza.map(n => fs.statSync(path.join(CLAM_BAZA, n)).mtimeMs)) > 20 * 3600e3;
+  if (stara) {
+    ST.clam = { stan: "praca", opis: baza.length ? "aktualizuję bazę wirusów…" : "pobieram bazę wirusów (ok. 250 MB, pierwszy raz kilka minut)…" };
+    log("ClamAV: " + ST.clam.opis);
+    try { await execFileP(exe("freshclam"), [`--config-file=${fc}`, "--stdout"], { timeout: 30 * 60000, windowsHide: true, maxBuffer: 16 << 20 }); }
+    catch (e) { log("ClamAV: aktualizacja bazy nie wyszła – " + String(e.stdout || e.message).trim().split("\n").pop().slice(0, 160), "uw"); }
+  }
+  if (!fs.readdirSync(CLAM_BAZA).some(n => /\.(cvd|cld)$/.test(n))) { ST.clam = { stan: "blad", opis: "brak bazy wirusów (freshclam nie pobrał) – spróbuj uruchomić program jeszcze raz" }; return; }
+  ST.clam = { stan: "praca", opis: "wczytuję bazę wirusów (ok. 1 minuty)…" };
+  CLAMD = spawn(exe("clamd"), [`--config-file=${cd}`], { stdio: "ignore", windowsHide: true });
+  CLAMD.on("exit", c => { if (ST.clam.stan !== "koniec") { ST.clam = { stan: "blad", opis: `ClamAV się zamknął (kod ${c}) – zajrzyj do narzedzia\\clamd.log` }; log(ST.clam.opis, "uw"); } CLAMD = null; });
+  for (let i = 0; i < 120; i++) { await spij(2000); if (await clamPing()) { ST.clam = { stan: "ok", opis: "działa" }; log("ClamAV gotowy."); return; } if (!CLAMD) return; }
+  ST.clam = { stan: "blad", opis: "ClamAV nie odpowiada" };
+}
+// INSTREAM: plik wysyłany kawałkami do clamd (bez ścieżek – działa też z polskimi znakami w nazwach)
+function clamSkanuj(plik) {
+  return new Promise(res => {
+    let out = "", koniec = false;
+    const s = net.connect(CLAM_PORT, "127.0.0.1");
+    const kon = v => { if (koniec) return; koniec = true; s.destroy(); res(v); };
+    s.setTimeout(20 * 60000, () => kon({ wynik: "błąd", opis: "ClamAV: za długo" }));
+    s.on("error", e => kon(/FOUND/.test(out) ? wynikClam(out) : { wynik: "błąd", opis: "ClamAV: " + (e.code || e.message) }));
+    s.on("data", d => { out += d; if (out.includes("\0")) kon(wynikClam(out)); });
+    s.on("end", () => kon(wynikClam(out)));
+    s.on("connect", async () => {
+      try {
+        s.write("zINSTREAM\0");
+        for await (const k of fs.createReadStream(plik, { highWaterMark: 1 << 20 })) {
+          if (koniec) return;
+          const d = Buffer.alloc(4); d.writeUInt32BE(k.length);
+          if (!s.write(Buffer.concat([d, k]))) await new Promise(r => s.once("drain", r));
+        }
+        s.write(Buffer.alloc(4));
+      } catch (e) { kon({ wynik: "błąd", opis: "ClamAV: " + String(e.message || e).slice(0, 80) }); }
+    });
+  });
+}
+function wynikClam(out) {
+  out = String(out).replace(/\0/g, "").trim();
+  const m = out.match(/stream:\s*(.+?)\s+FOUND/); if (m) return { wynik: "ZAGROŻENIE", nazwa: m[1] };
+  if (/stream:\s*OK/.test(out)) return { wynik: "czysty" };
+  if (/size limit exceeded/i.test(out)) return { wynik: "błąd", opis: "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender" };
+  return { wynik: "błąd", opis: "ClamAV: " + (out || "brak odpowiedzi").slice(0, 100) };
+}
+
+// ---------- Microsoft Defender (MpCmdRun) – tylko skanowanie, bez usuwania (-DisableRemediation) ----------
+function mpcmd() {
+  const c = [];
+  const pd = path.join(process.env.ProgramData || "C:\\ProgramData", "Microsoft", "Windows Defender", "Platform");
+  try { for (const d of fs.readdirSync(pd).sort((a, b) => b.localeCompare(a, "en", { numeric: true }))) c.push(path.join(pd, d, "MpCmdRun.exe")); } catch { /* brak */ }
+  c.push(path.join(process.env.ProgramFiles || "C:\\Program Files", "Windows Defender", "MpCmdRun.exe"));
+  return c.find(x => fs.existsSync(x)) || "";
+}
+const MP = WIN ? mpcmd() : (process.env.GP_DEFENDER || "");
+// HackTool / PUA (narzędzia, „niechciane programy”) i wykrycia uczenia maszynowego (!ml, Wacatac) to częste fałszywe alarmy przy łatkach gier → 🟡, nie 🔴
+const LAGODNE = /^(HackTool|PUA|PUADlEnabler|Program|Misleading|SoftwareBundler|BrowserModifier|Adware|RemoteAccess|Tool|MonitoringTool):|!ml\b|Wacatac|!pz\b|Sabsik/i;
+async function defender(folder) {
+  if (!MP) return { wynik: "brak", opis: "Defender niedostępny" };
+  try {
+    await execFileP(MP, ["-Scan", "-ScanType", "3", "-File", folder, "-DisableRemediation"], { timeout: 60 * 60000, windowsHide: true, maxBuffer: 16 << 20 });
+    return { wynik: "czysty" };
+  } catch (e) {
+    const out = String(e.stdout || "") + String(e.stderr || "");
+    if (e.code === 2 || /Threat\s+:/i.test(out)) {
+      const nazwy = [...out.matchAll(/Threat\s*:\s*(.+)/gi)].map(m => m[1].trim());
+      return { wynik: "ZAGROŻENIE", nazwa: nazwy.join(", ") || "?", lagodne: nazwy.length > 0 && nazwy.every(n => LAGODNE.test(n)) };
+    }
+    return { wynik: "błąd", opis: "Defender: " + (out.trim().split("\n").pop() || e.message || "").slice(0, 120) };
+  }
+}
+async function sprawdzDefendera() {
+  if (!MP) { ST.defender = { stan: "brak", opis: WIN ? "nie znaleziono (inny antywirus?) – skanuje tylko ClamAV" : "tylko na Windows" }; return; }
+  const t = path.join(os.tmpdir(), "gp-test-defender"); fs.mkdirSync(t, { recursive: true }); fs.writeFileSync(path.join(t, "test.txt"), "GryPoPolsku – test skanera");
+  const w = await defender(t); fs.rmSync(t, { recursive: true, force: true });
+  ST.defender = w.wynik === "czysty" ? { stan: "ok", opis: "działa" } : { stan: "blad", opis: w.opis || "nie odpowiada (wyłączony?) – skanuje tylko ClamAV" };
+}
+
+// ---------- pobieranie i sprawdzanie jednego spolszczenia ----------
+const odciskAsync = plik => new Promise((res, rej) => { const h = crypto.createHash("sha256"); fs.createReadStream(plik).on("data", d => h.update(d)).on("end", () => res(h.digest("hex"))).on("error", rej); });
+function rozmiarFolderu(d) { let n = 0; try { for (const x of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, x.name); n += x.isDirectory() ? rozmiarFolderu(p) : fs.statSync(p).size; } } catch { /* w trakcie */ } return n; }
+async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
+  const baza = folderKopii(); if (!baza) throw new Error("nie wybrano folderu kopii");
+  const tmp = path.join(baza, "_pobieranie", bezpieczna(p.klucz.replace(/:/g, "-")));
+  fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
+  ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: recznePliki ? "Biorę pliki z folderu Pobrane…" : "Pobieram…", bajty: 0, start: Date.now() };
+  const licznik = setInterval(() => { if (ST.praca) ST.praca.bajty = rozmiarFolderu(tmp); }, 1000);
+  ST.sesja.add(p.klucz);
+  const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, ...(p.pobierz ? { pobierz: p.pobierz } : {}), sprawdzono: teraz(), skaner: "pc-1" };
+  let pliki = [];
+  try {
+    if (recznePliki) {
+      for (const src of recznePliki) {
+        const cel = path.join(tmp, path.basename(src));
+        await fsp.copyFile(src, cel);
+        pliki.push({ sciezka: cel, nazwa: path.basename(src), rozmiar: fs.statSync(cel).size, sha256: await odciskAsync(cel) });
+      }
+      w.zrodlo = "pobrane ręcznie";
+    } else {
+      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3 } : { maks: GB, czas: 45 * 60000 });
+      const info = {};
+      try { const r = await S.pobierzPliki(p.pobierz || p.link, tmp, 0, undefined, info); pliki = r.pliki; w.zrodlo = r.zrodlo; }
+      catch (e) {
+        w.zrodlo = info.zrodlo;
+        // Defender potrafi zablokować zapis zarażonego pliku już w trakcie pobierania
+        if (/virus|wirus|potentially unwanted|EPERM|EACCES|unknown error/i.test(String(e.message || e)) && WIN) { const zn = await defenderOstatnie(); if (zn) { e.defender = zn; } }
+        throw e;
+      }
+    }
+    for (const f of pliki) if (!fs.existsSync(f.sciezka)) { const zn = await defenderOstatnie(); const e = new Error("plik zniknął zaraz po pobraniu – zablokował go Windows Defender"); e.defender = zn || { wynik: "ZAGROŻENIE", nazwa: "zablokowany przy pobieraniu" }; throw e; }
+    // --- sprawdzanie ---
+    ST.praca.etap = "Sprawdzam: ClamAV…";
+    const clamy = [];
+    for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanuj(f.sciezka) : { wynik: "brak", opis: "ClamAV nie działa" });
+    w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
+    if (w.clam?.wynik === "brak") delete w.clam;
+    ST.praca.etap = "Sprawdzam: Microsoft Defender…";
+    const d = await defender(tmp); if (d.wynik !== "brak") w.defender = d;
+    ST.praca.etap = "Sprawdzam: skrypty w paczce…";
+    const cz = { znalezione: [], opis: [] };
+    for (const f of pliki) {
+      try { const c = S.czujnik(f.sciezka, f.nazwa); for (const z of c.znalezione) if (!cz.znalezione.some(y => y.opis === z.opis)) cz.znalezione.push(z); cz.opis.push(...c.opis); if (c.haslo) cz.haslo = true; }
+      catch (e) { cz.znalezione.push({ poziom: "yel", opis: `nie udało się zajrzeć do ${f.nazwa}` }); }
+    }
+    cz.opis = [...new Set(cz.opis)]; w.czujnik = cz;
+    Object.assign(w, { plik: pliki.length === 1 ? pliki[0].nazwa : `${pliki.length} plików (${pliki.map(f => f.nazwa).slice(0, 3).join(", ")}${pliki.length > 3 ? "…" : ""})`,
+      rozmiar: pliki.reduce((a, f) => a + f.rozmiar, 0), sha256: pliki.length === 1 ? pliki[0].sha256 : "" });
+    if (pliki.length > 1) w.pliki = pliki.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 }));
+    w.werdykt = werdyktPc(w);
+    if (w.werdykt !== "🔴" && cz.haslo) { w.blad = "archiwum na hasło – nie da się zajrzeć do środka"; w.werdykt = "✗"; }
+    // --- do kopii ---
+    ST.praca.etap = "Odkładam do kopii…";
+    const wpis = ST.kopia.wpisy[p.klucz] ||= { gra: p.gra, autor: p.autor, wersje: [] };
+    Object.assign(wpis, { gra: p.gra, autor: p.autor });
+    const odciski = pliki.map(f => f.sha256).sort().join(",");
+    const ost = wpis.wersje[wpis.wersje.length - 1];
+    if (ost && (ost.pliki || []).map(f => f.sha256).sort().join(",") === odciski && !ost.brakPlikow) {
+      Object.assign(ost, { wersja: p.wersja, url: p.link, data: teraz(), werdykt: w.werdykt });     // te same pliki – nie trzymamy drugi raz
+    } else {
+      let wzgl = path.join(bezpieczna(p.gra, "Gra"), bezpieczna(`${p.autor || "autor nieznany"} - ${p.wersja || "bez wersji"}`)), n = 2;
+      while (fs.existsSync(path.join(baza, wzgl))) wzgl = path.join(bezpieczna(p.gra, "Gra"), bezpieczna(`${p.autor || "autor nieznany"} - ${p.wersja || "bez wersji"}`) + ` (${n++})`);
+      const docel = path.join(baza, wzgl); fs.mkdirSync(docel, { recursive: true });
+      const zapisane = [];
+      for (const f of pliki) {
+        const rel = path.relative(tmp, f.sciezka) || f.nazwa;
+        const cel = path.join(docel, rel); fs.mkdirSync(path.dirname(cel), { recursive: true });
+        await fsp.rename(f.sciezka, cel);
+        zapisane.push({ nazwa: rel, rozmiar: f.rozmiar, sha256: f.sha256 });
+      }
+      wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt });
+    }
+    delete ST.kopia.proby[p.klucz];
+    if (recznePliki) for (const src of recznePliki) { try { fs.rmSync(src, { force: true }); } catch { /* zostaje w Pobranych */ } }   // przeniesione do kopii
+    const zn = [w.clam?.nazwa, w.defender?.nazwa].filter(Boolean).join(", ");
+    log(`${w.werdykt} ${p.gra}: ${w.plik} (${rozm(w.rozmiar)})${zn ? " – wykryto: " + zn : ""}${w.blad ? " – " + w.blad : ""}`, w.werdykt === "🔴" ? "zl" : w.werdykt === "🟡" ? "uw" : "ok");
+  } catch (e) {
+    w.blad = String(e.message || e).slice(0, 160);
+    if (e.defender && e.defender.wynik === "ZAGROŻENIE") { delete w.blad; w.defender = e.defender; w.werdykt = werdyktPc(w) === "✗" ? (e.defender.lagodne ? "🟡" : "🔴") : werdyktPc(w); w.plik = w.plik || "(zablokowany przy pobieraniu)"; w.rozmiar = w.rozmiar || 0; }
+    ST.kopia.proby[p.klucz] = { url: p.link, wersja: p.wersja, blad: w.blad || "zablokowany przez Defendera", kiedy: teraz(), ...(e.strona ? { strona: e.strona.adres, captcha: e.strona.captcha, logowanie: e.strona.logowanie } : {}) };
+    log(`✗ ${p.gra}: ${w.blad || "Defender: " + w.defender?.nazwa}`, "uw");
+  } finally {
+    clearInterval(licznik);
+    fs.rmSync(tmp, { recursive: true, force: true });
+    ST.praca = null;
+  }
+  if (w.werdykt && w.werdykt !== "✗") { ST.pc.pliki[p.klucz] = w; ST.doWyslania++; zapiszJson(PLIK_PC, ST.pc); }
+  zapiszKopie();
+  return w;
+}
+// ostatnie wykrycia Defendera (gdy zablokował plik w trakcie pobierania)
+async function defenderOstatnie() {
+  if (!WIN) return null;
+  try {
+    const { stdout } = await execFileP("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command",
+      "Get-MpThreatDetection | Where-Object { $_.InitialDetectionTime -gt (Get-Date).AddMinutes(-15) } | ForEach-Object { (Get-MpThreat -ThreatID $_.ThreatID).ThreatName } | Select-Object -First 3"],
+      { timeout: 60000, windowsHide: true });
+    const n = stdout.split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+    return n.length ? { wynik: "ZAGROŻENIE", nazwa: n.join(", "), lagodne: n.every(x => LAGODNE.test(x)) } : null;
+  } catch { return null; }
+}
+
+// ---------- praca: po kolei wszystko, co da się pobrać automatycznie ----------
+function nastepny() { return ST.lista.find(p => stan(p) === "czeka"); }
+async function praca() {
+  if (ST.dziala) return; if (!folderKopii()) { log("Najpierw wybierz folder kopii.", "uw"); return; }
+  ST.dziala = true; ST.stop = false; log("Start: pobieram i sprawdzam po kolei.");
+  try {
+    for (;;) {
+      if (ST.stop) break;
+      if (wolneMiejsce() < 3 * GB) { log("Na dysku z kopią zostało mniej niż 3 GB – zatrzymuję. Zwolnij miejsce albo wybierz inny dysk.", "zl"); break; }
+      const p = nastepny(); if (!p) { log("Gotowe – wszystko, co dało się pobrać automatycznie, jest w kopii. Reszta czeka na liście „Do pobrania ręcznie” i „Duże pliki”.", "ok"); break; }
+      await zrobJeden(p);
+      if (ST.doWyslania >= 10 || Date.now() - ST.ostatnieWyslanie > 10 * 60000) await wyslijWyniki();
+      await spij(3000);                                         // grzecznie dla serwerów autorów
+    }
+  } catch (e) { log("Błąd: " + (e.message || e), "zl"); }
+  finally { ST.dziala = false; await wyslijWyniki(); if (ST.stop) log("Zatrzymano – można wznowić przyciskiem Start (zrobione pliki zostają)."); }
+}
+function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s.bavail * s.bsize; } catch { return 0; } }
+
+// ---------- wyniki na stronę: skan-pc.json w repozytorium spolszczenia-skaner ----------
+async function gh(metoda, sciezka, body) {
+  const r = await fetch(`https://api.github.com/repos/${REPO}/${sciezka}`, { method: metoda, headers: { authorization: `Bearer ${KLUCZ}`, "user-agent": UA, accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", ...(body ? { "content-type": "application/json" } : {}) },
+    body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(120000) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(`GitHub ${r.status}: ${d.message || ""}`.trim()); e.status = r.status; throw e; }
+  return d;
+}
+async function sprawdzKlucz() {
+  if (!KLUCZ) { ST.github = { stan: "brak", opis: "brak klucza – wyniki zostają tylko na tym komputerze" }; return false; }
+  try { const d = await gh("GET", ""); ST.github = d.permissions && d.permissions.push === false ? { stan: "blad", opis: "klucz bez prawa zapisu (Contents: Read and write)" } : { stan: "ok", opis: "połączony" }; return ST.github.stan === "ok"; }
+  catch (e) { ST.github = { stan: "blad", opis: e.status === 401 ? "klucz nieważny albo wygasł" : e.status === 404 ? "klucz nie ma dostępu do spolszczenia-skaner" : String(e.message).slice(0, 100) }; return false; }
+}
+let wysylam = false;
+async function wyslijWyniki() {
+  if (!ST.doWyslania || !KLUCZ || wysylam || ST.github.stan === "blad") return;
+  wysylam = true; const ile = ST.doWyslania;
+  try {
+    for (let proba = 0; proba < 3; proba++) {
+      let sha; try { sha = (await gh("GET", "contents/skan-pc.json")).sha; } catch (e) { if (e.status !== 404) throw e; }
+      const tresc = JSON.stringify(ST.pc, null, 1) + "\n";
+      try {
+        await gh("PUT", "contents/skan-pc.json", { message: `Skan z komputera: ${ile} ${ile === 1 ? "plik" : "plików"}`, content: Buffer.from(tresc).toString("base64"), ...(sha ? { sha } : {}) });
+        ST.doWyslania = Math.max(0, ST.doWyslania - ile); ST.wyslano += ile; ST.ostatnieWyslanie = Date.now(); ST.github = { stan: "ok", opis: "połączony" };
+        log(`Wysłano wyniki na stronę (${ile}). Plakietki zmienią się po najbliższym przebiegu automatu strony.`, "ok");
+        return;
+      } catch (e) { if (e.status !== 409 && e.status !== 422) throw e; await spij(2000); }
+    }
+  } catch (e) { log("Nie udało się wysłać wyników: " + (e.message || e), "uw"); if (e.status === 401 || e.status === 403 || e.status === 404) await sprawdzKlucz(); }
+  finally { wysylam = false; }
+}
+// pierwszy raz na nowym komputerze: wyniki z repozytorium jako punkt startu
+async function wczytajWynikiZRepo() {
+  if (Object.keys(ST.pc.pliki).length) return;
+  try { const r = await fetch(RAW + "/skan-pc.json", { signal: AbortSignal.timeout(60000) }); if (r.ok) { const d = await r.json(); if (d && d.pliki) { ST.pc = d; zapiszJson(PLIK_PC, ST.pc); } } } catch { /* brak */ }
+}
+
+// ---------- ręczne pobieranie: otwórz stronę, wyłap nowy plik w folderze Pobrane ----------
+const TYMCZASOWE = /\.(crdownload|part|partial|tmp|opdownload|download)$|^desktop\.ini$|^~/i;
+function otworzWPrzegladarce(url) {
+  if (!/^https?:\/\//i.test(url)) throw new Error("zły adres");
+  if (WIN) spawn("explorer.exe", [url], { detached: true, stdio: "ignore" }).unref();
+  else log("Otwórz w przeglądarce: " + url);
+}
+setInterval(() => {
+  const r = ST.reczne; if (!r) return;
+  let pliki; try { pliki = fs.readdirSync(POBRANE, { withFileTypes: true }).filter(d => d.isFile() && !TYMCZASOWE.test(d.name)); } catch { return; }
+  for (const d of pliki) {
+    let st; try { st = fs.statSync(path.join(POBRANE, d.name)); } catch { continue; }
+    if (Math.max(st.mtimeMs, st.birthtimeMs || 0) < r.od - 2000) continue;
+    const x = r.pliki[d.name];
+    if (!x) r.pliki[d.name] = { rozmiar: st.size, stabilny: false, wybrany: true };
+    else { x.stabilny = x.rozmiar === st.size && st.size > 0; x.rozmiar = st.size; }
+  }
+  for (const n of Object.keys(r.pliki)) if (!pliki.some(d => d.name === n)) delete r.pliki[n];
+}, 2000);
+
+// ---------- kopia kopii: na inny dysk (np. zewnętrzny, offline) ----------
+async function kopiujNaDysk(cel) {
+  const zrod = folderKopii(); if (!zrod) throw new Error("brak folderu kopii");
+  cel = path.resolve(cel);
+  if (cel.toLowerCase().startsWith(path.resolve(zrod).toLowerCase())) throw new Error("folder docelowy nie może być w środku kopii");
+  fs.mkdirSync(cel, { recursive: true });
+  const lista = [];
+  const przejdz = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) { if (x.name === "_pobieranie") continue; const p = path.join(d, x.name); if (x.isDirectory()) przejdz(p); else lista.push(p); } };
+  przejdz(zrod);
+  const razem = lista.reduce((a, p) => a + fs.statSync(p).size, 0);
+  ST.kopiowanie = { cel, pliki: lista.length, zrobione: 0, bajty: 0, razem, pominiete: 0 };
+  log(`Kopiuję kopię na ${cel} (${lista.length} plików, ${rozm(razem)})…`);
+  try {
+    for (const p of lista) {
+      const rel = path.relative(zrod, p), d = path.join(cel, rel), st = fs.statSync(p);
+      let jest = false; try { const s2 = fs.statSync(d); jest = s2.size === st.size && s2.mtimeMs >= st.mtimeMs - 2000; } catch { /* brak */ }
+      if (jest) ST.kopiowanie.pominiete++;
+      else { fs.mkdirSync(path.dirname(d), { recursive: true }); await fsp.copyFile(p, d + ".kopiuje"); await fsp.rename(d + ".kopiuje", d); await fsp.utimes(d, st.atime, st.mtime); }
+      ST.kopiowanie.zrobione++; ST.kopiowanie.bajty += st.size;
+    }
+    log(`Kopia na ${cel} gotowa (${ST.kopiowanie.zrobione - ST.kopiowanie.pominiete} nowych plików, ${ST.kopiowanie.pominiete} już było).`, "ok");
+  } finally { ST.kopiowanie = null; }
+}
+
+// ---------- okno (strona na 127.0.0.1) ----------
+const TOKEN = crypto.randomBytes(18).toString("hex");
+const KATEGORIE = { czeka: "Czeka na pobranie", praca: "W trakcie", kopia: "W kopii", reczne: "Do pobrania ręcznie", duze: "Duże pliki", nie_dziala: "Link nie działa", blad: "Błąd (spróbuje przy następnym starcie)" };
+function wpisDoOkna(p) {
+  const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
+  const wynik = w && w.url === p.link && w.wersja === p.wersja ? w : null;
+  return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
+    blad: pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
+    werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
+    plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "" };
+}
+function podsumowanie() {
+  const ile = {}; let wKopii = 0, zagrozenia = 0, uwagi = 0;
+  for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && w.url === p.link) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
+  for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) wKopii += (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
+  return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi };
+}
+function stanOkna() {
+  return { wersja: WERSJA, kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
+    reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
+    clam: ST.clam, defender: ST.defender, github: ST.github, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano,
+    lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
+}
+function dyski() {
+  const w = [];
+  if (WIN) for (const l of "CDEFGHIJKLMNOPQRSTUVWXYZ") { const r = l + ":\\"; try { const s = fs.statfsSync(r); w.push({ dysk: r, wolne: s.bavail * s.bsize, razem: s.blocks * s.bsize }); } catch { /* brak */ } }
+  else { try { const s = fs.statfsSync(os.homedir()); w.push({ dysk: os.homedir(), wolne: s.bavail * s.bsize, razem: s.blocks * s.bsize }); } catch { /* brak */ } }
+  return w;
+}
+const czytajBody = q => new Promise((res, rej) => { let b = ""; q.on("data", d => { b += d; if (b.length > 1e6) q.destroy(); }); q.on("end", () => { try { res(b ? JSON.parse(b) : {}); } catch (e) { rej(e); } }); q.on("error", rej); });
+const odp = (r, kod, o) => { r.writeHead(kod, { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" }); r.end(JSON.stringify(o)); };
+const serwer = http.createServer(async (q, r) => {
+  try {
+    const u = new URL(q.url, "http://127.0.0.1");
+    // tylko ten komputer i tylko nasze okno (losowy klucz w adresie) – inne strony w przeglądarce nie mogą tu nic kliknąć
+    if (!/^(127\.0\.0\.1|localhost):\d+$/.test(q.headers.host || "")) return odp(r, 403, { blad: "zły adres" });
+    if (u.pathname === "/" || u.pathname === "/index.html") {
+      if (u.searchParams.get("t") !== TOKEN) { r.writeHead(403, { "content-type": "text/html; charset=utf-8" }); return r.end("<p style='font:16px sans-serif'>Otwórz program przez <b>Uruchom.bat</b> – okno otworzy się samo.</p>"); }
+      const html = fs.readFileSync(path.join(KAT, "okno.html"), "utf8").replace("__TOKEN__", TOKEN);
+      r.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "content-security-policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'" });
+      return r.end(html);
+    }
+    if (!u.pathname.startsWith("/api/")) return odp(r, 404, { blad: "brak" });
+    if (q.headers["x-gp"] !== TOKEN) return odp(r, 403, { blad: "brak klucza okna" });
+    const a = u.pathname.slice(5), B = q.method === "POST" ? await czytajBody(q) : {};
+    const znajdz = k => ST.lista.find(p => p.klucz === k);
+    switch (a) {
+      case "stan": return odp(r, 200, stanOkna());
+      case "lista": {
+        const kat = u.searchParams.get("kat") || "", fraza = (u.searchParams.get("q") || "").toLowerCase();
+        let l = ST.lista.map(wpisDoOkna);
+        if (kat === "uwagi") l = l.filter(x => x.werdykt === "🔴" || x.werdykt === "🟡");
+        else if (kat) l = l.filter(x => x.stan === kat);
+        if (fraza) l = l.filter(x => (x.gra + " " + x.autor).toLowerCase().includes(fraza));
+        l.sort((x, y) => (x.werdykt === "🔴" ? -1 : 0) - (y.werdykt === "🔴" ? -1 : 0) || x.gra.localeCompare(y.gra, "pl"));
+        return odp(r, 200, { ile: l.length, wpisy: l.slice(0, 400) });
+      }
+      case "start": praca(); return odp(r, 200, { ok: true });
+      case "stop": ST.stop = true; log("Zatrzymuję po bieżącym pliku…"); return odp(r, 200, { ok: true });
+      case "folder": {
+        const f = path.resolve(String(B.sciezka || "").trim()); if (!B.sciezka) throw new Error("podaj folder");
+        if (ST.dziala) throw new Error("najpierw zatrzymaj pobieranie");
+        fs.mkdirSync(f, { recursive: true }); const t = path.join(f, ".test-zapisu"); fs.writeFileSync(t, "ok"); fs.rmSync(t);
+        UST.kopia = f; zapiszUst(); wczytajKopie(); sprawdzPliki(); log("Folder kopii: " + f, "ok");
+        return odp(r, 200, { ok: true });
+      }
+      case "klucz": {
+        const k = String(B.klucz || "").trim();
+        if (!/^(github_pat_|ghp_)[\w]{20,}$/.test(k)) throw new Error("to nie wygląda na klucz GitHub (zaczyna się od github_pat_)");
+        KLUCZ = k; if (!(await sprawdzKlucz())) { const o = ST.github.opis; KLUCZ = ""; throw new Error(o); }
+        UST.klucz = dpapi("chron", k); zapiszUst(); log("Klucz GitHub zapisany (zaszyfrowany kontem Windows).", "ok"); wyslijWyniki();
+        return odp(r, 200, { ok: true });
+      }
+      case "otworz": {
+        const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        const pr = ST.kopia.proby[p.klucz];
+        otworzWPrzegladarce(B.strona && pr?.strona ? pr.strona : (p.pobierz || p.link));
+        ST.reczne = { klucz: p.klucz, od: Date.now(), pliki: {} };
+        return odp(r, 200, { ok: true });
+      }
+      case "reczne-anuluj": ST.reczne = null; return odp(r, 200, { ok: true });
+      case "reczne-dodaj": {
+        const rr = ST.reczne; if (!rr) throw new Error("nic nie czeka");
+        const p = znajdz(rr.klucz), nazwy = (B.pliki || []).filter(n => rr.pliki[n]);
+        if (!p || !nazwy.length) throw new Error("zaznacz pliki");
+        if (ST.praca) throw new Error("poczekaj, aż skończy się bieżący plik");
+        ST.reczne = null;
+        zrobJeden(p, { recznePliki: nazwy.map(n => path.join(POBRANE, n)) }).then(() => wyslijWyniki());
+        return odp(r, 200, { ok: true });
+      }
+      case "duzy": case "ponow": {
+        const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        if (ST.praca) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");
+        if (a === "ponow") { delete ST.kopia.proby[p.klucz]; ST.sesja.delete(p.klucz); zapiszKopie(); }
+        zrobJeden(p, { duzy: a === "duzy" }).then(() => wyslijWyniki());
+        return odp(r, 200, { ok: true });
+      }
+      case "recznie": {                                  // „pobiorę sam” – przenieś na listę ręcznych
+        const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        ST.kopia.proby[p.klucz] = { ...(ST.kopia.proby[p.klucz] || {}), url: p.link, wersja: p.wersja, blad: ST.kopia.proby[p.klucz]?.blad || "pobiorę sam", recznie: true, kiedy: teraz() }; zapiszKopie();
+        return odp(r, 200, { ok: true });
+      }
+      case "pokaz": {
+        const p = znajdz(B.klucz), v = p && wersjaWKopii(p); if (!v) throw new Error("brak w kopii");
+        const d = path.join(folderKopii(), v.folder); if (WIN) spawn("explorer.exe", [d], { detached: true, stdio: "ignore" }).unref();
+        return odp(r, 200, { ok: true });
+      }
+      case "kopiuj": {
+        if (ST.kopiowanie) throw new Error("kopiowanie już trwa");
+        const cel = String(B.cel || "").trim(); if (!cel) throw new Error("podaj folder na drugim dysku");
+        kopiujNaDysk(cel).catch(e => log("Kopiowanie przerwane: " + (e.message || e), "zl"));
+        return odp(r, 200, { ok: true });
+      }
+      case "wyslij": await wyslijWyniki(); return odp(r, 200, { ok: true });
+      case "odswiez": await wczytajListe(); return odp(r, 200, { ok: true });
+      case "koniec": odp(r, 200, { ok: true }); koniec(); return;
+      default: return odp(r, 404, { blad: "nieznane polecenie" });
+    }
+  } catch (e) { odp(r, 400, { blad: String(e.message || e) }); }
+});
+function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po przeniesieniu na inny dysk)
+  let brak = 0;
+  for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) {
+    const jest = (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
+    if (!jest) { v.brakPlikow = true; brak++; } else delete v.brakPlikow;
+  }
+  if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
+}
+async function koniec() {
+  ST.stop = true; log("Zamykam program…");
+  await wyslijWyniki().catch(() => {});
+  ST.clam.stan = "koniec"; if (CLAMD) CLAMD.kill();
+  setTimeout(() => process.exit(0), 500);
+}
+process.on("SIGINT", koniec);
+
+// ---------- start ----------
+serwer.listen(PORT, "127.0.0.1", async () => {
+  const adres = `http://127.0.0.1:${PORT}/?t=${TOKEN}`;
+  console.log(`\n  GryPoPolsku – Kopia i skaner spolszczeń ${WERSJA}\n  Okno programu: ${adres}\n  (nie zamykaj tego czarnego okna – to silnik programu)\n`);
+  if (WIN && !process.env.GP_BEZ_OKNA) spawn("explorer.exe", [adres], { detached: true, stdio: "ignore" }).unref();
+  wczytajKopie(); if (folderKopii()) sprawdzPliki();
+  fs.rmSync(path.join(folderKopii() || os.tmpdir(), "_pobieranie"), { recursive: true, force: true });
+  await wczytajWynikiZRepo();
+  await Promise.all([
+    wczytajListe().catch(e => { ST.listaBlad = String(e.message || e); log("Nie udało się pobrać listy: " + ST.listaBlad, "zl"); }),
+    sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
+    przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
+  ]);
+  log("Program gotowy." + (folderKopii() ? " Kliknij „Start”, żeby pobierać." : " Wybierz folder kopii."), "ok");
+});
+serwer.on("error", e => { console.error(e.code === "EADDRINUSE" ? `Program już działa (port ${PORT} zajęty) – zamknij drugie okno albo otwórz przeglądarkę na http://127.0.0.1:${PORT}` : e); process.exit(1); });
