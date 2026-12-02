@@ -5414,6 +5414,56 @@
    "rozmiar": 41181174,
    "sha256": "42e51b61246e967f9e5c334e0ef40aad406244f6468b33ee5dd3999bc7bb9820",
    "werdykt": "🟢"
+  },
+  "u:ca93b1db383a": {
+   "gra": "MediEvil [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/medievil-spolszczenie-napisy/",
+   "sprawdzono": "2026-12-02T17:17:07.816Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "medievil_pl.rar",
+   "rozmiar": 751593,
+   "sha256": "3fe72faf53208a1a38c4bc7fbd7de8bbfc730f9213521f58ea393bc160b24759",
+   "werdykt": "🟢"
+  },
+  "u:75adcadef4f7": {
+   "gra": "MediEvil [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/medievil-spolszczenie-napisy-dubbing/",
+   "sprawdzono": "2026-12-02T17:17:16.538Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MediEvil PL napisy + dubbing.rar",
+   "rozmiar": 64762382,
+   "sha256": "35e30d0caafed1510b826ae9f2a7b1357368ddd44cd2d711376d7afee953e98a",
+   "werdykt": "🟢"
   }
  }
 }
