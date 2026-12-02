@@ -7730,6 +7730,244 @@
    "rozmiar": 2755597,
    "sha256": "74284cff93bdc4c7fe25382effd512744ec00d9f36345edd13d813efcd7e6ff5",
    "werdykt": "🟢"
+  },
+  "u:17bbdb3ed94c": {
+   "gra": "Star Wars Jedi Knight II: Jedi Outcast (z dubbingiem) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-ii-jedi-outcast-z-dubbingiem/",
+   "sprawdzono": "2026-12-02T17:56:04.573Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "JOPL.rar",
+   "rozmiar": 115754708,
+   "sha256": "c6a23f2d355b0b1b1a5e84039309b614ecbd550d1e21c0d90323113d1c8c33ea",
+   "werdykt": "🟢"
+  },
+  "u:035a704adf65": {
+   "gra": "Star Wars Jedi Knight: Dark Forces 2 [PC]",
+   "autor": "Colek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-dark-forces-2/",
+   "sprawdzono": "2026-12-02T17:57:24.500Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dark_forces_2.rar",
+   "rozmiar": 256210,
+   "sha256": "91832850f59f4f76b745c10d95ed21f88ffd128827f72170a4fa585326976841",
+   "werdykt": "🟢"
+  },
+  "u:0322dda120fa": {
+   "gra": "Star Wars Jedi Knight: Mysteries of the Sith [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-mysteries-of-the-sith/",
+   "sprawdzono": "2026-12-02T17:57:30.279Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mysteries-of-the-sith-pl.7z",
+   "rozmiar": 105857,
+   "sha256": "8125e730dbb44f0f4163c38b593625447fc1e3612374e5800890e085cebc9727",
+   "werdykt": "🟢"
+  },
+  "u:3ca682748858": {
+   "gra": "Stories Untold [PC]",
+   "autor": "ValthemarPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/stories-untold/",
+   "sprawdzono": "2026-12-02T17:57:35.290Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "stories-untold-pl-v20.exe",
+   "rozmiar": 32193251,
+   "sha256": "4828912e64e61327a83ab46748020c48afc9ef4bfe038c335671446448cc9408",
+   "werdykt": "🟢"
+  },
+  "u:4e9846e26be5": {
+   "gra": "Stubbs the Zombie Rebel Without a Pulse [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/stubbs-the-zombie-rebel-without-a-pulse/",
+   "sprawdzono": "2026-12-02T17:58:00.982Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "stubbs-the-zombie-nieoficjalne-spolszczenie-102.zip",
+   "rozmiar": 5302009,
+   "sha256": "b9d165d47da2cd13c79771d5ae5e3df26b118cd39b0e3416ee1e7edc4851e20b",
+   "werdykt": "🟢"
+  },
+  "u:50f8f397c28a": {
+   "gra": "Suikoden [Sony PSX]",
+   "autor": "Kochatak Group",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/suikoden/",
+   "sprawdzono": "2026-12-02T17:58:11.391Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SuikodenPL 1.00.PPF",
+   "rozmiar": 2251902,
+   "sha256": "0a23598815220fd38687bf3adb482dbd82eaf76bed217a9a84c5597ac92d11fd",
+   "werdykt": "🟢"
+  },
+  "u:184c0dba2a18": {
+   "gra": "Sunblaze [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sunblaze/",
+   "sprawdzono": "2026-12-02T17:58:17.160Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "sunblaze-pl-v10.exe",
+   "rozmiar": 2189069,
+   "sha256": "3666122e1079907041f3a5c3f3d23dd3851e97246dadf80f7b62bca8dcdc961c",
+   "werdykt": "🟢"
+  },
+  "u:c4b48e43d2ba": {
+   "gra": "Super Back to the Future Part 2 [Nintendo SNES]",
+   "autor": "mziab i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/super-back-to-the-future-part-2/",
+   "sprawdzono": "2026-12-02T17:58:24.205Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "bttf2_v096_1.zip",
+   "rozmiar": 8687,
+   "sha256": "0cbede9556508371cbf98e8503c29719054b8b34d106bf6c84ee75181856bb65",
+   "werdykt": "🟢"
+  },
+  "u:085c12260397": {
+   "gra": "Super Contra [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/super-contra/",
+   "sprawdzono": "2026-12-02T17:58:29.214Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Super Contra (J).ips",
+   "rozmiar": 45614,
+   "sha256": "6044a66f2aa7f154c0162e9cb9235c6b58b4893992cfc7e74e7519aac4260005",
+   "werdykt": "🟢"
+  },
+  "u:d4aa3e73f82f": {
+   "gra": "Super Mario Bros. [Nintendo NES]",
+   "autor": "bemberg i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/super-mario-bros/",
+   "sprawdzono": "2026-12-02T17:58:34.153Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "super_mario_bros_pl (1).rar",
+   "rozmiar": 19565,
+   "sha256": "3da8c2967fc43d22b08032167e15beabd48a1ab2fe6ea97a3577f310275f6088",
+   "werdykt": "🟢"
   }
  }
 }
