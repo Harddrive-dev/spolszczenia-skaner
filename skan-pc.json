@@ -952,6 +952,250 @@
    "rozmiar": 423425341,
    "sha256": "74bb6ccd6ec50294512c40921aff1995ef879289f440c76ef79b5099e29dd79a",
    "werdykt": "🟢"
+  },
+  "u:e0e3f04524d6": {
+   "gra": "BioShock Remastered (Steam oraz GOG) [PC]",
+   "autor": "dzaggiel i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bioshock-remastered/",
+   "sprawdzono": "2026-12-02T15:18:00.799Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BioShock_Remastered_PL.exe",
+   "rozmiar": 224357724,
+   "sha256": "8d286a13b3001c5054dd44804bf0e7e49f3c34001948fcb172453b13b524a76f",
+   "werdykt": "🟢"
+  },
+  "u:797578d50d1c": {
+   "gra": "Blacksad: Under the Skin [PC]",
+   "autor": "bax001, raf001",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/blacksad-under-the-skin/",
+   "sprawdzono": "2026-12-02T15:20:03.836Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie-blacksad-v10.zip",
+   "rozmiar": 17201263,
+   "sha256": "5d5e894d2dbf4ac754928bd67b9bf3353766c7ba9434b1832c1ed88e8d1498d7",
+   "werdykt": "🟢"
+  },
+  "u:3c0c610a9d29": {
+   "gra": "Bloodrayne [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bloodrayne/",
+   "sprawdzono": "2026-12-02T15:20:23.525Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BloodRayne Spolszczenie v2.exe",
+   "rozmiar": 35348440,
+   "sha256": "352dea802b9abc6fe697ca7c26b98c493c39aa785d00b5d52ad0365598fbf42e",
+   "werdykt": "🟢"
+  },
+  "u:629fec108b34": {
+   "gra": "Bloodrayne 2 (wersja bez filmów) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
+   "sprawdzono": "2026-12-02T15:20:48.819Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "bloodrayne_2_v12_lite.zip",
+   "rozmiar": 2289260,
+   "sha256": "6e76e53e7355931477769cf7183f8a210c503f9daeb73d9a738d7334b0c7abb9",
+   "werdykt": "🟢"
+  },
+  "u:0706cd4f5772": {
+   "gra": "Bloodrayne 2 (wersja z filmami) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
+   "sprawdzono": "2026-12-02T15:20:57.571Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BloodRayne 2 - Spolszczenie Full v1.2.1.exe",
+   "rozmiar": 313331024,
+   "sha256": "c0f31608863e723a8aaac9a7fb510151dc1b22ee60f0c72cff049f9517ef9b13",
+   "werdykt": "🟢"
+  },
+  "u:63d6b854e318": {
+   "gra": "BloodRayne 2 Terminal Cut [PC]",
+   "autor": "Śledziks, Borsuczyca, Wilq i in.",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/",
+   "sprawdzono": "2026-12-02T15:23:48.824Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "BloodRayne-2-Terminal-Cut-PL-v.-1.0.rar",
+   "rozmiar": 1403090,
+   "sha256": "6651cb4d4a5fb82182e8addd7dc4fac0923a512feca84d9493556147f14e1285",
+   "werdykt": "🟢"
+  },
+  "u:0fd8694aaa7d": {
+   "gra": "Borderlands The Zombie Island of Dr. Ned [PC]",
+   "autor": "Norek, Manuel Czaszka i in.",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/",
+   "sprawdzono": "2026-12-02T15:23:55.613Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "btziodn_pl.exe",
+   "rozmiar": 7481964,
+   "sha256": "c02f6d9f38e2d849d13375bc0aad6b346ca62f0a70a19ec5817fe9a6514eff9c",
+   "werdykt": "🟢"
+  },
+  "u:5ada71e00415": {
+   "gra": "Broken Age [PC]",
+   "autor": "Śledziks, sb8gapi i in.",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/broken-age/",
+   "sprawdzono": "2026-12-02T15:24:08.475Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Broken_Age_PL.exe",
+   "rozmiar": 5232511,
+   "sha256": "d14795b1e05614bcd6cb2504d18b9fed272f4ab13e6179e6f539206bd421c271",
+   "werdykt": "🟢"
+  },
+  "u:3ac764fa88f9": {
+   "gra": "Broken Sword 2,5 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/broken-sword-25/",
+   "sprawdzono": "2026-12-02T15:24:16.655Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "patch.zip",
+   "rozmiar": 7925492,
+   "sha256": "2a458cace53347181ea2b74b8f3e705499398b8f16f0c13b50a70ab1b19705d2",
+   "werdykt": "🟢"
+  },
+  "u:c46ec6801387": {
+   "gra": "Broken Sword: Director's Cut [PC]",
+   "autor": "Manuel Czaszka, mendosa, goliat i in.",
+   "wersja": "1.00",
+   "url": "https://grajpopolsku.pl/download/broken-sword-directors-cut/",
+   "sprawdzono": "2026-12-02T15:24:32.836Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "bsdc_pl_v100.exe",
+   "rozmiar": 114097222,
+   "sha256": "b84e7852d2db56c8926b308725f0a16230b731d6baf9a5c49c75f0759d8ef257",
+   "werdykt": "🟢"
   }
  }
 }
