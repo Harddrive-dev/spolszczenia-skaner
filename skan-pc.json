@@ -12756,6 +12756,242 @@
    "rozmiar": 6850529,
    "sha256": "e827e4decd832d403996e960b885a4ca0bdaacf2550e0c936d79dc623173f8ab",
    "werdykt": "🟢"
+  },
+  "u:1fde20657c44": {
+   "gra": "Shin Megami Tensei: Synchronicity Prologue [PC]",
+   "autor": "Rolly",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3278",
+   "sprawdzono": "2026-12-02T19:17:58.057Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "pc_mgtnsynchro_1.01.zip",
+   "rozmiar": 74385418,
+   "sha256": "2db1c85ddb087733b46130b9a8cdac8d8407c31ea3c4a792a57faa5abe4e5293",
+   "werdykt": "🟢"
+  },
+  "u:ae3ab26884fa": {
+   "gra": "Reverie Knights Tactics [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4226",
+   "sprawdzono": "2026-12-02T19:18:52.620Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Reverie_Knights_Tactics_PL.zip",
+   "rozmiar": 36794789,
+   "sha256": "db3201751471c1c227928aacfb020e7ab794fde2706d2066b52fd4a89803a8ce",
+   "werdykt": "🟢"
+  },
+  "u:75c0f4cd7576": {
+   "gra": "Dead Season [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4267",
+   "sprawdzono": "2026-12-02T19:19:21.813Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dead_Season_PL.zip",
+   "rozmiar": 2096750,
+   "sha256": "c6b42df566c901e928cb3deaa184308d7125455d5d5680f42d5fb808ee9b2ed8",
+   "werdykt": "🟢"
+  },
+  "u:363c50b050ce": {
+   "gra": "Drakula: Zmartwychwstanie (Dracula: The Resurrection) [Sony PSX]",
+   "autor": "KISSbestfan",
+   "wersja": "0.9",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4248",
+   "sprawdzono": "2026-12-02T19:19:30.517Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Drakula Zmartwychwstanie - patch PolonizujÄcy wersja 0.9.zip",
+   "rozmiar": 37161577,
+   "sha256": "ee49058e1d63c5d9ea639aa90c95146f56dcdaaa94e2b3a446750e0801550a7d",
+   "werdykt": "🟢"
+  },
+  "u:f7dd9df06f5a": {
+   "gra": "S.C.A.R.S. [Sony PSX]",
+   "autor": "KISSbestfan",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4064",
+   "sprawdzono": "2026-12-02T19:19:58.581Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "S.C.A.R.S. - patch PL v.1.1.zip",
+   "rozmiar": 1149916,
+   "sha256": "5d33707689d78789c007855db64daa49f5347b4ab950bd7b18793a46c3e3770a",
+   "werdykt": "🟢"
+  },
+  "u:2a1acfa191ce": {
+   "gra": "Mobile Forces [PC]",
+   "autor": "TheMasterWojak",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4235",
+   "sprawdzono": "2026-12-02T19:20:23.299Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Mobile Forces - spolszczenie.zip",
+   "rozmiar": 17874,
+   "sha256": "ccd1de0ddbc06d0cc37b3a093f8c9d8935175dd1fc8c07b59ef42f6e871be858",
+   "werdykt": "🟢"
+  },
+  "u:deb9e4de850a": {
+   "gra": "Core Keeper [PC]",
+   "autor": "Yvahnek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4214",
+   "sprawdzono": "2026-12-02T19:20:34.844Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "[1.1.2.0] Localization.zip",
+   "rozmiar": 321098,
+   "sha256": "7243c5a63c252f8983ac78a225e2976d2c1c7f462a56dc19d59cee083b250449",
+   "werdykt": "🟢"
+  },
+  "u:73a1550ad7b1": {
+   "gra": "SteamWorld Heist [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3466",
+   "sprawdzono": "2026-12-02T19:20:40.027Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SpolszczenieSteamWorldHeist.zip",
+   "rozmiar": 17295765,
+   "sha256": "0a7163fecd097479c11938b2d16c58a3499cd122de0e167cedcaec8d87a7df09",
+   "werdykt": "🟢"
+  },
+  "u:47d27beacaf1": {
+   "gra": "SteamWorld Dig [Nintendo 3DS]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3211",
+   "sprawdzono": "2026-12-02T19:20:57.053Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SteamWorld Dig (3DS-PL)-maximo.rar",
+   "rozmiar": 6064188,
+   "sha256": "dbf39fffe016a809d17b275e99ee1d90db42823911d8884a4aa167c16ab865d0",
+   "werdykt": "🟢"
+  },
+  "u:2fbd5e00467f": {
+   "gra": "Absolute Tactics: Daughters of Mercy [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4202",
+   "sprawdzono": "2026-12-02T19:21:15.554Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "AbsoluteTactics-WindowsNoEditor_99_P.zip",
+   "rozmiar": 173080,
+   "sha256": "44184df4a004cdbf926f0adb0df62b15496c047c7cd28459a4004bc173cb99c0",
+   "werdykt": "🟢"
   }
  }
 }
