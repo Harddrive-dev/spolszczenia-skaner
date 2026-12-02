@@ -5819,6 +5819,249 @@
    "rozmiar": 256533,
    "sha256": "78352d9c8bc7e10a8489cdbc6632a9c4c8444d1309d50cc2ad50afd82de2ef32",
    "werdykt": "🟢"
+  },
+  "u:436a9fc950ba": {
+   "gra": "Need For Speed: Underground 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/need-for-speed-underground-2/",
+   "sprawdzono": "2026-12-02T17:28:37.316Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NFSU2PL.zip",
+   "rozmiar": 63605863,
+   "sha256": "08df576be6166e7bc9e5e442e5428d08286ba0b949af5a6e8130dad93f9db134",
+   "werdykt": "🟢"
+  },
+  "u:f3607dbde810": {
+   "gra": "Nekketsu Kakutou Densetsu [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/nekketsu-kakutou-densetsu/",
+   "sprawdzono": "2026-12-02T17:29:32.653Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Nekketsu Kakutou Densetsu (J).ips",
+   "rozmiar": 7370,
+   "sha256": "1209f135e2d3d2a8e471074627da75a02a386286169238992a93f8427fc7b4c5",
+   "werdykt": "🟢"
+  },
+  "u:43d37e598b0d": {
+   "gra": "Nekketsu Kouha – Kunio-kun [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/nekketsu-kouha-kunio-kun/",
+   "sprawdzono": "2026-12-02T17:29:37.598Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Nekketsu Kouha - Kunio-kun (J) [!].ips",
+   "rozmiar": 175,
+   "sha256": "fa7fabe7665331b7c83fb6def1b13fea6eb2a717833610e11e37dd8c261aeb56",
+   "werdykt": "🟢"
+  },
+  "u:1e12fcabc570": {
+   "gra": "New Super Mario Bros [Nintendo Wii]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/new-super-mario-bros/",
+   "sprawdzono": "2026-12-02T17:29:42.452Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NEW SUPER MARIO BROS.PL.rar",
+   "rozmiar": 13370100,
+   "sha256": "922bcbc52e2408fdc4a208d634403ff3df69ceb829f5e8417a26b80f76586980",
+   "werdykt": "🟢"
+  },
+  "u:e617f39a6030": {
+   "gra": "Ni no Kuni II: Revenant Kingdom [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/nnk2/",
+   "sprawdzono": "2026-12-02T17:29:55.219Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "nino-spolszczenie-v2.0.exe",
+   "rozmiar": 58225017,
+   "sha256": "893408a7ad6ccf9235e2ad95c0754419020ed8e970b1136e6e68466ac9b4dd99",
+   "werdykt": "🟢"
+  },
+  "u:ccbf9c27c331": {
+   "gra": "Nightmare Creatures 2 [Dreamcast]",
+   "autor": "tomcio",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/nightmare-creatures-2/",
+   "sprawdzono": "2026-12-02T17:30:34.595Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Nightmare Creatures 2 PL BETA.zip",
+   "rozmiar": 26469336,
+   "sha256": "1250f2eb86ffb4d0cb120c88c254aaa3fcfef5492777aaa58d8f38a0e92b0397",
+   "werdykt": "🟢"
+  },
+  "u:e35bc77665de": {
+   "gra": "Nintendo World Cup [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/nintendo-world-cup/",
+   "sprawdzono": "2026-12-02T17:31:00.272Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Nintendo World Cup (E) [!].ips",
+   "rozmiar": 2738,
+   "sha256": "a648818003204ac2dbbbfe5b6335010b34ec275bb4751468cb61cfa24fb4cf0b",
+   "werdykt": "🟢"
+  },
+  "u:5548712d1b8e": {
+   "gra": "Obscure [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/obscure/",
+   "sprawdzono": "2026-12-02T17:31:05.252Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "obscure-nieoficjlane-spolszczenie-1-0-1.zip",
+   "rozmiar": 85457516,
+   "sha256": "0a9c984f567be39c33634a8d2aa4594b8a4ccbc7936ac609bb431fca44d17d2a",
+   "werdykt": "🟢"
+  },
+  "u:ca2ae778a14c": {
+   "gra": "Obscure (GOG) [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/obscure-gog/",
+   "sprawdzono": "2026-12-02T17:32:21.855Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "obscure-nieoficjalne-spolszczenie-gog-1-0-1.zip",
+   "rozmiar": 8920869,
+   "sha256": "c5b0fc848f37a793ff98afdaccbda490ee6a25e48eac1a1e5d2a3f60945dc6f5",
+   "werdykt": "🟢"
+  },
+  "u:8df24b91984a": {
+   "gra": "Okami [Sony PS2]",
+   "autor": "ffgriever i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/okami/",
+   "sprawdzono": "2026-12-02T17:32:35.533Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "patchuj_10c.exe",
+   "rozmiar": 14854439,
+   "sha256": "0815a81ea25a0fc3f5b36b647c507cf9b4dc8130e014a08eae52c1b3d363b93a",
+   "werdykt": "🟢"
   }
  }
 }
