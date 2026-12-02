@@ -33,7 +33,8 @@ const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 let MAKS_ROZMIAR = 1024 * 1024 * 1024;              // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 let CZAS_POBIERANIA = 15 * 60000;
 // (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
-export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; }
+let MEGA_NODE = false;                                // (2.12) Mega bez megatools (na Windows megatools potrafi stanąć na 0 bajtach)
+export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; if (o.megaNode !== undefined) MEGA_NODE = !!o.megaNode; }
 const spij = ms => new Promise(r => setTimeout(r, ms));
 const WERSJA_SKANERA = 18;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
@@ -187,6 +188,87 @@ export async function sciagnijMega(adres, folder) {      // (2.12) bez blokowani
   return pliki;
 }
 
+
+// (2.12) Mega bez zewnętrznego programu – publiczne API Mega (jak przeglądarka): plik albo cały folder, odszyfrowanie AES-128-CTR.
+// Dane pobierane przez HTTPS (ssl:1). Używa tego program na komputerze (Windows); w chmurze zostaje megatools.
+const b64u = t => Buffer.from(String(t).replace(/-/g, "+").replace(/_/g, "/").replace(/,/g, ""), "base64");
+const a32 = b => { const a = []; for (let i = 0; i + 3 < b.length; i += 4) a.push(b.readUInt32BE(i)); return a; };
+const z32 = a => { const b = Buffer.alloc(a.length * 4); a.forEach((x, i) => b.writeUInt32BE(x >>> 0, i * 4)); return b; };
+async function megaApi(zad, folder) {
+  for (let proba = 0; proba < 6; proba++) {
+    const r = await fetch(`https://g.api.mega.co.nz/cs?id=${Date.now() % 1e9}${folder ? "&n=" + folder : ""}`, { method: "POST", headers: { "content-type": "application/json", "user-agent": UA }, body: JSON.stringify([zad]), signal: AbortSignal.timeout(60000) });
+    const j = await r.json().catch(() => null);
+    const kod = typeof j === "number" ? j : Array.isArray(j) && typeof j[0] === "number" ? j[0] : null;
+    if (kod === -3 || kod === -4 || r.status === 500) { await spij(2000 * (proba + 1)); continue; }   // Mega prosi o chwilę przerwy
+    if (kod !== null) throw new Error(`Mega: ${({ "-2": "zły link", "-9": "plik usunięty albo nie istnieje", "-11": "brak dostępu", "-16": "konto autora zablokowane", "-17": "przekroczony limit pobierania Mega", "-18": "Mega chwilowo niedostępna" })[kod] || "błąd " + kod}`);
+    if (!Array.isArray(j)) throw new Error(`Mega: zła odpowiedź (HTTP ${r.status})`);
+    return j[0];
+  }
+  throw new Error("Mega: serwer zajęty – spróbuj później");
+}
+const megaAttr = (at, klucz) => { try { const d = crypto.createDecipheriv("aes-128-cbc", klucz, Buffer.alloc(16)); d.setAutoPadding(false);
+  const t = Buffer.concat([d.update(b64u(at)), d.final()]).toString("utf8"); const m = t.match(/^MEGA(\{.*\})/); return m ? JSON.parse(m[1]) : {}; } catch { return {}; } };
+const megaKluczPliku = k8 => ({ aes: z32([k8[0] ^ k8[4], k8[1] ^ k8[5], k8[2] ^ k8[6], k8[3] ^ k8[7]]), iv: z32([k8[4], k8[5], 0, 0]) });
+async function megaPobierzDane(url, cel, k, rozmiar) {
+  const r = await fetch(url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(CZAS_POBIERANIA) });
+  if (!r.ok) throw new Error(`Mega: HTTP ${r.status} przy pobieraniu`);
+  const d = crypto.createDecipheriv("aes-128-ctr", k.aes, k.iv), skrot = crypto.createHash("sha256"), fd = fs.openSync(cel, "w");
+  let ile = 0, cisza = null;
+  try {
+    const it = r.body[Symbol.asyncIterator]();
+    for (;;) {
+      // brak danych przez 2 minuty = zerwane połączenie (zamiast czekać bez końca)
+      const n = await Promise.race([it.next(), new Promise((_, no) => { cisza = setTimeout(() => no(new Error("Mega: pobieranie stanęło (brak danych przez 2 min)")), 120000); })]);
+      clearTimeout(cisza); if (n.done) break;
+      const b = d.update(n.value); ile += b.length; if (ile > MAKS_ROZMIAR) throw new Error(`plik za duży (ponad ${Math.round(MAKS_ROZMIAR / 1073741824)} GB)`);
+      skrot.update(b); fs.writeSync(fd, b);
+    }
+    const f = d.final(); if (f.length) { skrot.update(f); fs.writeSync(fd, f); ile += f.length; }
+  } finally { clearTimeout(cisza); fs.closeSync(fd); }
+  if (rozmiar && ile !== rozmiar) throw new Error(`Mega: pobrano ${ile} z ${rozmiar} bajtów`);
+  return { rozmiar: ile, sha256: skrot.digest("hex") };
+}
+const bezpiecznaNazwa = t => String(t || "plik").replace(/[<>:"/\\|?*\x00-\x1f]+/g, "_").replace(/[. ]+$/, "").slice(0, 120) || "plik";
+export async function sciagnijMegaNode(adres, folder) {
+  fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
+  const u = new URL(adres), h = u.pathname + u.hash;
+  let m = h.match(/\/file\/([\w-]+)#([\w-]+)/) || h.match(/#!([\w-]+)!([\w-]+)/);
+  if (m) {                                                  // pojedynczy plik
+    const k8 = a32(b64u(m[2])); if (k8.length < 8) throw new Error("Mega: zły klucz w linku");
+    const k = megaKluczPliku(k8);
+    const g = await megaApi({ a: "g", g: 1, ssl: 1, p: m[1] });
+    if (g.s > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(g.s / 1048576)} MB)`);
+    const nazwa = megaAttr(g.at, k.aes).n || "plik", cel = path.join(folder, bezpiecznaNazwa(nazwa));
+    const w = await megaPobierzDane(g.g, cel, k, g.s);
+    return [{ sciezka: cel, nazwa, rozmiar: w.rozmiar, sha256: w.sha256 }];
+  }
+  m = h.match(/\/folder\/([\w-]+)#([\w-]+)/) || h.match(/#F!([\w-]+)!([\w-]+)/);
+  if (!m) throw new Error("Mega: nieznany rodzaj linku");
+  const fid = m[1], kf = b64u(m[2]).subarray(0, 16);
+  const ecb = b => { const d = crypto.createDecipheriv("aes-128-ecb", kf, null); d.setAutoPadding(false); return Buffer.concat([d.update(b), d.final()]); };
+  const lista = await megaApi({ a: "f", c: 1, ca: 1, r: 1 }, fid);
+  const wezly = {}, pliki = [];
+  for (const n of lista.f || []) {
+    const kz = String(n.k || "").split("/").map(x => x.split(":").pop()).find(Boolean); if (!kz) continue;
+    const kd = ecb(b64u(kz).subarray(0, n.t === 0 ? 32 : 16));
+    const klucz = n.t === 0 ? megaKluczPliku(a32(kd)) : { aes: kd };
+    wezly[n.h] = { ...n, klucz, nazwa: megaAttr(n.a, klucz.aes).n || n.h };
+  }
+  const sciezka = n => { const cz = []; let x = n, g = 0; while (x && g++ < 20) { cz.unshift(bezpiecznaNazwa(x.nazwa)); x = wezly[x.p]; } cz.shift(); return cz; };   // bez nazwy głównego folderu
+  const doPobrania = Object.values(wezly).filter(n => n.t === 0);
+  if (!doPobrania.length) throw new Error("Mega: pusty folder");
+  if (doPobrania.length > 200) throw new Error(`Mega (folder): za dużo plików (${doPobrania.length})`);
+  const razem = doPobrania.reduce((a, n) => a + (n.s || 0), 0);
+  if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych (${Math.round(razem / 1048576)} MB)`);
+  for (const n of doPobrania) {
+    const rel = sciezka(n), cel = path.join(folder, ...rel); fs.mkdirSync(path.dirname(cel), { recursive: true });
+    const g = await megaApi({ a: "g", g: 1, ssl: 1, n: n.h }, fid);
+    const w = await megaPobierzDane(g.g, cel, n.klucz, n.s);
+    pliki.push({ sciezka: cel, nazwa: rel.join("/"), rozmiar: w.rozmiar, sha256: w.sha256 });
+    await spij(500);
+  }
+  return pliki;
+}
 
 // folder Google Drive / MediaFire: publiczna lista plików (jak w przeglądarce), każdy plik pobierany osobno do jednego katalogu
 export async function listaFolderu(roz, glebokosc = 0) {
@@ -393,7 +475,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
   if (!info.zrodlo) info.zrodlo = roz.rodzaj;
   fs.mkdirSync(folder, { recursive: true });
   if (roz.mega || roz.folder) {                          // Mega / folder Drive / folder MediaFire: każdy plik osobno
-    const pliki = roz.mega ? await sciagnijMega(roz.adres, folder) : await sciagnijFolder(roz, folder);
+    const pliki = roz.mega ? await (MEGA_NODE ? sciagnijMegaNode(roz.adres, folder) : sciagnijMega(roz.adres, folder)) : await sciagnijFolder(roz, folder);
     return { zrodlo: info.zrodlo, pliki };
   }
   if (roz.pcloud) {
