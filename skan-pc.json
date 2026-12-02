@@ -12288,6 +12288,240 @@
    "rozmiar": 32213,
    "sha256": "63ffc21f36ce63ba38b5acfe1fdbbba78f5c1b402136745f663f89c803bfe709",
    "werdykt": "🟢"
+  },
+  "u:90c06cf2d4fa": {
+   "gra": "Warhammer: Mark of Chaos – Gold Edition [PC]",
+   "autor": "LordWieslaw",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4631",
+   "sprawdzono": "2026-12-02T19:13:19.018Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Warhammer Mark of Chaos + Battle March (GOG) (REG) PL.rar",
+   "rozmiar": 879,
+   "sha256": "e1d45942af754f511a8bb5f732595f19616252e0bbf9f38ac853d16b5ba2b175",
+   "werdykt": "🟢"
+  },
+  "u:2daa86a54852": {
+   "gra": "DELTARUNE [PC]",
+   "autor": "Karambito",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4320",
+   "sprawdzono": "2026-12-02T19:13:24.019Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Deltarune Spolszczenie RozdziaÅy 1 i 2 Demo.zip",
+   "rozmiar": 67844716,
+   "sha256": "6d56d79dadca2f6b8886f32d1448e8419262e3990584abd74b38331db0c6284d",
+   "werdykt": "🟢"
+  },
+  "u:cbe6c7466bf0": {
+   "gra": "DELTARUNE [PC]",
+   "autor": "goSciu",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3506",
+   "sprawdzono": "2026-12-02T19:14:02.655Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DELTARUNE_PL.zip",
+   "rozmiar": 9763086,
+   "sha256": "a3cafce3d77f69f49b13755dba2bfe96e9f4b0f20357bc61272a35fe247a94e7",
+   "werdykt": "🟢"
+  },
+  "u:9295812f9f47": {
+   "gra": "Winter Ember [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4616",
+   "sprawdzono": "2026-12-02T19:14:19.581Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Winter_Ember_PL.zip",
+   "rozmiar": 704541,
+   "sha256": "a1fe9acd5dcb5ea71c00fceb87aed05ae080f625c2bda57db422298bd9a8843d",
+   "werdykt": "🟢"
+  },
+  "u:f66ed17f5ecc": {
+   "gra": "Empire of Sin [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4556",
+   "sprawdzono": "2026-12-02T19:14:25.165Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Empire_of_Sin_PL.7z",
+   "rozmiar": 4078906,
+   "sha256": "16cbb3b2b7ea37bab80a9ec11ac87477c5166e6ac319c90da01027eb85f864e2",
+   "werdykt": "🟢"
+  },
+  "u:7c9098d0d554": {
+   "gra": "Minecraft: Story Mode [PC]",
+   "autor": "bartrek5u",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4486",
+   "sprawdzono": "2026-12-02T19:14:32.995Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "MinecraftStoryMode_SPOLSZCZENIE.zip",
+   "rozmiar": 167364659,
+   "sha256": "ef6e3e7a8b3ffbb2aebe65cf41ad39a9d8ab28843de79e22e28f55c81e707bd7",
+   "werdykt": "🟢"
+  },
+  "u:b1ca52e4c299": {
+   "gra": "Raji: An Ancient Epic [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4542",
+   "sprawdzono": "2026-12-02T19:15:18.992Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Raji_An_Ancient_Epic_PL.zip",
+   "rozmiar": 43825,
+   "sha256": "3348548bfeb33b22b2b48fc6144e2c54aa4cf02202a2da2d828570d261c36840",
+   "werdykt": "🟢"
+  },
+  "u:3be248fb683e": {
+   "gra": "The Beginner's Guide [PC]",
+   "autor": "Matjessa4",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4532",
+   "sprawdzono": "2026-12-02T19:15:24.048Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "the-begginers-guide[SPOLSZCZENIE].7z",
+   "rozmiar": 3752708,
+   "sha256": "e9f04f1bd4cef4321a22e25b547f4d9bbbe35acfc9fbc84a4d1d52f2afd38ea9",
+   "werdykt": "🟢"
+  },
+  "u:12901fb26f90": {
+   "gra": "Sherlock Holmes: Nemesis Remastered [PC]",
+   "autor": "Doner",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4490",
+   "sprawdzono": "2026-12-02T19:15:41.466Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Sherlock Holmes Nemesis Remastered SPOLSZCZENIE.rar",
+   "rozmiar": 179536365,
+   "sha256": "cc314076f235b60021fd33cf598d36243d68b215794c0a07776e1583d4b210f4",
+   "werdykt": "🟢"
+  },
+  "u:007ab57b70d2": {
+   "gra": "Pizza Tower [PC]",
+   "autor": "Womo womuś",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4354",
+   "sprawdzono": "2026-12-02T19:15:56.591Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "polishnewupdate.zip",
+   "rozmiar": 38309410,
+   "sha256": "b2a7a6ead2d0a96495cbd3199e2c2355985304e4187fb2eef391119cabc049ac",
+   "werdykt": "🟢"
   }
  }
 }
