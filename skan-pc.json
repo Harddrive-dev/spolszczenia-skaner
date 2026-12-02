@@ -14593,6 +14593,242 @@
    "rozmiar": 89602831,
    "sha256": "f77f853aef611938eadc3a12d136d7abbbe2b560ce6b4216b936963df9f997d9",
    "werdykt": "🟢"
+  },
+  "u:2235647db6c6": {
+   "gra": "Kunitsu-Gami: Path of the Goddess [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/kunitsu-gami-path-of-the-goddess#opis",
+   "sprawdzono": "2026-12-02T19:44:33.106Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Kunitsu-Gami-PL-v1.0.zip",
+   "rozmiar": 15189703,
+   "sha256": "f82fad94f4c2187a113af004679723826adca4498925e68175006a1a04bb0046",
+   "werdykt": "🟢"
+  },
+  "u:6b79cfb4a4a3": {
+   "gra": "Freedom Fighters [Sony PS2]",
+   "autor": "P.G",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4835",
+   "sprawdzono": "2026-12-02T19:44:46.847Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF-PL.LOC.xml.rar",
+   "rozmiar": 62778,
+   "sha256": "3ae14da26ceb5edfd20447c89bbe098d1c72096382ccf8f2a9c948ef77ab3dbb",
+   "werdykt": "🟢"
+  },
+  "u:fc98a75bf416": {
+   "gra": "Manhunt 2 [Sony PSP]",
+   "autor": "doki10, Darnok",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3060&start=20",
+   "sprawdzono": "2026-12-02T19:44:51.910Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "(PSP) Manhunt 2 PL by doki10 & Darnok.zip",
+   "rozmiar": 1884014,
+   "sha256": "793d20f1489d8ad03463cb204b61728e06008bbe55d60f43e3f23248d7c1a249",
+   "werdykt": "🟢"
+  },
+  "u:4f693673b4ed": {
+   "gra": "Manhunt 2 [Sony PS2]",
+   "autor": "doki10",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=48494#p48494",
+   "sprawdzono": "2026-12-02T19:44:58.187Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Manhunt 2 PL by doki10 [v. PSP].zip",
+   "rozmiar": 426626,
+   "sha256": "83ce2169f70e5480ee6290e8cf577205dd3206fe1e4f7e50776f36b9e0dca3f5",
+   "werdykt": "🟢"
+  },
+  "u:e0809f8055c2": {
+   "gra": "Adventure Time: Heroes of Ooo [Android]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/adventure-time-heroes-of-ooo-spolszczenie/",
+   "sprawdzono": "2026-12-02T19:45:08.977Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Adventure Time Heroes of Ooo - spolszczenie.zip",
+   "rozmiar": 8622914,
+   "sha256": "1c9f8af0f52521a6a22c73d904c2f320d1c53ddc03ea904744a64181b0b73ba6",
+   "werdykt": "🟢"
+  },
+  "u:305062422d1f": {
+   "gra": "Regular Show: Best Park In The Universe [Android]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/regular-show-best-park-in-the-universe-spolszczenie/",
+   "sprawdzono": "2026-12-02T19:45:20.379Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Zwyczajny serial - spolszczenie.zip",
+   "rozmiar": 17451649,
+   "sha256": "9616da9719ce237756b66a0d8ca0330d7963ddf3a3610c1a2aafae8a589a93ae",
+   "werdykt": "🟢"
+  },
+  "u:bfdc8cb75cf0": {
+   "gra": "Contract J.A.C.K. [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1K3-Xm3mWsBodKkAPDgjH-KOtuObul8xH/view",
+   "sprawdzono": "2026-12-02T19:45:52.229Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie do Contract JACK.7z",
+   "rozmiar": 201211957,
+   "sha256": "4fceb8f020b4b8a15da7bb3760afc392ecaebfef0872545d82aee8d64ed3fb98",
+   "werdykt": "🟢"
+  },
+  "u:729ed6efa2a5": {
+   "gra": "Test Drive Unlimited (TDU Platinum mod) [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "2.1",
+   "url": "https://drive.google.com/file/d/1Tr6asHGv1l0FV2yfwer8wyR3TZKUnaB_/view",
+   "sprawdzono": "2026-12-02T19:46:52.700Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TDU Platinum 1.21 PL & Patch 2.00A.7z",
+   "rozmiar": 42924391,
+   "sha256": "2e2773ad401c3793dc557835717af23608e5fe484cc126cefae208b8870a483b",
+   "werdykt": "🟢"
+  },
+  "u:e5ca2ea403aa": {
+   "gra": "Bandits: Phoenix Rising [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1ylHczooVm9kysu5Uqj3OmS8fI478-7PX/view",
+   "sprawdzono": "2026-12-02T19:47:21.598Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bandits Phoenix Rising v1.1.1 PL.7z",
+   "rozmiar": 81771616,
+   "sha256": "26eef3fc1653c71226257c77ca73ebee1ac6f6511119d8ec3a15a08b700fb691",
+   "werdykt": "🟢"
+  },
+  "u:8b3f3b8dd3ff": {
+   "gra": "Soldier of Fortune II: Double Helix – Gold Edition [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1VCD0Dt0boIE00k_bsCdBEEDMArrpR-mT/view",
+   "sprawdzono": "2026-12-02T19:47:53.015Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SOF2_Gold-PL.7z",
+   "rozmiar": 1948085,
+   "sha256": "2c54b4c7d30f96d568efe228da4565551da18ace93c8ff1e9835d9ff1d16e7cd",
+   "werdykt": "🟢"
   }
  }
 }
