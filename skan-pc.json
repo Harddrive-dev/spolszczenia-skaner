@@ -3343,6 +3343,256 @@
    "rozmiar": 156513223,
    "sha256": "478287b057df033e9556f23dc57cc80b652301526161c6db3187bad5bac6f48e",
    "werdykt": "🟢"
+  },
+  "u:8a7a96a64de5": {
+   "gra": "Final Fantasy XII [Sony PS2]",
+   "autor": "ffgriever",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-xii/",
+   "sprawdzono": "2026-12-02T16:15:57.846Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ff12pl_v1.2.exe",
+   "rozmiar": 7095747,
+   "sha256": "2c890e79b2a161b2a8abfaf4ec696c2d6f4aec4d046c87ca705dc18cf5d5570b",
+   "werdykt": "🟢"
+  },
+  "u:6de664a9f419": {
+   "gra": "Final Fantasy XII (PC/Steam) [PC]",
+   "autor": "ffgriever",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-xii-steam/",
+   "sprawdzono": "2026-12-02T16:16:10.844Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "spolszczenie_ff12_v1.1.7z",
+   "rozmiar": 24520531,
+   "sha256": "171345dcef3cc5c17eb2b81112375391c1884c73e35aadb0cc616de8eccff263",
+   "werdykt": "🟢"
+  },
+  "u:8974cead5c61": {
+   "gra": "Firewatch (GOG) [PC]",
+   "autor": "Izzie i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/firewatch-gog/",
+   "sprawdzono": "2026-12-02T16:16:46.700Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "firewatch-pl_windows_x86-64_gog_1-0-9-0-20180629.7z",
+   "rozmiar": 45464493,
+   "sha256": "93dfb2e0dc663158d763d1690a53eedcad47702fb058d35d026a8fcf49c85f6e",
+   "werdykt": "🟢"
+  },
+  "u:ba6b1536b00b": {
+   "gra": "Firewatch (Steam) [PC]",
+   "autor": "Izzie i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/firewatch/",
+   "sprawdzono": "2026-12-02T16:17:11.466Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "firewatch-pl_windows_x86-64_steam_1-0-9-0-20180629.7z",
+   "rozmiar": 45464857,
+   "sha256": "2c6c8ef6610db1d3396dcdac4cf050738f8cbd0c49726bf211bc9c5024b4a868",
+   "werdykt": "🟢"
+  },
+  "u:84c7c4c7e6c4": {
+   "gra": "Fist of Jesus [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/fist-of-jesus-spolszczenie/",
+   "sprawdzono": "2026-12-02T16:17:36.270Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Fist of Jesus - spolszczenie.rar",
+   "rozmiar": 20274447,
+   "sha256": "f8c7ef434c6da54639d2528f76c16d4842516d5925a1a41c00dd7f5d0b987467",
+   "werdykt": "🟢"
+  },
+  "u:ae67afffacf7": {
+   "gra": "FlatOut [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/flatout/",
+   "sprawdzono": "2026-12-02T16:17:53.009Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "FlatOutPLv1.0.exe",
+   "rozmiar": 5229746,
+   "sha256": "1776bef737564e1f9d2530fb56417af4b73bca5cbf6f32d5ea6a34b057c6965c",
+   "werdykt": "🟢"
+  },
+  "u:2fed9661d4e7": {
+   "gra": "FlatOut 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/flatout-2/",
+   "sprawdzono": "2026-12-02T16:18:01.286Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "FlatOut2PLv1.0.exe",
+   "rozmiar": 4408923,
+   "sha256": "7978790806848ef0c86e628c5e9f87db19ea2715378cf593a21124a1a38c023f",
+   "werdykt": "🟢"
+  },
+  "u:b960a8d8d1a8": {
+   "gra": "Ford Racing 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ford-racing-2/",
+   "sprawdzono": "2026-12-02T16:18:09.286Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "PL_Ford_Racing_2.exe",
+   "rozmiar": 3335837,
+   "sha256": "57d7cf34ba56d841dcb23af00bdbdc7181d5048792a4b004a941c46a1f75e192",
+   "werdykt": "🟢"
+  },
+  "u:3b12cf3d7fb8": {
+   "gra": "Ford Racing 3 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ford-racing-3/",
+   "sprawdzono": "2026-12-02T16:18:16.412Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "FordRacing3PLv1.0.exe",
+   "rozmiar": 850016,
+   "sha256": "9aceea58302d07eafb9ccee3bef9483d4a760277e3c3049646a9e19fb7ed48f6",
+   "werdykt": "🟢"
+  },
+  "u:d1a40b83f698": {
+   "gra": "Ford Street Racing [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ford-street-racing/",
+   "sprawdzono": "2026-12-02T16:18:22.697Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "FordStreetRacingPLv1.0.exe",
+   "rozmiar": 2089547,
+   "sha256": "41f61647c928e315042575f6209b3bbe8b9401fea10c7c8a784f7996caa4c5cc",
+   "werdykt": "🟢"
   }
  }
 }
