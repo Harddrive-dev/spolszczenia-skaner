@@ -1196,6 +1196,240 @@
    "rozmiar": 114097222,
    "sha256": "b84e7852d2db56c8926b308725f0a16230b731d6baf9a5c49c75f0759d8ef257",
    "werdykt": "🟢"
+  },
+  "u:55194f3abd85": {
+   "gra": "Broken Sword: The Shadow of the Templars [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/",
+   "sprawdzono": "2026-12-02T15:25:41.011Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie_BS_1.zip",
+   "rozmiar": 70541053,
+   "sha256": "612faa971581eee0c42293addba8fba325c35765603c90532635ab89205b08c8",
+   "werdykt": "🟢"
+  },
+  "u:b859fe9e3187": {
+   "gra": "Bucky O'Hare [Nintendo NES]",
+   "autor": "Markiza",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/bucky-ohare/",
+   "sprawdzono": "2026-12-02T15:26:36.800Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bucky_OHare_(U)_[!]PL.zip",
+   "rozmiar": 1159,
+   "sha256": "7aaabf0664a8dcdd45a87e6b7dc2d4ee164baab53e2406ef77fb0a09c910d948",
+   "werdykt": "🟢"
+  },
+  "u:4395c96ce441": {
+   "gra": "C-12: Final Resistance [PSX] [Sony PSX]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/psx-c-12-final-resistance-spolszczenie-1-0/",
+   "sprawdzono": "2026-12-02T15:26:41.792Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "C12_Final_Resistance_Spolszczenie_1.0.zip",
+   "rozmiar": 429295,
+   "sha256": "deb4e0cfe9026f6da87d4214f4fe0b8970c7d52bcdedb3891231f5028c155725",
+   "werdykt": "🟢"
+  },
+  "u:73d32bf44ece": {
+   "gra": "Cabela's 4×4 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cabelas-4x4/",
+   "sprawdzono": "2026-12-02T15:26:48.603Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Cabelas4x4.rar",
+   "rozmiar": 213302,
+   "sha256": "707587a3a4aea354239b15432fd574734fed9805555a01878dadf51c7fc02d85",
+   "werdykt": "🟢"
+  },
+  "u:44d78d5bab52": {
+   "gra": "Call of Cthulhu: Prisoner of Ice [PC]",
+   "autor": "goliat, Van Brok",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/call-of-cthulhu-prisoner-of-ice/",
+   "sprawdzono": "2026-12-02T15:26:54.450Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie-prisoner-of-ice.zip",
+   "rozmiar": 74519110,
+   "sha256": "bc8b8dcee103653e7428de8a69f21de6f585616c6f07c7de3e993f6dbb4211be",
+   "werdykt": "🟢"
+  },
+  "u:02b9b535e83a": {
+   "gra": "Castle of Illusion [PC]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/castle-of-illusion-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:27:49.169Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CastleOfIllusion_spolszczenie.zip",
+   "rozmiar": 2934680,
+   "sha256": "1e139bee9817f9a8baac7b7b1ccf7dbc338a04389fae0bc0325fa5b12be02681",
+   "werdykt": "🟢"
+  },
+  "u:88c8f1e9d3f2": {
+   "gra": "Castlevania [Nintendo NES]",
+   "autor": "Gaido",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/castlevania/",
+   "sprawdzono": "2026-12-02T15:27:58.263Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Castlevania.zip",
+   "rozmiar": 1533,
+   "sha256": "ae1e2d2dbb6debc4c098682638d17f22e79cf239fb7c7763085eebbd2f11530f",
+   "werdykt": "🟢"
+  },
+  "u:bb8adbb9d6a9": {
+   "gra": "Castlevania: Aria of Sorrow [Game Boy Advance]",
+   "autor": "Gaido",
+   "wersja": "1.0",
+   "url": "https://grajpopolsku.pl/download/castlevania-aria-of-sorrow/",
+   "sprawdzono": "2026-12-02T15:28:03.287Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "castlevania_-_aria_of_sorrow_(pl)_[beta_0.9].zip",
+   "rozmiar": 25790,
+   "sha256": "12efc1b658649bdcff8caa4db2e7708455d602a694d5c5e96a1bc38f3684f720",
+   "werdykt": "🟢"
+  },
+  "u:759950ff8d54": {
+   "gra": "Castlevania: Lords of Shadow – Ultimate Edition [PC]",
+   "autor": "GameSub",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/castlevania-lords-of-shadow-ultimate-edition/",
+   "sprawdzono": "2026-12-02T15:28:08.196Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "castlevania-lords-of-shadow-ue-pl-v10.rar",
+   "rozmiar": 2868891,
+   "sha256": "36de12dcce5b92e6cf648355383c259e38ae6a3421271b2a542bf8116ee3ec12",
+   "werdykt": "🟢"
+  },
+  "u:b8b0f31e5ff6": {
+   "gra": "Celeste [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/celeste/",
+   "sprawdzono": "2026-12-02T15:28:14.106Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "celeste-pl-v10.exe",
+   "rozmiar": 141165,
+   "sha256": "fdb1088bfaaeff531a35e3c771b0f4654c3147afa0c9d59a6a4b973820e23fd8",
+   "werdykt": "🟢"
   }
  }
 }
