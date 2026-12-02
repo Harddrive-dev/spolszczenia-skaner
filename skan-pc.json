@@ -8202,6 +8202,238 @@
    "rozmiar": 17626273,
    "sha256": "001ac69288857cbcca5f0a4dab1fb696e0b87070ff8ebf0fcbfb2ff065df6e06",
    "werdykt": "🟢"
+  },
+  "u:a888bd975c50": {
+   "gra": "Tales of Destiny [Sony PSX]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tales-of-destiny/",
+   "sprawdzono": "2026-12-02T18:00:15.814Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "tod-pl-v106.7z",
+   "rozmiar": 7737846,
+   "sha256": "ea31eede0ae2b96c610651f9be68e14666dc8f731b87369b8e13cdde4bb9af1b",
+   "werdykt": "🟢"
+  },
+  "u:2f2a4e67e74b": {
+   "gra": "Tales of Monkey Island [PC]",
+   "autor": "Pawcio i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tales-of-monkey-island-rise-of-the-pirate-god/",
+   "sprawdzono": "2026-12-02T18:00:23.804Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (4) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Tales_of_Monkey_Island.zip",
+   "rozmiar": 15459718,
+   "sha256": "efc92d425f6a2a51c7cb2f811248fce77def77782714d4d203fa6afa613d8daa",
+   "werdykt": "🟢"
+  },
+  "u:b535e9f9e246": {
+   "gra": "Tales of Phantasia [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tales-of-phantasia/",
+   "sprawdzono": "2026-12-02T18:00:45.278Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "toppl100.zip",
+   "rozmiar": 341142,
+   "sha256": "d011d37fc9d6a30280c0bf0d93c1dae22e4c21397d2a21afc218c0f4b75dd89b",
+   "werdykt": "🟢"
+  },
+  "u:979e341a9af0": {
+   "gra": "Tank 1990 [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tank-1990/",
+   "sprawdzono": "2026-12-02T18:00:50.545Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tank 1990 (Ch).ips",
+   "rozmiar": 264,
+   "sha256": "60f0f12a4825e24d0f162f6b2062e78b2785ddd97d98e6be12f72ffd7f8557fb",
+   "werdykt": "🟢"
+  },
+  "u:d4d3af82537c": {
+   "gra": "Tekken 3 [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psx-tekken-3-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T18:00:55.562Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tekken_3_spolszczenie_v1.0.zip",
+   "rozmiar": 82513,
+   "sha256": "b264e7a6eaa99263e8b728c6fcef9b97413f57e8e2cc8aac9d7236a33bcc31f6",
+   "werdykt": "🟢"
+  },
+  "u:23cfb6d86c32": {
+   "gra": "Tenchi Muyo RPG [Nintendo SNES]",
+   "autor": "cin25",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tenchi-muyo-rpg/",
+   "sprawdzono": "2026-12-02T18:01:02.239Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "tenchi_muyo_pl.rar",
+   "rozmiar": 28085,
+   "sha256": "f8d4eff3e3920816e0231d78579b7a779e02ef2e56d6bfed01657239c9312dac",
+   "werdykt": "🟢"
+  },
+  "u:66b1a2cbf630": {
+   "gra": "Tenchu Stealth Assassins [Sony PSX]",
+   "autor": "Berion i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tenchu-stealth-assassins/",
+   "sprawdzono": "2026-12-02T18:01:07.234Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "tenchu-sa_pl_btep-ffg_v1.0-rls.rar",
+   "rozmiar": 131466877,
+   "sha256": "1f57648c36914bca2a0cd1b3b3396241989ccf04b6f736e2b3a689b02e8948e0",
+   "werdykt": "🟢"
+  },
+  "u:a2e8a372d1f9": {
+   "gra": "Tennis [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tennis/",
+   "sprawdzono": "2026-12-02T18:02:09.928Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tennis (E) [!].ips",
+   "rozmiar": 1119,
+   "sha256": "95f12b9950ce1fbc8ec8baac4ca6e4baa480d7eedc588625f37ad202b0b80121",
+   "werdykt": "🟢"
+  },
+  "u:dcbc3d09bd1c": {
+   "gra": "Terminator 2 – Judgment Day [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/terminator-2-judgment-day/",
+   "sprawdzono": "2026-12-02T18:02:14.885Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Terminator 2 - Judgment Day (U) [!].ips",
+   "rozmiar": 3936,
+   "sha256": "b985215d3dd57a569632d1c705e2d922dac3622342e411919be324bda9c3e247",
+   "werdykt": "🟢"
+  },
+  "u:660004c4125f": {
+   "gra": "Terranigma [Nintendo SNES]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/terranigma/",
+   "sprawdzono": "2026-12-02T18:02:19.961Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "terranigma_snes_1.0pl.zip",
+   "rozmiar": 128857,
+   "sha256": "4687a8c0f111650fa36174cf224a3759b80819df086af715075c427875d188a7",
+   "werdykt": "🟢"
   }
  }
 }
