@@ -3593,6 +3593,244 @@
    "rozmiar": 2089547,
    "sha256": "41f61647c928e315042575f6209b3bbe8b9401fea10c7c8a784f7996caa4c5cc",
    "werdykt": "🟢"
+  },
+  "u:3c4f2fa766b9": {
+   "gra": "From Dust [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/from-dust/",
+   "sprawdzono": "2026-12-02T16:18:31.489Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "fd_spolszczenie.exe",
+   "rozmiar": 1254862,
+   "sha256": "cf75abce50126e08ab03d51d6431e66f2b121339dc984a9a0b8dcf2135de2183",
+   "werdykt": "🟢"
+  },
+  "u:2d131906ac4f": {
+   "gra": "From the Abyss [Nintendo NDS]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/from-the-abyss/",
+   "sprawdzono": "2026-12-02T16:18:39.247Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "from_the_abyss_v093_patch.zip",
+   "rozmiar": 145030,
+   "sha256": "cb0877921fca8c1dbf5bcdc166342f9096f7d88ca0309fc3189d0f0136f29f38",
+   "werdykt": "🟢"
+  },
+  "u:cafb23497c0c": {
+   "gra": "Front Line [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/front-line/",
+   "sprawdzono": "2026-12-02T16:18:44.405Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Front Line (J).ips",
+   "rozmiar": 109,
+   "sha256": "72fc36478ee3e6912b60b7bc7bc6dd57c0caf5e06f0beccc1ee34b1ab1fb02b2",
+   "werdykt": "🟢"
+  },
+  "u:f069d86c527f": {
+   "gra": "Front Mission [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/front-mission/",
+   "sprawdzono": "2026-12-02T16:18:49.245Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "fmpl_v101.zip",
+   "rozmiar": 105293,
+   "sha256": "5a7527b722189adbdeb8e5b370922b59dc409df8d06f57663cf19e2c80ae93c6",
+   "werdykt": "🟢"
+  },
+  "u:97a3da482586": {
+   "gra": "Frontier First Encounters [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/frontier-first-encounters/",
+   "sprawdzono": "2026-12-02T16:18:54.186Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ffepl_v2_0.rar",
+   "rozmiar": 912860,
+   "sha256": "770c5b0e1f9310a39a3e15889f02a07f1a2e517a17c105fde375f447f49dec0e",
+   "werdykt": "🟢"
+  },
+  "u:5ceb4455b01f": {
+   "gra": "Furi [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/furi-spolszczenie/",
+   "sprawdzono": "2026-12-02T16:19:01.657Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Furi - spolszczenie.zip",
+   "rozmiar": 3450110,
+   "sha256": "55f16075e7e309fb0df1a0d63dc692e1fe3ee058a5b74e20fb2640dc500f24d9",
+   "werdykt": "🟢"
+  },
+  "u:5a38f568825b": {
+   "gra": "Fushigi no Umi no Nadia [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/fushigi-no-umi-no-nadia/",
+   "sprawdzono": "2026-12-02T16:19:11.152Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Fushigi no Umi no Nadia (J) [!].ips",
+   "rozmiar": 15121,
+   "sha256": "0a57b9d54f425886c2272a5a8deebe7f0b38fbb6b81bf3efeb40cf9802ae714c",
+   "werdykt": "🟢"
+  },
+  "u:e121de62410f": {
+   "gra": "G.I. Joe [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/g-i-joe/",
+   "sprawdzono": "2026-12-02T16:19:16.130Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "G.I. Joe (U) [!].ips",
+   "rozmiar": 8309,
+   "sha256": "a5207010f5b3d3f7ecb39c6bdb14df0cb747ac43772583c01b9fdba84ab59275",
+   "werdykt": "🟢"
+  },
+  "u:aa2f45527ba5": {
+   "gra": "Gabriel Knight: Grzechy Ojców 2014 (GOG) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grzechy-ojcow-gog/",
+   "sprawdzono": "2026-12-02T16:19:21.037Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Grzechy_Ojcow_GOG.zip",
+   "rozmiar": 47959476,
+   "sha256": "f124fd5aa5decf59dafb920aabf96504841bc503dafee63783d89b1e351636be",
+   "werdykt": "🟢"
+  },
+  "u:d8eb268f8818": {
+   "gra": "Gabriel Knight: Grzechy Ojców 2014 (Steam) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grzechy-ojcow-steam/",
+   "sprawdzono": "2026-12-02T16:20:07.053Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Grzechy_Ojcow_Steam.zip",
+   "rozmiar": 47962285,
+   "sha256": "9e1b64cca2da5851affd623990ef134e6ab9569a03273063369f39280510fb4f",
+   "werdykt": "🟢"
   }
  }
 }
