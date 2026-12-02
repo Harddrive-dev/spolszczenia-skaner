@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.0 (2.12.2026)";
+const WERSJA = "1.0.1 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -363,7 +363,8 @@ function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s
 
 // ---------- wyniki na stronę: skan-pc.json w repozytorium spolszczenia-skaner ----------
 async function gh(metoda, sciezka, body) {
-  const r = await fetch(`https://api.github.com/repos/${REPO}/${sciezka}`, { method: metoda, headers: { authorization: `Bearer ${KLUCZ}`, "user-agent": UA, accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", ...(body ? { "content-type": "application/json" } : {}) },
+  const r = await fetch(`https://api.github.com/repos/${REPO}${sciezka ? "/" + sciezka : ""}`, {   // bez „/” na końcu – inaczej GitHub odpowiada 404
+    method: metoda, headers: { authorization: `Bearer ${KLUCZ}`, "user-agent": UA, accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", ...(body ? { "content-type": "application/json" } : {}) },
     body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(120000) });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(`GitHub ${r.status}: ${d.message || ""}`.trim()); e.status = r.status; throw e; }
