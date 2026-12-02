@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.0.4 (2.12.2026)";
+const WERSJA = "1.1.0 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -367,6 +367,71 @@ async function praca() {
 }
 function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s.bavail * s.bsize; } catch { return 0; } }
 
+// ---------- (2.12) „Przeskanuj kopię”: pliki z dysku jeszcze raz (świeże bazy ClamAV i Defendera), bez pobierania ----------
+// Bierze każde spolszczenie, które ma wynik na stronie i swoje pliki w kopii (ta sama wersja i link), skanuje je od nowa
+// i wysyła świeże wyniki (nowa data „Sprawdzono”). Plików nie rusza – tylko czyta. Raz w miesiącu okno przypomina.
+function doPrzeskanu() {
+  const l = [];
+  for (const [k, w] of Object.entries(ST.pc.pliki)) {
+    if (!w || !w.werdykt || w.werdykt === "✗") continue;
+    const v = (ST.kopia.wpisy[k]?.wersje || []).slice().reverse().find(x => x.url === w.url && x.wersja === w.wersja && !x.brakPlikow);
+    if (v && (v.pliki || []).length) l.push({ k, w, v });
+  }
+  return l;
+}
+function listaPrzeskanu() {
+  if (ST.dziala) throw new Error("najpierw zatrzymaj pobieranie (⏸ Zatrzymaj) – skan kopii i pobieranie nie mogą iść naraz");
+  if (!folderKopii()) throw new Error("nie wybrano folderu kopii");
+  if (ST.clam.stan !== "ok" && ST.defender.stan !== "ok") throw new Error("poczekaj, aż ClamAV albo Defender będzie gotowy");
+  const lista = doPrzeskanu(); if (!lista.length) throw new Error("w kopii nie ma jeszcze nic do sprawdzenia");
+  return lista;
+}
+async function przeskanujKopie(lista) {
+  ST.dziala = true; ST.stop = false;
+  ST.przeskan = { razem: lista.length, zrobione: 0, zmiany: 0, brak: 0, start: Date.now() };
+  log(`Skan kopii: ${lista.length} spolszczeń z dysku – ClamAV${ST.defender.stan === "ok" ? " + Microsoft Defender" : ""} + skrypty (świeże bazy wirusów).`);
+  let calosc = false;
+  try {
+    for (const { k, w, v } of lista) {
+      if (ST.stop) break;
+      const dir = path.join(folderKopii(), v.folder), pliki = v.pliki.map(f => ({ ...f, sciezka: path.join(dir, f.nazwa) }));
+      ST.praca = { klucz: k, gra: w.gra, autor: w.autor, etap: `Skan kopii ${ST.przeskan.zrobione + 1} / ${ST.przeskan.razem}: ClamAV…`, bajty: 0, start: Date.now() };
+      if (!pliki.every(f => fs.existsSync(f.sciezka))) { v.brakPlikow = true; ST.przeskan.brak++; ST.przeskan.zrobione++; log(`✗ ${w.gra}: brak plików w kopii – pobiorę jeszcze raz przy „Start”.`, "uw"); continue; }
+      const n = { ...w, sprawdzono: teraz() };
+      const clamy = [];
+      for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanuj(f.sciezka) : { wynik: "brak" });
+      n.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
+      if (n.clam?.wynik === "brak") delete n.clam;
+      ST.praca.etap = `Skan kopii ${ST.przeskan.zrobione + 1} / ${ST.przeskan.razem}: Microsoft Defender…`;
+      const d = await defender(dir); if (d.wynik !== "brak") n.defender = d; else delete n.defender;
+      const cz = { znalezione: [], opis: [] };
+      for (const f of pliki) {
+        try { const c = S.czujnik(f.sciezka, path.basename(f.nazwa)); for (const z of c.znalezione) if (!cz.znalezione.some(y => y.opis === z.opis)) cz.znalezione.push(z); cz.opis.push(...c.opis); if (c.haslo) cz.haslo = true; }
+        catch { cz.znalezione.push({ poziom: "yel", opis: `nie udało się zajrzeć do ${path.basename(f.nazwa)}` }); }
+      }
+      cz.opis = [...new Set(cz.opis)]; n.czujnik = cz;
+      delete n.blad; n.werdykt = werdyktPc(n);
+      if (n.werdykt === "✗") { ST.przeskan.zrobione++; log(`✗ ${w.gra}: antywirusy nie zadziałały – zostaje poprzedni wynik.`, "uw"); continue; }
+      if (n.werdykt !== w.werdykt) {
+        ST.przeskan.zmiany++;
+        const zn = [n.clam?.nazwa, n.defender?.nazwa].filter(Boolean).join(", ");
+        log(`${w.werdykt} → ${n.werdykt} ${w.gra}: ${w.plik}${zn ? " – wykryto: " + zn : ""}`, n.werdykt === "🔴" ? "zl" : n.werdykt === "🟡" ? "uw" : "ok");
+      }
+      ST.pc.pliki[k] = n; v.werdykt = n.werdykt; ST.doWyslania++; ST.przeskan.zrobione++;
+      if (ST.przeskan.zrobione % 20 === 0) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); }
+      if (ST.doWyslania >= 100) await wyslijWyniki();
+    }
+    calosc = !ST.stop;
+  } finally {
+    ST.praca = null; zapiszJson(PLIK_PC, ST.pc); zapiszKopie();
+    const p = ST.przeskan;
+    if (calosc) { UST.przeskan = teraz(); zapiszUst(); }
+    log(`${calosc ? "Skan kopii gotowy" : "Skan kopii zatrzymany"}: sprawdzono ${p.zrobione} z ${p.razem}` + (p.zmiany ? `, zmiana wyniku: ${p.zmiany}` : ", bez zmian w wynikach") + (p.brak ? `, brak plików: ${p.brak}` : "") + ".", calosc ? "ok" : "");
+    ST.przeskan = null; ST.dziala = false;
+    await wyslijWyniki();
+  }
+}
+
 // ---------- wyniki na stronę: skan-pc.json w repozytorium spolszczenia-skaner ----------
 async function gh(metoda, sciezka, body) {
   const r = await fetch(`https://api.github.com/repos/${REPO}${sciezka ? "/" + sciezka : ""}`, {   // bez „/” na końcu – inaczej GitHub odpowiada 404
@@ -471,7 +536,7 @@ function podsumowanie() {
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
-    clam: ST.clam, defender: ST.defender, github: ST.github, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano,
+    clam: ST.clam, defender: ST.defender, github: ST.github, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
@@ -511,6 +576,7 @@ const serwer = http.createServer(async (q, r) => {
       }
       case "start": praca(); return odp(r, 200, { ok: true });
       case "stop": ST.stop = true; log("Zatrzymuję po bieżącym pliku…"); return odp(r, 200, { ok: true });
+      case "przeskanuj": { const l = listaPrzeskanu(); przeskanujKopie(l).catch(e => log("Skan kopii: " + (e.message || e), "zl")); return odp(r, 200, { ok: true, ile: l.length }); }
       case "folder": {
         const f = path.resolve(String(B.sciezka || "").trim()); if (!B.sciezka) throw new Error("podaj folder");
         if (ST.dziala) throw new Error("najpierw zatrzymaj pobieranie");

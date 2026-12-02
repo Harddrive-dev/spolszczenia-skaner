@@ -73,6 +73,7 @@ td.ak button{margin-left:6px}
 .log i{color:var(--mut);font-style:normal}
 .blad{color:var(--zl);margin-top:6px;font-size:13.5px}
 .ok-t{color:var(--ok);margin-top:6px;font-size:13.5px}
+.skinf{margin-top:8px;font-size:13.5px;color:var(--mut)}.skinf.przyp{color:var(--tx);padding:9px 12px;border:1px solid var(--uw);border-radius:12px;background:rgba(242,193,78,.08)}
 details summary{cursor:pointer;color:var(--acc)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:9}
 .modal .karta{max-width:640px;width:calc(100% - 40px)}
@@ -104,10 +105,11 @@ details summary{cursor:pointer;color:var(--acc)}
         <div><b id="lGB">–</b><span>zajmuje kopia</span></div>
         <div><b id="lUw">–</b><span>🔴 / 🟡 do sprawdzenia</span></div>
       </div>
-      <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button></div>
+      <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button> <button id="bSkan" title="Sprawdza jeszcze raz pliki, które już są w kopii (świeże bazy wirusów) – bez pobierania. Wyniki idą na stronę.">🔄 Przeskanuj kopię</button></div>
     </div>
     <div class="pasek"><i id="pasek" style="width:0"></i></div>
     <small style="color:var(--mut)" id="tPasek"></small>
+    <div id="skanInfo" class="skinf"></div>
     <div class="teraz" id="teraz" hidden><div class="spn"></div><div><b id="tGra"></b><div style="color:var(--mut);font-size:13.5px" id="tEtap"></div></div></div>
   </div>
 
@@ -201,10 +203,17 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   narz("kKop","tKop",s.kopia?{stan:s.wolne<5*1073741824?"blad":"ok",opis:s.kopia+" · wolne "+rozm(s.wolne)}:{stan:"brak",opis:"nie wybrano"});
   $("lKopia").textContent=(ile.kopia||0)+" / "+p.razem;$("lCzeka").textContent=ile.czeka||0;$("lReczne").textContent=(ile.reczne||0)+(ile.duze?" + "+ile.duze+" duże":"");
   $("lGB").textContent=rozm(p.wKopiiBajty);$("lUw").textContent=p.zagrozenia+" / "+p.uwagi;
-  $("pasek").style.width=(p.razem?Math.round((ile.kopia||0)/p.razem*100):0)+"%";
-  $("tPasek").textContent=s.lista.blad?"Uwaga: "+s.lista.blad:(s.lista.ile?"Lista: "+s.lista.ile+" spolszczeń":"Pobieram listę spolszczeń…");
+  var sk=s.przeskan;
+  $("pasek").style.width=(sk?Math.round(sk.zrobione/Math.max(1,sk.razem)*100):(p.razem?Math.round((ile.kopia||0)/p.razem*100):0))+"%";
+  $("tPasek").textContent=sk?"Skan kopii: "+sk.zrobione+" / "+sk.razem+(sk.zmiany?" · zmiana wyniku: "+sk.zmiany:" · bez zmian w wynikach")+(sk.brak?" · brak plików: "+sk.brak:""):(s.lista.blad?"Uwaga: "+s.lista.blad:(s.lista.ile?"Lista: "+s.lista.ile+" spolszczeń":"Pobieram listę spolszczeń…"));
+  var dni=s.ostatniPrzeskan?Math.floor((Date.now()-Date.parse(s.ostatniPrzeskan))/864e5):null,min=Math.max(1,Math.round(s.doPrzeskanu*4/60));
+  var si=sk?"":s.ostatniPrzeskan?"Ostatni pełny skan kopii: "+new Date(s.ostatniPrzeskan).toLocaleDateString("pl-PL")+(dni===0?" (dziś)":dni===1?" (wczoraj)":" ("+dni+" dni temu)"):(s.doPrzeskanu?"Pełnego skanu kopii jeszcze nie było.":"");
+  var przyp=!sk&&s.doPrzeskanu>0&&(dni===null||dni>=30);
+  if(przyp)si="🔔 "+(dni===null?"Pełnego skanu kopii jeszcze nie było":"Od ostatniego skanu kopii minęło "+dni+" dni")+" – kliknij „🔄 Przeskanuj kopię” ("+s.doPrzeskanu+" spolszczeń, ok. "+(min>=60?Math.round(min/6)/10+" godz.":min+" min")+"). Antywirusy mają już nowe bazy wirusów.";
+  $("skanInfo").textContent=si;$("skanInfo").className="skinf"+(przyp?" przyp":"");
+  $("bSkan").disabled=s.dziala||!s.doPrzeskanu;$("bSkan").textContent=sk?"🔄 Skanuję kopię…":"🔄 Przeskanuj kopię";
   $("bStart").disabled=s.dziala||!s.kopia||!s.lista.ile;$("bStop").disabled=!s.dziala||s.stop;
-  $("bStart").textContent=s.dziala?"⏳ Pracuję…":"▶ Start";
+  $("bStart").textContent=s.dziala&&!s.przeskan?"⏳ Pracuję…":"▶ Start";
   var pr=s.praca||(s.kopiowanie?{gra:"Kopiowanie na "+s.kopiowanie.cel,etap:s.kopiowanie.zrobione+" / "+s.kopiowanie.pliki+" plików · "+rozm(s.kopiowanie.bajty)+" z "+rozm(s.kopiowanie.razem)}:null);
   $("teraz").hidden=!pr;if(pr){$("tGra").textContent=pr.gra+(pr.autor?" · "+pr.autor:"");$("tEtap").textContent=pr.etap+(pr.bajty?" · "+rozm(pr.bajty):"")}
   var r=s.reczne;$("czek").hidden=!r;
@@ -245,6 +254,7 @@ function alertowo(t){var d=document.createElement("div");d.className="modal";d.i
 document.addEventListener("change",function(e){if(e.target.dataset.pl!==undefined){ZAZN[e.target.dataset.pl]=e.target.checked;if(STAN)rysujStan(STAN)}});
 $("bStart").onclick=function(){api("start",{}).then(odswiez)};
 $("bStop").onclick=function(){api("stop",{}).then(odswiez)};
+$("bSkan").onclick=function(){var b=this;b.disabled=true;api("przeskanuj",{}).then(odswiez).catch(function(x){alertowo(x.message)})};
 $("bKoniec").onclick=function(){if(confirm("Zamknąć program? (pobieranie zatrzyma się, zrobione pliki zostają)"))api("koniec",{}).then(function(){document.body.innerHTML='<p style="padding:40px;font-size:18px">Program zamknięty. Możesz zamknąć tę kartę.</p>'})};
 function zapiszFolder(i,m){api("folder",{sciezka:$(i).value}).then(function(){msg(m,"Zapisano.",true);$("mStart").hidden=true;odswiez();rysujListe()}).catch(function(x){msg(m,x.message)})}
 $("bFolder").onclick=function(){zapiszFolder("iFolder","mFolder")};$("bFolder2").onclick=function(){zapiszFolder("iFolder2","mFolder2")};
