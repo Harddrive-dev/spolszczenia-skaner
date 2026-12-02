@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.0.2 (2.12.2026)";
+const WERSJA = "1.0.3 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -47,7 +47,7 @@ const ST = {
   chmura: {},                                                // wyniki skanera w chmurze (skan-wyniki.json) – podpowiedź, co trzeba robić ręcznie
   pc: czytajJson(PLIK_PC, { pliki: {} }),                    // wyniki z tego komputera
   kopia: { wpisy: {}, proby: {} },                          // indeks kopii (kopia.json w folderze kopii)
-  dziala: false, stop: false, praca: null, sesja: new Set(),
+  dziala: false, stop: false, praca: null, sesja: new Set(), pilne: [],   // pilne = „Pobierz teraz” (na początek kolejki)
   reczne: null,                                              // { klucz, od, pliki: { nazwa: { rozmiar, stabilny } } }
   clam: { stan: "przygotowanie", opis: "Czekam…" }, defender: { stan: "?", opis: "" }, github: { stan: "?", opis: "" },
   kopiowanie: null, log: [], doWyslania: 0, wyslano: 0, ostatnieWyslanie: 0,
@@ -343,7 +343,13 @@ async function defenderOstatnie() {
 }
 
 // ---------- praca: po kolei wszystko, co da się pobrać automatycznie ----------
-function nastepny() { return ST.lista.find(p => stan(p) === "czeka"); }
+function nastepny() {
+  while (ST.pilne.length) {                                  // (2.12) najpierw to, co kliknięto „Pobierz teraz”
+    const p = ST.lista.find(x => x.klucz === ST.pilne[0]); ST.pilne.shift();
+    if (p && stan(p) !== "kopia" && stan(p) !== "praca") return p;
+  }
+  return ST.lista.find(p => stan(p) === "czeka");
+}
 async function praca() {
   if (ST.dziala) return; if (!folderKopii()) { log("Najpierw wybierz folder kopii.", "uw"); return; }
   ST.dziala = true; ST.stop = false; log("Start: pobieram i sprawdzam po kolei.");
@@ -461,7 +467,7 @@ function podsumowanie() {
   return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi };
 }
 function stanOkna() {
-  return { wersja: WERSJA, kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
+  return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
     clam: ST.clam, defender: ST.defender, github: ST.github, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
@@ -480,7 +486,8 @@ const serwer = http.createServer(async (q, r) => {
     // tylko ten komputer i tylko nasze okno (losowy klucz w adresie) – inne strony w przeglądarce nie mogą tu nic kliknąć
     if (!/^(127\.0\.0\.1|localhost):\d+$/.test(q.headers.host || "")) return odp(r, 403, { blad: "zły adres" });
     if (u.pathname === "/" || u.pathname === "/index.html") {
-      if (u.searchParams.get("t") !== TOKEN) { r.writeHead(403, { "content-type": "text/html; charset=utf-8" }); return r.end("<p style='font:16px sans-serif'>Otwórz program przez <b>Uruchom.bat</b> – okno otworzy się samo.</p>"); }
+      // (2.12) okno pod stałym adresem http://127.0.0.1:47123 (do zakładek). Klucz okna jest w środku strony – inne strony w przeglądarce
+      // nie mogą jej odczytać (brak CORS), a adres musi być 127.0.0.1/localhost (sprawdzone wyżej), więc polecenia dalej wysyła tylko to okno.
       const html = fs.readFileSync(path.join(KAT, "okno.html"), "utf8").replace("__TOKEN__", TOKEN);
       r.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "content-security-policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'" });
       return r.end(html);
@@ -540,6 +547,14 @@ const serwer = http.createServer(async (q, r) => {
         zrobJeden(p, { duzy: a === "duzy" }).then(() => wyslijWyniki());
         return odp(r, 200, { ok: true });
       }
+      case "teraz": {                                    // (2.12) „Pobierz teraz” – na początek kolejki, także w trakcie pracy
+        const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        delete ST.kopia.proby[p.klucz]; ST.sesja.delete(p.klucz); zapiszKopie();
+        ST.pilne = [p.klucz, ...ST.pilne.filter(k => k !== p.klucz)];
+        log(ST.dziala ? `„${p.gra}” – pobiorę jako następne.` : `Pobieram „${p.gra}”…`);
+        if (!ST.dziala) praca();
+        return odp(r, 200, { ok: true, kolejka: ST.pilne.length });
+      }
       case "recznie": {                                  // „pobiorę sam” – przenieś na listę ręcznych
         const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
         ST.kopia.proby[p.klucz] = { ...(ST.kopia.proby[p.klucz] || {}), url: p.link, wersja: p.wersja, blad: ST.kopia.proby[p.klucz]?.blad || "pobiorę sam", recznie: true, kiedy: teraz() }; zapiszKopie();
@@ -581,7 +596,7 @@ process.on("SIGINT", koniec);
 
 // ---------- start ----------
 serwer.listen(PORT, "127.0.0.1", async () => {
-  const adres = `http://127.0.0.1:${PORT}/?t=${TOKEN}`;
+  const adres = `http://127.0.0.1:${PORT}/`;
   console.log(`\n  GryPoPolsku – Kopia i skaner spolszczeń ${WERSJA}\n  Okno programu: ${adres}\n  (nie zamykaj tego czarnego okna – to silnik programu)\n`);
   if (WIN && !process.env.GP_BEZ_OKNA) spawn("explorer.exe", [adres], { detached: true, stdio: "ignore" }).unref();
   wczytajKopie(); if (folderKopii()) sprawdzPliki();
@@ -594,4 +609,11 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   ]);
   log("Program gotowy." + (folderKopii() ? " Kliknij „Start”, żeby pobierać." : " Wybierz folder kopii."), "ok");
 });
-serwer.on("error", e => { console.error(e.code === "EADDRINUSE" ? `Program już działa (port ${PORT} zajęty) – zamknij drugie okno albo otwórz przeglądarkę na http://127.0.0.1:${PORT}` : e); process.exit(1); });
+serwer.on("error", e => {
+  if (e.code === "EADDRINUSE") {                            // (2.12) program już działa – zamiast błędu otwórz jego okno
+    console.log(`\n  Program już działa – otwieram jego okno: http://127.0.0.1:${PORT}/\n  (to okienko możesz zamknąć)\n`);
+    if (WIN && !process.env.GP_BEZ_OKNA) spawn("explorer.exe", [`http://127.0.0.1:${PORT}/`], { detached: true, stdio: "ignore" }).unref();
+    setTimeout(() => process.exit(0), 1500); return;
+  }
+  console.error(e); process.exit(1);
+});
