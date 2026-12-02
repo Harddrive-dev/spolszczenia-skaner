@@ -2361,6 +2361,236 @@
    "rozmiar": 128780,
    "sha256": "3efdae4b04e8fa366ab0546baa9b1712c5e0d0a925f96b1070c23379cc6d2271",
    "werdykt": "🟢"
+  },
+  "u:373a42db7019": {
+   "gra": "Donald Duck Goin' Quackers [Game Boy / GBC]",
+   "autor": "aRPI",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/donald-duck-goin-quackers/",
+   "sprawdzono": "2026-12-02T15:45:34.075Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gbc_donald_duck.zip",
+   "rozmiar": 45382,
+   "sha256": "2e89b1d76f32bbb033c107ebaf8ca22f3e40ab62637aa527cd82d86beee10ef1",
+   "werdykt": "🟢"
+  },
+  "u:c14cc122f0da": {
+   "gra": "Donkey Kong 3 [Nintendo NES]",
+   "autor": "sparks",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/donkey-kong-3/",
+   "sprawdzono": "2026-12-02T15:45:39.203Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Donkey Kong 3 (JUE)[PL] .zip",
+   "rozmiar": 164,
+   "sha256": "aa54a2bd2191525a09404fe58ef0436771022911b28c30aef3ad54cdab70127d",
+   "werdykt": "🟢"
+  },
+  "u:10b62e1d7caf": {
+   "gra": "Doom [Sony PSX]",
+   "autor": "Gnapek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/doom/",
+   "sprawdzono": "2026-12-02T15:45:44.126Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "doom.zip",
+   "rozmiar": 2538,
+   "sha256": "3e4e29761555ce3b310ad8fc669aa76b2cc7ea2d7dae6aa6a4dd0267cbf11711",
+   "werdykt": "🟢"
+  },
+  "u:c9b2df242731": {
+   "gra": "Downtown – Nekketsu Koushin Kyoku – Soreyuke Daiundoukai [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/downtown-nekketsu-koushin-kyoku-soreyuke-daiundoukai/",
+   "sprawdzono": "2026-12-02T15:45:49.032Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Downtown - Nekketsu Koushin Kyoku - Soreyuke Daiundoukai (J).ips",
+   "rozmiar": 9029,
+   "sha256": "f8db9464f0934b34ca2f0d36fbc2b7b572fb1438ccf7d672129c8ee5896833fe",
+   "werdykt": "🟢"
+  },
+  "u:8fda2a8a45d8": {
+   "gra": "Dragon Age Początek Pieśń Leliany [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dragon-age-poczatek-piesn-leliany/",
+   "sprawdzono": "2026-12-02T15:45:53.936Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dragon_age_pie_leliany_-_spolszczenie_142_4.zip",
+   "rozmiar": 286327,
+   "sha256": "89be97b4c54d7382343c7e4a7fdf60284c3e67238961283e5fcca503c420bcbc",
+   "werdykt": "🟢"
+  },
+  "u:a78b17412202": {
+   "gra": "Dragon Ball Advanced Adventure [Game Boy Advance]",
+   "autor": "BezNazwy i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dragon-ball-advanced-adventure/",
+   "sprawdzono": "2026-12-02T15:46:00.113Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DBAA[T+Pol1.0_BezNazwy].rar",
+   "rozmiar": 166903,
+   "sha256": "c922c744d668e26cad58a266fc506cadd13c067640521fa165f049f7e20e521d",
+   "werdykt": "🟢"
+  },
+  "u:57a26bdab7b2": {
+   "gra": "Dragon Ball Legacy of Goku [Game Boy Advance]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dragon-ball-legacy-of-goku/",
+   "sprawdzono": "2026-12-02T15:46:05.569Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "0434 - Dragon Ball Z - The Legacy of Goku (U).ips",
+   "rozmiar": 49170,
+   "sha256": "288086aa453134887e1435c5572458dde9ecde726f2e5bcaf515a5d6b71c19ce",
+   "werdykt": "🟢"
+  },
+  "u:182673f82069": {
+   "gra": "Dragon Ball Z: Legend of the Super Saiyan [Nintendo SNES]",
+   "autor": "cin25",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dragon-ball-z-legend-of-the-super-saiyan/",
+   "sprawdzono": "2026-12-02T15:46:10.523Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dbz_loss_pl.rar",
+   "rozmiar": 14122,
+   "sha256": "bcded4cfaf3fa67f6a5e1edd70d6041fb8dbdcb0d6eca2aaa09dbb0ac885675f",
+   "werdykt": "🟢"
+  },
+  "u:6d99cfbc851a": {
+   "gra": "Dragon's Dogma: Dark Arisen [PC]",
+   "autor": "mateu990 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dragons-dogma-dark-arisen/",
+   "sprawdzono": "2026-12-02T15:46:15.603Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ddda-spolszczenie-12.zip",
+   "rozmiar": 170311883,
+   "sha256": "d7a221632ea6b8b34ae216332a6ce305a05d1d7f620370869226602a76961dd0",
+   "werdykt": "🟢"
+  },
+  "u:64b435a21ec4": {
+   "gra": "Drawn 2: Dark Flight [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/drawn-2-dark-flight/",
+   "sprawdzono": "2026-12-02T15:47:21.858Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "D2PL.zip",
+   "rozmiar": 6519790,
+   "sha256": "7ad1093a0cca5b1baa0de95c123f7353f70d020657eca95bf205bc94a1e945ed",
+   "werdykt": "🟢"
   }
  }
 }
