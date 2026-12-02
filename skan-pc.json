@@ -13891,6 +13891,240 @@
    "rozmiar": 231727,
    "sha256": "b7fd31b4ca7291d7aded971db3c9a42a3737bb5e2d8d5ec2a901611ab40aa884",
    "werdykt": "🟢"
+  },
+  "u:11e765c27439": {
+   "gra": "Magic: The Gathering – Duels of the Planeswalkers 2013 [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2103",
+   "sprawdzono": "2026-12-02T19:35:23.605Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Magic2013PL_Wersja_instalcyjna.zip",
+   "rozmiar": 58844418,
+   "sha256": "c0ba2f73c09d99d05148dc0962795748cb31f9eef645bb687206cdcd8a1e09d9",
+   "werdykt": "🟢"
+  },
+  "u:fa334a4e28b7": {
+   "gra": "Magic: The Gathering – Duels of the Planeswalkers 2014 [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2431",
+   "sprawdzono": "2026-12-02T19:36:02.530Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Magic2014PL_Wersja_instalcyjna.zip",
+   "rozmiar": 5280895,
+   "sha256": "47184cd6a7f5a1680454e12b145632126d493924e521c09caa2939bae32ead04",
+   "werdykt": "🟢"
+  },
+  "u:918192a24bd1": {
+   "gra": "Gunspell [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2902",
+   "sprawdzono": "2026-12-02T19:36:13.328Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Gunspell_SE_PC.zip",
+   "rozmiar": 86845158,
+   "sha256": "b1a3da54964d18ca4a3525f1a3ad851287b02c45bb5620b10226212b0ae1489b",
+   "werdykt": "🟢"
+  },
+  "u:9a10692aeabd": {
+   "gra": "Back to Bed [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2895",
+   "sprawdzono": "2026-12-02T19:37:11.499Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (13) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "backtobed_pl_free.zip",
+   "rozmiar": 40046747,
+   "sha256": "29cace2a0eac1f2c6c6c8d922b29d922eee8a0e722ffcdaf8848dc8fbcddac19",
+   "werdykt": "🟢"
+  },
+  "u:5f20c5898db3": {
+   "gra": "Basement [PC]",
+   "autor": "Magister",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2822",
+   "sprawdzono": "2026-12-02T19:38:00.201Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Basement v.1.1.rar",
+   "rozmiar": 26590,
+   "sha256": "bde1b4441c6d542c9c1fb001a9c64d7da9e924206a502627ed509b8a1363a711",
+   "werdykt": "🟢"
+  },
+  "u:7aceecc8eb1a": {
+   "gra": "Rock of Ages [PC]",
+   "autor": "seraf5",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1715",
+   "sprawdzono": "2026-12-02T19:38:05.072Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie v.0.50.rar",
+   "rozmiar": 13232,
+   "sha256": "0533d91ad54df8f537a9c2d6f653dec49a0d1c29ad615de6bb9149ebf71f06f5",
+   "werdykt": "🟢"
+  },
+  "u:462655f7d22f": {
+   "gra": "Gunfighter: The Legend of Jesse James [Sony PSX]",
+   "autor": "freefall",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2784",
+   "sprawdzono": "2026-12-02T19:38:10.037Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gunfighter.zip",
+   "rozmiar": 40171,
+   "sha256": "7aa1f43a4f82559a91696e2a34b4032e4381d04c0401f0e83c04e5b263dd6d3f",
+   "werdykt": "🟢"
+  },
+  "u:d08110a252b6": {
+   "gra": "Titan Souls [PC]",
+   "autor": "Aleksander Wielki",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2775",
+   "sprawdzono": "2026-12-02T19:38:14.918Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Titan_Souls_Spolszczenie.rar",
+   "rozmiar": 25024,
+   "sha256": "bf4257334fbe79b51afa645e1f95520c1ee0096f0f3462fa35b6d3a3ae73ac5a",
+   "werdykt": "🟢"
+  },
+  "u:2e3774110528": {
+   "gra": "Sniper Elite: Nazi Zombie Army [PC]",
+   "autor": "ArtekXDPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2503",
+   "sprawdzono": "2026-12-02T19:38:19.801Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Sniper Elite - Nazi Zombie Army - Spolszczenie (fix).rar",
+   "rozmiar": 71760,
+   "sha256": "b4246ecf1465538b6a0e3db661b8a201170063b46a09894556ad967fe8149d80",
+   "werdykt": "🟢"
+  },
+  "u:b6b0f99eaecf": {
+   "gra": "Zombie Shooter [PC]",
+   "autor": "ArtekXDPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2405",
+   "sprawdzono": "2026-12-02T19:38:24.730Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Zombie Shooter - Spolszczenie.rar",
+   "rozmiar": 18600,
+   "sha256": "ca4d73f39a75944ce9a8186fe7c790272cfafea68c0866486ef3f6cd1b922401",
+   "werdykt": "🟢"
   }
  }
 }
