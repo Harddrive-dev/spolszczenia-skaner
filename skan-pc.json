@@ -14357,6 +14357,242 @@
    "rozmiar": 2170,
    "sha256": "119401e65e163f32763b138e95b806c7670675f3aecef57befbeac0d16713a62",
    "werdykt": "🟢"
+  },
+  "u:d9a376bde767": {
+   "gra": "Prehistorik Man [Game Boy Advance]",
+   "autor": "sake12",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=814",
+   "sprawdzono": "2026-12-02T19:40:12.847Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "0146 - PM(E)(Venom)[PL].ups.zip",
+   "rozmiar": 12422,
+   "sha256": "746e5d4140d19d08bcd9cfd6ef09896b4e2a89cb8f80b486e64e3d66650e1a5a",
+   "werdykt": "🟢"
+  },
+  "u:69b6786873b6": {
+   "gra": "Homura Hime [PC]",
+   "autor": "Kayber",
+   "wersja": "1.1",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4976#p49648",
+   "sprawdzono": "2026-12-02T19:40:18.031Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "HomuraHime_Spolszczenie_v1.1_by_Kayber.exe",
+   "rozmiar": 4572630,
+   "sha256": "791cb879e130c4f3b317780e065663b133efe66aec30ac61fddb5299ebaf504e",
+   "werdykt": "🟢"
+  },
+  "u:4f2a677e7584": {
+   "gra": "Twin Mirror [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/twin-mirror",
+   "sprawdzono": "2026-12-02T19:40:40.078Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Twin-Mirror-PL-v1.0.zip",
+   "rozmiar": 799557,
+   "sha256": "f975278ae6eed715177233b570026b5ccf28d7b241636200222fc411d70663cd",
+   "werdykt": "🟢"
+  },
+  "u:39c6e56a7096": {
+   "gra": "Forsaken Remastered [PC]",
+   "autor": "SneakiestDuke68, Mr.Blue Phantom",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/11G416zrCPpHJgB7OJy-8wHgWBVhHMBKN/view",
+   "sprawdzono": "2026-12-02T19:40:45.762Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Forsaken_PL.7z",
+   "rozmiar": 260446639,
+   "sha256": "ec35b02b62b0cede144c0a458c65433fa625b8dea8b5cca3df65d55e13930433",
+   "werdykt": "🟢"
+  },
+  "u:a5e974c5720a": {
+   "gra": "Crimson Moon [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/crimson-moon",
+   "sprawdzono": "2026-12-02T19:43:04.533Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Crimson-Moon-PL-v1.0.zip",
+   "rozmiar": 2204013,
+   "sha256": "162f38fa6530f4341e011b17e3447ceee1b4af531b68171844f236a2bbf1f477",
+   "werdykt": "🟢"
+  },
+  "u:8dc3703f4319": {
+   "gra": "Life is Strange Remastered [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/life-is-strange-remastered/LiS-Remastered-Spolszczenie.zip",
+   "sprawdzono": "2026-12-02T19:43:11.385Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "LiS-Remastered-Spolszczenie.zip",
+   "rozmiar": 12316566,
+   "sha256": "241aa6c71b9026cf1f80888144c08de4b71fd8e2dc03ad1c8578cd1bb7c53278",
+   "werdykt": "🟢"
+  },
+  "u:afc5cc2222ab": {
+   "gra": "The Path Into The Abyss (demo) [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
+   "sprawdzono": "2026-12-02T19:43:20.363Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.0.zip",
+   "rozmiar": 151942,
+   "sha256": "0ae459718b41215e1770af7f31abb8dccc9a803f52c38886012c60c5579f7776",
+   "werdykt": "🟢"
+  },
+  "u:a25d29aa39ea": {
+   "gra": "The First Berserker: Khazan [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-first-berserker-khazan",
+   "sprawdzono": "2026-12-02T19:43:25.467Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-The-First-Berserker-Khazan-PL-v1.0.zip",
+   "rozmiar": 8016455,
+   "sha256": "1ed827b981c1ca9e95b68efb71e63b37aef80331b8da5cb0adea276b19f528e8",
+   "werdykt": "🟢"
+  },
+  "u:d1a3a036c4c3": {
+   "gra": "Remnant II [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/remnant-2",
+   "sprawdzono": "2026-12-02T19:43:35.088Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Remnant-II-PL-v1.0.zip",
+   "rozmiar": 4070791,
+   "sha256": "da50903cbe5ac3f143087daaa3a77e704434a879dc47eb3dc19658a0d7733439",
+   "werdykt": "🟢"
+  },
+  "u:f404cf7109d8": {
+   "gra": "Tales of Phantasia: Narikiri Dungeon X [Sony PSP]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.3.6",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4923",
+   "sprawdzono": "2026-12-02T19:43:42.909Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Tales_of_Phantasia_NX_Cross_PL_v1.3.6.zip",
+   "rozmiar": 89602831,
+   "sha256": "f77f853aef611938eadc3a12d136d7abbbe2b560ce6b4216b936963df9f997d9",
+   "werdykt": "🟢"
   }
  }
 }
