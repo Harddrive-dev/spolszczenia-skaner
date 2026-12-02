@@ -1881,6 +1881,246 @@
    "rozmiar": 3140,
    "sha256": "e3de3b9d6b1eb6d49408adfa62bf51799e799cf1fb442b519b9196cd10c3c61e",
    "werdykt": "🟢"
+  },
+  "u:90c5f1a7bb73": {
+   "gra": "Dave Mirra 2 Freestyle BMX [Game Boy Advance]",
+   "autor": "sparks",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dave-mirra-2-freestyle-bmx/",
+   "sprawdzono": "2026-12-02T15:39:28.426Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dmfbmx2.rar",
+   "rozmiar": 5441,
+   "sha256": "6083cc3adeb87da9d0fc01822cacab37aa69ae0f8e27b217729ce63973531d9f",
+   "werdykt": "🟢"
+  },
+  "u:aa1ec0e8ca17": {
+   "gra": "Day of the Tentacle [PC]",
+   "autor": "Machiner i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/day-of-the-tentacle/",
+   "sprawdzono": "2026-12-02T15:39:33.427Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "dott_pl_v10.zip",
+   "rozmiar": 815749,
+   "sha256": "8c86198bbbf8a09b67aeacb57d7b94f0671871aa5b6873d0c2b771951027b01b",
+   "werdykt": "🟢"
+  },
+  "u:01e3115d5dc4": {
+   "gra": "Dead City [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/dead-city-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:39:39.601Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dead_city_-_spolszczenie.rar",
+   "rozmiar": 2354678,
+   "sha256": "58b453d47f826a4442add77da151a3ca26dcb91de5f88aa3562e08f9651e448b",
+   "werdykt": "🟢"
+  },
+  "u:a9aff4b875cb": {
+   "gra": "Dead or Alive [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/psx-dead-or-alive-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:39:47.395Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dead_or_alive_spolszczenie_v1.0.zip",
+   "rozmiar": 132054,
+   "sha256": "c6ac148ee8779fd4b5753c443833494f60c354120044d30bf99e6bf6ac0e9369",
+   "werdykt": "🟢"
+  },
+  "u:15c27f6f688c": {
+   "gra": "Dead Space 2 [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dead-space-2/",
+   "sprawdzono": "2026-12-02T15:39:53.979Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DS2PL.7z",
+   "rozmiar": 42559456,
+   "sha256": "3bf12d3f772ffb9f170ac204ba305c902a932dc0d81cc3b8262a08d04357715f",
+   "werdykt": "🟢"
+  },
+  "u:91538e6c9df8": {
+   "gra": "Dead Space 3 [PC]",
+   "autor": "ffgriever i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dead-space-3/",
+   "sprawdzono": "2026-12-02T15:40:20.916Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ds3pl.exe",
+   "rozmiar": 1008018,
+   "sha256": "7c8b4718940f95b993a41db72a609e94aa813294718bb8c1e31e08aa68ef6e4c",
+   "werdykt": "🟢"
+  },
+  "u:ed3aa171aaf9": {
+   "gra": "Deadlight [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/deadlight/",
+   "sprawdzono": "2026-12-02T15:40:27.665Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Deadlight_PL.exe",
+   "rozmiar": 803302,
+   "sha256": "5ad3756cef8b8370b84309e467a82c4886e0c918f9ca607f6cc7a7c7d5ce0092",
+   "werdykt": "🟢"
+  },
+  "u:b23bf3772530": {
+   "gra": "Deadlight: Director's Cut [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/deadlight_dc/",
+   "sprawdzono": "2026-12-02T15:40:33.301Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Deadlight_DC_PL.exe",
+   "rozmiar": 601692,
+   "sha256": "e3beaceb559efbfdee0abb58ce9161935085c5803da4ea1b8f925a8cc84c8faf",
+   "werdykt": "🟢"
+  },
+  "u:df0e86e48690": {
+   "gra": "Deadpool [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/deadpool-spolszczenie-1-0/",
+   "sprawdzono": "2026-12-02T15:40:38.942Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Deadpool - spolszczenie v1.0.zip",
+   "rozmiar": 8413577,
+   "sha256": "3a6b69ce9be46ec79ab25840ac23b34dd0f6519d8a4a285541f06b47f3fce0ca",
+   "werdykt": "🟢"
+  },
+  "u:ea2d80da6168": {
+   "gra": "Dementium 2 [Nintendo NDS]",
+   "autor": "Cierpa",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dementium-2/",
+   "sprawdzono": "2026-12-02T15:40:51.538Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "d2pl.rar",
+   "rozmiar": 594508,
+   "sha256": "49d96a57aac67bb6160047fe22dbf7a765f47a3f92f61f177470f649e189e6e8",
+   "werdykt": "🟢"
   }
  }
 }
