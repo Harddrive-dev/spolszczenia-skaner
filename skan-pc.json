@@ -13419,6 +13419,238 @@
    "rozmiar": 3595625,
    "sha256": "946fe130c1053937136d149bd20688ccab2dc0c580133066fe0cabd0e06ee00d",
    "werdykt": "🟢"
+  },
+  "u:a875c5641b9a": {
+   "gra": "12 Labours of Hercules IV: Mother Nature [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2882",
+   "sprawdzono": "2026-12-02T19:29:09.165Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "12 Labours of Hercules IV Mother Nature PL.zip",
+   "rozmiar": 8317864,
+   "sha256": "dad96b9836eb2b26615ce894e6b8f59890b49f23245732417327a2a3b9bb8c10",
+   "werdykt": "🟢"
+  },
+  "u:c3c3394b70a1": {
+   "gra": "12 Labours of Hercules V: Kids of Hellas [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3021",
+   "sprawdzono": "2026-12-02T19:29:21.370Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "12 Labours of Hercules V Kids of Hellas PL.zip",
+   "rozmiar": 37035588,
+   "sha256": "f9c4e85187ea75c356e498a5733294b66f5ba37751a988f0741c0630095bac98",
+   "werdykt": "🟢"
+  },
+  "u:5e5d61d4e160": {
+   "gra": "Kids of Hellas: Back to Olympus [PC]",
+   "autor": "Marek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3820",
+   "sprawdzono": "2026-12-02T19:29:48.882Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Kids of Hellas Back to Olympus - wersja polska.rar",
+   "rozmiar": 1782619,
+   "sha256": "161d4d265c6bb808ecbed99a860988baa37fe906019a162ae3346d5248a09995",
+   "werdykt": "🟢"
+  },
+  "u:ded78e918cac": {
+   "gra": "Alicia Quatermain (części 1–3) [PC]",
+   "autor": "Marek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3818",
+   "sprawdzono": "2026-12-02T19:29:54.496Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Alicia Quatermain Secrets Of The Lost Treasures - wersja polska.rar",
+   "rozmiar": 1633833,
+   "sha256": "ec99754a4717ad175dac7b3e892984298890dae6a87372ea4369c6f7d8584592",
+   "werdykt": "🟢"
+  },
+  "u:b86170e2a5ad": {
+   "gra": "Aven Colony [PC]",
+   "autor": "Pawcio5021",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3755",
+   "sprawdzono": "2026-12-02T19:30:00.038Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Aven Colony spolszczenie_v. 1.0.7z",
+   "rozmiar": 262116,
+   "sha256": "1353378c153b6fd3ccb0e1eaa331eda1a799c1095cae760878f48bc9c4984043",
+   "werdykt": "🟢"
+  },
+  "u:99fafe2ada34": {
+   "gra": "Warhammer 40,000: Gladius – Relics of War [PC]",
+   "autor": "MartiusR",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3589",
+   "sprawdzono": "2026-12-02T19:30:11.465Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Gladius Relics of War Spolszczenie.zip",
+   "rozmiar": 916979,
+   "sha256": "add81660b5eba409e8ae12a35b46fe1a473cda086398a4e902aed8e31d96ef6c",
+   "werdykt": "🟢"
+  },
+  "u:edf5cf186571": {
+   "gra": "Gone Home [PC]",
+   "autor": "bemberg",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2238",
+   "sprawdzono": "2026-12-02T19:30:18.981Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "GoneHomePL.exe",
+   "rozmiar": 9231845,
+   "sha256": "221e68685daa19227ec529bd171d775b4a9a298c9279b303f7b909ef8e00a78f",
+   "werdykt": "🟢"
+  },
+  "u:389a9788bf61": {
+   "gra": "Silent Hill: Orphan [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/java-silent-hill-orphan-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T19:30:26.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Silent_Hill_Orphan_Spolszczenie_v1.0.zip",
+   "rozmiar": 63996,
+   "sha256": "061c0eed800d45f48db3aaacb024eb080f835f8c02fa41943f10d54b894b8f6a",
+   "werdykt": "🟢"
+  },
+  "u:ba1447331dba": {
+   "gra": "Tekken Mobile [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/java-tekken-mobile-spolszczenie-pl-dubbing/",
+   "sprawdzono": "2026-12-02T19:30:32.815Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tekken_Mobile_Java_spolszczenie_v1.0_PL_DUBBING.zip",
+   "rozmiar": 551113,
+   "sha256": "438f737984a57551200edc18ce7f30fa400f2c5e3db480d68ae3cdcd8b9bfb35",
+   "werdykt": "🟢"
+  },
+  "u:0265927b642e": {
+   "gra": "Crash Bandicoot: Mutant Island [Java (telefony)]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/crash-bandicoot-mutant-island-spolszczenie-download/",
+   "sprawdzono": "2026-12-02T19:30:39.593Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Crash_Bandicoot_Mutant_Island_spolszczenie_1.0.zip",
+   "rozmiar": 116381,
+   "sha256": "791fa40a7a7147c2fb5a50b4a0fdef7c9db9393fef680ae51946023c9809f571",
+   "werdykt": "🟢"
   }
  }
 }
