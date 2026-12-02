@@ -11799,6 +11799,29 @@
    "rozmiar": 293411,
    "sha256": "e3ed93fc0b48c743605ff484f0abdaf0b3afe2587438be89866ff0cadf3e755e",
    "werdykt": "🟢"
+  },
+  "u:ee3f9b019064": {
+   "gra": "Shantae [Game Boy / GBC]",
+   "autor": "Courtroom",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4655",
+   "sprawdzono": "2026-12-02T19:05:23.030Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ShantaePL-v2.zip",
+   "rozmiar": 34475,
+   "sha256": "1693339921cd3a7181765cd9ed8688f1d6667ffccda44508084f0539eee56b99",
+   "werdykt": "🟢"
   }
  }
 }
