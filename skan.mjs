@@ -35,7 +35,7 @@ let CZAS_POBIERANIA = 15 * 60000;
 // (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
 export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; }
 const spij = ms => new Promise(r => setTimeout(r, ms));
-const WERSJA_SKANERA = 17;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
+const WERSJA_SKANERA = 18;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
 
 // ---------- skąd wziąć sam plik ----------
