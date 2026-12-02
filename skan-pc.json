@@ -15081,6 +15081,282 @@
    "rozmiar": 69105958,
    "sha256": "14237cc61c74a620945788ca5bf022b2704e08e102c92c1d27e65f1e940645e5",
    "werdykt": "🟢"
+  },
+  "u:f9753f9a3273": {
+   "gra": "Pokémon FireRed [Game Boy Advance]",
+   "autor": "Voxar",
+   "wersja": "0.4",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=49963#p49963",
+   "sprawdzono": "2026-12-02T19:56:37.350Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "fr0.4pl.7z",
+   "rozmiar": 1243704,
+   "sha256": "5ac3cc9f5d6d448e5812fd0690b405d8baabd9b1b82efee56992160139a798e6",
+   "werdykt": "🟢"
+  },
+  "u:2ca045d01c72": {
+   "gra": "Jeż Mgiełka 2 Kłujący Kosmos / Туманный Ёж 2 Колючий Космос [PC]",
+   "autor": "Itami",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5029",
+   "sprawdzono": "2026-12-02T19:56:42.864Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "JeÅ¼ MgieÅka 2 Spolszczenie.zip",
+   "rozmiar": 389967113,
+   "sha256": "74bfdbd5f89b146dc32cf1dbc879b58518a99be107757bf18a06ff8b30934080",
+   "werdykt": "🟢"
+  },
+  "vet:across-the-obelisk": {
+   "gra": "Across the Obelisk",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/rrZ2yIJa#DmhArJDwVQTrdivr_dS-kw",
+   "sprawdzono": "2026-12-02T19:59:20.788Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "AcrossTheObelisk_V1.0_Vetix.zip",
+   "rozmiar": 15021374,
+   "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f",
+   "werdykt": "🟢"
+  },
+  "vet:amenti": {
+   "gra": "Amenti",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/3ngSWA6a#njjDa1kEd340FxRDsF7c0A",
+   "sprawdzono": "2026-12-02T19:59:35.713Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Amenti_V1.0_Vetix&Lisa_.zip",
+   "rozmiar": 1932142,
+   "sha256": "bc5913709fc2532714858938a613f63676942697dbb5bfea9833efd87741ca98",
+   "werdykt": "🟢"
+  },
+  "vet:aragami-2": {
+   "gra": "Aragami 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/W2JmRb7S#Mu19DgCozaAe9j0fiznKhw",
+   "sprawdzono": "2026-12-02T19:59:42.832Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Aragami2_V1.0_Vetix+Lisa_do_podmiany.zip, Aragami2_V1.0_Vetix+Lisa_instalator.zip)",
+   "rozmiar": 144908078,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Aragami2_V1.0_Vetix+Lisa_do_podmiany.zip",
+     "rozmiar": 98316124,
+     "sha256": "fc5cee5d0613e3a092004fb994109be1d418e766b910c03ed8432262a1dff737"
+    },
+    {
+     "nazwa": "Aragami2_V1.0_Vetix+Lisa_instalator.zip",
+     "rozmiar": 46591954,
+     "sha256": "a1673e3bed480f43ef1c52f93c6807015f765007d26d7a5a20192258a67e18a5"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:asterigos-curse-of-the-stars": {
+   "gra": "Asterigos: Curse of the Stars",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/KrhCmazC#lTJqX6JNfEAKuJRUapXXxw",
+   "sprawdzono": "2026-12-02T20:00:56.405Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Asterigos PL V1.2_Vetix.zip",
+   "rozmiar": 1321303,
+   "sha256": "79767dcd8be9da3f050b07dcef7482d32ea2170fbbedc7b972964295e2817ce8",
+   "werdykt": "🟢"
+  },
+  "vet:bleach-rebirth-of-souls": {
+   "gra": "BLEACH Rebirth Of Souls",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/ynglmQoZ#LyumKDfjjJT9bSe_ln_cKA",
+   "sprawdzono": "2026-12-02T20:01:01.269Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (BLEACHRebirthOfSouls_V1.0_Vetix_instalator.zip, BLEACHRebirthOfSouls_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 51416837,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BLEACHRebirthOfSouls_V1.0_Vetix_instalator.zip",
+     "rozmiar": 17500490,
+     "sha256": "5936eb7a169666ec18f51ff54c061c9e17e1e7e1eb1fd1de95ec79eb7ebe7555"
+    },
+    {
+     "nazwa": "BLEACHRebirthOfSouls_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 33916347,
+     "sha256": "81fc7ae2478101b10630b2cc13c9cccd4ea4a44321c43c0f159d1bce21f3761a"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:battlefleet-gothic-armada-2": {
+   "gra": "Battlefleet Gothic: Armada 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/a7YDGACC#ChLOxy7KXqnHMIiffTLNRQ",
+   "sprawdzono": "2026-12-02T20:01:33.989Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (BattlefleetGothicArmada2_V1.0_Vetix_do_podmiany.zip, BattlefleetGothicArmada2_V1.0_Vetix.zip)",
+   "rozmiar": 17407092,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BattlefleetGothicArmada2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 3089645,
+     "sha256": "f0ec8002bf189466eb9dd8d54e18b08b57fca8633f9d8820bb96306825322eae"
+    },
+    {
+     "nazwa": "BattlefleetGothicArmada2_V1.0_Vetix.zip",
+     "rozmiar": 14317447,
+     "sha256": "a006b7615155112e39f286d42c49c4c027e29eafeafc132718b11fa36569f721"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:bayonetta": {
+   "gra": "Bayonetta",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/SyonHaZC#uR7IYPlv5sQOdkbAD8oMSg",
+   "sprawdzono": "2026-12-02T20:01:47.678Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bayonetta_PL_V1.0_Vetix_Switch.zip",
+   "rozmiar": 129316307,
+   "sha256": "44807b29b0d2f40b45eb1f3d25b6b9ae1ac699434157ba316a0e1b1ff3d5ec6f",
+   "werdykt": "🟢"
+  },
+  "vet:bayonetta-2": {
+   "gra": "Bayonetta 2 Nintendo Switch",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/SrIVCQqZ#mdEusY_n0opRgnTMkYMbWA",
+   "sprawdzono": "2026-12-02T20:02:30.722Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bayonetta2_Spolszczenie_V1.0_Vetix.zip",
+   "rozmiar": 193045845,
+   "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc",
+   "werdykt": "🟢"
   }
  }
 }
