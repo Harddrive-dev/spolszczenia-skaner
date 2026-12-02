@@ -2710,6 +2710,171 @@
    "rozmiar": 710139878,
    "sha256": "f7fbce50ab635a75636781a94a9d0d1765128c81f7be74f25992e53e461b77d6",
    "werdykt": "🟢"
+  },
+  "u:54a6b22b1292": {
+   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-64] (Humble Bundle) [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters-hb/",
+   "sprawdzono": "2026-12-02T16:02:21.557Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dreamfall-Chapters-PL_Windows_x86-64_5-7-4-4-20180417.7z",
+   "rozmiar": 459647698,
+   "sha256": "024f568e12555532cd9b564f43bc7525bbf2969e947b16906ee0741eef4cce58",
+   "werdykt": "🟢"
+  },
+  "u:b28496d99fff": {
+   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-64] (Steam, GOG) [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters/",
+   "sprawdzono": "2026-12-02T16:05:36.176Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dreamfall-Chapters-PL_Windows_x86-64__STEAM_5-7-8-3-20190402.7z",
+   "rozmiar": 710074216,
+   "sha256": "739e17cc2cd72b27ddbb8567802411bd22b8f8d52ed32c07d6ab8fc81565f5ae",
+   "werdykt": "🟢"
+  },
+  "u:a99a029a0787": {
+   "gra": "Driver You Are The Wheelman [Game Boy / GBC]",
+   "autor": "aRPI",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/driver-you-are-the-wheelman/",
+   "sprawdzono": "2026-12-02T16:11:50.292Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gbc_driver.zip",
+   "rozmiar": 28362,
+   "sha256": "8fd7d159fc3c42347de708f84ca05f952beed62e2518271300b42f7d2a9489ae",
+   "werdykt": "🟢"
+  },
+  "u:90aa8c3278a4": {
+   "gra": "Dual Orb 2 [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dual-orb-2/",
+   "sprawdzono": "2026-12-02T16:11:55.319Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "do2pl_0995.zip",
+   "rozmiar": 466649,
+   "sha256": "7a99b67ab14a98e0ec21c901929707c9c793784767238372f69278fa2108a9cf",
+   "werdykt": "🟢"
+  },
+  "u:610b06dea8bd": {
+   "gra": "Duck Tales [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/duck-tales/",
+   "sprawdzono": "2026-12-02T16:12:00.637Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Duck Tales (U) [!].ips",
+   "rozmiar": 2517,
+   "sha256": "3dc96c970feed1b9ab5710b9e4927f980dca83e8908ef43b4de5b6f3cdb47d8a",
+   "werdykt": "🟢"
+  },
+  "u:2e9b9501bfac": {
+   "gra": "Duke Nukem Forever [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/duke-nukem-forever/",
+   "sprawdzono": "2026-12-02T16:12:05.540Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dnf-spolszczenie-14.rar",
+   "rozmiar": 12669202,
+   "sha256": "9519337acc6381275d4a1fae0892e1b28bcaefdaa2f6ba24de59fe568c6b13b0",
+   "werdykt": "🟢"
+  },
+  "u:f81fa08e8bb3": {
+   "gra": "Dungeons of Avalon [Amiga]",
+   "autor": "Rankin Ryukenden",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dungeons-of-avalon/",
+   "sprawdzono": "2026-12-02T16:12:16.651Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "avalonpl.zip",
+   "rozmiar": 104894,
+   "sha256": "4b590c328ca99f1968c2675259c132e2fe73279e1e339ae13b112c6912555f30",
+   "werdykt": "🟢"
   }
  }
 }
