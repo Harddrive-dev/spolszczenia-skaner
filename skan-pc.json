@@ -11317,6 +11317,242 @@
    "rozmiar": 178072665,
    "sha256": "4b26734bf1b1feac25349e4c018c7ab2e727794277f6c89fe2ae8814be642e0a",
    "werdykt": "🟢"
+  },
+  "u:3d99de707a50": {
+   "gra": "Urban Strife [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4952",
+   "sprawdzono": "2026-12-02T18:58:35.704Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Urban_Strife_PL.zip",
+   "rozmiar": 1383799,
+   "sha256": "90edcd13a77fd064690b381a64f2a70afe8583874d787cfe188332a4831d41fb",
+   "werdykt": "🟢"
+  },
+  "u:df7db1296c1a": {
+   "gra": "Stunt GP [PC, Sony PS2]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4942",
+   "sprawdzono": "2026-12-02T18:58:41.868Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "StuntgpPC.zip",
+   "rozmiar": 1459188,
+   "sha256": "572eeb57a06a0e5dfe999b0813eda6e1c213bfd05e21f974eff98a1d1cb543e5",
+   "werdykt": "🟢"
+  },
+  "u:28c4c38e9335": {
+   "gra": "Stunt GP [PC, Sony PS2]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4941",
+   "sprawdzono": "2026-12-02T18:58:51.765Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "StuntgpPS2.zip",
+   "rozmiar": 1028176,
+   "sha256": "f0a2329111d51c22dd5ceee16b31f136d7bacdcc60d69a18d986cd5c2d508f4e",
+   "werdykt": "🟢"
+  },
+  "u:b6076cda0b0e": {
+   "gra": "Saint Seiya: Ougon Densetsu Kanketsu Hen [Nintendo NES]",
+   "autor": "Alvo6241",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3562",
+   "sprawdzono": "2026-12-02T18:59:05.323Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Saint Seiya - Ougon Densetsu Kanketsu Hen - spolszczenie v0.0.1.rar",
+   "rozmiar": 16845,
+   "sha256": "266c8982871bd7a2939cf9f941174cffee3ed292887b8f4f7717c3693675ec76",
+   "werdykt": "🟢"
+  },
+  "u:bc7468b088a1": {
+   "gra": "King's Quest: Mask of Eternity [PC]",
+   "autor": "goliat",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4197",
+   "sprawdzono": "2026-12-02T18:59:10.177Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "King's Quest 8 - spolszczenie.zip",
+   "rozmiar": 429086,
+   "sha256": "2b450c065ab9128cf2a4ae35a8615389f060ddd68e11d0996f61069398a7c608",
+   "werdykt": "🟢"
+  },
+  "u:c05b7c83cd67": {
+   "gra": "Deus Ex: Human Revolution – Director's Cut [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2253",
+   "sprawdzono": "2026-12-02T18:59:17.797Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie DXHRDC.zip",
+   "rozmiar": 1427172,
+   "sha256": "7184e7a140d051b0ec5aa0c368214d936b02a62f63edee3f0288b9e69a77157c",
+   "werdykt": "🟢"
+  },
+  "u:5b60ecbadd4f": {
+   "gra": "Manhunt 2 [PC]",
+   "autor": "TomaszDoki i inni",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/manhunt-2/Manhunt_2_PL.rar",
+   "sprawdzono": "2026-12-02T18:59:25.228Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Manhunt_2_PL.rar",
+   "rozmiar": 8190746,
+   "sha256": "247fa42ab0e8bcb1e16c5b6b89ec93ccbe1e48cbc72940c8ebbff8b8f94b7649",
+   "werdykt": "🟢"
+  },
+  "u:1acf4d92cd43": {
+   "gra": "The Legend of Zelda: The Wind Waker [Nintendo GameCube, Nintendo Wii U]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3889",
+   "sprawdzono": "2026-12-02T18:59:31.855Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "zeldatwwhdpl.zip",
+   "rozmiar": 11586023,
+   "sha256": "99d2417b9a1fa11b201ff88f76c3f1a5918428b913c6c634350b84aea17fdebb",
+   "werdykt": "🟢"
+  },
+  "u:fdd9207bb376": {
+   "gra": "The Legend of Zelda: The Wind Waker [Nintendo GameCube, Nintendo Wii U]",
+   "autor": "lukaszlukasz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4302",
+   "sprawdzono": "2026-12-02T18:59:44.011Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "THE LEGEND OF ZELDA The Wind Waker_TLUMACZENIE_PrawiePolski_V_1.zip",
+   "rozmiar": 3180633,
+   "sha256": "3829f0d56cc494f81904e719741e08f4818ba3df8db6f34ef888a3644ba825d0",
+   "werdykt": "🟢"
+  },
+  "u:ba474abc666c": {
+   "gra": "Battlefield: Bad Company 2 [Sony PS3]",
+   "autor": "Spawacz11",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4890",
+   "sprawdzono": "2026-12-02T18:59:59.838Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "EBOOT.zip",
+   "rozmiar": 8104399,
+   "sha256": "e1f619f6e98b7ecfd5f5b5e57b48a1e07d60725203855ad23c296079aa180024",
+   "werdykt": "🟢"
   }
  }
 }
