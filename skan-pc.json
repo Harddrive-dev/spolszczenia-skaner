@@ -13087,6 +13087,29 @@
    "rozmiar": 662282424,
    "sha256": "777bc687d16e3457095bacc5daf6d8ae24c1eeba2482fa94c8173a2badfb8573",
    "werdykt": "🟢"
+  },
+  "u:defb4d76331a": {
+   "gra": "Painkiller: Redemption [PC]",
+   "autor": "TheMasterWojak",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4082",
+   "sprawdzono": "2026-12-02T19:25:22.050Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenia do Redemption i Recurring Evil.zip",
+   "rozmiar": 33324,
+   "sha256": "36b44eae9f89232a6868fb6f75b0aebcc0e00c40703b1d70bb385ef95cd4fd32",
+   "werdykt": "🟢"
   }
  }
 }
