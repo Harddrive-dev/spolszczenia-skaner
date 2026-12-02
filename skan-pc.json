@@ -4935,6 +4935,248 @@
    "rozmiar": 79295,
    "sha256": "9edaf022b31c3f65391fd21b7302c4aa9e5c0e35cef4999a209cd7e80a0d3bdd",
    "werdykt": "🟢"
+  },
+  "u:b3a46af736e4": {
+   "gra": "Kick Master [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/kick-master/",
+   "sprawdzono": "2026-12-02T17:13:10.310Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Kick Master (U) [!].ips",
+   "rozmiar": 5445,
+   "sha256": "691ef24e50fc70297d29e9df5fad6712bb26d371ebc7a8c4a0f7efd63b822192",
+   "werdykt": "🟢"
+  },
+  "u:4d57a9853580": {
+   "gra": "Legend of Zelda A Link to the Past [Nintendo SNES]",
+   "autor": "EmuShadow",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/legend-of-zelda-a-link-to-the-past/",
+   "sprawdzono": "2026-12-02T17:13:15.304Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "snes_zelda.rar",
+   "rozmiar": 14303,
+   "sha256": "95ea8b3dd2c81d5cd74135c55c27a4bc597898e5cf6c205a2aa83f04fae0d597",
+   "werdykt": "🟢"
+  },
+  "u:1e91c407d8f3": {
+   "gra": "LEGO Indiana Jones [PC]",
+   "autor": "seraf5",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lego-indiana-jones/",
+   "sprawdzono": "2026-12-02T17:13:20.216Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LEGO_IJ_PL.rar",
+   "rozmiar": 10171667,
+   "sha256": "b9d9f678c2282339edbfbac762c6c6d0da90205bd94cc81d4ccd827b4d710b9a",
+   "werdykt": "🟢"
+  },
+  "u:fa64e4a2b689": {
+   "gra": "Lego Island 2: The Brickster's Revenge [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lego-island-2-the-bricksters-revenge/",
+   "sprawdzono": "2026-12-02T17:13:39.584Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "lego-island-2-spolszczenie-10.zip",
+   "rozmiar": 2171649,
+   "sha256": "6df13b15c6268fdfa7c6ecc7dfeae82e889a1876d9295a277da1bbb3f1716bf1",
+   "werdykt": "🟢"
+  },
+  "u:b25ea45f73aa": {
+   "gra": "Lego Star Wars: The Complete Saga [PC]",
+   "autor": "AwwBurnPL",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lego-star-wars-cs/",
+   "sprawdzono": "2026-12-02T17:13:51.932Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Lego Star Wars The Complete Saga.rar",
+   "rozmiar": 5253749,
+   "sha256": "45f9be660218d0b1f2a6343f6998bd209ddcd33567d368bae1981328713c4849",
+   "werdykt": "🟢"
+  },
+  "u:3e35afdbd887": {
+   "gra": "Les Adventures de Tintin Le Temple du Soleil [Game Boy / GBC]",
+   "autor": "aRPI",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/les-adventures-de-tintin-le-temple-du-soleil/",
+   "sprawdzono": "2026-12-02T17:13:59.997Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gbc_tintin.zip",
+   "rozmiar": 7261,
+   "sha256": "1cfc581f472b6b32a05105b7fa18907a3cc84016fa5dd6294f07f227a4f8192b",
+   "werdykt": "🟢"
+  },
+  "u:8cccea85eaf3": {
+   "gra": "Life Is Strange [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/life-is-strange/",
+   "sprawdzono": "2026-12-02T17:14:05.218Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LIS_PL.exe",
+   "rozmiar": 13939370,
+   "sha256": "43bf88e1ac1444b48ab9d8022ea5f03cae74c5ff721459f98f9fa84930eee128",
+   "werdykt": "🟢"
+  },
+  "u:b6f2e144a96b": {
+   "gra": "Life is Strange: Before the Storm [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lis_bts/",
+   "sprawdzono": "2026-12-02T17:14:20.461Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LISBTS_PL.7z",
+   "rozmiar": 3538800,
+   "sha256": "1455b26efea711d6f6a54189d6e48625383b2505672e1ecc652819f14bd6659a",
+   "werdykt": "🟢"
+  },
+  "u:f35006517b7a": {
+   "gra": "Life is Strange: True Colors [PC]",
+   "autor": "bax001 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/life-is-strange-true-colors/",
+   "sprawdzono": "2026-12-02T17:14:28.040Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "listc-pl-10-instalator.zip",
+   "rozmiar": 8891891,
+   "sha256": "02991f8f31017ecff9d7ec8a2ca11fef24ffdb52035b3ed8295bbf876142ee2c",
+   "werdykt": "🟢"
+  },
+  "u:3b8b4d1796ce": {
+   "gra": "Lifeless Moon [PC]",
+   "autor": "karhorus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lifeless-moon/",
+   "sprawdzono": "2026-12-02T17:14:41.013Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "lifeless-moon.zip",
+   "rozmiar": 570922,
+   "sha256": "305db6161326009f521befcadd59d866ef556b317232f9e0f6b02c86676763de",
+   "werdykt": "🟢"
   }
  }
 }
