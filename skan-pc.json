@@ -15357,6 +15357,226 @@
    "rozmiar": 193045845,
    "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc",
    "werdykt": "🟢"
+  },
+  "vet:bayonetta-3-nintendo-switch": {
+   "gra": "Bayonetta 3 Nintendo Switch",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Hm5VnZoR#--M1q4tAyLh3TQ6MrPxdiA",
+   "sprawdzono": "2026-12-02T20:03:09.891Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bayonetta3_PL_Emulator_v1.0_Vetix.zip",
+   "rozmiar": 285166938,
+   "sha256": "cec61704dfb482462961050edb3b40492b7cfde838ac853169cb4029b00459ea",
+   "werdykt": "🟢"
+  },
+  "vet:beast-of-reincarnation": {
+   "gra": "Beast of Reincarnation",
+   "autor": "Vetix",
+   "wersja": "1.5",
+   "url": "https://mega.nz/folder/iqBC1T7Y#Daw66UJxFGzTpp2HXFX7Ew",
+   "sprawdzono": "2026-12-02T20:03:46.876Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie_Beast_of_Reincarnation_PL_Vetix_v1.5.zip",
+   "rozmiar": 93444792,
+   "sha256": "b44f0d5f1057f41d7552cd602a0c01cf3829b0d3e0c26f9acba7aa41a507ccdc",
+   "werdykt": "🟢"
+  },
+  "vet:biped-2": {
+   "gra": "Biped 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/em5EEKbS#FVv_Sb_aWEHuRYuJKrQFTw",
+   "sprawdzono": "2026-12-02T20:04:38.796Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Biped2_V1.0_Vetix+Lisa.zip",
+   "rozmiar": 64547842,
+   "sha256": "e76dc9ce92cb57640014683670ad6c20859e7897d2cf6d0282684dbf88a51419",
+   "werdykt": "🟢"
+  },
+  "vet:black-desert": {
+   "gra": "Black Desert",
+   "autor": "Vetix",
+   "wersja": "1.12",
+   "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
+   "sprawdzono": "2026-12-02T20:05:13.121Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com, github.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
+   "rozmiar": 36547290,
+   "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b",
+   "werdykt": "🟢"
+  },
+  "vet:blades-of-fire": {
+   "gra": "Blades of Fire",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/PuhkADYI#InLI_yaJmUJbxIdzSHX9GQ",
+   "sprawdzono": "2026-12-02T20:05:37.664Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Blades of Fire V1.1_Vetix.zip",
+   "rozmiar": 956678,
+   "sha256": "313e48be9b2c1d9994e0e2e87773901a9d4924dc2fd35f5ec26251891e6fc3c0",
+   "werdykt": "🟢"
+  },
+  "vet:blades-of-time": {
+   "gra": "Blades of Time - Limited Edition",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/fyJBQZSB#bVffR9RUhKU18kiY1npCow",
+   "sprawdzono": "2026-12-02T20:05:43.424Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "BladesOfTime_V1.0_Vetix+Xionix.zip",
+   "rozmiar": 112103045,
+   "sha256": "e3a2e730b4f7bf65f1943faaa7813f68cd06924445f8279db8100cf2ce2d7b42",
+   "werdykt": "🟢"
+  },
+  "vet:bloodstained-ritual-of-the-night": {
+   "gra": "Bloodstained: Ritual of the Night",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/i3wwWZLQ#s9OBZ8sJT4s2QJPsrZTnyg",
+   "sprawdzono": "2026-12-02T20:05:57.397Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bloodstained Ritual of the Night spolszczenie V1.0.rar",
+   "rozmiar": 3105419,
+   "sha256": "596fd47fdf3435aff3035f4f211fac96513ca33c23cff9b1e69f3f2da68d8d42",
+   "werdykt": "🟢"
+  },
+  "vet:call-of-duty-2-big-red-one": {
+   "gra": "Call of Duty 2: Big Red One",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/fmBSiSTY#8ES6jHsdZAXiEzXad4x4Xw",
+   "sprawdzono": "2026-12-02T20:06:02.918Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "COD2_Big_Red_One_Spolszczenie_1.0.11.zip",
+   "rozmiar": 2057531,
+   "sha256": "b0a01695e0073ffbb42669b24639a0fbf5c2455370044d14975a63630a383e0b",
+   "werdykt": "🟢"
+  },
+  "vet:cat-quest-ii": {
+   "gra": "Cat Quest II",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DvRHTbTQ#h7YhiUnmx7KEJbt1tGSL7w",
+   "sprawdzono": "2026-12-02T20:06:08.380Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "CatQuestII_V1.0_Vetix+Lisa+Magik4.zip",
+   "rozmiar": 63271964,
+   "sha256": "f5efb23c39021a8395ec350564e8475965cc0c3af9a04df6e1579c83b6fe823a",
+   "werdykt": "🟢"
   }
  }
 }
