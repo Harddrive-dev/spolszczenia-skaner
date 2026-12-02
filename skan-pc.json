@@ -7493,6 +7493,243 @@
    "rozmiar": 2495097,
    "sha256": "e8934828781792e844d08877225eccb25c00b6d3aab14bb63c8ed280f703c8d3",
    "werdykt": "🟢"
+  },
+  "u:24ccd7d1aa29": {
+   "gra": "Silent Hill 2 – Wersja reżyserska [PC]",
+   "autor": "belek666 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-2-wr/",
+   "sprawdzono": "2026-12-02T17:52:59.409Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SH2WR.rar",
+   "rozmiar": 29205895,
+   "sha256": "12995e945ef8407a6be9a18bdf598191742207ac90b94899b1c55cfb69539c4c",
+   "werdykt": "🟢"
+  },
+  "u:848a1afb239e": {
+   "gra": "Silent Hill 2 Enhanced Edition [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-2-ee/",
+   "sprawdzono": "2026-12-02T17:53:20.779Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "sh2ee_pl.zip",
+   "rozmiar": 185183576,
+   "sha256": "af09fe0ffaa899eb44b69cabf2298bdb30cefba610744067be9d0a98d63b20f6",
+   "werdykt": "🟢"
+  },
+  "u:da7f4a43fd2e": {
+   "gra": "Silent Hill 3 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-3/",
+   "sprawdzono": "2026-12-02T17:54:55.781Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Silent Hill 3 PL.rar",
+   "rozmiar": 5437308,
+   "sha256": "64874209cdf30fd9b2053a4e15de449093b5b843f64524578f6105c0f273e0a5",
+   "werdykt": "🟢"
+  },
+  "u:0a1f29b3abc4": {
+   "gra": "Silent Hill 4: The Room [PC]",
+   "autor": "Nergal i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/silent-hill-4-the-room/",
+   "sprawdzono": "2026-12-02T17:55:06.795Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Silent Hill 4 PL v1.5.zip",
+   "rozmiar": 9800540,
+   "sha256": "8c8c4b4779f3788d6be8fb3c1d38c73f54850073a051649cc60f29b21ea90ffd",
+   "werdykt": "🟢"
+  },
+  "u:4dec356971df": {
+   "gra": "Silent Hill: Shattered Memories [Sony PSP]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psp-silent-hill-shattered-memories-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T17:55:23.240Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Silent_Hill_SM_Spolszczenie_v1.0.zip",
+   "rozmiar": 2164983,
+   "sha256": "8fb983479f3b85a89b16b36ede4552953e46a784ffd2477b70518ccb13ecde15",
+   "werdykt": "🟢"
+  },
+  "u:79aa5d6b0f40": {
+   "gra": "Snake Pass [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-snake-pass-spolszczenie/",
+   "sprawdzono": "2026-12-02T17:55:31.390Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Snake_Pass_spolszczenie_v1.0.zip",
+   "rozmiar": 311959,
+   "sha256": "271cfa6a760f93ffaadbd22d8093f834933f0c6305b7a991c07b0d7dab59b33a",
+   "werdykt": "🟢"
+  },
+  "u:f3e1124d43d0": {
+   "gra": "Soldier of Fortune [PC]",
+   "autor": "SneakiestDuke68 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/soldier-of-fortune/",
+   "sprawdzono": "2026-12-02T17:55:37.941Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "sof-pl.7z",
+   "rozmiar": 189552,
+   "sha256": "8226646c6377298cce70d69f587d227077591377960f4c08e4d692db8d067f5d",
+   "werdykt": "🟢"
+  },
+  "u:5b70c2be17d6": {
+   "gra": "SOMA [PC]",
+   "autor": "Izzie i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/soma/",
+   "sprawdzono": "2026-12-02T17:55:43.154Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SOMA_PL.exe",
+   "rozmiar": 665486,
+   "sha256": "929325c4fcaa36a42b448a9e152a5f2f9e475932f4aec569489a568cd15cb8be",
+   "werdykt": "🟢"
+  },
+  "u:a6f38dddfaa6": {
+   "gra": "Spider-Man – Return of the Sinister Six [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/spider-man-return-of-the-sinister-six/",
+   "sprawdzono": "2026-12-02T17:55:49.544Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spider-Man - Return of the Sinister Six (U) [!].ips",
+   "rozmiar": 383,
+   "sha256": "093ba4383b81849e0f53e53094d725a2f2c31780c946b7afb855ce186aab4a14",
+   "werdykt": "🟢"
+  },
+  "u:cfa2220757ea": {
+   "gra": "Star Wars Jedi Knight II: Jedi Outcast [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-ii-jedi-outcast/",
+   "sprawdzono": "2026-12-02T17:55:54.488Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "JOPLnapisy.rar",
+   "rozmiar": 2755597,
+   "sha256": "74284cff93bdc4c7fe25382effd512744ec00d9f36345edd13d813efcd7e6ff5",
+   "werdykt": "🟢"
   }
  }
 }
