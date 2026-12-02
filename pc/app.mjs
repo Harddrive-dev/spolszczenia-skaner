@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.0.3 (2.12.2026)";
+const WERSJA = "1.0.4 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -407,9 +407,11 @@ async function wczytajWynikiZRepo() {
 
 // ---------- ręczne pobieranie: otwórz stronę, wyłap nowy plik w folderze Pobrane ----------
 const TYMCZASOWE = /\.(crdownload|part|partial|tmp|opdownload|download)$|^desktop\.ini$|^~/i;
+// (2.12, 1.0.4) adres otwieramy przez „url.dll” – „explorer.exe <adres>” potrafi zamiast strony otworzyć folder Dokumenty
+function otworzAdres(url) { spawn("rundll32.exe", ["url.dll,FileProtocolHandler", url], { detached: true, stdio: "ignore", windowsHide: true }).unref(); }
 function otworzWPrzegladarce(url) {
   if (!/^https?:\/\//i.test(url)) throw new Error("zły adres");
-  if (WIN) spawn("explorer.exe", [url], { detached: true, stdio: "ignore" }).unref();
+  if (WIN) otworzAdres(url);
   else log("Otwórz w przeglądarce: " + url);
 }
 setInterval(() => {
@@ -598,7 +600,7 @@ process.on("SIGINT", koniec);
 serwer.listen(PORT, "127.0.0.1", async () => {
   const adres = `http://127.0.0.1:${PORT}/`;
   console.log(`\n  GryPoPolsku – Kopia i skaner spolszczeń ${WERSJA}\n  Okno programu: ${adres}\n  (nie zamykaj tego czarnego okna – to silnik programu)\n`);
-  if (WIN && !process.env.GP_BEZ_OKNA) spawn("explorer.exe", [adres], { detached: true, stdio: "ignore" }).unref();
+  if (WIN && !process.env.GP_BEZ_OKNA) otworzAdres(adres);
   wczytajKopie(); if (folderKopii()) sprawdzPliki();
   fs.rmSync(path.join(folderKopii() || os.tmpdir(), "_pobieranie"), { recursive: true, force: true });
   await wczytajWynikiZRepo();
@@ -612,7 +614,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
 serwer.on("error", e => {
   if (e.code === "EADDRINUSE") {                            // (2.12) program już działa – zamiast błędu otwórz jego okno
     console.log(`\n  Program już działa – otwieram jego okno: http://127.0.0.1:${PORT}/\n  (to okienko możesz zamknąć)\n`);
-    if (WIN && !process.env.GP_BEZ_OKNA) spawn("explorer.exe", [`http://127.0.0.1:${PORT}/`], { detached: true, stdio: "ignore" }).unref();
+    if (WIN && !process.env.GP_BEZ_OKNA) otworzAdres(`http://127.0.0.1:${PORT}/`);
     setTimeout(() => process.exit(0), 1500); return;
   }
   console.error(e); process.exit(1);
