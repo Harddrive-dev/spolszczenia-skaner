@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.0.1 (2.12.2026)";
+const WERSJA = "1.0.2 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -260,7 +260,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
       }
       w.zrodlo = "pobrane ręcznie";
     } else {
-      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3 } : { maks: GB, czas: 45 * 60000 });
+      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3, megaNode: true } : { maks: GB, czas: 45 * 60000, megaNode: true });   // (2.12) Mega własnym kodem – megatools na Windows stawał na 0 bajtach
       const info = {};
       try { const r = await S.pobierzPliki(p.pobierz || p.link, tmp, 0, undefined, info); pliki = r.pliki; w.zrodlo = r.zrodlo; }
       catch (e) {
