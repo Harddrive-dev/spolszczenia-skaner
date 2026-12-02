@@ -439,6 +439,9 @@ async function main() {
   const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
   let lista;
   let TOM = null; try { TOM = JSON.parse(fs.readFileSync("tom-dane.json", "utf8")).gry || null; } catch { /* brak danych TalesOfManiac */ }
+  // (2.12) pliki-zamiast.json: { "<link w katalogu, np. film na YouTube>": "<link do samego pliku>" } – gdy w katalogu musi zostać
+  // strona/film, a plik leży gdzie indziej. Ściągamy plik spod drugiego linku, wynik zapisujemy pod linkiem z katalogu (plakietka na stronie).
+  let ZAMIAST = {}; try { ZAMIAST = JSON.parse(fs.readFileSync("pliki-zamiast.json", "utf8")) || {}; } catch { /* brak pliku */ }
   if (ZRODLO === "kat") {
     const r = await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`katalog HTTP ${r.status}`);
@@ -451,9 +454,10 @@ async function main() {
       .map(p => {                                                           // TalesOfManiac: link do projektu (#projekt-x) → link „Pobierz” z danych strony (tom-dane.json)
         const t = p.link.match(/talesofmaniac\.pl\/?#projekt-([\w-]+)/i);
         if (t && TOM) { const g = TOM.find(x => x.id === t[1]); if (g && g.pobierz) p.pobierz = g.pobierz; }
+        if (ZAMIAST[p.link]) { p.pobierz = ZAMIAST[p.link]; p.zamiast = true; }
         return p; })
       .filter(p => { if (!p.link || widziane.has(p.klucz)) return false; widziane.add(p.klucz);
-        let h; try { h = new URL(p.link).hostname.replace(/^www\./, ""); } catch { return false; }
+        let h; try { h = new URL(p.pobierz || p.link).hostname.replace(/^www\./, ""); } catch { return false; }
         return !POMIN.test(h); });
   } else if (ZRODLO === "bz") {
     const r = await fetch(BZ_API, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
@@ -485,6 +489,7 @@ async function main() {
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[p.klucz];
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
+    if (p.zamiast && w.pobierz !== p.pobierz) return true;                                // zmieniony link do pliku w pliki-zamiast.json
     if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
     if (w.blad && /za duży|za dużo/.test(w.blad)) return false;                          // ponad 1 GB – to robota dla programu na komputerze, chmura nie próbuje
     if (w.blad && teraz - Date.parse(w.sprawdzono) > 30 * 864e5) return true;             // inny błąd – spróbuj raz w miesiącu (strona mogła się zmienić)
@@ -495,7 +500,7 @@ async function main() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skan-"));
   for (const p of doZrobienia) {
     const klucz = p.klucz, stary = wyniki.pliki[klucz] || {};
-    const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
+    const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, ...(p.zamiast ? { pobierz: p.pobierz } : {}), sprawdzono: new Date().toISOString(), skaner: WERSJA_SKANERA };
     try {
       await skanuj(p.pobierz || p.link, w, tmp, 0);
     } catch (e) { if (!(e && e.gotowe)) w.blad = String(e.message || e).slice(0, 160); }

@@ -12,6 +12,8 @@ Pliki **nigdy nie są uruchamiane** – tylko ściągane, czytane i od razu usuw
 Wyniki: [`skan-wyniki.json`](skan-wyniki.json) – 🟢 czysto · 🟡 do sprawdzenia · 🔴 zagrożenie · ✗ nie dało się sprawdzić
 (np. Mega – pliki szyfrowane).
 
+Gdy w katalogu musi zostać strona albo film (np. YouTube), a plik leży gdzie indziej – wpisz parę „link z katalogu → link do pliku” w [`pliki-zamiast.json`](pliki-zamiast.json).
+
 Chcesz sprawdzić plik sam? Wrzuć go na [virustotal.com](https://www.virustotal.com) od razu po pobraniu (przed rozpakowaniem).
 
 Uruchomienie: Actions → „Skan plików (antywirus)” → Run workflow.
