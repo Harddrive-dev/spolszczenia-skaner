@@ -12992,6 +12992,101 @@
    "rozmiar": 173080,
    "sha256": "44184df4a004cdbf926f0adb0df62b15496c047c7cd28459a4004bc173cb99c0",
    "werdykt": "🟢"
+  },
+  "u:ed1e6eaf6a20": {
+   "gra": "Grimshade [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4188",
+   "sprawdzono": "2026-12-02T19:21:23.002Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Grimshade_PL.7z",
+   "rozmiar": 735794,
+   "sha256": "b3c9ca5143b38b00dc6b93e0511176f5bc07d474437ceff793a046e11a0516e5",
+   "werdykt": "🟢"
+  },
+  "u:19565bebb657": {
+   "gra": "The Crooked Man [PC]",
+   "autor": "Rafał Janczarek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4184",
+   "sprawdzono": "2026-12-02T19:21:33.315Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "[Web]SMS_EN.pdf",
+   "rozmiar": 60670019,
+   "sha256": "3c5bd8e404acb9f2216c2f418d696e8f6424fe9b6f52e2d9d821096689bc3e0b",
+   "werdykt": "🟢"
+  },
+  "u:cb520dd8e89a": {
+   "gra": "Dead Space (mobile) [Android]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3945",
+   "sprawdzono": "2026-12-02T19:21:53.208Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DS Mobile - Spolszczenie 1.3.zip",
+   "rozmiar": 10439853,
+   "sha256": "a85aa3fd11e49e4ff8ab23d3bc3a3b132ec76159498d597f5b69cfadca8bcda8",
+   "werdykt": "🟢"
+  },
+  "u:5a380ce348b9": {
+   "gra": "Cry of Fear [PC]",
+   "autor": "Avioo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4136",
+   "sprawdzono": "2026-12-02T19:22:09.767Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (9) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "CoF_Spolszczenie.rar",
+   "rozmiar": 662282424,
+   "sha256": "777bc687d16e3457095bacc5daf6d8ae24c1eeba2482fa94c8173a2badfb8573",
+   "werdykt": "🟢"
   }
  }
 }
