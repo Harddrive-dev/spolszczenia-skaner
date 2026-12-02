@@ -4795,6 +4795,146 @@
    "rozmiar": 3526310,
    "sha256": "90c0787cb1562199bdd691e1aa559a63fe25c9412144bcd0df19733f81a7c7fa",
    "werdykt": "🟢"
+  },
+  "u:35e99a547d78": {
+   "gra": "Jagged Alliance 2: Urban Chaos [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jagged-alliance-2-urban-chaos/",
+   "sprawdzono": "2026-12-02T16:27:16.868Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ja2_urban_chaos_spolszczenie_16.rar",
+   "rozmiar": 6580426,
+   "sha256": "a63cd729a82d0bdddf185ef42c0d01d2eaf96e805f2b456af951b21fc4ced7c8",
+   "werdykt": "🟢"
+  },
+  "u:b39a7fd8de21": {
+   "gra": "Jagged Alliance 2: Vietnam SOG ’69 [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jagged-alliance-2-vietnam-sog-69/",
+   "sprawdzono": "2026-12-02T16:27:26.377Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ja25_vietnam_sog_69_spolszczenie_14.7z",
+   "rozmiar": 4918652,
+   "sha256": "031dac922f0fcbe0cffc76f958565f534195acb4c6959915a5da660319bef4b3",
+   "werdykt": "🟢"
+  },
+  "u:1bf680f9f02b": {
+   "gra": "Jisei [PC]",
+   "autor": "damianklu i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jisei/",
+   "sprawdzono": "2026-12-02T16:27:34.963Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "jisei-spolszczenie.rar",
+   "rozmiar": 6092658,
+   "sha256": "651ef603975a058dbee5b03ff831114aa17be62a3c62fa4d88bdec211d084dea",
+   "werdykt": "🟢"
+  },
+  "u:69c0b2f2a3ae": {
+   "gra": "Jurassic Park: The Game [PC]",
+   "autor": "P.G i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jurassic-park-the-game/",
+   "sprawdzono": "2026-12-02T16:27:43.840Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "jurrasic-park-the-game-spolszczenie-wersja-160.rar",
+   "rozmiar": 2755240,
+   "sha256": "53172f2f5e19eae5cb7b35976c3cac601fd8ff45d18e110643da37b7918f2a8f",
+   "werdykt": "🟢"
+  },
+  "u:dbbb677ffab9": {
+   "gra": "Jurassic World Evolution [PC]",
+   "autor": "Grupa Baxa",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/jurassic-world-evolution/",
+   "sprawdzono": "2026-12-02T16:27:51.966Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "jwe-pl-11.rar",
+   "rozmiar": 3173665,
+   "sha256": "444d8b2f4233f5e047bcece1950045d20e1f2dae7f335989c1a2c3ffab26c147",
+   "werdykt": "🟢"
+  },
+  "u:02aa21afc43f": {
+   "gra": "Kao Challengers [Sony PSP]",
+   "autor": "JUSEXE i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/kao-challengers/",
+   "sprawdzono": "2026-12-02T16:27:59.538Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "kao_pl.zip",
+   "rozmiar": 79295,
+   "sha256": "9edaf022b31c3f65391fd21b7302c4aa9e5c0e35cef4999a209cd7e80a0d3bdd",
+   "werdykt": "🟢"
   }
  }
 }
