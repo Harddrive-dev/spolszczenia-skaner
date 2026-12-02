@@ -5489,6 +5489,238 @@
    "rozmiar": 45293414,
    "sha256": "3d72e861a5ea2be3b12e3beab5ed2de274e4aa52f39d808eac3b263860fab6f7",
    "werdykt": "🟢"
+  },
+  "u:095e07335568": {
+   "gra": "MediEvil Resurrection [Sony PSP]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/medievil-resurrection-spolszczenie-1-0/",
+   "sprawdzono": "2026-12-02T17:18:55.527Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "MediEvil_Resurrection_spolszczenie_1.0.zip",
+   "rozmiar": 390824460,
+   "sha256": "9d4b66555123ba5bda6e3583ae7d76de3a1aba0ad3b196f273ad689dfe092e27",
+   "werdykt": "🟢"
+  },
+  "u:33629c48930b": {
+   "gra": "Megaman II [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/megaman-ii/",
+   "sprawdzono": "2026-12-02T17:20:36.340Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Megaman II (E) [!].ips",
+   "rozmiar": 646,
+   "sha256": "967d237bf9ff4fda2d8baba05e3f790fe289a11c24555748e63842d0904e1678",
+   "werdykt": "🟢"
+  },
+  "u:8008a654e85a": {
+   "gra": "Megaman III [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/megaman-iii/",
+   "sprawdzono": "2026-12-02T17:20:41.334Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Megaman III (U) [!].ips",
+   "rozmiar": 432,
+   "sha256": "470c91176e93f1fa4a11d36f7bc436bab665405225f38854ec023cf1b075ce9e",
+   "werdykt": "🟢"
+  },
+  "u:a9baccaae5da": {
+   "gra": "Mental Repairs Inc [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/mental-repairs-inc-spolszczenie/",
+   "sprawdzono": "2026-12-02T17:20:46.234Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "mental_repairs_inc_-_spolszczenie.zip",
+   "rozmiar": 5375505,
+   "sha256": "fcb719ede10481624826dca55abefc1b7d2e1d3479aa6079e5f2c5fd8d0a2818",
+   "werdykt": "🟢"
+  },
+  "u:6e11540824ba": {
+   "gra": "Miami Vice The Game [Sony PSP]",
+   "autor": "sparks",
+   "wersja": "0.9",
+   "url": "https://grajpopolsku.pl/download/miami-vice-the-game/",
+   "sprawdzono": "2026-12-02T17:20:57.174Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Miami Vice The Game [PSP].rar",
+   "rozmiar": 336877,
+   "sha256": "86a154d8d3c8669143226d0743fd249e07518d61ae3dca79283cc1c98ffa4ea8",
+   "werdykt": "🟢"
+  },
+  "u:2058d49cf76d": {
+   "gra": "Mickey's Speedway USA [Nintendo 64]",
+   "autor": "F1xat",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/mickeys-speedway-usa/",
+   "sprawdzono": "2026-12-02T17:21:02.641Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mickey_pl.zip",
+   "rozmiar": 294916,
+   "sha256": "d075d1b605e27b9e0e93a58e7766028c58039cd067c35c2c72828cdfdae19ea4",
+   "werdykt": "🟢"
+  },
+  "u:ff11fdc8d22c": {
+   "gra": "Micro Machines [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/micro-machines/",
+   "sprawdzono": "2026-12-02T17:21:08.186Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Micro Machines (Camerica) (Aladdin) [!].ips",
+   "rozmiar": 980,
+   "sha256": "234123665e982567531c776331b95f8d21d53b7eae5c2bb4a2b34a0817427fb2",
+   "werdykt": "🟢"
+  },
+  "u:886b81e57ae8": {
+   "gra": "Monkey Island 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/monkey-island-2/",
+   "sprawdzono": "2026-12-02T17:21:13.041Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mi2_pl.zip",
+   "rozmiar": 1135475,
+   "sha256": "2d1aba99afbbf1502d1df613f0ac49930d672d507d15e5f1c2f4b115f714b295",
+   "werdykt": "🟢"
+  },
+  "u:caae5bd214a1": {
+   "gra": "Monkey Island 2 Special Edition: LeChuck's Revenge [PC]",
+   "autor": "Alvaro i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/monkey-island-2-special-edition-lechucks-revenge/",
+   "sprawdzono": "2026-12-02T17:21:19.161Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mi2sepl.zip",
+   "rozmiar": 7559619,
+   "sha256": "5565a653c8a8d7ec3bfce7413215403cd9b28fbd9096d7a83b806ee5bd2d343f",
+   "werdykt": "🟢"
+  },
+  "u:1188d897bb3a": {
+   "gra": "Monster In My Pocket [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/monster-in-my-pocket/",
+   "sprawdzono": "2026-12-02T17:21:31.478Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Monster In My Pocket (U) [!].ips",
+   "rozmiar": 4230,
+   "sha256": "61ee991d02d66077d7d0505522819f08809239fb655cb083fcd697c1beeee40b",
+   "werdykt": "🟢"
   }
  }
 }
