@@ -1430,6 +1430,223 @@
    "rozmiar": 141165,
    "sha256": "fdb1088bfaaeff531a35e3c771b0f4654c3147afa0c9d59a6a4b973820e23fd8",
    "werdykt": "🟢"
+  },
+  "u:71b6e8ffd7e9": {
+   "gra": "Chaser [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/chaser/",
+   "sprawdzono": "2026-12-02T15:28:21.320Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Chaser_spolszczenie.exe",
+   "rozmiar": 22870649,
+   "sha256": "869d7ff92599c822e528b359babee555da730f4a0edba581038a924b8ca6a75a",
+   "werdykt": "🟢"
+  },
+  "u:4a5ba8d3ff8f": {
+   "gra": "Chicken Run [Sony PSX]",
+   "autor": "Tobi-Srobi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/chicken-run/",
+   "sprawdzono": "2026-12-02T15:28:36.493Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Chicken Run PSX PL.rup",
+   "rozmiar": 71752,
+   "sha256": "747e513ab91ea8718e5e648ee70c21edc106c67ab673c31baa27a5e195d6446a",
+   "werdykt": "🟢"
+  },
+  "u:fe8459e84849": {
+   "gra": "Child of Light [PC]",
+   "autor": "goliat i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/child-of-light/",
+   "sprawdzono": "2026-12-02T15:28:41.534Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "child-of-light-pl-uplay-and-steam.zip",
+   "rozmiar": 648779,
+   "sha256": "6947fca0919347469d6b67d900f465bf0335dcfb2307e2a58e8126c53509a47d",
+   "werdykt": "🟢"
+  },
+  "u:dc77216852dc": {
+   "gra": "Chrono Trigger [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/chrono-trigger/",
+   "sprawdzono": "2026-12-02T15:28:47.324Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ctpl120.zip",
+   "rozmiar": 420842,
+   "sha256": "619785fb21a3990236a64d6e1f8af41fa1a02ce0ff64464ae4c2a605339aa0e8",
+   "werdykt": "🟢"
+  },
+  "u:9cb9a00b692c": {
+   "gra": "Citadels [PC]",
+   "autor": "Czarnobrody i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/citadels/",
+   "sprawdzono": "2026-12-02T15:28:52.469Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "spolszczenie_citadels_v10.rar",
+   "rozmiar": 2481258,
+   "sha256": "71bfedfada98f027ee28510c03c8574d6bcc0222a7b60b95e0b7b2bccb8ce085",
+   "werdykt": "🟢"
+  },
+  "u:f69317a3f73b": {
+   "gra": "Clive Baker's Undying [PC]",
+   "autor": "goliat i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/clive-bakers-undying/",
+   "sprawdzono": "2026-12-02T15:28:59.458Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "clive-bakers-undying-pl.rar",
+   "rozmiar": 63740,
+   "sha256": "e3ad3570f7169b96142b4f9d611133bec56d34dd3753194e3d42b3fa3125e212",
+   "werdykt": "🟢"
+  },
+  "u:70394af4bd1f": {
+   "gra": "Cognition: An Erica Reed Thriller – epizod II (GOG) [PC]",
+   "autor": "Annica88 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cognition_ep2_gog/",
+   "sprawdzono": "2026-12-02T15:35:53.222Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Cognition_epizod_2_GOG.exe",
+   "rozmiar": 84829129,
+   "sha256": "da22458a2f8b6c7cab6f9adab815bc82f5ab337106e446efe782e582bfc50de4",
+   "werdykt": "🟢"
+  },
+  "u:f7d74314630d": {
+   "gra": "Cognition: An Erica Reed Thriller – epizod II (Steam) [PC]",
+   "autor": "Annica88 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/cognition_ep2_steam/",
+   "sprawdzono": "2026-12-02T15:36:36.294Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Cognition_epizod_2_STEAM.exe",
+   "rozmiar": 84888322,
+   "sha256": "a25418978c263339d7f24ec10e5b1163e3b15e6e9bc3916aa2d8b12993b17684",
+   "werdykt": "🟢"
+  },
+  "u:0e4c915da66e": {
+   "gra": "Conarium [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/conarium/",
+   "sprawdzono": "2026-12-02T15:37:19.450Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "conarium-pl-v11.exe",
+   "rozmiar": 112558979,
+   "sha256": "abb655ad92d85926a5be35fd121924cdaf300f94b9fdc30d276c7583953ecc32",
+   "werdykt": "🟢"
   }
  }
 }
