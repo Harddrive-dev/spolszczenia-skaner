@@ -31946,6 +31946,389 @@
     "haslo": false
    },
    "werdykt": "🟢"
+  },
+  "u:433575e4b650": {
+   "gra": "Grand Theft Auto Liberty City Stories [Sony PSP]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4788",
+   "sprawdzono": "2026-12-02T09:39:31.685Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "GTA LCS SPOLSZCZENIE PSP.zip",
+   "rozmiar": 3469936,
+   "sha256": "cb452814855f074db69bfa95f9c1a729efe9e613bd871c7e06a8b7d462577b92",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 10,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:9fd4e828c416": {
+   "gra": "Grand Theft Auto: Vice City Stories [Sony PSP]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4986",
+   "sprawdzono": "2026-12-02T09:39:43.765Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "GTA VICE CITY STORIES SPOLSZCZENIE PSP.zip",
+   "rozmiar": 7527351,
+   "sha256": "1fd8cce33f42ab51ef16fe97476879051e25e8f88969eb5f293b0f8b0c65b97d",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ],
+    "pliki": 12,
+    "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:28c4c38e9335": {
+   "gra": "Stunt GP [PC, Sony PS2]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4941",
+   "sprawdzono": "2026-12-02T09:39:58.880Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "StuntgpPS2.zip",
+   "rozmiar": 1028176,
+   "sha256": "f0a2329111d51c22dd5ceee16b31f136d7bacdcc60d69a18d986cd5c2d508f4e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 8,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:fdd9207bb376": {
+   "gra": "The Legend of Zelda: The Wind Waker [Nintendo GameCube, Nintendo Wii U]",
+   "autor": "lukaszlukasz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4302",
+   "sprawdzono": "2026-12-02T09:40:07.833Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "THE LEGEND OF ZELDA The Wind Waker_TLUMACZENIE_PrawiePolski_V_1.zip",
+   "rozmiar": 3180633,
+   "sha256": "3829f0d56cc494f81904e719741e08f4818ba3df8db6f34ef888a3644ba825d0",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 12,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 1,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:9d8be7604341": {
+   "gra": "True Crime: Streets of LA [PC, Sony PS2]",
+   "autor": "P.G",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4679",
+   "sprawdzono": "2026-12-02T09:40:23.828Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "True Crime - Streets of LA.rar",
+   "rozmiar": 137251,
+   "sha256": "ca3913a5662fe2dd98921346cb9a709029b4059d75e91be90b04e52c6443334c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:57dda179837c": {
+   "gra": "DELTARUNE [PC]",
+   "autor": "Roxson (RXS)",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4372",
+   "sprawdzono": "2026-12-02T09:40:30.781Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4372",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=14999&amp;sid=8ed08542c3692fe80e4ec2f2c078453f",
+     "./memberlist.php?mode=viewprofile&amp;u=9791&amp;sid=8ed08542c3692fe80e4ec2f2c078453f",
+     "./memberlist.php?mode=viewprofile&amp;u=15590&amp;sid=8ed08542c3692fe80e4ec2f2c078453f",
+     "./memberlist.php?mode=viewprofile&amp;u=15106&amp;sid=8ed08542c3692fe80e4ec2f2c078453f"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:cbe6c7466bf0": {
+   "gra": "DELTARUNE [PC]",
+   "autor": "goSciu",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3506",
+   "sprawdzono": "2026-12-02T09:40:35.499Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "DELTARUNE_PL.zip",
+   "rozmiar": 9763086,
+   "sha256": "a3cafce3d77f69f49b13755dba2bfe96e9f4b0f20357bc61272a35fe247a94e7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 2,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:ba548607411a": {
+   "gra": "Empire of Sin [PC]",
+   "autor": "goliat",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4462",
+   "sprawdzono": "2026-12-02T09:40:49.870Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4462",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=1b183362116dedeec5e84feb01baf050",
+     "https://www.gry-online.pl/download/empire-of-sin-spolszczenie-polish-translation-v1-mod/zc153b1"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:f61321d4d154": {
+   "gra": "Star Wars Jedi Knight: Jedi Academy [PC]",
+   "autor": "Serech Sken",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1260",
+   "sprawdzono": "2026-12-02T09:40:54.411Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "AkademiaJedi-Install.zip",
+   "rozmiar": 1789692,
+   "sha256": "94017de6e306249c075fee803daff7da6423b714bbe35844fff30b023e38b9d7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:25d2c11f6bd2": {
+   "gra": "Uncharted: Drake's Fortune [Sony PS3]",
+   "autor": "sectop",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2915",
+   "sprawdzono": "2026-12-02T09:41:03.475Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2915",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=11903&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=1f352eaf13e0f9df672e0453e1b7e195",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=1f352eaf13e0f9df672e0453e1b7e195"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:56681c8ebc72": {
+   "gra": "FAITH: The Unholy Trinity [PC]",
+   "autor": "Yasiek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4217",
+   "sprawdzono": "2026-12-02T09:41:08.210Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4217",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=15643&amp;sid=e2b9b8dd80403b6fab0dd0c805b20fe9",
+     "https://steamcommunity.com/sharedfiles/filedetails/?id=3357689512"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:662d192a81c8": {
+   "gra": "Dead Cells [PC]",
+   "autor": "opelit",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3624",
+   "sprawdzono": "2026-12-02T09:41:12.746Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3624",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=14142&amp;sid=3e566e9693789a84557129bb12a01c64",
+     "https://steamcommunity.com/sharedfiles/filedetails/?id=2374836896",
+     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=3e566e9693789a84557129bb12a01c64",
+     "./memberlist.php?mode=viewprofile&amp;u=10863&amp;sid=3e566e9693789a84557129bb12a01c64",
+     "./memberlist.php?mode=viewprofile&amp;u=5548&amp;sid=3e566e9693789a84557129bb12a01c64",
+     "./memberlist.php?mode=viewprofile&amp;u=12170&amp;sid=3e566e9693789a84557129bb12a01c64"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:1531aa1942de": {
+   "gra": "Silent Hill: Homecoming [PC, Xbox 360]",
+   "autor": "Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=486",
+   "sprawdzono": "2026-12-02T09:41:17.292Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "SHXbox.rar",
+   "rozmiar": 292214,
+   "sha256": "0ed1893171d4bb00c394f3bb9251a982338b7e0cfe253d4fb5e76e88d159ed89",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ],
+    "pliki": 1,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 1,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "u:a94b73e959d0": {
+   "gra": "Don't Starve [PC]",
+   "autor": "Szewfcu",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2132",
+   "sprawdzono": "2026-12-02T09:41:24.788Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2132",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=7677&amp;sid=0d139db6de123a54134a2d770a626fb1"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:61ffc2d6dc73": {
+   "gra": "Prison Architect [PC]",
+   "autor": "Piteriuz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2138",
+   "sprawdzono": "2026-12-02T09:41:29.328Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2138",
+    "linki": [
+     "./memberlist.php?mode=viewprofile&amp;u=8058&amp;sid=216d13047b8bd05c4a01ac430d288323",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=216d13047b8bd05c4a01ac430d288323",
+     "./memberlist.php?mode=viewprofile&amp;u=7657&amp;sid=216d13047b8bd05c4a01ac430d288323",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=216d13047b8bd05c4a01ac430d288323"
+    ],
+    "logowanie": true,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "werdykt": "✗"
+  },
+  "u:e6f64edb2f92": {
+   "gra": "Brothers: A Tale of Two Sons [PC]",
+   "autor": "filu23",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2066",
+   "sprawdzono": "2026-12-02T09:41:33.844Z",
+   "skaner": 17,
+   "zrodlo": "strona",
+   "plik": "P13.rar",
+   "rozmiar": 2653,
+   "sha256": "79802b70571e7d9531dbef932f62ddf7a7f9ffb3f29030a102990a46de283151",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 0,
+    "exe": 0,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
   }
  }
 }
