@@ -4313,6 +4313,248 @@
    "rozmiar": 5239000,
    "sha256": "015ae4bb0a0d55ce2363441161bfa6542e03239a157c604a22011067b0d3471a",
    "werdykt": "🟢"
+  },
+  "u:801834021e8e": {
+   "gra": "Half Life 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/half-life-2/",
+   "sprawdzono": "2026-12-02T16:24:09.904Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Half-Life2PLv1.9b.exe",
+   "rozmiar": 8518366,
+   "sha256": "06de4c9588957792acb6f9ab9dc09135faf50e05421f561b683eedf33112cf37",
+   "werdykt": "🟢"
+  },
+  "u:1ae29b387505": {
+   "gra": "Half Life 2: Episode One [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/half-life-2-episode-one/",
+   "sprawdzono": "2026-12-02T16:24:21.722Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "HL2EOPLv1.1.exe",
+   "rozmiar": 6253517,
+   "sha256": "3f7832bea92768808d81aa3eaac8f33823f31194612e8e1246ea2faa34d8cb81",
+   "werdykt": "🟢"
+  },
+  "u:d6ed0ec18390": {
+   "gra": "Harvest Moon [Game Boy / GBC]",
+   "autor": "ErnBob",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/harvest-moon/",
+   "sprawdzono": "2026-12-02T16:24:30.399Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gbc_harvest_moon.zip",
+   "rozmiar": 15575,
+   "sha256": "95888c0b9d02a9f1b86c4722c71c3649e14098d6f27c3d8af234fa22f72496fd",
+   "werdykt": "🟢"
+  },
+  "u:687c69114e75": {
+   "gra": "Harvest Moon (Nintendo SNES) [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/harvest-moon-2/",
+   "sprawdzono": "2026-12-02T16:24:35.455Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "hmoonpl_110.zip",
+   "rozmiar": 68671,
+   "sha256": "c93b5ae716f444de36da5c31bd7744be458d440ec43203cd269342303c59e5f9",
+   "werdykt": "🟢"
+  },
+  "u:6e78c505b708": {
+   "gra": "Hollow Knight [PC]",
+   "autor": "Spitfire i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/hollow-knight/",
+   "sprawdzono": "2026-12-02T16:24:40.474Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "hollow-knight.zip",
+   "rozmiar": 54927193,
+   "sha256": "dd4b116857179bb089f2bc0c9e26ae26353a5d71de0432e9f686082ec7fc8e54",
+   "werdykt": "🟢"
+  },
+  "u:6a65c5fc00ab": {
+   "gra": "Horizon Chase Turbo [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/2484/",
+   "sprawdzono": "2026-12-02T16:25:26.835Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "horizon-chase-turbo-pl-v12.exe",
+   "rozmiar": 2414353,
+   "sha256": "172fa7b0468e637f7bbecc58af25ce9174b88214a27b18aef5d995d407e28c13",
+   "werdykt": "🟢"
+  },
+  "u:c89cbd96ffdf": {
+   "gra": "Hudson's Adventure Island [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/hudsons-adventure-island/",
+   "sprawdzono": "2026-12-02T16:25:33.787Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "hudsons_adventure_island_u__1.zip",
+   "rozmiar": 450,
+   "sha256": "bb8d91cf314b77b49fc48a544eb48096efd2f4f7fb2e22a461b1ef2072640c7c",
+   "werdykt": "🟢"
+  },
+  "u:a0efada0780c": {
+   "gra": "Hue [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/hue/",
+   "sprawdzono": "2026-12-02T16:25:38.777Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "hue-pl-v10.exe",
+   "rozmiar": 104472,
+   "sha256": "87ce9edbcb7d3baa37d206a2338fb6952c658fc6eddf417ea6f1f749d5bceef2",
+   "werdykt": "🟢"
+  },
+  "u:56c9969f8df4": {
+   "gra": "I am Alive [PC]",
+   "autor": "Akken i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/i-am-alive/",
+   "sprawdzono": "2026-12-02T16:25:44.300Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "alive.rar",
+   "rozmiar": 8514040,
+   "sha256": "0b29f753f60958cf3b93aae4df0995331a8ff6df4a0f22fd106ecb4ca9e3faad",
+   "werdykt": "🟢"
+  },
+  "u:1bee945c7387": {
+   "gra": "I Have No Mouth, and I Must Scream (GOG) [PC]",
+   "autor": "Izzie i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/i-have-no-mouth-and-i-must-scream-gog/",
+   "sprawdzono": "2026-12-02T16:25:53.700Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ihnm-pl.exe",
+   "rozmiar": 330943,
+   "sha256": "cef039366623ebf049d667aad9099c7f39c31a3b57313b88dc7fa4f9e5d20eb4",
+   "werdykt": "🟢"
   }
  }
 }
