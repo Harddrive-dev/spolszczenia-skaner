@@ -11081,6 +11081,242 @@
    "rozmiar": 6960,
    "sha256": "279d7853f79a0c65960dd81edf8c6a13146df3ca88a73b18fb11d12e8ea32a8d",
    "werdykt": "🟢"
+  },
+  "u:6bb49eebc3d1": {
+   "gra": "Grand Theft Auto San Andreas: Dosłowne Tłumaczenie (Edycja Parodystyczna) [PC]",
+   "autor": "ArtKoval",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1Cq1NrFnznoXRNUdKLZtIAgcqAxnKJHQL/view",
+   "sprawdzono": "2026-12-02T18:53:55.737Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spanish.gxt",
+   "rozmiar": 820344,
+   "sha256": "f66a5b1d5b8102783ec45a032390a6bf5baf0a45d5dac70d58d679121d182336",
+   "werdykt": "🟢"
+  },
+  "u:cf601f301120": {
+   "gra": "The Wolf Among Us Remastered [PC]",
+   "autor": "GrzybDev i inni",
+   "wersja": "0.9",
+   "url": "https://grajpopolsku.pl/download/the-wolf-among-us-remastered/",
+   "sprawdzono": "2026-12-02T18:54:04.135Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "thewolfamongusremastered-polish-beta-setup.exe",
+   "rozmiar": 17683445,
+   "sha256": "70a334016d3e7ec05da3755ed5d061f32ecafa1863225fe7d630ec66c073aeed",
+   "werdykt": "🟢"
+  },
+  "u:ac06ab79457d": {
+   "gra": "Sonic Rivals [Sony PSP]",
+   "autor": "Studio Zielone Wzgorza",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/sonic-rivals/Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "sprawdzono": "2026-12-02T18:54:17.329Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "rozmiar": 4052109,
+   "sha256": "9b37c0945a284fe2db0b5185b1203fcf5fa2879970d8667975a280d58fb961ce",
+   "werdykt": "🟢"
+  },
+  "u:8c2f6363f18d": {
+   "gra": "Dante's Inferno [Sony PS3]",
+   "autor": "Inferno-PL",
+   "wersja": "1.0",
+   "url": "https://inferno-pl.pl/index.php/pobierz-patch/",
+   "sprawdzono": "2026-12-02T18:54:22.608Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (145) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "DantesPatcher.rar",
+   "rozmiar": 56830461,
+   "sha256": "1a4c05a5d644c408277cb3bd2ddc73ef0a90c16eee4e43e8c4d417de7814558c",
+   "werdykt": "🟢"
+  },
+  "u:871bd2aa3b73": {
+   "gra": "PowerSlave Exhumed [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4361",
+   "sprawdzono": "2026-12-02T18:55:47.504Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Powerslave_PL.7z",
+   "rozmiar": 125019800,
+   "sha256": "1bb38b285780885c0906077fdc63fd8fc1bdf0358f828b7b66651e01c182e1dd",
+   "werdykt": "🟢"
+  },
+  "u:1928c462e025": {
+   "gra": "Resident Evil 2 [Sony PSX]",
+   "autor": "krzys837",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4956",
+   "sprawdzono": "2026-12-02T18:56:34.241Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Resident Evil 2 PS1 Polska Wersja 0.2.zip",
+   "rozmiar": 461877375,
+   "sha256": "29db5bf72522780495b00c09dfac8c17937ff0079aad8fe1b8e4a877b6a05384",
+   "werdykt": "🟢"
+  },
+  "u:0b426a5c7157": {
+   "gra": "Re-Volt [Sony PSX]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4953",
+   "sprawdzono": "2026-12-02T18:57:52.366Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Re-Volt Spolszczenie PS1.zip",
+   "rozmiar": 98982,
+   "sha256": "ec84eee900480dfba5ee877afe73aa1656ed31ccf6576ef3cc216c0630f75978",
+   "werdykt": "🟢"
+  },
+  "u:2f578f9e2653": {
+   "gra": "Pokémon Ranger: Guardian Signs [Nintendo NDS]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4958",
+   "sprawdzono": "2026-12-02T18:58:00.277Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ranger3plv10.rar",
+   "rozmiar": 2946948,
+   "sha256": "3f023a35b6a552ff50d186a1b0edb62ce753af358a44d594570d9f7db1ecb802",
+   "werdykt": "🟢"
+  },
+  "u:0efb6fe718ee": {
+   "gra": "Carmageddon [Sony PSX]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4954",
+   "sprawdzono": "2026-12-02T18:58:08.801Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Carmageddon spolszczenie.zip",
+   "rozmiar": 93163,
+   "sha256": "5d5701c6d2542cdc62c486ccf3693a33e22ba5b3c335ea44a9db11379c62dcad",
+   "werdykt": "🟢"
+  },
+  "u:54852bf39ebd": {
+   "gra": "Rayman 3: Hoodlum Havoc [Sony PS2]",
+   "autor": "hisokasenapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4918",
+   "sprawdzono": "2026-12-02T18:58:16.539Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch rayman 3 pl ps2.ppf",
+   "rozmiar": 178072665,
+   "sha256": "4b26734bf1b1feac25349e4c018c7ab2e727794277f6c89fe2ae8814be642e0a",
+   "werdykt": "🟢"
   }
  }
 }
