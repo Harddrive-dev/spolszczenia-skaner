@@ -2677,19 +2677,25 @@
   },
   "vet:risk-of-rain-2": {
    "gra": "Risk of Rain 2",
-   "wersja": "1.1",
+   "autor": "Vetix",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/P7JlQbBD#FdqkA_DecbjColQQUJDxAQ",
-   "sprawdzono": "2026-11-29T15:54:58.808Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-02T08:19:03.083Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
-   "plik": "Risk of Rain 2_V1.1_Vetix.zip",
-   "rozmiar": 22781272,
-   "sha256": "f4bbbf0310b6922a4cc23d3beba414aca23c119523da403a934071158c1d6f9c",
+   "plik": "2 plików (RiskOfRain2_V1.2_Vetix_do_podmiany.zip, RiskOfRain2_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 46136412,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "Risk of Rain 2_V1.1_Vetix.zip",
-     "rozmiar": 22781272,
-     "sha256": "f4bbbf0310b6922a4cc23d3beba414aca23c119523da403a934071158c1d6f9c"
+     "nazwa": "RiskOfRain2_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 23065605,
+     "sha256": "cc694139185cc8e3a1d0b8d5a849e5c9cb98e55d9606d96041e45e43ff2e1179"
+    },
+    {
+     "nazwa": "RiskOfRain2_V1.2_Vetix_instalator.zip",
+     "rozmiar": 23070807,
+     "sha256": "e1e322bb15df75466461903b107e160d66061a2e38a6ccc223644cb009e22ad0"
     }
    ],
    "clam": {
@@ -2698,7 +2704,8 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
    "werdykt": "🟢"
@@ -4596,8 +4603,8 @@
    "autor": "bearded1305",
    "wersja": "2026-09-23 14:54:07",
    "url": "https://www.mediafire.com/file/ucji6rxhzfjllf9/AleAbbey_Spolszczenie_1.0.zip/file",
-   "sprawdzono": "2026-11-30T15:35:40.766Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:08.003Z",
+   "skaner": 17,
    "zrodlo": "MediaFire",
    "blad": "HTTP 404",
    "werdykt": "✗"
@@ -5912,8 +5919,8 @@
    "autor": "kofii12345",
    "wersja": "2026-11-23 20:55:57",
    "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/23",
-   "sprawdzono": "2026-11-30T15:07:10.945Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:14.717Z",
+   "skaner": 17,
    "zrodlo": "strona",
    "blad": "HTTP 403",
    "werdykt": "✗"
@@ -6228,8 +6235,8 @@
    "autor": "kofii12345",
    "wersja": "2026-11-11 15:17:26",
    "url": "https://www.mediafire.com/folder/28s1qvwx47v8n/Crisol",
-   "sprawdzono": "2026-11-30T15:09:09.375Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:18.779Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (dubbing.zip, napisy.zip)",
    "rozmiar": 85305512,
@@ -6250,15 +6257,12 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "archiwum na hasło – zawartości nie dało się sprawdzić"
-     }
-    ],
-    "opis": []
+    "znalezione": [],
+    "opis": [
+     "archiwum na hasło – zawartości nie dało się sprawdzić"
+    ]
    },
-   "werdykt": "🟡"
+   "blad": "archiwum na hasło – nie da się zajrzeć do środka"
   },
   "bz:silver_pines": {
    "gra": "Silver Pines",
@@ -6740,8 +6744,8 @@
    "autor": "pogo_pierrot",
    "wersja": "2026-10-23 06:58:36",
    "url": "https://drive.google.com/drive/folders/1qSkaXX3zxZPokoY1lgmVP29zjhjgyeLD?usp=sharing",
-   "sprawdzono": "2026-11-30T15:13:33.537Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:27.403Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "2 plików (trails3-update.json, trails_in_the_sky_3rd__pc-steam-x64__g-steam-public-b9572202__pl-PL-t1.0.2-r1.zip)",
    "rozmiar": 88191972,
@@ -6762,13 +6766,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -6777,7 +6775,7 @@
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:dragonsword_awakening": {
    "gra": "DragonSword: Awakening",
@@ -6969,8 +6967,8 @@
    "autor": "pogo_pierrot",
    "wersja": "2026-10-19 17:14:06",
    "url": "https://drive.google.com/drive/folders/1iHl2rER61dD5pkIr-RN5JxL6jFx_WxGq?usp=sharing",
-   "sprawdzono": "2026-11-30T15:14:43.353Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:38.125Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "esoteric_ebb__pc-steam-x64__g-steam-localization-b25937589__pl-PL-t4.0.2-r1.zip",
    "rozmiar": 69436031,
@@ -6986,13 +6984,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -7001,7 +6993,7 @@
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:unicorn_overlord": {
    "gra": "Unicorn Overlord",
@@ -7075,8 +7067,8 @@
    "autor": "pogo_pierrot",
    "wersja": "2026-10-18 15:18:44",
    "url": "https://drive.google.com/drive/folders/1LB1moV5UkqwWBnqGafKJCof1Q2vvfLf3?usp=sharing",
-   "sprawdzono": "2026-11-30T15:15:28.784Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:45.527Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "2 plików (yakuza0dc-update.json, yakuza_0_dc__pc-steam-x64__g-steam-public-b21476300__pl-PL-t1.2.1-r1.zip)",
    "rozmiar": 72811293,
@@ -7097,13 +7089,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -7112,7 +7098,7 @@
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:the_boys_vr": {
    "gra": "The Boys VR",
@@ -7149,10 +7135,10 @@
   "bz:tenebris_somnia": {
    "gra": "Tenebris Somnia",
    "autor": "cevsky",
-   "wersja": "2026-10-16 17:18:19",
+   "wersja": "2026-11-30 16:13:07",
    "url": "https://www.mediafire.com/folder/6p7gph1cnev9o/Tenebris_Somnia",
-   "sprawdzono": "2026-11-30T15:15:45.196Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:20:55.060Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "Tenebris_PL_P.pak",
    "rozmiar": 233253,
@@ -7209,8 +7195,8 @@
    "autor": "pogo_pierrot",
    "wersja": "2026-10-13 14:24:44",
    "url": "https://drive.google.com/drive/folders/1xNXXHqyXzSan5VySW_r0a-cWmmPzjJsd?usp=sharing",
-   "sprawdzono": "2026-11-30T15:15:49.483Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:21:00.852Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "2 plików (galvatein-update.json, galvatein__pc-steam-x64__g-steam-public-b25574003__pl-PL-t1.0.1-r1.zip)",
    "rozmiar": 305217612,
@@ -7231,13 +7217,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -7246,7 +7226,7 @@
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:lost_judgement": {
    "gra": "Lost Judgement",
@@ -7356,8 +7336,8 @@
    "autor": "pogo_pierrot",
    "wersja": "2026-10-11 15:53:02",
    "url": "https://drive.google.com/drive/folders/1z3ehB9My4ZT1T_7HRK7JbLllG_63N_Jq?usp=sharing",
-   "sprawdzono": "2026-11-30T15:16:44.670Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:21:16.165Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "2 plików (ddv-update.json, disney_dreamlight_valley__pc-steam-x64__g-steam-public-b25620874__pl-PL-t1.0.0-r1.zip)",
    "rozmiar": 61737394,
@@ -7378,13 +7358,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -7393,15 +7367,15 @@
      "zawiera programy .exe/.dll (11) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:yakuza_0": {
    "gra": "Yakuza 0",
    "autor": "oktopoganini",
    "wersja": "2026-10-09 14:27:05",
    "url": "https://drive.google.com/drive/folders/113Jo0VifPw7u8AuvmAuk7q3viVEh6hZy?usp=sharing",
-   "sprawdzono": "2026-11-30T15:16:52.014Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:21:25.405Z",
+   "skaner": 17,
    "zrodlo": "Google Drive (folder)",
    "plik": "2 plików (yakuza0-update.json, yakuza_0__pc-steam-x64__g-steam-public-b4746539__pl-PL-t1.0.1-r1.zip)",
    "rozmiar": 219676631,
@@ -7422,13 +7396,7 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "ściąga pliki z mniej znanych stron: drive, drive.google.com, drive.usercontent.google.com",
-      "plik": "launcher_backend.py"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
      "rozpakowuje archiwum",
@@ -7437,7 +7405,7 @@
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:terminator_dark_fate_defiance": {
    "gra": "Terminator Dark Fate - Defiance",
@@ -7542,8 +7510,8 @@
    "autor": "kofii12345",
    "wersja": "2026-10-07 10:28:07",
    "url": "https://www.mediafire.com/folder/42yn07src2w62/Assassin's+Creed+Nexus+VR",
-   "sprawdzono": "2026-11-30T15:17:53.042Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:21:38.724Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "Spolszczenie-assassins-creed-nexus-vr.zip",
    "rozmiar": 12879336,
@@ -7559,21 +7527,16 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: uber-apk-signer-1.3.0.jar",
-      "plik": "uber-apk-signer-1.3.0.jar"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: github.com",
      "rozpakowuje archiwum",
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
      "ściąga pliki z: api.github.com",
      "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:haunting_ground": {
    "gra": "Haunting Ground",
@@ -8256,8 +8219,8 @@
    "autor": "kofii12345",
    "wersja": "2026-09-30 18:28:58",
    "url": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2595",
-   "sprawdzono": "2026-11-30T15:22:58.279Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:22:03.936Z",
+   "skaner": 17,
    "zrodlo": "strona",
    "blad": "HTTP 403",
    "werdykt": "✗"
@@ -8374,8 +8337,8 @@
    "autor": "kofii12345",
    "wersja": "2026-09-29 06:15:57",
    "url": "https://mega.nz/folder/Dd1xRQjB#EEYZ7WAUuVfFHuqIobJcgQ",
-   "sprawdzono": "2026-11-30T15:23:43.308Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:22:07.987Z",
+   "skaner": 17,
    "zrodlo": "Mega (folder)",
    "blad": "za dużo danych (4761 MB)",
    "werdykt": "✗"
@@ -8972,8 +8935,8 @@
    "autor": "kofii12345",
    "wersja": "2026-10-30 10:19:28",
    "url": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/339",
-   "sprawdzono": "2026-11-30T15:34:50.672Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:03.968Z",
+   "skaner": 17,
    "zrodlo": "strona",
    "blad": "HTTP 403",
    "werdykt": "✗"
@@ -9404,8 +9367,8 @@
    "autor": "kofii12345",
    "wersja": "2026-09-15 09:12:02",
    "url": "https://www.mediafire.com/folder/kx0xgotvcvccj/Nobody+wants+to+die",
-   "sprawdzono": "2026-11-30T15:36:27.694Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:12.201Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "blad": "MediaFire (folder): pusty folder albo brak dostępu",
    "werdykt": "✗"
@@ -10482,8 +10445,8 @@
    "autor": ".niux",
    "wersja": "2026-08-12 09:13:17",
    "url": "https://www.mediafire.com/file/l4l2p95a1z2kgcn/Radiant_Historia_PC_spolszczenie_PL_v1.0.zip/file",
-   "sprawdzono": "2026-11-30T15:38:08.947Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:17.096Z",
+   "skaner": 17,
    "zrodlo": "MediaFire",
    "blad": "HTTP 404",
    "werdykt": "✗"
@@ -11636,8 +11599,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/folder/4cttcfsryhil6/Into+the+Radius",
-   "sprawdzono": "2026-11-30T15:41:36.266Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:21.377Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "v3.zip",
    "rozmiar": 18224680,
@@ -11653,27 +11616,22 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: uber-apk-signer-1.3.0.jar",
-      "plik": "uber-apk-signer-1.3.0.jar"
-     }
-    ],
+    "znalezione": [],
     "opis": [
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
      "rozpakowuje archiwum",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:journey_to_foundation": {
    "gra": "Journey to Foundation",
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/folder/rwm6jgxmxqxne/Journey+to+Foundation",
-   "sprawdzono": "2026-11-30T15:41:54.278Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:24:42.963Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 20929028,
@@ -11689,19 +11647,14 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: uber-apk-signer-1.3.0.jar",
-      "plik": "uber-apk-signer-1.3.0.jar"
-     }
-    ],
+    "znalezione": [],
     "opis": [
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
      "rozpakowuje archiwum",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:visions_of_mana": {
    "gra": "Visions of Mana",
@@ -11876,8 +11829,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-23 09:12:17",
    "url": "https://www.nexusmods.com/subnautica2/mods/464",
-   "sprawdzono": "2026-11-30T15:42:50.747Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:25:06.735Z",
+   "skaner": 17,
    "zrodlo": "strona",
    "blad": "HTTP 403",
    "werdykt": "✗"
@@ -13058,8 +13011,8 @@
    "autor": "kofii12345",
    "wersja": "2026-06-19 12:15:03",
    "url": "https://www.mediafire.com/folder/420c0wf74srow/Ghost+Town",
-   "sprawdzono": "2026-11-30T15:44:48.031Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-02T08:25:10.849Z",
+   "skaner": 17,
    "zrodlo": "MediaFire (folder)",
    "plik": "3 plików (dubbing.zip, localisation-translations_assets_all.bundle, localisation-translations_assets_all.bundle)",
    "rozmiar": 51067154,
@@ -13085,20 +13038,15 @@
     "wynik": "czysty"
    },
    "czujnik": {
-    "znalezione": [
-     {
-      "poziom": "yel",
-      "opis": "nietypowy plik w paczce: uber-apk-signer-1.3.0.jar",
-      "plik": "uber-apk-signer-1.3.0.jar"
-     }
-    ],
+    "znalezione": [],
     "opis": [
      "ściąga pliki z: github.com",
      "rozpakowuje archiwum",
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "bz:trover_saves_the_universe": {
    "gra": "Trover Saves the Universe",
@@ -31876,6 +31824,123 @@
     ],
     "pliki": 3,
     "exe": 1,
+    "skrypty": 0,
+    "archiwa": 0,
+    "haslo": false
+   },
+   "werdykt": "🟢"
+  },
+  "vet:melvor-idle-2-a-runescape-adventure": {
+   "gra": "Melvor Idle 2: A RuneScape Adventure",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/GuBwiRTA#5mkac0pauZAsicAlFuHpMA",
+   "sprawdzono": "2026-12-02T08:18:53.673Z",
+   "skaner": 17,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (MelvorIdle2_V1.0_Vetix_do_podmiany.zip, MelvorIdle2_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 1103260,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MelvorIdle2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 549751,
+     "sha256": "24ae0f98cbe33e382c684f3fb4380ec7569aa342148993f387eb82889f339b7d"
+    },
+    {
+     "nazwa": "MelvorIdle2_V1.0_Vetix_instalator.zip",
+     "rozmiar": 553509,
+     "sha256": "65c18cd61e58445c73079f39b0a7dcc1aba4d5bacbd796b6b263497a4d30b58d"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:the-mortuary-assistant": {
+   "gra": "The Mortuary Assistant",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/eqRCCBpJ#MFUylzF-TA6TMK6NVwLkRQ",
+   "sprawdzono": "2026-12-02T08:19:50.455Z",
+   "skaner": 17,
+   "zrodlo": "Mega (folder)",
+   "plik": "TheMortuaryAssistant_V1.0_Vetix.zip",
+   "rozmiar": 87917778,
+   "sha256": "cc193ce5f78a56aace746554488d6e84a24e641363f56127e3ee5640fa6e7baa",
+   "pliki": [
+    {
+     "nazwa": "TheMortuaryAssistant_V1.0_Vetix.zip",
+     "rozmiar": 87917778,
+     "sha256": "cc193ce5f78a56aace746554488d6e84a24e641363f56127e3ee5640fa6e7baa"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:ufo_50": {
+   "gra": "UFO 50",
+   "autor": "bearded1305",
+   "wersja": "2026-12-01 21:28:47",
+   "url": "https://mega.nz/file/4RQCHJgA#v6gQdhRmnO38pfvONpz-wwwdY2iMVRW2wX4_LFuOnqA",
+   "sprawdzono": "2026-12-02T08:19:59.474Z",
+   "skaner": 17,
+   "zrodlo": "Mega",
+   "plik": "UFO50_PL_1.0.0.zip",
+   "rozmiar": 9807808,
+   "sha256": "c3647c531ab5bc3ca61eb8f4821743e6687381f81a8183534385757f7f9c30a8",
+   "pliki": [
+    {
+     "nazwa": "UFO50_PL_1.0.0.zip",
+     "rozmiar": 9807808,
+     "sha256": "c3647c531ab5bc3ca61eb8f4821743e6687381f81a8183534385757f7f9c30a8"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:013bcf4dbb86": {
+   "gra": "God of War Chains of Olympus [Sony PSP]",
+   "autor": "Zespół Graj Po Polsku",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/god-of-war-chains-of-olympus/GOWCOO_PL.7z",
+   "sprawdzono": "2026-12-02T08:25:22.674Z",
+   "skaner": 17,
+   "zrodlo": "bezpośredni link",
+   "plik": "GOWCOO_PL.7z",
+   "rozmiar": 1057207,
+   "sha256": "ef6880be0a655f10665659bdcc177e853c2afc8a1c25ee015519194e41e73573",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [],
+    "pliki": 35,
+    "exe": 0,
     "skrypty": 0,
     "archiwa": 0,
     "haslo": false
