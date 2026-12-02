@@ -5721,6 +5721,57 @@
    "rozmiar": 4230,
    "sha256": "61ee991d02d66077d7d0505522819f08809239fb655cb083fcd697c1beeee40b",
    "werdykt": "🟢"
+  },
+  "u:9d9e8c84dd7e": {
+   "gra": "Moonlight Walks [PC]",
+   "autor": "Arkon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/moonlight-walks/",
+   "sprawdzono": "2026-12-02T17:21:38.431Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Moonlight Walks PL-win32.zip",
+   "rozmiar": 17361322,
+   "sha256": "a68b996d8f981bde2afd449a2d6e5ad9aa7888cd99044d1b6876b19dda837b54",
+   "werdykt": "🟢"
+  },
+  "u:ec4c2df8c13a": {
+   "gra": "Mortal Kombat Komplete Edition [PC]",
+   "autor": "Śledziks i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/mortal-kombat-komplete-edition/",
+   "sprawdzono": "2026-12-02T17:22:11.028Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "MortalKombatKompleteEditionPL.exe",
+   "rozmiar": 99911134,
+   "sha256": "e15bf2ddcdc8af9254b58a09c0ebd32ceff271f7b13d02b210b3bafbce3882c7",
+   "werdykt": "🟢"
   }
  }
 }
