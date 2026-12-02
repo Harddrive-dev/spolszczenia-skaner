@@ -2875,6 +2875,238 @@
    "rozmiar": 104894,
    "sha256": "4b590c328ca99f1968c2675259c132e2fe73279e1e339ae13b112c6912555f30",
    "werdykt": "🟢"
+  },
+  "u:0b3ff1c3c66d": {
+   "gra": "Dust: An Elysian Tail [PC]",
+   "autor": "karhorus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dust-an-elysian-tail/",
+   "sprawdzono": "2026-12-02T16:12:24.005Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dust.zip",
+   "rozmiar": 149525,
+   "sha256": "9ccf43da5daaa3d2c48531475c64920a22e40214b8184102bef4b2c69d41096b",
+   "werdykt": "🟢"
+  },
+  "u:fe5d536c4e8a": {
+   "gra": "Ed, Edd & Eddy: Jawbreakers! [Game Boy Advance]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ed-edd-eddy-jawbreakers/",
+   "sprawdzono": "2026-12-02T16:12:29.526Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2097 - Ed, Edd n Eddy - Jawbreakers! (E) (M5).ips",
+   "rozmiar": 8356,
+   "sha256": "b070b73f6a7bb0c3d07501e5e0af20757b5ced5e44d6114a29902ef34eacbecc",
+   "werdykt": "🟢"
+  },
+  "u:d5988f3c7991": {
+   "gra": "Elvenland [Nintendo NDS]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/elvenland/",
+   "sprawdzono": "2026-12-02T16:12:34.636Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "elvenland_pl.zip",
+   "rozmiar": 2511959,
+   "sha256": "2c4db46750bbc798a03a7e3a2a8d107ab76178b1b6381dd0faa867d46608168b",
+   "werdykt": "🟢"
+  },
+  "u:45ba625e9fb1": {
+   "gra": "Eriksholm The Stolen Dream [PC]",
+   "autor": "robson75",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/eriksholm-the-stolen-dream/",
+   "sprawdzono": "2026-12-02T16:12:41.337Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "eriksholm-the-stolen-dream-pl.zip",
+   "rozmiar": 794726,
+   "sha256": "85ae716545b2a8ded56578c5f2fe992efebbc61242e7991cfeb139fa61ed7c4b",
+   "werdykt": "🟢"
+  },
+  "u:c637113d91ab": {
+   "gra": "Escape from Monkey Island [PC]",
+   "autor": "tirey93",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/escape-from-monkey-island/",
+   "sprawdzono": "2026-12-02T16:12:47.436Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mi4pl.zip",
+   "rozmiar": 11548868,
+   "sha256": "bbede1169a5bee441e7471af624b201bc524aa6901af7cc44dca72e06672a1d7",
+   "werdykt": "🟢"
+  },
+  "u:2ce8af968960": {
+   "gra": "Evil Twin: Cyprien's Chronicles [Dreamcast]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/evil-twin-cypriens-chronicles/",
+   "sprawdzono": "2026-12-02T16:13:00.955Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dc_evil_twin.zip",
+   "rozmiar": 7322,
+   "sha256": "cb0bdbe8e9cf6a76675549412f00a602bcbccd8cf2b1ee65373f8c916029671c",
+   "werdykt": "🟢"
+  },
+  "u:888266ac121f": {
+   "gra": "Excitebike [Nintendo NES]",
+   "autor": "bemberg i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/excitebike/",
+   "sprawdzono": "2026-12-02T16:13:05.988Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "excitebike_pl_v200.zip",
+   "rozmiar": 19190,
+   "sha256": "993460676c3fc3c52470bc0c7e92985442cacb515c3684b27ca98675d92d34e2",
+   "werdykt": "🟢"
+  },
+  "u:19042b6ab5eb": {
+   "gra": "F1 2011 [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/f1-2011/",
+   "sprawdzono": "2026-12-02T16:13:10.952Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "f1_2011_spolszczenie.rar",
+   "rozmiar": 4668131,
+   "sha256": "a82c239bd0141093d34c6e4d39bd15c56a4dd9a29e0d73d08b6449e3306d10fa",
+   "werdykt": "🟢"
+  },
+  "u:858b21e93b9f": {
+   "gra": "Fantastic Adventures of Dizzy [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/908/",
+   "sprawdzono": "2026-12-02T16:13:18.388Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "1441612311wpdm_fantblue_pl.zip",
+   "rozmiar": 129569,
+   "sha256": "8766d30fa695dfee4bccb1b563eb42792f9ffebbc8743405969fff476f691820",
+   "werdykt": "🟢"
+  },
+  "u:cc560baef978": {
+   "gra": "Felix the Cat! [Nintendo NES]",
+   "autor": "Markiz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/felix-the-cat/",
+   "sprawdzono": "2026-12-02T16:13:23.841Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Felix_the_Cat_(U)_[!]_PL.zip",
+   "rozmiar": 2617,
+   "sha256": "cf0d924d73abc52ba7f5f775cef7231067c8d8848a3d60a56066de2ae87473db",
+   "werdykt": "🟢"
   }
  }
 }
