@@ -443,8 +443,11 @@ async function main() {
     const r = await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`katalog HTTP ${r.status}`);
     const widziane = new Set();
-    lista = (await r.json()).map(g => ({ klucz: kluczLinku(g.link), gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(g.author || "").trim(),
-      wersja: String(g.ver || g.upd || "").trim().slice(0, 40), link: String(g.link || "").trim() }))
+    // (2.12) oprócz głównego linku także kolejne spolszczenia tej samej gry (pole „spolszczenia”, np. druga ekipa) – strona gry
+    // pokazuje plakietkę przy każdym z nich, a dotąd te były zawsze „Nie sprawdzone automatycznie”
+    const wpis = (g, s) => ({ klucz: kluczLinku(s.link), gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(s.author || "").trim(),
+      wersja: String(s.ver || s.upd || "").trim().slice(0, 40), link: String(s.link || "").trim() });
+    lista = (await r.json()).flatMap(g => [wpis(g, g), ...(Array.isArray(g.spolszczenia) ? g.spolszczenia.filter(s => s && s.link).map(s => wpis(g, s)) : [])])
       .map(p => {                                                           // TalesOfManiac: link do projektu (#projekt-x) → link „Pobierz” z danych strony (tom-dane.json)
         const t = p.link.match(/talesofmaniac\.pl\/?#projekt-([\w-]+)/i);
         if (t && TOM) { const g = TOM.find(x => x.id === t[1]); if (g && g.pobierz) p.pobierz = g.pobierz; }
