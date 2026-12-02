@@ -261,6 +261,240 @@
    "rozmiar": 998866,
    "sha256": "0e511fa8125f4d5354050f9ce4113ae4baf29a08607a50d10eb7639f71dc514c",
    "werdykt": "🟢"
+  },
+  "u:67cc73957500": {
+   "gra": "Shadow Complex Remastered [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-shadow-complex/",
+   "sprawdzono": "2026-12-02T15:01:59.060Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Shadow-Complex-Remastered-PL-v1.0.zip",
+   "rozmiar": 1452012,
+   "sha256": "09c5087fdbd12a5851134c79bc8d2bd40e28b6d10793c9fe13b2a0344468f1b1",
+   "werdykt": "🟢"
+  },
+  "u:3396030568d6": {
+   "gra": "Spelunky [PC Steam]",
+   "autor": "GameSub",
+   "wersja": "1.1",
+   "url": "https://gamesub.pl/spolszczenie-spelunky/",
+   "sprawdzono": "2026-12-02T15:02:07.739Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spelunky-PL-v1.1.zip",
+   "rozmiar": 1341240,
+   "sha256": "e00449b29c10aecd87e1b0c9b769b9c4bb93534aefb3f99b71cd3fafe7064c69",
+   "werdykt": "🟢"
+  },
+  "u:2d805e4926e0": {
+   "gra": "The Darkness II [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-darkness-2/",
+   "sprawdzono": "2026-12-02T15:02:16.197Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The-Darkness-II-PL-v1.0.zip",
+   "rozmiar": 665240,
+   "sha256": "61499a5beb41faa2d68ad03d164eb1d9fa9028e04963d866a53ffd52e6556eb9",
+   "werdykt": "🟢"
+  },
+  "u:f47e7255ef48": {
+   "gra": "X-Men Origins: Wolverine [PC]",
+   "autor": "GameSub",
+   "wersja": "1.0",
+   "url": "https://gamesub.pl/spolszczenie-x-men-origins-wolverine/",
+   "sprawdzono": "2026-12-02T15:02:28.087Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "X-Men-Origins-Wolverine-PL-v1.0.zip",
+   "rozmiar": 19985856,
+   "sha256": "d24b92e2b1ae7e67df35a046e4c87ea7e64cfe6f12ac5f2be2ccd16b5ca817d3",
+   "werdykt": "🟢"
+  },
+  "u:506b5a61c52c": {
+   "gra": "12 is Better Than 6 [PC]",
+   "autor": "Valthemar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/12-is-better-than-6/",
+   "sprawdzono": "2026-12-02T15:02:51.026Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "12-is-better-than-6-pl-v10.exe",
+   "rozmiar": 1660302,
+   "sha256": "e83f3fb32fecc7ca2e76b8cf1fdbd56105e99196e873a4c9b98bf5d176e00e25",
+   "werdykt": "🟢"
+  },
+  "u:0a7e1499009e": {
+   "gra": "720° [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/720/",
+   "sprawdzono": "2026-12-02T15:02:58.166Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "720 (U) [!].ips",
+   "rozmiar": 326,
+   "sha256": "c3f42a7709d0e83887e03d70bc7bb271fc0a0527f31aa91aac05b166825a58c3",
+   "werdykt": "🟢"
+  },
+  "u:37b60a18b3d1": {
+   "gra": "Adventure Time: Explore the Dungeon Because I DON'T KNOW! [PC]",
+   "autor": "Bartłomiej Duda (Ikskoks)",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/adventure-time-explore-the-dungeon-because-i-dont-know-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:03:03.159Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Adventure time explore - spolszczenie.rar",
+   "rozmiar": 8878623,
+   "sha256": "67b89a7c72e0a70feab77222cc33c70821de0440fcd1bd51c29637223997a2cc",
+   "werdykt": "🟢"
+  },
+  "u:59165a0c0a38": {
+   "gra": "Age of Empires: Definitive Edition [PC]",
+   "autor": "Kifer71",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/",
+   "sprawdzono": "2026-12-02T15:03:14.432Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "paczka-spolszczenia-aoede.zip",
+   "rozmiar": 45558678,
+   "sha256": "201c08bf08c2d7228fcc975b21746c79a5e5e8a8f48b520dae035bbed1eaeebe",
+   "werdykt": "🟢"
+  },
+  "u:7021ece7dcbf": {
+   "gra": "Alice in Wonderland [Nintendo NDS]",
+   "autor": "wasiOo, Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/alice-in-wonderland/",
+   "sprawdzono": "2026-12-02T15:03:58.087Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "alice_pl.zip",
+   "rozmiar": 244671,
+   "sha256": "62c0d657f595da978baff5599dd686b0a5e315d4ea0c39aa8c5fd82c388ece1c",
+   "werdykt": "🟢"
+  },
+  "u:c8f69306cd9d": {
+   "gra": "Alien Shooter TD [PC]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/pc-alien-shooter-td-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T15:04:03.621Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Alien-Shooter-TD-spolszczenie-v1.0.zip",
+   "rozmiar": 2867202,
+   "sha256": "78e153476bb39110168676355a6bfcf5595b68890ce22119b2e689cd03757144",
+   "werdykt": "🟢"
   }
  }
 }
