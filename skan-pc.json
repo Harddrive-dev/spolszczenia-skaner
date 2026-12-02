@@ -9647,6 +9647,249 @@
    "rozmiar": 33955333,
    "sha256": "3bf7cd753e750d162375c401b9dcd2ef7d1540c7b19bcf524ef0dc3786610ccf",
    "werdykt": "🟢"
+  },
+  "u:16d2a14fadae": {
+   "gra": "WarCraft II Battle.net Edition [PC]",
+   "autor": "Noktis",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/warcraft-ii-battle-net-edition/",
+   "sprawdzono": "2026-12-02T18:30:58.575Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "warcraft2pl.zip",
+   "rozmiar": 148364459,
+   "sha256": "62cc3e83a40f6dc1eb27b19a6c1c4e4cfce95be47b7e4f623d8eba4f6f522c75",
+   "werdykt": "🟢"
+  },
+  "u:28f766f175cf": {
+   "gra": "Warcraft: Orcs & Humans [PC]",
+   "autor": "Noktis",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/warcraft/",
+   "sprawdzono": "2026-12-02T18:32:09.924Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "warcraft-pl.zip",
+   "rozmiar": 16736514,
+   "sha256": "714222e745100b7b7053b27d709ae1dd30766028a6d9143de87ee3fe9a34831c",
+   "werdykt": "🟢"
+  },
+  "u:b46747c277b9": {
+   "gra": "Wings of Fury [Game Boy / GBC]",
+   "autor": "aRPI",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/wings-of-fury/",
+   "sprawdzono": "2026-12-02T18:32:29.128Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gbc_wings_of_fury.zip",
+   "rozmiar": 15529,
+   "sha256": "3897146a592a48ba3072bdd4d6fb55ee12e6e9bbd340b9eb9a5d3c1ce048826d",
+   "werdykt": "🟢"
+  },
+  "u:10b2c3225f44": {
+   "gra": "Wonder Project J [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/wonder-project-j/",
+   "sprawdzono": "2026-12-02T18:32:34.302Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "wpjpl_v10.zip",
+   "rozmiar": 941242,
+   "sha256": "17efa7fb1dd2bac5502db58ce4b67945ae18b70a4993bbdddd9c6f78a6c726c9",
+   "werdykt": "🟢"
+  },
+  "u:6a727765b6c3": {
+   "gra": "Worms Armageddon [Game Boy / GBC]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/worms-armageddon/",
+   "sprawdzono": "2026-12-02T18:32:39.905Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "worms_gbc_1.0pl.zip",
+   "rozmiar": 3795,
+   "sha256": "a5c5cad5871a70957849e83a8cf29b1cd9cec9ed523e77c3f01478df27df04a5",
+   "werdykt": "🟢"
+  },
+  "u:bb6d84910105": {
+   "gra": "WRATH: Aeon of Ruin [PC]",
+   "autor": "PaCo666-PC",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/wrath-aeon-of-ruin/",
+   "sprawdzono": "2026-12-02T18:32:44.803Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "wrath-pl-subtitles.7z",
+   "rozmiar": 5829004,
+   "sha256": "db713d11945b08067dd91a4b27267951b7a925ab70af010a8703f042ce94015f",
+   "werdykt": "🟢"
+  },
+  "u:3918664c796d": {
+   "gra": "Xenonauts [PC]",
+   "autor": "karhorus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/xenonauts/",
+   "sprawdzono": "2026-12-02T18:32:53.946Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (3) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "xenonauts.zip",
+   "rozmiar": 6059039,
+   "sha256": "8bab97a7d50a6902f907a138ee15e6ff1865e6b4e66c57f3084edcfce8165141",
+   "werdykt": "🟢"
+  },
+  "u:b5a643db76cb": {
+   "gra": "Yooka-Laylee [PC]",
+   "autor": "goliat",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/yooka-laylee/",
+   "sprawdzono": "2026-12-02T18:33:06.039Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "instalator-spolszczenia-yooka-laylee.zip",
+   "rozmiar": 308232,
+   "sha256": "369d86c2a33b93024db6a0343e72c7dbffe8c6c6a09c5e4de49fee614eac9e11",
+   "werdykt": "🟢"
+  },
+  "u:8ada01a7df9c": {
+   "gra": "Yume Nikki [PC]",
+   "autor": "senmou i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/yume-nikki/",
+   "sprawdzono": "2026-12-02T18:33:11.791Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "yn-pl-10.zip",
+   "rozmiar": 258106,
+   "sha256": "c3790731d98ac5b9d4bfb99a501d5e48b3da5084d24d4c42453682ec639f3377",
+   "werdykt": "🟢"
+  },
+  "u:c4407f215d0d": {
+   "gra": "Yuusha kara wa Nigerarenai [PC]",
+   "autor": "Frey79",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/yuusha-kara-wa-nigerarenai/",
+   "sprawdzono": "2026-12-02T18:33:17.404Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "tlumaczenie-pl-yuusha_kara_wa_nigerarenai (1).zip",
+   "rozmiar": 5628002,
+   "sha256": "b2051af1e24bdfbbbde2b8aeb834d52d5822174f14de7e7e9d4655fc488c3ebe",
+   "werdykt": "🟢"
   }
  }
 }
