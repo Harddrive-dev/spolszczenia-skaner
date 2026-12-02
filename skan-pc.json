@@ -7968,6 +7968,240 @@
    "rozmiar": 19565,
    "sha256": "3da8c2967fc43d22b08032167e15beabd48a1ab2fe6ea97a3577f310275f6088",
    "werdykt": "🟢"
+  },
+  "u:b1e16a48868c": {
+   "gra": "Super Mario Bros. 2 [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/super-mario-bros-2/",
+   "sprawdzono": "2026-12-02T17:58:41.197Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Super Mario Bros. 2 (U) (PRG0) [!].ips",
+   "rozmiar": 810,
+   "sha256": "08e83748ca2c65b93847783a47a96facd300d6769aac32a67280373df953e051",
+   "werdykt": "🟢"
+  },
+  "u:a538c46c8ba3": {
+   "gra": "Super Mario Bros. 3 [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/super-mario-bros-3/",
+   "sprawdzono": "2026-12-02T17:58:46.148Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Super Mario Bros. 3 (U) (PRG0) [!].ips",
+   "rozmiar": 3321,
+   "sha256": "52fc9317c5bb96b5406662ee84001fcecba7c102db1c82312eac63df42e5155f",
+   "werdykt": "🟢"
+  },
+  "u:4dfc67742fad": {
+   "gra": "Super Space Pug [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-super-space-pug-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T17:58:51.023Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Super-Space-Pug-spolszczenie-v1.0.zip",
+   "rozmiar": 2349457,
+   "sha256": "3a307c72d3734337332aa633d3f152b239aa137d06a41b8fdfbebf495851f6ea",
+   "werdykt": "🟢"
+  },
+  "u:ffb1d3fbd4db": {
+   "gra": "Super Space Pug [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/icon-pc-super-space-pug-spolszczenie-v1-0-pl-dubbing/",
+   "sprawdzono": "2026-12-02T17:58:59.871Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Super-Space-Pug-spolszczenie-v1.0-PL-DUBBING.zip",
+   "rozmiar": 2898619,
+   "sha256": "b66226cbf66d6e420ddfe59c5fd96826581819791ac2d8ac33206ef6d377378b",
+   "werdykt": "🟢"
+  },
+  "u:b2474fd107b9": {
+   "gra": "Superbike Racing [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/superbike-racing/",
+   "sprawdzono": "2026-12-02T17:59:08.098Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PL_Superbike_Racing.exe",
+   "rozmiar": 89088,
+   "sha256": "d8539f07bc5a07af82653e3b4b3395f19d8d5c81a6b3f5c4c86b97e31c51b767",
+   "werdykt": "🟢"
+  },
+  "u:7c28b8128161": {
+   "gra": "Sword of Mana [Game Boy Advance]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/sword-of-mana/",
+   "sprawdzono": "2026-12-02T17:59:13.538Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "som_gba_1.1pl.zip",
+   "rozmiar": 195384,
+   "sha256": "53beeaceaacb5873266ccd2d75c58cca804727704dbc2739684eb3233a928c25",
+   "werdykt": "🟢"
+  },
+  "u:54c31d490439": {
+   "gra": "Sword&Soldiers [PC]",
+   "autor": "Czarnobrody i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/swordsoldiers/",
+   "sprawdzono": "2026-12-02T17:59:18.801Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "swordsoldiers_10.zip",
+   "rozmiar": 2465659,
+   "sha256": "018eadb7af87845649c291e164a6d80e00e8b148ac7ee8c6cd632c051dae35d4",
+   "werdykt": "🟢"
+  },
+  "u:264ec7f1f264": {
+   "gra": "Syberia [Nintendo NDS]",
+   "autor": "Vader i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/syberia/",
+   "sprawdzono": "2026-12-02T17:59:26.351Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SyberiaPLv1.00.rar",
+   "rozmiar": 25495581,
+   "sha256": "3db50c334a2403ccfdcd20d47871842d789f41dca0270758f4e996a2e3ed36ee",
+   "werdykt": "🟢"
+  },
+  "u:0eed74d91993": {
+   "gra": "Tactics Ogre – The Knight of Lodis [Game Boy Advance]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tactics-ogre-the-knight-of-lodis/",
+   "sprawdzono": "2026-12-02T17:59:41.059Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "0432 - Tactics Ogre - The Knight Of Lodis (U).ips",
+   "rozmiar": 251145,
+   "sha256": "42cc8249b689f3a59cf29a2e58a98f39b9cc22c61d1cea7b18650ae09bf6bb10",
+   "werdykt": "🟢"
+  },
+  "u:c8fe4b1b0ca9": {
+   "gra": "Tales from the Borderlands [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tales-from-the-borderlands/",
+   "sprawdzono": "2026-12-02T17:59:46.162Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TFTB_PL.exe",
+   "rozmiar": 17626273,
+   "sha256": "001ac69288857cbcca5f0a4dab1fb696e0b87070ff8ebf0fcbfb2ff065df6e06",
+   "werdykt": "🟢"
   }
  }
 }
