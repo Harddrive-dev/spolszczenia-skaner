@@ -10600,6 +10600,251 @@
    "rozmiar": 561679,
    "sha256": "2bff3a68fde987a8c44d3938374458380358d32973af8ca59c6db76ec0ea3885",
    "werdykt": "🟢"
+  },
+  "u:e541a5a9ec7e": {
+   "gra": "Code Vein II [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/code-vein-2",
+   "sprawdzono": "2026-12-02T18:46:00.390Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Code-Vein-II-PL-v1.1.zip",
+   "rozmiar": 11979274,
+   "sha256": "e6363966f60b5f41cca04abed404e424aea4c77a395a97c2caf7cfc910a8b383",
+   "werdykt": "🟢"
+  },
+  "u:50fc48067cbe": {
+   "gra": "NieR Replicant [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.2",
+   "url": "https://dykugierkuje.pl/spolszczenie/nier-replicant",
+   "sprawdzono": "2026-12-02T18:46:11.584Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-NieR-Replicant-PL-v1.2.zip",
+   "rozmiar": 24446876,
+   "sha256": "8008839ff25b329d6690fead45f232c2a38f777532785318a6e189df9724e5f9",
+   "werdykt": "🟢"
+  },
+  "u:20b7a350afdc": {
+   "gra": "Escape from Duckov [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/escape-from-duckov",
+   "sprawdzono": "2026-12-02T18:46:30.180Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Escape-from-Duckov-PL-v1.4.zip",
+   "rozmiar": 48282221,
+   "sha256": "d1f76ca5a3bbf6820d0831a1507903aa2926889201df40117b2520619cdc3704",
+   "werdykt": "🟢"
+  },
+  "u:d91c23a336e3": {
+   "gra": "Pathfinder: Kingmaker [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/pathfinder-kingmaker",
+   "sprawdzono": "2026-12-02T18:47:09.874Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-PathfinderKingmaker-PL-v1.0.zip",
+   "rozmiar": 37046001,
+   "sha256": "5777d1d1f8fd930bd27c5a1e8ad9d53898a3738836ccd4744b3df9233de628d0",
+   "werdykt": "🟢"
+  },
+  "u:68e37bad7381": {
+   "gra": "Trials of Mana [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.2",
+   "url": "https://dykugierkuje.pl/spolszczenie/trials-of-mana",
+   "sprawdzono": "2026-12-02T18:47:52.990Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Trials-of-Mana-PL-v1.2.zip",
+   "rozmiar": 20126644,
+   "sha256": "3748b290e4a54dbab9825c18adc8025add71c55e5da3fbaf347ce416e4678d95",
+   "werdykt": "🟢"
+  },
+  "u:a3335cc3600f": {
+   "gra": "Scavland [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/scavland",
+   "sprawdzono": "2026-12-02T18:48:07.587Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Scavland-PL-v1.1.zip",
+   "rozmiar": 35363420,
+   "sha256": "2b15802d3c47f42c1f4cd86126ed9d362079058d792d5936ff0b29ee028e7d75",
+   "werdykt": "🟢"
+  },
+  "u:18dcabad39c3": {
+   "gra": "Incursion Red River [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.5",
+   "url": "https://dykugierkuje.pl/spolszczenie/incursion-red-river",
+   "sprawdzono": "2026-12-02T18:48:32.102Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Incursion-Red-River-v1.7.zip",
+   "rozmiar": 8067115,
+   "sha256": "565e3414f55526430f91c4db0cc63eb51e416989a56e8ac8c17a99a6cb8528cc",
+   "werdykt": "🟢"
+  },
+  "u:619a13d0e830": {
+   "gra": "TEKKEN 7 [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/tekken-7",
+   "sprawdzono": "2026-12-02T18:48:42.794Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-TEKKEN-7-PL-v1.1.zip",
+   "rozmiar": 7063420,
+   "sha256": "a171b83f337967c7a621972ff7803d2d7de6cf2037276e87a5bd073eb5c6fd0d",
+   "werdykt": "🟢"
+  },
+  "u:e1f888102f0f": {
+   "gra": "Valkyrie Elysium [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/valkyrie-elysium",
+   "sprawdzono": "2026-12-02T18:48:52.131Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Valkyrie-Elysium-PL-v1.4.zip",
+   "rozmiar": 1643678,
+   "sha256": "e4bc36dd35a94a21a16dccc51292a30f9cd9997a9f88aa4708ad2c28e9ce6e43",
+   "werdykt": "🟢"
+  },
+  "u:11d13c6f7e78": {
+   "gra": "Forsaken Realms: Vahrin's Call [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.4",
+   "url": "https://dykugierkuje.pl/spolszczenie/vahrins-call",
+   "sprawdzono": "2026-12-02T18:48:58.166Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Vahrins-Call-PL-v1.4.zip",
+   "rozmiar": 15312020,
+   "sha256": "5bb26e603f018eabfca20bdea8d544e7086040d01545fc77608d4a2130698f77",
+   "werdykt": "🟢"
   }
  }
 }
