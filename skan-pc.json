@@ -10364,6 +10364,242 @@
    "rozmiar": 71180,
    "sha256": "39fb0d49c587f0fad7e0a52806a828fd43677e68d8fb7eef12362ebbade224ac",
    "werdykt": "🟢"
+  },
+  "u:9a80f8487d50": {
+   "gra": "Psychonauts 2 [PC]",
+   "autor": "ozonek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4348&sid=a093408e97f0c0949e50f0b934d841bc",
+   "sprawdzono": "2026-12-02T18:40:31.730Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Psychonauts 2 - Spolszczenie maszynowe.rar",
+   "rozmiar": 8496191,
+   "sha256": "44c8876533bff094803c0cdaf77ff5bd1ca74f64e956c582c1e0f4ccc84c8192",
+   "werdykt": "🟢"
+  },
+  "u:ed3659dd4be4": {
+   "gra": "Far Cry 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "http://ow.ly/8Lts305kwog",
+   "sprawdzono": "2026-12-02T18:40:43.748Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Far Cry 2.zip",
+   "rozmiar": 89068850,
+   "sha256": "66fcb59b60b485848111d807020c5fd5da4c334a4b4366c91bb3d483915b3365",
+   "werdykt": "🟢"
+  },
+  "u:dc6245c41138": {
+   "gra": "A Quiet Place: The Road Ahead [PC]",
+   "autor": "ozonek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4368",
+   "sprawdzono": "2026-12-02T18:41:32.163Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "A Quiet Place The Road Ahead - Spolszczenie.rar",
+   "rozmiar": 5841077,
+   "sha256": "8202c7ba0f28f91e5b0d2e7e83d052d240293ef566d6e71705ebb3f8400d76ca",
+   "werdykt": "🟢"
+  },
+  "u:e15f2232c31a": {
+   "gra": "ULTRAKILL [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/ultrakill/grupa-karambola",
+   "sprawdzono": "2026-12-02T18:41:39.661Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Ultrakill spolszczenie.zip",
+   "rozmiar": 69419528,
+   "sha256": "5e5d60912cf5052776c50dc1c19e95984f938147841b48d26a0c5736047b03f4",
+   "werdykt": "🟢"
+  },
+  "u:52113c3ff6d2": {
+   "gra": "Life is Strange: Double Exposure [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/life-is-strange-double-exposure",
+   "sprawdzono": "2026-12-02T18:42:32.328Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Life-is-Strange-Double-Exposure-PL-v1.0.zip",
+   "rozmiar": 5960926,
+   "sha256": "4dae43639183c993428b6e83a7c82faffbeec793e01cf518cce48b2399ba90eb",
+   "werdykt": "🟢"
+  },
+  "u:71e2eda03ed9": {
+   "gra": "Borderlands 3 [PC]",
+   "autor": "aiWastelander",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4190",
+   "sprawdzono": "2026-12-02T18:42:41.064Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SpolszczenieBorderlands3.rar",
+   "rozmiar": 4091859,
+   "sha256": "eec43a35fa8c9a08c3da15a9a8e98a5eb7de4414ddc97feeed462aa37d1fd4e6",
+   "werdykt": "🟢"
+  },
+  "u:bba891da9540": {
+   "gra": "Beast of Reincarnation [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.2",
+   "url": "https://dykugierkuje.pl/spolszczenie/beast-of-reincarnation",
+   "sprawdzono": "2026-12-02T18:42:50.770Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Beast-of-Reincarnation-PL-v1.2.zip",
+   "rozmiar": 8107512,
+   "sha256": "7710787e688d176eea02bc9121b1527578993655272c4bab1557dbb6f8fa2f4b",
+   "werdykt": "🟢"
+  },
+  "u:85ec774dd8ef": {
+   "gra": "Disney Dreamlight Valley [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "—",
+   "url": "https://tinyurl.com/DisneyDVPL",
+   "sprawdzono": "2026-12-02T18:43:02.146Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie.DISNEY.2.zip",
+   "rozmiar": 12001946,
+   "sha256": "4b81c3f0086177f45d651f2d286b6bb272827fd28802a74052e507f44b77e62a",
+   "werdykt": "🟢"
+  },
+  "u:2d81e388e424": {
+   "gra": "Grand Theft Auto: Chinatown Wars [Sony PSP]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=47510#p47510",
+   "sprawdzono": "2026-12-02T18:45:00.176Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "PSP.zip",
+   "rozmiar": 351658974,
+   "sha256": "5bc758f070ad141d1fa0d046e1aa18d8c81e11bffdaae4a9792cb80342ee89d3",
+   "werdykt": "🟢"
+  },
+  "u:2dd820b20e19": {
+   "gra": "1666: Amsterdam [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.6",
+   "url": "https://dykugierkuje.pl/spolszczenie/1666-amsterdam",
+   "sprawdzono": "2026-12-02T18:45:52.671Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-1666-Amsterdam-PL-v1.6.zip",
+   "rozmiar": 561679,
+   "sha256": "2bff3a68fde987a8c44d3938374458380358d32973af8ca59c6db76ec0ea3885",
+   "werdykt": "🟢"
   }
  }
 }
