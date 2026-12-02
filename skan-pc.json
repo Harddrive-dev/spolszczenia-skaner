@@ -8666,6 +8666,31 @@
    "rozmiar": 42907804,
    "sha256": "2cd348aec5018a9274e9b594c4cf3ac117d6ef5081f8527b8b94a2b4bb387108",
    "werdykt": "🟢"
+  },
+  "u:63d942ec3cc7": {
+   "gra": "MDK – Polish Edition [PC]",
+   "autor": "pleban23",
+   "wersja": "2.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5039",
+   "sprawdzono": "2026-12-02T18:14:26.391Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "MDK-Setup-2.0.0.1.exe",
+   "rozmiar": 908856585,
+   "sha256": "863d07dff68dfe48874f5803a6936c1fae7c202abe5d20d59fc4e26e1bc591f9",
+   "werdykt": "🟢"
   }
  }
 }
