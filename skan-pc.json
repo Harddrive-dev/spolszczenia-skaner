@@ -9407,6 +9407,246 @@
    "rozmiar": 273805,
    "sha256": "c9047f507d699e9dc72b8bf830f0666e85b2d1450be00ab058d7801fcd4811e5",
    "werdykt": "🟢"
+  },
+  "u:135229d44143": {
+   "gra": "Ultimate Basketball [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ultimate-basketball/",
+   "sprawdzono": "2026-12-02T18:28:17.068Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Ultimate Basketball (U) [!].ips",
+   "rozmiar": 652,
+   "sha256": "31c93e051107ed10b83096c9c68152e60fdf673516be9b9c9219046865820a3d",
+   "werdykt": "🟢"
+  },
+  "u:1796df02626b": {
+   "gra": "Unreal [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/unreal/",
+   "sprawdzono": "2026-12-02T18:28:22.030Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Unreal_Spolszczenie.zip",
+   "rozmiar": 7960190,
+   "sha256": "6d2f1667a8fa1b70f11769ad4e623ceceeda13a38db288556285a0d7cdb07ce0",
+   "werdykt": "🟢"
+  },
+  "u:e134452ed002": {
+   "gra": "Unreal: Return to NaPali [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/unreal-return-to-napali/",
+   "sprawdzono": "2026-12-02T18:28:50.264Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (21) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "RtNPPatch226b_PL-Beta.exe",
+   "rozmiar": 9693391,
+   "sha256": "3c817fdfc13c0185fba4ce71d074bb59f30a51fda64f96268b6edf90be68f8b9",
+   "werdykt": "🟢"
+  },
+  "u:d78c7f044607": {
+   "gra": "Urban Chaos [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/urban-chaos-spolszczenie-1-0/",
+   "sprawdzono": "2026-12-02T18:29:06.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Urban Chaos Spolszczenie 1.0.zip",
+   "rozmiar": 64539513,
+   "sha256": "a54f46641e6a4df3c3ee303b647f8480464017bbcf88850ee4ad1bdb0d52771b",
+   "werdykt": "🟢"
+  },
+  "u:a5467996812c": {
+   "gra": "Velvet Assassin [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/velvet-assassin/",
+   "sprawdzono": "2026-12-02T18:29:58.937Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "atlasowy_zabojca.zip",
+   "rozmiar": 408413,
+   "sha256": "121e262d97bea6ffbfaca79fe482181c627e6c2fd2793f31974b8193ca6c80eb",
+   "werdykt": "🟢"
+  },
+  "u:1181aa58006a": {
+   "gra": "Vietcong + Fist Alpha + Red Dawn [PC]",
+   "autor": "SneakiestDuke68 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/vietcong-fist-alpha-red-dawn/",
+   "sprawdzono": "2026-12-02T18:30:04.421Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "vietcong-fist-alpha-pl7z.zip",
+   "rozmiar": 2084779,
+   "sha256": "e179093d6b97edfa420757b2410c38b0ba8a7b1f78ba570bda1730bf086f32c7",
+   "werdykt": "🟢"
+  },
+  "u:e18710bc346d": {
+   "gra": "Vietcong 2 [PC]",
+   "autor": "SneakiestDuke68 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/vietcong-2/",
+   "sprawdzono": "2026-12-02T18:30:12.025Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "vietcong-2-pl.7z",
+   "rozmiar": 1135263,
+   "sha256": "53c073c373a0c4b0aae69b432ad589e4665621ae960802b087921d0b87ad778f",
+   "werdykt": "🟢"
+  },
+  "u:f98fa374d5a0": {
+   "gra": "Villgust [Nintendo SNES]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/villgust/",
+   "sprawdzono": "2026-12-02T18:30:17.550Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "villgust_snes_1.0pl.zip",
+   "rozmiar": 18613,
+   "sha256": "e1baa5761d47ce9ae882438703ae9871a6192c41bc67140e1bf58f5687cb41aa",
+   "werdykt": "🟢"
+  },
+  "u:148ae405508d": {
+   "gra": "Waking Mars [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-waking-mars-spolszczenie/",
+   "sprawdzono": "2026-12-02T18:30:22.505Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Waking_Mars_spolszczenie_v1.0.zip",
+   "rozmiar": 2616065,
+   "sha256": "74f8689f0fe20ebafedf21e2bd12ce829e1890121f3bb1245dea1941d061a90a",
+   "werdykt": "🟢"
+  },
+  "u:6b093a8295b0": {
+   "gra": "Wallace & Gromit's Grand Adventures [PC]",
+   "autor": "P.G i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/wallace-gromits-grand-adventures/",
+   "sprawdzono": "2026-12-02T18:30:31.262Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (7) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "wallace-gromits-grand-adventures-spolszczenie.rar",
+   "rozmiar": 33955333,
+   "sha256": "3bf7cd753e750d162375c401b9dcd2ef7d1540c7b19bcf524ef0dc3786610ccf",
+   "werdykt": "🟢"
   }
  }
 }
