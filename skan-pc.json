@@ -6062,6 +6062,243 @@
    "rozmiar": 14854439,
    "sha256": "0815a81ea25a0fc3f5b36b647c507cf9b4dc8130e014a08eae52c1b3d363b93a",
    "werdykt": "🟢"
+  },
+  "u:d7384d766772": {
+   "gra": "Okami HD [PC]",
+   "autor": "ffgriever i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/okami-hd/",
+   "sprawdzono": "2026-12-02T17:32:53.682Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "okami-hd-pl-v1.0.7z",
+   "rozmiar": 285530884,
+   "sha256": "e33ea9bc701e3efcbeac463a40b07c25e3cc63d25d17e92ad5f47c5617679d26",
+   "werdykt": "🟢"
+  },
+  "u:3b1819cca768": {
+   "gra": "OMORI [PC]",
+   "autor": "senmou i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/omori/",
+   "sprawdzono": "2026-12-02T17:35:14.934Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PLOMORI_1.3.zip",
+   "rozmiar": 144182383,
+   "sha256": "97a6822898fa954b2971c54a58a48310d2564d29d2c9907645732e534636ac24",
+   "werdykt": "🟢"
+  },
+  "u:b7a9e9b92bdf": {
+   "gra": "One Afternoon [PC]",
+   "autor": "Arkon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/one-afternoon/",
+   "sprawdzono": "2026-12-02T17:36:22.858Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "zawiera programy .exe/.dll (11) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "One-Afternoon-PL.zip",
+   "rozmiar": 18023982,
+   "sha256": "c6afd7833f207c4624cab1659e7d078646bb2cad4ca29fcbffe33ef34a78c9b4",
+   "werdykt": "🟢"
+  },
+  "u:0547b4de377e": {
+   "gra": "OneShot [PC]",
+   "autor": "Grupa Karambola",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/oneshot/grupa-karambola",
+   "sprawdzono": "2026-12-02T17:36:53.447Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie OneShot 3.0.zip",
+   "rozmiar": 25247787,
+   "sha256": "a830e1ea2461d0426d6a4f9a73f8376f011d1d806344abc1a21fde0507a23721",
+   "werdykt": "🟢"
+  },
+  "u:36386b3e2af2": {
+   "gra": "Osmos [PC]",
+   "autor": "Optimystique",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/osmos/",
+   "sprawdzono": "2026-12-02T17:37:16.784Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "osmos_spolszczenie.exe",
+   "rozmiar": 376213,
+   "sha256": "33369312f23c29efc85a34384ee04d2eecd35566175d8c6b35cb2af223f0b159",
+   "werdykt": "🟢"
+  },
+  "u:eca5446bae98": {
+   "gra": "Pac-Man [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pac-man/",
+   "sprawdzono": "2026-12-02T17:37:22.156Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Pac-Man (U) (Tengen) [!].ips",
+   "rozmiar": 552,
+   "sha256": "2cc7dc2c3db02c00be2661d9901e4c1c93705c159fc337ffbac69454a434537f",
+   "werdykt": "🟢"
+  },
+  "u:8e07c6bf69d5": {
+   "gra": "Papo & Yo [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/papo-yo-spolszczenie/",
+   "sprawdzono": "2026-12-02T17:37:26.967Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Papo & Yo spolszczenie.zip",
+   "rozmiar": 387958,
+   "sha256": "e939ca0d073e038a6f0eea1f337fa09d4de9dcab74925a4441ac7e50971ec9fb",
+   "werdykt": "🟢"
+  },
+  "u:f06a68bf4118": {
+   "gra": "Pathologic [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pathologic/",
+   "sprawdzono": "2026-12-02T17:37:33.863Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PathologicPL.rar",
+   "rozmiar": 1377613,
+   "sha256": "b3e9a678de2410374090d37e319ab98ab74408437f55e177f1891e7d8e9e4131",
+   "werdykt": "🟢"
+  },
+  "u:23371bc124c6": {
+   "gra": "PES 2009 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pes-2009/",
+   "sprawdzono": "2026-12-02T17:37:39.888Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie Pro Evolution Soccer 2009 [Final Version].rar",
+   "rozmiar": 64002784,
+   "sha256": "54da118aa76272f9a04a84b5c5db82ea473cc914b4fe73a83cf8de7b1d81cadd",
+   "werdykt": "🟢"
+  },
+  "u:8d5117a3beb0": {
+   "gra": "Phantasy Star IV: The End of the Millennium [Sega Mega Drive]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/phantasy-star-iv-the-end-of-the-millennium/",
+   "sprawdzono": "2026-12-02T17:38:14.389Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ps4pl_v097.zip",
+   "rozmiar": 270121,
+   "sha256": "ece1e995ea65b571dfb1f7f08c04e79a180c14e895f75bcde0f08687b3e8449f",
+   "werdykt": "🟢"
   }
  }
 }
