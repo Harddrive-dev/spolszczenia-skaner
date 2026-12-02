@@ -5177,6 +5177,243 @@
    "rozmiar": 570922,
    "sha256": "305db6161326009f521befcadd59d866ef556b317232f9e0f6b02c86676763de",
    "werdykt": "🟢"
+  },
+  "u:f374c47e2063": {
+   "gra": "Lifeless Planet [PC]",
+   "autor": "karhorus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lifeless-planet/",
+   "sprawdzono": "2026-12-02T17:14:49.292Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "lifeless-planet-premier-edition.zip",
+   "rozmiar": 575735,
+   "sha256": "edd082b4f73a4e265211cbc175abcb06bc8887b56752e1d97cf3ec6093fa20d3",
+   "werdykt": "🟢"
+  },
+  "u:b8ab19ab9932": {
+   "gra": "Little Nemo – The Dream Master [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/little-nemo-the-dream-master/",
+   "sprawdzono": "2026-12-02T17:14:54.982Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Little Nemo - The Dream Master (E) [!].ips",
+   "rozmiar": 6389,
+   "sha256": "6cd626b06027728d8b54ada63787e1ee6333367e6e2fb5e1e6853434e96d00c0",
+   "werdykt": "🟢"
+  },
+  "u:4ebe68580b1c": {
+   "gra": "Lobotomy Corporation [PC]",
+   "autor": "Si54R i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lobotomy-corporation/",
+   "sprawdzono": "2026-12-02T17:15:00.078Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "lobcorp-pl.zip",
+   "rozmiar": 670368,
+   "sha256": "20546cb8e70cdc843a652b0e3bb32dec19888306acffd8e90dd9ed63be789d14",
+   "werdykt": "🟢"
+  },
+  "u:971a46d8d706": {
+   "gra": "Lord of the Rings: Fellowship of the Ring [Game Boy Advance]",
+   "autor": "sparks i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/lord-of-the-rings-fellowship-of-the-ring/",
+   "sprawdzono": "2026-12-02T17:15:06.707Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch_lotr_v110.zip",
+   "rozmiar": 54783,
+   "sha256": "c865307c12fae6b2ae257fdf3d1e4796d715ab121aef701c1602e76a8f0f2189",
+   "werdykt": "🟢"
+  },
+  "u:d2ba00655d1e": {
+   "gra": "Love Hina Advance [Game Boy Advance]",
+   "autor": "L-Voss",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/love-hina-advance/",
+   "sprawdzono": "2026-12-02T17:15:12.028Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "0097 - Love Hina Advance - Shukufuku no Kane ha Naru Kana (J).ips",
+   "rozmiar": 84535,
+   "sha256": "a27681861b62c9016b404b4ea59ee801c009caccd29eaba4d0bbe65a16af993b",
+   "werdykt": "🟢"
+  },
+  "u:fcd9c7eef78a": {
+   "gra": "Magic Knight Rayearth [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/magic-knight-rayearth/",
+   "sprawdzono": "2026-12-02T17:15:17.134Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mkrpl121.zip",
+   "rozmiar": 87436,
+   "sha256": "da22c4db76f1bc07715fda908cd3c10dbeeec71e207d865442c0dad96cf6cefa",
+   "werdykt": "🟢"
+  },
+  "u:4f5fbced5ea8": {
+   "gra": "Manhunt [PC]",
+   "autor": "PLProjekt",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/manhunt/",
+   "sprawdzono": "2026-12-02T17:15:22.086Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "manhuntplv10.exe",
+   "rozmiar": 5551443,
+   "sha256": "cfc5fed610b6e4be72d4a6915cc87f4bd45a82e0b37df258a6ed2db85a7defa7",
+   "werdykt": "🟢"
+  },
+  "u:cb6016d0e5eb": {
+   "gra": "Mass Effect 2: Geneza [PC]",
+   "autor": "TTTr96 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/mass-effect-2-geneza/",
+   "sprawdzono": "2026-12-02T17:15:30.626Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "me2_geneza_compatibility_patch_spolszczenie_12.zip",
+   "rozmiar": 24128080,
+   "sha256": "530c8ce8f88b1293fe081983ab6858776153f432af4d7439120cf7f477c733cb",
+   "werdykt": "🟢"
+  },
+  "u:7098ba320e3d": {
+   "gra": "Mass Effect 2: Lair of Shadow Broker [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/mass-effect-2-lair-of-shadow-broker/",
+   "sprawdzono": "2026-12-02T17:15:55.348Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Kryjówka Handlarza Cieni PL.zip",
+   "rozmiar": 431534,
+   "sha256": "181788507ff575e46ffc66b5940ce1d9bbfd41377da1f6074df7ca7d8bccaf19",
+   "werdykt": "🟢"
+  },
+  "u:16c4e96ffdb7": {
+   "gra": "Medal of Honor: Allied Assault – War Chest [PC]",
+   "autor": "TNTalib",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/medal-of-honor-allied-assault-war-chest/",
+   "sprawdzono": "2026-12-02T17:16:00.994Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "mohaa-war-chest-spolszczenie-v13.zip",
+   "rozmiar": 41181174,
+   "sha256": "42e51b61246e967f9e5c334e0ef40aad406244f6468b33ee5dd3999bc7bb9820",
+   "werdykt": "🟢"
   }
  }
 }
