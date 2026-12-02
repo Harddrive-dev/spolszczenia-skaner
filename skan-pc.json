@@ -2591,6 +2591,125 @@
    "rozmiar": 6519790,
    "sha256": "7ad1093a0cca5b1baa0de95c123f7353f70d020657eca95bf205bc94a1e945ed",
    "werdykt": "🟢"
+  },
+  "u:11ed8773e07c": {
+   "gra": "Drawn: Painted Tower [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/drawn-painted-tower/",
+   "sprawdzono": "2026-12-02T15:47:34.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "MalowanaWiezaPL.rar",
+   "rozmiar": 20994940,
+   "sha256": "d9094b980f799a46bf219b30a9986530f1f0f1d24feba2f90d579457cdfe553c",
+   "werdykt": "🟢"
+  },
+  "u:5363bffe7d20": {
+   "gra": "Dreamfall Chapters: The Final Cut [Linux x86-64] [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters-linux/",
+   "sprawdzono": "2026-12-02T15:47:48.512Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dreamfall-Chapters-PL_Linux_x86-64_5-7-4-4-20180417.tar.xz",
+   "rozmiar": 281403836,
+   "sha256": "0b46d9b450a0070efd9d0f784742107a4c913490b40fb4f0984629407f81d90f",
+   "werdykt": "🟢"
+  },
+  "u:45bdf51a2866": {
+   "gra": "Dreamfall Chapters: The Final Cut [MacOSX x86-64] (Humble Bundle) [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters-mac/",
+   "sprawdzono": "2026-12-02T15:50:08.416Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dreamfall-Chapters-PL_macOSX_x86-64_5-7-4-4-20180417.tar.bz2",
+   "rozmiar": 282895244,
+   "sha256": "ae0518149a97262347afc0fe73853c7509271e162e5e1178576218b2ea9362f2",
+   "werdykt": "🟢"
+  },
+  "u:85e75a539f66": {
+   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-32] (Humble Bundle) [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters-32bit-hb/",
+   "sprawdzono": "2026-12-02T15:52:45.422Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dreamfall-Chapters-PL_Windows_x86-32_5-7-4-4-20180417.7z",
+   "rozmiar": 459654983,
+   "sha256": "007a5d1169d4fd8456f581f535fbf3efbbbc1ff3f30dd315081aabc9a2fbfaac",
+   "werdykt": "🟢"
+  },
+  "u:b1a40a21e015": {
+   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-32] (Steam, GOG) [PC]",
+   "autor": "Monika Łebek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dreamfall-chapters-32bit/",
+   "sprawdzono": "2026-12-02T15:56:03.191Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dreamfall-Chapters-PL_Windows_x86-32_STEAM_5-7-8-3-20190402.7z",
+   "rozmiar": 710139878,
+   "sha256": "f7fbce50ab635a75636781a94a9d0d1765128c81f7be74f25992e53e461b77d6",
+   "werdykt": "🟢"
   }
  }
 }
