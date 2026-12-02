@@ -9169,6 +9169,244 @@
    "rozmiar": 212374,
    "sha256": "3fd71cf3d4960649f64954ea362e2e5654a1e6c003512b07fd87f994de26abea",
    "werdykt": "🟢"
+  },
+  "u:a6e7794f4ce5": {
+   "gra": "Theme Hospital [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/theme-hospital/",
+   "sprawdzono": "2026-12-02T18:26:16.686Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "theme_hospital_spolszczenie.zip",
+   "rozmiar": 2955457,
+   "sha256": "1316c178805caa32c88281b6552504b000323fbc8b9b2613ca8556d81f873ae8",
+   "werdykt": "🟢"
+  },
+  "u:c481fe263ee3": {
+   "gra": "Thief & Sword: Another Stories – Przygody Raiki [PC]",
+   "autor": "Arkon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/thief-sword-another-stories-przygody-raiki/",
+   "sprawdzono": "2026-12-02T18:26:24.870Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Przygody_Raiki_1_2.zip",
+   "rozmiar": 36284806,
+   "sha256": "fd35ce3792c048c2205de0ae2faedada142e959c319eed981ff99a196190c04a",
+   "werdykt": "🟢"
+  },
+  "u:3ce76b66bde3": {
+   "gra": "This is the Police (GOG) [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/titp_gog/",
+   "sprawdzono": "2026-12-02T18:27:21.001Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TITP_GOG.zip",
+   "rozmiar": 3997930,
+   "sha256": "2da54139731a07ee1f7016b7c3f61046f9a7741baa57f39866b927aca80b8880",
+   "werdykt": "🟢"
+  },
+  "u:cf109800a2aa": {
+   "gra": "This is the Police (Steam) [PC]",
+   "autor": "Norek i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/titp_steam/",
+   "sprawdzono": "2026-12-02T18:27:30.590Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TITP_Steam.zip",
+   "rozmiar": 3998558,
+   "sha256": "fdce24695667ac8449a05e5d804b43cbcd952f2a97775d03d1a118a92ab16d3a",
+   "werdykt": "🟢"
+  },
+  "u:c5f8735f4d2a": {
+   "gra": "Time Hollow [Nintendo NDS]",
+   "autor": "mziab i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/time-hollow/",
+   "sprawdzono": "2026-12-02T18:27:40.196Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "timehollow_pl_v100.7z",
+   "rozmiar": 966320,
+   "sha256": "a26823091d7a13b94e31df833815fc88dc02b9124ad884a7307a0757403e5c6f",
+   "werdykt": "🟢"
+  },
+  "u:ec6fc2a7d2e8": {
+   "gra": "Tiny Toon Adventures [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tiny-toon-adventures/",
+   "sprawdzono": "2026-12-02T18:27:45.826Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tiny Toon Adventures (U) [!].ips",
+   "rozmiar": 1736,
+   "sha256": "e32b15c775e0e843509ffe7bcdab2cc1a138e2ac060e7dfb9b3ed103153543e4",
+   "werdykt": "🟢"
+  },
+  "u:fd20ddb734f9": {
+   "gra": "Tom & Jerry [Nintendo NES]",
+   "autor": "Markiz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/tom-jerry-and-tuffy/",
+   "sprawdzono": "2026-12-02T18:27:50.880Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tom_&_Jerry_(and_Tuffy)_(U)_[!]_PL.zip",
+   "rozmiar": 1097,
+   "sha256": "8d3aedf1da36dafa55b36548464fe88c4a0064019e56343a0b21aee214aa66e3",
+   "werdykt": "🟢"
+  },
+  "u:1ba60810806a": {
+   "gra": "Tony Hawk's Pro Skater HD [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-tony-hawks-pro-skater-hd-spolszczenie-1-0/",
+   "sprawdzono": "2026-12-02T18:27:55.754Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tony-Hawk039s-Pro-Skater-HD-spolszczenie-v1.0.zip",
+   "rozmiar": 4964068,
+   "sha256": "988aa189631eb14e6c2f71cdf7053112fbb16855357afe78350213d2df95f296",
+   "werdykt": "🟢"
+  },
+  "u:7b725ea34f2f": {
+   "gra": "Top Gun [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/top-gun/",
+   "sprawdzono": "2026-12-02T18:28:06.311Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Top Gun (U) (PRG0) [!].ips",
+   "rozmiar": 503,
+   "sha256": "ad09122ca0d113d314f07e42c31de6e3bf6408cf1ad6ae610c92b45b12080c9c",
+   "werdykt": "🟢"
+  },
+  "u:4c9babf5914b": {
+   "gra": "Toy Story 3 The Video Game [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/toy-story-3-the-video-game/Toy-Story-3-%5BPSP%5D-PL.rar",
+   "sprawdzono": "2026-12-02T18:28:11.273Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Toy-Story-3-[PSP]-PL.rar",
+   "rozmiar": 273805,
+   "sha256": "c9047f507d699e9dc72b8bf830f0666e85b2d1450be00ab058d7801fcd4811e5",
+   "werdykt": "🟢"
   }
  }
 }
