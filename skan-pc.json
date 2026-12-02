@@ -14829,6 +14829,258 @@
    "rozmiar": 1948085,
    "sha256": "2c54b4c7d30f96d568efe228da4565551da18ace93c8ff1e9835d9ff1d16e7cd",
    "werdykt": "🟢"
+  },
+  "u:5f40e684cef8": {
+   "gra": "Turok 3: Shadow of Oblivion [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1rO_g73ZjGaSewMYIIbfYswwX0BPIaXeV/view",
+   "sprawdzono": "2026-12-02T19:48:12.096Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Turok3_PL.7z",
+   "rozmiar": 27712940,
+   "sha256": "2b438cbfe358dd2382f4a0b07e2e5fc93a192150b841ffaa3a1b732eaae98f13",
+   "werdykt": "🟢"
+  },
+  "u:9766e022100b": {
+   "gra": "Doom 64 [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1B6zkLduM-Jvf0dQR1sVJTsON9afL7qpI/view",
+   "sprawdzono": "2026-12-02T19:48:54.226Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Doom64_PL.7z",
+   "rozmiar": 35483207,
+   "sha256": "2b9960431d0a8485a7691dfb40a1259edd4f5a6c448b61000c2c2d0921eb7f01",
+   "werdykt": "🟢"
+  },
+  "u:dad0fdb19a95": {
+   "gra": "Quake (Enhanced) [PC]",
+   "autor": "SneakiestDuke68",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1rk2Az6trU00e9CYVhVLHfSQkXcTL_xP6/view",
+   "sprawdzono": "2026-12-02T19:49:32.054Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Quake1e_PL.7z",
+   "rozmiar": 88148587,
+   "sha256": "ed638b0dcea2ba5e2c650b6c5247e5156ecc6bf6ad0cce0a350c8f8f11f8a5a6",
+   "werdykt": "🟢"
+  },
+  "u:198337c7cf81": {
+   "gra": "LEGO Indiana Jones: The Original Adventures [Sony PSP]",
+   "autor": "P.G, seraf5",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1mjvFM2iKJhQeI25KYxW_Lzyho8rOmSmm/view",
+   "sprawdzono": "2026-12-02T19:50:18.854Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie.zip",
+   "rozmiar": 295871598,
+   "sha256": "9ad9865e08ed1a018bb91879e47bb8d581b360edfde7916f80fb57107791a427",
+   "werdykt": "🟢"
+  },
+  "u:e7a93383bccf": {
+   "gra": "LEGO Star Wars II: The Original Trilogy [Sony PSP]",
+   "autor": "seraf5",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=46591&hilit=LEGO+Star+Wars+II#p46591",
+   "sprawdzono": "2026-12-02T19:51:28.061Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LEGO_SW2_PL.7z",
+   "rozmiar": 1157465,
+   "sha256": "0c4e9cf5d6b7f309aecac355abdaeb292d7cf0cf6dcd343632110df30d200b2a",
+   "werdykt": "🟢"
+  },
+  "u:1125a56ec1cd": {
+   "gra": "NTE: Neverness to Everness [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "1.5.4",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/NEVERNESS-TO-EVERNESS-PL/releases/download/1.0/SPOLSZCZENIE.-.NTE.1.5.4.rar",
+   "sprawdzono": "2026-12-02T19:51:36.456Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SPOLSZCZENIE.-.NTE.1.5.4.rar",
+   "rozmiar": 34963018,
+   "sha256": "e1a66a61d41ecba690bd1100b7ce3b46cde37ca6538ecd04e223635935995e6b",
+   "werdykt": "🟢"
+  },
+  "u:eac371becc95": {
+   "gra": "WUTHERING WAVES [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "6.0",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/WUTHERING_WAVES_PL/releases/download/v1.0.0/WUTHERING.WAVES.-.Launcher.6.0.zip",
+   "sprawdzono": "2026-12-02T19:51:47.095Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: github.com, python.org",
+     "instaluje Pythona z oficjalnej strony python.org",
+     "instaluje program po cichu (bez okienek)",
+     "zawiera programy .exe/.dll (8) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "WUTHERING.WAVES.-.Launcher.6.0.zip",
+   "rozmiar": 413519426,
+   "sha256": "b76198c8dee3283de030892208ad7e30ad3eff2af42e1f044c24b02c1e8225d0",
+   "werdykt": "🟢"
+  },
+  "u:923f11cca991": {
+   "gra": "ANIIMO [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "7.0",
+   "url": "https://github.com/feelthevoicepoland-spolszczenia/WUWA_PL/releases/download/1.0/Animo.Launcher.7.0.PL.zip",
+   "sprawdzono": "2026-12-02T19:53:15.398Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "szuka folderu gry w bibliotece Steam",
+     "rozpakowuje archiwum",
+     "ściąga pliki z: github.com",
+     "ściąga pliki z: python.org",
+     "instaluje Pythona z oficjalnej strony python.org",
+     "instaluje program po cichu (bez okienek)",
+     "zawiera programy .exe/.dll (8) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Animo.Launcher.7.0.PL.zip",
+   "rozmiar": 597303693,
+   "sha256": "a5d949343313f24c13e96c44a98e5a707c97dd7671b25958179580d1bd7ada02",
+   "werdykt": "🟢"
+  },
+  "u:ac3948f14ad5": {
+   "gra": "Anubis II [PC]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/pc-anubis-ii-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T19:54:56.618Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Anubis-II-PC-spolszczenie-v1.0.zip",
+   "rozmiar": 16473712,
+   "sha256": "a6c6946d686542fdff3bb2da57b020247e22347cdeca0ee34f98f2998c9fb8b7",
+   "werdykt": "🟢"
+  },
+  "u:bbc37c4e210a": {
+   "gra": "Deck of Ashes [PC]",
+   "autor": "ghs",
+   "wersja": "1.1",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5036",
+   "sprawdzono": "2026-12-02T19:55:36.008Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Deck_of_Ashes_LOC_PL_v.1.1.zip",
+   "rozmiar": 69105958,
+   "sha256": "14237cc61c74a620945788ca5bf022b2704e08e102c92c1d27e65f1e940645e5",
+   "werdykt": "🟢"
   }
  }
 }
