@@ -3831,6 +3831,244 @@
    "rozmiar": 47962285,
    "sha256": "9e1b64cca2da5851affd623990ef134e6ab9569a03273063369f39280510fb4f",
    "werdykt": "🟢"
+  },
+  "u:d3da69491073": {
+   "gra": "Gabriel Knight: Sins of the Fathers [PC]",
+   "autor": "mendosa",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gabriel-knight-sins-of-the-fathers/",
+   "sprawdzono": "2026-12-02T16:20:55.164Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "gabrielknightpl.zip",
+   "rozmiar": 5198968,
+   "sha256": "7571b8a90ba382fe8a9b5d49dcce73baad27ec19de6f46d1d0574da44a300915",
+   "werdykt": "🟢"
+  },
+  "u:8d77c3a002fd": {
+   "gra": "Galaxian [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/galaxian/",
+   "sprawdzono": "2026-12-02T16:21:05.470Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Galaxian (J) [!].ips",
+   "rozmiar": 248,
+   "sha256": "e67c7c8680374ea53d3c60933d9a9bde10cce46c781fe93aa6f5cce2f3eb167f",
+   "werdykt": "🟢"
+  },
+  "u:0efd3fc90b56": {
+   "gra": "Game of Thrones: A Telltale Games Series [PC]",
+   "autor": "Zespół Graj Po Polsku",
+   "wersja": "1.0.0.1",
+   "url": "https://grajpopolsku.pl/download/game-of-thrones-a-telltale-games-series/",
+   "sprawdzono": "2026-12-02T16:21:10.473Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GOT_PL.exe",
+   "rozmiar": 18242473,
+   "sha256": "b3b75d505406825a149025d1b70adb20ede26ef98f2f47ce1cfde44541e7e922",
+   "werdykt": "🟢"
+  },
+  "u:c6c827e09c37": {
+   "gra": "Ghostbusters II [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ghostbusters-ii/",
+   "sprawdzono": "2026-12-02T16:21:37.473Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Ghostbusters II (U) [!].ips",
+   "rozmiar": 567,
+   "sha256": "c727b62432894463b4a18ea273e8e2680471a2b9ba62d1ae6d38b1665cb6d158",
+   "werdykt": "🟢"
+  },
+  "u:aab6bf957ebc": {
+   "gra": "Go! Dizzy Go! [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/go-dizzy-go/",
+   "sprawdzono": "2026-12-02T16:21:42.447Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Go! Dizzy Go! (PL).ips",
+   "rozmiar": 258821,
+   "sha256": "73993123591406ca98f387924b60b9370a4c15424a7ec6cb535efacabb1db4aa",
+   "werdykt": "🟢"
+  },
+  "u:013bcf4dbb86": {
+   "gra": "God of War Chains of Olympus [Sony PSP]",
+   "autor": "Zespół Graj Po Polsku",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/god-of-war-chains-of-olympus/GOWCOO_PL.7z",
+   "sprawdzono": "2026-12-02T16:21:47.437Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GOWCOO_PL.7z",
+   "rozmiar": 1057207,
+   "sha256": "ef6880be0a655f10665659bdcc177e853c2afc8a1c25ee015519194e41e73573",
+   "werdykt": "🟢"
+  },
+  "u:abec87529e4d": {
+   "gra": "Gods Will Be Watching (do testów otwartych) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gwbw-testy/",
+   "sprawdzono": "2026-12-02T16:21:51.122Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GWBW_Testy.zip",
+   "rozmiar": 9135175,
+   "sha256": "fa1e1a11c961ef7ac8fc0abc5d69f8487841dcd625b0ca505e1508d19cf037f5",
+   "werdykt": "🟢"
+  },
+  "u:b9b47158e1a9": {
+   "gra": "Golden Sun [Game Boy Advance]",
+   "autor": "Rykuzushi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/golden-sun/",
+   "sprawdzono": "2026-12-02T16:22:03.678Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gba_gspl_1v.rar",
+   "rozmiar": 233117,
+   "sha256": "51a576382da6ac86b77c92a16e292e729eac0720e06e4e43448173808c4fe679",
+   "werdykt": "🟢"
+  },
+  "u:75ad36dbeb1e": {
+   "gra": "Golden Sun: The Lost Age [Game Boy Advance]",
+   "autor": "TenkaiSp",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/golden-sun-the-lost-age/",
+   "sprawdzono": "2026-12-02T16:22:08.918Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TLA_PL_1.1c.zip",
+   "rozmiar": 779964,
+   "sha256": "5bfbd18153877a1e8ab41c8bb69e2430ebcd571f6a7e4fa0e138b7605e755b3c",
+   "werdykt": "🟢"
+  },
+  "u:6f4f58ebe835": {
+   "gra": "Gore: Ultimate Soldier [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gore-ultimate-soldier/",
+   "sprawdzono": "2026-12-02T16:22:16.124Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "GorePOL.exe",
+   "rozmiar": 291206,
+   "sha256": "8b165957a99e5a5cf25580f8553811a4ce775c2ba247caba7cafd1a8701072c8",
+   "werdykt": "🟢"
   }
  }
 }
