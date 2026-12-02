@@ -110,7 +110,7 @@ async function wczytajListe() {
 // duze = ponad 1 GB (czeka na zgodę); nie_dziala = martwy link; blad = inny błąd (program spróbuje jeszcze raz przy następnym starcie)
 const BLAD_RECZNE = /strona bez linku|captcha|logowania|HTTP 403|obrazek|zamiast pliku|nie da się pobrać pliku|link Mega bez klucza/i;
 const BLAD_DUZE = /za duży|za dużo danych/i;
-const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|Download failed|File not found|ENOTFOUND|zły adres/i;
+const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|ERROR: Download failed for|plik usunięty|File not found|ENOTFOUND|zły adres/i;   // (2.12) „chunk download failed” (megatools, certyfikat) to nie martwy link
 function wersjaWKopii(p) {
   const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
   return (k.wersje || []).find(v => v.url === p.link && v.wersja === p.wersja) || null;
