@@ -4069,6 +4069,250 @@
    "rozmiar": 291206,
    "sha256": "8b165957a99e5a5cf25580f8553811a4ce775c2ba247caba7cafd1a8701072c8",
    "werdykt": "🟢"
+  },
+  "u:b45e0dc96198": {
+   "gra": "Grand Theft Auto Advance [Game Boy Advance]",
+   "autor": "Texel",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grand-theft-auto-advance/",
+   "sprawdzono": "2026-12-02T16:22:23.924Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gtaaips.zip",
+   "rozmiar": 59166,
+   "sha256": "7c200f84f8531f227f0744f8fabacd41a65332de592201375bf4f8e4971980a3",
+   "werdykt": "🟢"
+  },
+  "u:b30e8aac96e2": {
+   "gra": "Grand Theft Auto IV [PC]",
+   "autor": "GTAPolska i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grand-theft-auto-iv/",
+   "sprawdzono": "2026-12-02T16:22:29.017Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTAIV_spolszczenie.7z",
+   "rozmiar": 31167346,
+   "sha256": "aa8d46e30d7f825ff4a825a1d3ab05be8e2855456170d9bf7b97ebb2ab5e40aa",
+   "werdykt": "🟢"
+  },
+  "u:524f9a2fc67a": {
+   "gra": "Grand Theft Auto: London, 1961 [PC]",
+   "autor": "Texel",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grand-theft-auto-london-1961/",
+   "sprawdzono": "2026-12-02T16:22:58.193Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "L1961PL.exe",
+   "rozmiar": 158222,
+   "sha256": "95e92451398eabe9c9ecda6710d28afb05044f06ebf295493a2dc32988536f6e",
+   "werdykt": "🟢"
+  },
+  "u:8ac38ca2aded": {
+   "gra": "Grim Fandango [PC]",
+   "autor": "Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/grim-fandango/",
+   "sprawdzono": "2026-12-02T16:23:03.934Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Grim_instalator.zip",
+   "rozmiar": 527965,
+   "sha256": "00cbf875b152611c929d82432acbe0a9e55ca5a4404ba166724ee73b6f7ce63d",
+   "werdykt": "🟢"
+  },
+  "u:033c7cdf14b2": {
+   "gra": "Grim Fandango Remastered [PC]",
+   "autor": "Manuel Czaszka i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gfr/",
+   "sprawdzono": "2026-12-02T16:23:10.046Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Grim Fandango Remastered PL v1.0.exe",
+   "rozmiar": 798948,
+   "sha256": "bb72335c780f0751d958523402f0d24938f342b13cab2a357a60926a14a97d83",
+   "werdykt": "🟢"
+  },
+  "u:d6d7972f72bd": {
+   "gra": "Grand Theft Auto Liberty City Stories [Sony PSP]",
+   "autor": "Qjon i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gta-liberty-city-stories/",
+   "sprawdzono": "2026-12-02T16:23:17.868Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA LCS PL 1.15.zip",
+   "rozmiar": 1197084,
+   "sha256": "e8d5c40864f99a93ac61753c3dbb01a5f096633f1bbe246b27a475ffbd52827d",
+   "werdykt": "🟢"
+  },
+  "u:433575e4b650": {
+   "gra": "Grand Theft Auto Liberty City Stories [Sony PSP]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4788",
+   "sprawdzono": "2026-12-02T16:23:24.356Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GTA LCS SPOLSZCZENIE PSP.zip",
+   "rozmiar": 3469936,
+   "sha256": "cb452814855f074db69bfa95f9c1a729efe9e613bd871c7e06a8b7d462577b92",
+   "werdykt": "🟢"
+  },
+  "u:eaca21ed143c": {
+   "gra": "Grand Theft Auto: Vice City Stories [Sony PSP]",
+   "autor": "Qjon, ciffer",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/gta-vice-city-stories/",
+   "sprawdzono": "2026-12-02T16:23:36.800Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA_ViceCityStories_PL.rar",
+   "rozmiar": 1493652,
+   "sha256": "bda19df05e997796b91139ed20ae9065971aac5ea06d37fb1fd9927ab0030d9c",
+   "werdykt": "🟢"
+  },
+  "u:9fd4e828c416": {
+   "gra": "Grand Theft Auto: Vice City Stories [Sony PSP]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4986",
+   "sprawdzono": "2026-12-02T16:23:43.145Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA VICE CITY STORIES SPOLSZCZENIE PSP.zip",
+   "rozmiar": 7527351,
+   "sha256": "1fd8cce33f42ab51ef16fe97476879051e25e8f88969eb5f293b0f8b0c65b97d",
+   "werdykt": "🟢"
+  },
+  "u:648f72876ca1": {
+   "gra": "Hacker Evolution [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/hacker-evolution/",
+   "sprawdzono": "2026-12-02T16:23:59.530Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "HEPLv1.0.exe",
+   "rozmiar": 5239000,
+   "sha256": "015ae4bb0a0d55ce2363441161bfa6542e03239a157c604a22011067b0d3471a",
+   "werdykt": "🟢"
   }
  }
 }
