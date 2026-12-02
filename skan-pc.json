@@ -2121,6 +2121,246 @@
    "rozmiar": 594508,
    "sha256": "49d96a57aac67bb6160047fe22dbf7a765f47a3f92f61f177470f649e189e6e8",
    "werdykt": "🟢"
+  },
+  "u:fadefa10515a": {
+   "gra": "Dementium: The Ward [Nintendo NDS]",
+   "autor": "Cierpa",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dementium-the-ward/",
+   "sprawdzono": "2026-12-02T15:40:59.238Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "dtwpl_v0.2.rar",
+   "rozmiar": 263464,
+   "sha256": "4858a332bb370232ad286a14002c8f79392b6f5b5835046194d831acca668b1a",
+   "werdykt": "🟢"
+  },
+  "u:5ee8cac437dc": {
+   "gra": "Dexter's Laboratory – Mandark's Lab [PSX] [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/dexters-laboratory-mandarks-lab-spolszczenie/",
+   "sprawdzono": "2026-12-02T15:41:04.469Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DEXTER SPOLSZCZENIE.zip",
+   "rozmiar": 1434139,
+   "sha256": "7649ec71dd9cfe849b389d2fd49ccebd1bfc40f90e1aebf999b9bc102a7447cd",
+   "werdykt": "🟢"
+  },
+  "u:2fccc0881cd2": {
+   "gra": "Diablo [PC]",
+   "autor": "Noktis i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/diablo/",
+   "sprawdzono": "2026-12-02T15:41:14.795Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "diablo-plv21a.rar",
+   "rozmiar": 104476683,
+   "sha256": "b8a4ecf8295ccb2bb39a810eb5d1434eb536e69c59ba7a66ce400d8487152672",
+   "werdykt": "🟢"
+  },
+  "u:d2ac473f5406": {
+   "gra": "Diablo (GOG) [PC]",
+   "autor": "Noktis i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/diablo-gog/",
+   "sprawdzono": "2026-12-02T15:42:15.268Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (7) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "diablo-pl-gog-v1.zip",
+   "rozmiar": 1041536,
+   "sha256": "b0c46077ef6cffb6edd9388ab5a3bfb5a26e764ce6ef1a6969a93b0f8b61983b",
+   "werdykt": "🟢"
+  },
+  "u:85fc2d93d2e7": {
+   "gra": "Dink Smallwood HD [PC]",
+   "autor": "ikskoks",
+   "wersja": "1.1",
+   "url": "https://ikskoks.pl/download/dink-smallwood-hd-spolszczenie-v1-1/",
+   "sprawdzono": "2026-12-02T15:42:23.246Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dink_Smallwood_HD_spolszczenie_v1.1.zip",
+   "rozmiar": 5337693,
+   "sha256": "2249b9048626a2278251114d903a06e5128b27338a86078a9a9066dabce7c255",
+   "werdykt": "🟢"
+  },
+  "u:3afdd45655a5": {
+   "gra": "Dink Smallwood HD [PC]",
+   "autor": "ikskoks (GNU FreeDink)",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/pc-dink-smallwood-gnu-freedink-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T15:42:35.991Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dink_Smallwood_FreeDink_spolszczenie_v1.0.zip",
+   "rozmiar": 668463,
+   "sha256": "2b6cbfafa9f8f004f8ed4a8cde06d4f29b51525087bbf9be57603744e2eb5497",
+   "werdykt": "🟢"
+  },
+  "u:4c865612c6d3": {
+   "gra": "Dino Crisis 2 [PSX] [Sony PSX]",
+   "autor": "krzys837 i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dino-crisis-2-psx/",
+   "sprawdzono": "2026-12-02T15:42:43.022Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dino_Crisis_2_PS1_Polska_Wersja.rar",
+   "rozmiar": 380905022,
+   "sha256": "ea47735558f37552c5e9da33485305fb6cbb4787a773d367424bc5171f76f018",
+   "werdykt": "🟢"
+  },
+  "u:614994852740": {
+   "gra": "Discworld [PC]",
+   "autor": "Johnny i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/discworld/",
+   "sprawdzono": "2026-12-02T15:45:13.490Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "dwplv103_1.zip",
+   "rozmiar": 3251638,
+   "sha256": "160c339a73043726f3bc97ad57058c34feb601183c1caf498c10a9ff542306ba",
+   "werdykt": "🟢"
+  },
+  "u:08d5f776f72d": {
+   "gra": "Dizzy The Adventurer [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dizzy-the-adventurer/",
+   "sprawdzono": "2026-12-02T15:45:21.927Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dizzy The Adventurer (Camerica) (Aladdin) [!].ips",
+   "rozmiar": 16826,
+   "sha256": "d44cfa27c1269245843a87de52766c9da0f2da623e5cde9105cfdc4e6a196371",
+   "werdykt": "🟢"
+  },
+  "u:0db2ff92e87e": {
+   "gra": "Dizzy Treasure Island [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/dizzy-treasure-island/",
+   "sprawdzono": "2026-12-02T15:45:27.016Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dizzy Treasure Island (PL).ips",
+   "rozmiar": 128780,
+   "sha256": "3efdae4b04e8fa366ab0546baa9b1712c5e0d0a925f96b1070c23379cc6d2271",
+   "werdykt": "🟢"
   }
  }
 }
