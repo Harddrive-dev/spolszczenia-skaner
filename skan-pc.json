@@ -11553,6 +11553,252 @@
    "rozmiar": 8104399,
    "sha256": "e1f619f6e98b7ecfd5f5b5e57b48a1e07d60725203855ad23c296079aa180024",
    "werdykt": "🟢"
+  },
+  "u:2b74bfc3266e": {
+   "gra": "Beholder 3 [PC]",
+   "autor": "Lymor",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4887",
+   "sprawdzono": "2026-12-02T19:00:12.369Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Beholder_3_Spolszczenie.exe",
+   "rozmiar": 15089202,
+   "sha256": "43d58370d58dd510e31bf92cc6a7371b3593352b0d014193c085a752421ecf3c",
+   "werdykt": "🟢"
+  },
+  "u:e4dc333fe39f": {
+   "gra": "Song of Horror – Complete Edition [PC]",
+   "autor": "kucharek47",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4910",
+   "sprawdzono": "2026-12-02T19:00:34.857Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SongOfHorror_Episode6SongOfHorror-WindowsNoEditor_P.pak",
+   "rozmiar": 607155,
+   "sha256": "64044b35766262f45de148f8cae30619b8f8811821d0d9b0b0db486172d1ebe9",
+   "werdykt": "🟢"
+  },
+  "u:d2f2a1c6de1b": {
+   "gra": "Marlow Briggs and the Mask of Death [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4792",
+   "sprawdzono": "2026-12-02T19:00:42.697Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Marlow Briggs - Spolszczenie 1.1.zip",
+   "rozmiar": 56218069,
+   "sha256": "f67ffed306f6a05920666732295e9d97b7d9a6bd4390183ce493130cc7750857",
+   "werdykt": "🟢"
+  },
+  "u:76f1c0fa9b5d": {
+   "gra": "Vanquish [PC]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4880",
+   "sprawdzono": "2026-12-02T19:01:18.652Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Vanquish - Spolszczenie 1.0.1.zip",
+   "rozmiar": 27124371,
+   "sha256": "eb356f9a1427dd6996e7f2ba8aa24a6594a1ea4fef783d9b2289f2d12161e9f9",
+   "werdykt": "🟢"
+  },
+  "u:ade1424a317a": {
+   "gra": "Coffee Talk [PC, Android]",
+   "autor": "Hapaj11",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4042",
+   "sprawdzono": "2026-12-02T19:01:40.032Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CT Spolszczenie.zip",
+   "rozmiar": 4436740,
+   "sha256": "49672cfc96ee9ce7aca3b9aee07133324502ba5a84f945f591d308fa4633d5e6",
+   "werdykt": "🟢"
+  },
+  "u:d90847c22aec": {
+   "gra": "Coffee Talk Episode 2: Hibiscus & Butterfly [PC]",
+   "autor": "Hapaj11",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4255",
+   "sprawdzono": "2026-12-02T19:01:49.667Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CT2 Spolszczenie.zip",
+   "rozmiar": 5717170,
+   "sha256": "e83109dbcb5c21adb673e35e96a46d05c46ccef314ce96814704ef4a939b0463",
+   "werdykt": "🟢"
+  },
+  "u:6b334fcafe63": {
+   "gra": "Coffee Talk Tokyo [PC]",
+   "autor": "Hapaj11",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4900",
+   "sprawdzono": "2026-12-02T19:01:59.993Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CTT Spolszczenie.zip",
+   "rozmiar": 6696745,
+   "sha256": "4a311df857abbd7e9b8c3acb5b392270f826e2bf2277f53b5a1f882d4f63caac",
+   "werdykt": "🟢"
+  },
+  "u:2076fd7de496": {
+   "gra": "Shadows of the Damned (+ Hella Remastered) [PC, Sony PS3]",
+   "autor": "Hikooo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4143",
+   "sprawdzono": "2026-12-02T19:02:10.852Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (PS3/SotD PS3 - Spolszczenie 1.2.zip, PC/SotD HR - Spolszczenie 1.0.zip)",
+   "rozmiar": 56978115,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "PS3/SotD PS3 - Spolszczenie 1.2.zip",
+     "rozmiar": 1724741,
+     "sha256": "4c3fe8452b41fa396757641e74c50113717480527fd28929ed879b9b2f9d9b02"
+    },
+    {
+     "nazwa": "PC/SotD HR - Spolszczenie 1.0.zip",
+     "rozmiar": 55253374,
+     "sha256": "693deacba31b0438d6b42918dbe047f84470fc40bc3b2b7e43ac13ed465fa73b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "u:25ab6020e451": {
+   "gra": "Asterix: Mega Szaleństwo [Sony PSX]",
+   "autor": "Action",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4873",
+   "sprawdzono": "2026-12-02T19:02:47.273Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Asterix - Mega Madness (Europe) [T-PL - Action].zip",
+   "rozmiar": 6323464,
+   "sha256": "81ca83c108beb1a9a7a3cf76070680c6f55bb7151b6b7cd9a6f0e764c82a15ed",
+   "werdykt": "🟢"
+  },
+  "u:3b3b735d8b51": {
+   "gra": "Ballance [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/pc-ballance-spolszczenie/",
+   "sprawdzono": "2026-12-02T19:02:56.174Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Ballance-PC-spolszczenie.zip",
+   "rozmiar": 293411,
+   "sha256": "e3ed93fc0b48c743605ff484f0abdaf0b3afe2587438be89866ff0cadf3e755e",
+   "werdykt": "🟢"
   }
  }
 }
