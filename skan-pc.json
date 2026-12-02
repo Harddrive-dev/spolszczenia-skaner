@@ -495,6 +495,244 @@
    "rozmiar": 2867202,
    "sha256": "78e153476bb39110168676355a6bfcf5595b68890ce22119b2e689cd03757144",
    "werdykt": "🟢"
+  },
+  "u:9f682b4c29c8": {
+   "gra": "American McGee's Alice – wersja lekka [PC]",
+   "autor": "Manuel Czaszka, twig, Rael, domen16",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
+   "sprawdzono": "2026-12-02T15:04:19.845Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "AlicePLDev.zip",
+   "rozmiar": 446565,
+   "sha256": "082623a9e4bb6b8083e6c1b69649266924bc54bec0991425b05b0af7be35e2a4",
+   "werdykt": "🟢"
+  },
+  "u:0d78ca277437": {
+   "gra": "Amnesia Rebirth [PC]",
+   "autor": "HydeFromT70s",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/amnesia-rebirth/",
+   "sprawdzono": "2026-12-02T15:04:25.793Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "amnesia-rebirth-dla-wersji-gry-123.rar",
+   "rozmiar": 1868755,
+   "sha256": "3a9b67b758dc95badd1e6ad6af8c6dc3ba6f88259153570266d7b1d3deccd866",
+   "werdykt": "🟢"
+  },
+  "u:4bc9405570ee": {
+   "gra": "Amnesia: The Bunker [PC]",
+   "autor": "HydeFromT70s",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/amnesia-the-bunker/",
+   "sprawdzono": "2026-12-02T15:04:32.947Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "amnesia-the-bunker-pl-v121.zip",
+   "rozmiar": 1939364,
+   "sha256": "97444265b4a76a1e88522c35e42d9637aafd70ae0cc7b9e4cffff289136ff0c0",
+   "werdykt": "🟢"
+  },
+  "u:645fdd0ff2a9": {
+   "gra": "Ankh 3: Battle of the Gods [PC]",
+   "autor": "Raf99, ADV Dream",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/",
+   "sprawdzono": "2026-12-02T15:04:40.796Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ankh3-pl.zip",
+   "rozmiar": 2892549,
+   "sha256": "55f44c23eb3138537cd3d37c1d57d1328a5502e8205bf9322bae1235dc902c09",
+   "werdykt": "🟢"
+  },
+  "u:b9dc87476336": {
+   "gra": "Argus [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/argus/",
+   "sprawdzono": "2026-12-02T15:04:51.053Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Argus (J) [!].ips",
+   "rozmiar": 120,
+   "sha256": "ac85cfafb7c6f2273b4cdef6d2f58483456623022bec9538fd79ef7529430360",
+   "werdykt": "🟢"
+  },
+  "u:788cefd8a42f": {
+   "gra": "Arx Fatalis [PC]",
+   "autor": "—",
+   "wersja": "1",
+   "url": "https://grajpopolsku.pl/download/arx-fatalis/",
+   "sprawdzono": "2026-12-02T15:04:56.039Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "ArxFatalisPLv1.0.exe",
+   "rozmiar": 883183,
+   "sha256": "94bbcb6fcc663619361d4e51eb0021a93178e1eb3548791a443d00c026692c97",
+   "werdykt": "🟢"
+  },
+  "u:279c35b82363": {
+   "gra": "Asterix & Obelix XXL2 Mission WiFix [Sony PSP]",
+   "autor": "kuzo89",
+   "wersja": "—",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/asterix-obelix-xxl2-mission-wifix/%5BPSP%5DAsterix%26Obelix_PL.zip",
+   "sprawdzono": "2026-12-02T15:05:02.013Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "[PSP]Asterix&Obelix_PL.zip",
+   "rozmiar": 956668,
+   "sha256": "5343d00df26ac6c27e6b302850744cedfefcddaf7a167a654dce8921c0cf49b0",
+   "werdykt": "🟢"
+  },
+  "u:cb9abfe1db0a": {
+   "gra": "Astérix: The Gallic War [Sony PSX]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/psx-asterix-the-gallic-war-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-02T15:05:06.849Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Asterix_The_Gallic_War_spolszczenie_v1.0.zip",
+   "rozmiar": 42765164,
+   "sha256": "ddd514467efb2f053f8272302495d60bfad5efb2cfbcbc3cf65a6f77fae01973",
+   "werdykt": "🟢"
+  },
+  "u:05f045c39232": {
+   "gra": "Astro Fang – Super Machine [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/astro-fang-super-machine/",
+   "sprawdzono": "2026-12-02T15:05:39.565Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "astro_fang_-_super_machine_j_.zip",
+   "rozmiar": 2164,
+   "sha256": "aa931ebdd2296d2413a8a674b06323ee7ea98185e80b352be736ad944444ab44",
+   "werdykt": "🟢"
+  },
+  "u:59e18bba7b33": {
+   "gra": "Atlantis IV Evolution [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
+   "sprawdzono": "2026-12-02T15:05:44.549Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "AtlantisIVPLv1.0b.exe",
+   "rozmiar": 3211074,
+   "sha256": "09c1934b25c65f489f6d3e2fe109b8256af236c955180aeef25c65eff970d805",
+   "werdykt": "🟢"
   }
  }
 }
