@@ -6299,6 +6299,246 @@
    "rozmiar": 270121,
    "sha256": "ece1e995ea65b571dfb1f7f08c04e79a180c14e895f75bcde0f08687b3e8449f",
    "werdykt": "🟢"
+  },
+  "u:8bdd85c01044": {
+   "gra": "Pharaoh: A New Era [PC]",
+   "autor": "Borg",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pharaoh-a-new-era/",
+   "sprawdzono": "2026-12-02T17:38:21.851Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "spolszczenie.zip",
+   "rozmiar": 1131414,
+   "sha256": "54a36c5e9bb7aefb582187c72825770f0e6086da86ff40b36434c547c8871b0c",
+   "werdykt": "🟢"
+  },
+  "u:9cf3b4fb1d0c": {
+   "gra": "Pięć Magicznych Amuletów [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/piec-magicznych-amuletow/",
+   "sprawdzono": "2026-12-02T17:38:29.260Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "fma_polish.zip",
+   "rozmiar": 1415988,
+   "sha256": "52165ac47ef64c8da902020916d5a5b18e6f9563c92867069af211a15e9ebe37",
+   "werdykt": "🟢"
+  },
+  "u:0fe48633a527": {
+   "gra": "Planet Coaster [PC]",
+   "autor": "GramBezMonitora",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/planet-coaster/",
+   "sprawdzono": "2026-12-02T17:38:35.918Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "pl-translation-planetcoaster.zip",
+   "rozmiar": 429744,
+   "sha256": "7bc28eff71eb6f04271532609b901dacc757914af70e31c01ce03acdca1115c0",
+   "werdykt": "🟢"
+  },
+  "u:865b5e916bec": {
+   "gra": "Planetarian HD [PC]",
+   "autor": "Margus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/planetarian-hd/",
+   "sprawdzono": "2026-12-02T17:38:41.482Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "planetarian-hd.rar",
+   "rozmiar": 5419754,
+   "sha256": "ab52e66779ad4143127eb5b6f5549dde8b80257035d47d0e5d83b4759042639a",
+   "werdykt": "🟢"
+  },
+  "u:bdb59e5723fb": {
+   "gra": "Pocket Mirror – GoldenerTraum [PC]",
+   "autor": "Tegron",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pocket-mirror-goldenertraum/",
+   "sprawdzono": "2026-12-02T17:38:48.845Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PMGT_Spolszczenie_1.0.8.zip",
+   "rozmiar": 157925416,
+   "sha256": "5db1a919448947b6c721227d3bb8054f9cc3696e23a24be3646f5b1ad2360963",
+   "werdykt": "🟢"
+  },
+  "u:035000872f5f": {
+   "gra": "Pokémon Emerald [Game Boy Advance]",
+   "autor": "Texel i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-emerald/",
+   "sprawdzono": "2026-12-02T17:39:49.028Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "emerald.zip",
+   "rozmiar": 1116604,
+   "sha256": "76f2107d5022f4a4aea923f2f2207b0666c5608fa39221ae8954bd03d955267b",
+   "werdykt": "🟢"
+  },
+  "u:0ca3b7b56f6a": {
+   "gra": "Pokemon Fire Red [Game Boy Advance]",
+   "autor": "dark_archon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-fire-red/",
+   "sprawdzono": "2026-12-02T17:39:55.537Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "frpl_02.zip",
+   "rozmiar": 166427,
+   "sha256": "e443f3271ae32160778227d8be72faad75cb01ac209283782fb520276cafdad9",
+   "werdykt": "🟢"
+  },
+  "u:fcb565a75555": {
+   "gra": "Pokémon HeartGold [Nintendo NDS]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-heartgold/",
+   "sprawdzono": "2026-12-02T17:40:00.702Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "1441618103wpdm_hgplv1.zip",
+   "rozmiar": 11887012,
+   "sha256": "9be0f7f4d4053ece9ceef2f97396cce9ae8e1654e58210523ab0292b45e897cf",
+   "werdykt": "🟢"
+  },
+  "u:660f6f971b93": {
+   "gra": "Pokémon Mystery Dungeon: Explorers Of Time [Nintendo NDS]",
+   "autor": "Galactic",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-mystery-dungeon-explorers-of-time/",
+   "sprawdzono": "2026-12-02T17:40:15.651Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "pmdeot_pl.zip",
+   "rozmiar": 2082575,
+   "sha256": "03575f66318cf301eb599495099f5fa5e34876c47a1c882701ae82acff6757ae",
+   "werdykt": "🟢"
+  },
+  "u:b0c1986a08b3": {
+   "gra": "Pokémon Platinum [Nintendo NDS]",
+   "autor": "dark_archon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-platinum/",
+   "sprawdzono": "2026-12-02T17:40:22.712Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "plat099.rar",
+   "rozmiar": 19728133,
+   "sha256": "269d6c2be97b13ae21116d9c988cdcfb72481510129e084c570b918a1996a971",
+   "werdykt": "🟢"
   }
  }
 }
