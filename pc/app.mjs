@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.1.0 (2.12.2026)";
+const WERSJA = "1.2.0 (2.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -103,6 +103,8 @@ async function wczytajListe() {
   ST.lista = lista; ST.listaBlad = bledy.join("; "); ST.listaKiedy = Date.now();
   try { const r = await fetch(RAW + "/skan-wyniki.json", { signal: AbortSignal.timeout(60000) }); if (r.ok) ST.chmura = (await r.json()).pliki || {}; } catch { /* bez podpowiedzi z chmury */ }
   log(`Lista gotowa: ${lista.length} spolszczeń.${bledy.length ? " Uwaga: " + bledy.join("; ") : ""}`);
+  const zm = lista.filter(p => { const v = wersjaWKopii(p); return v && !v.brakPlikow && zmienionyUZrodla(p, v); });
+  if (zm.length) log(`🔄 Chmura wykryła podmieniony plik u źródła (${zm.length}): ${zm.slice(0, 5).map(p => p.gra).join(", ")}${zm.length > 5 ? "…" : ""} – pobiorę ponownie przy „Start”, poprzednie zostają w archiwum.`, "uw");
 }
 
 // ---------- w jakim stanie jest spolszczenie ----------
@@ -113,12 +115,23 @@ const BLAD_DUZE = /za duży|za dużo danych/i;
 const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|ERROR: Download failed for|plik usunięty|File not found|ENOTFOUND|zły adres/i;   // (2.12) „chunk download failed” (megatools, certyfikat) to nie martwy link
 function wersjaWKopii(p) {
   const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
-  return (k.wersje || []).find(v => v.url === p.link && v.wersja === p.wersja) || null;
+  return (k.wersje || []).slice().reverse().find(v => v.url === p.link && v.wersja === p.wersja) || null;   // najnowsza (po podmianie pliku jest ich kilka)
+}
+// (2.12) chmura co 30 dni pobiera plik spod tego samego linku. Inny odcisk niż w kopii = autor podmienił plik → pobierz jeszcze raz
+// (stary zostaje w archiwum). v.chm = odcisk z chmury zapamiętany przy pobieraniu – gdy strona za każdym razem daje inny plik, nie kręcimy się w kółko.
+const odciskiChmury = c => (c && !c.blad ? (Array.isArray(c.pliki) && c.pliki.length ? c.pliki.map(f => f.sha256) : [c.sha256]).filter(Boolean).sort().join(",") : "");
+function zmienionyUZrodla(p, v) {
+  const c = ST.chmura[p.klucz]; if (!c || c.url !== p.link || c.blad) return false;
+  const oc = odciskiChmury(c), my = (v.pliki || []).map(f => f.sha256).filter(Boolean).sort().join(",");
+  if (!oc || !my || oc === my || v.chm === oc) return false;
+  if (!(Date.parse(c.sprawdzono || 0) > Date.parse(v.data || 0))) return false;      // chmura sprawdzała przed naszym pobraniem
+  if (ST.pc.pliki[p.klucz]?.zrodlo === "pobrane ręcznie") return false;               // plik wybrany ręcznie – nie podmieniamy sami
+  return true;
 }
 function stan(p) {
   if (ST.praca && ST.praca.klucz === p.klucz) return "praca";
   const v = wersjaWKopii(p);
-  if (v && !v.brakPlikow) return "kopia";
+  if (v && !v.brakPlikow) return zmienionyUZrodla(p, v) && !ST.sesja.has(p.klucz) ? "czeka" : "kopia";
   const pr = ST.kopia.proby[p.klucz];
   if (pr && pr.url === p.link && pr.wersja === p.wersja) {
     if (pr.recznie) return "reczne";
@@ -298,7 +311,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
     const odciski = pliki.map(f => f.sha256).sort().join(",");
     const ost = wpis.wersje[wpis.wersje.length - 1];
     if (ost && (ost.pliki || []).map(f => f.sha256).sort().join(",") === odciski && !ost.brakPlikow) {
-      Object.assign(ost, { wersja: p.wersja, url: p.link, data: teraz(), werdykt: w.werdykt });     // te same pliki – nie trzymamy drugi raz
+      Object.assign(ost, { wersja: p.wersja, url: p.link, data: teraz(), werdykt: w.werdykt, chm: odciskiChmury(ST.chmura[p.klucz]) || undefined });     // te same pliki – nie trzymamy drugi raz
     } else {
       let wzgl = path.join(bezpieczna(p.gra, "Gra"), bezpieczna(`${p.autor || "autor nieznany"} - ${p.wersja || "bez wersji"}`)), n = 2;
       while (fs.existsSync(path.join(baza, wzgl))) wzgl = path.join(bezpieczna(p.gra, "Gra"), bezpieczna(`${p.autor || "autor nieznany"} - ${p.wersja || "bez wersji"}`) + ` (${n++})`);
@@ -310,7 +323,8 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
         await fsp.rename(f.sciezka, cel);
         zapisane.push({ nazwa: rel, rozmiar: f.rozmiar, sha256: f.sha256 });
       }
-      wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt });
+      wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt, chm: odciskiChmury(ST.chmura[p.klucz]) || undefined });
+      if (ost && ost.url === p.link && ost.wersja === p.wersja) log(`🔄 ${p.gra}: autor podmienił plik pod tym samym linkiem – nowy w kopii, poprzedni zostaje w archiwum (${ost.folder}).`, "uw");
     }
     delete ST.kopia.proby[p.klucz];
     if (recznePliki) for (const src of recznePliki) { try { fs.rmSync(src, { force: true }); } catch { /* zostaje w Pobranych */ } }   // przeniesione do kopii
@@ -523,7 +537,7 @@ function wpisDoOkna(p) {
   const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
   const wynik = w && w.url === p.link && w.wersja === p.wersja ? w : null;
   return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
-    blad: pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
+    blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
     werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
     plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "" };
 }
