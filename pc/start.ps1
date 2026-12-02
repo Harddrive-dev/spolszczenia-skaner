@@ -24,8 +24,10 @@ Write-Host ""
 Write-Host "  GryPoPolsku.pl - Kopia i skaner spolszczeń" -ForegroundColor Yellow
 Write-Host ""
 
-# 0) najnowsza wersja programu z GitHuba (gdy nie ma internetu – zostaje obecna)
+# 0) najnowsza wersja programu z GitHuba (gdy nie ma internetu – zostaje obecna).
+#    (2.12) Po numerze ostatniej zmiany (commit), a nie „main” – adres „main” GitHub trzyma kilka minut w pamięci i dawał starą wersję.
 $RAW = "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main"
+try { $sha = (Invoke-RestMethod -Uri "https://api.github.com/repos/Harddrive-dev/spolszczenia-skaner/commits/main" -Headers $UA -TimeoutSec 20).sha; if ($sha -match '^[0-9a-f]{40}$') { $RAW = "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/$sha" } } catch { }
 foreach ($p in @(@("pc/app.mjs", "app.mjs"), @("pc/okno.html", "okno.html"), @("skan.mjs", "skan.mjs"), @("pc/start.ps1", "start.ps1"), @("pc/INSTRUKCJA.txt", "INSTRUKCJA.txt"))) {
   try {
     $t = Join-Path $KAT ($p[1] + ".nowy")
