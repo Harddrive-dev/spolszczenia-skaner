@@ -13110,6 +13110,315 @@
    "rozmiar": 33324,
    "sha256": "36b44eae9f89232a6868fb6f75b0aebcc0e00c40703b1d70bb385ef95cd4fd32",
    "werdykt": "🟢"
+  },
+  "u:051645cf63bc": {
+   "gra": "RTL Skispringen 2002 [Sony PSX]",
+   "autor": "KISSbestfan",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4029",
+   "sprawdzono": "2026-12-02T19:25:29.544Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "RTL Skispringen patch PL.zip",
+   "rozmiar": 1171683,
+   "sha256": "2931cb7b18758fb6fbaff34dde8ed2087fcaec7218d0dba3cfbf0b65780d1da5",
+   "werdykt": "🟢"
+  },
+  "u:b822f76b0f28": {
+   "gra": "Pokémon Black / White [Nintendo NDS]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3769",
+   "sprawdzono": "2026-12-02T19:25:46.368Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "pokebwplv102.zip",
+   "rozmiar": 19637216,
+   "sha256": "81bfc61a3fdee21f8adfe28fc7430ab13bf63cf20e1b7facbb1d9971582e5b47",
+   "werdykt": "🟢"
+  },
+  "u:14ca839a251d": {
+   "gra": "Mega Turrican [Sega Mega Drive]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1413",
+   "sprawdzono": "2026-12-02T19:26:09.602Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "M-Turrican[Pl].rar",
+   "rozmiar": 2054173,
+   "sha256": "a8fab2b41866586d4e7ecc36f026e6c1a42c30754357f192b24aa20eee504fb2",
+   "werdykt": "🟢"
+  },
+  "u:187aeb3fd56c": {
+   "gra": "Alien Shooter 2: Conscription [PC]",
+   "autor": "SZCZUR",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3692",
+   "sprawdzono": "2026-12-02T19:26:18.321Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "13 plików (Vid/12345.fx, Text/Weapon.txt, Text/dialogs.txt…)",
+   "rozmiar": 73341,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Vid/12345.fx",
+     "rozmiar": 7152,
+     "sha256": "ce218bbeaabc19715d48abc8199e6831dd0405bb9d9b9bb0e5a76206c7865f41"
+    },
+    {
+     "nazwa": "Text/Weapon.txt",
+     "rozmiar": 36746,
+     "sha256": "e252a44ca6b50c51c417840fc820489fd0f20d00ac66b174c231df20a5b73e00"
+    },
+    {
+     "nazwa": "Text/dialogs.txt",
+     "rozmiar": 11993,
+     "sha256": "4bb402ac53ec8b38592bd28f75508454296cef6adbb4e7493f02fb3f2de0f6cc"
+    },
+    {
+     "nazwa": "Text/Heroes.txt",
+     "rozmiar": 5872,
+     "sha256": "607a16ea91eb31523ea2738a27cbb65416a25df9d44eed9a95adb3febe702185"
+    },
+    {
+     "nazwa": "Text/Skils.txt",
+     "rozmiar": 3659,
+     "sha256": "9f582ce57add163e13b9a1bb14d77db599738344150f5aa9d7dd3f8763be911c"
+    },
+    {
+     "nazwa": "Text/skills_text.txt",
+     "rozmiar": 255,
+     "sha256": "faba9fd414f979d511a6fc716478079fb5f21b7ff68bbf3c873d6cff96fdc2a6"
+    },
+    {
+     "nazwa": "Text/credits.txt",
+     "rozmiar": 316,
+     "sha256": "aa1da8da67d6a381e04c1051131bd910f13b084430e4ba0a3769f73f989569c7"
+    },
+    {
+     "nazwa": "Text/surv.txt",
+     "rozmiar": 11,
+     "sha256": "1480ae32b3d92ea6621a0a503a69dfcd3e6a110c1ca6be9ab3da68fc92cf4455"
+    },
+    {
+     "nazwa": "Text/mission.txt",
+     "rozmiar": 4498,
+     "sha256": "ccfb517d2b31f72c505473449e9841bce26fe5ef349370990321b1f1a8e311fe"
+    },
+    {
+     "nazwa": "Text/credits2.txt",
+     "rozmiar": 449,
+     "sha256": "cf4d7ee72b219085080e8bf37d9a6ea0947b3772bd74f46b3725a5b9c788d43c"
+    },
+    {
+     "nazwa": "Text/MouseTips.txt",
+     "rozmiar": 1533,
+     "sha256": "33b26932e8cd020c2f46f7bffc59bb60f348143e076971446cd163007e0fed0b"
+    },
+    {
+     "nazwa": "Text/endwin.txt",
+     "rozmiar": 601,
+     "sha256": "76ac3f96bc29e40f42e653395e489b9dc4f023a4723e329c516de0ed31ce3130"
+    },
+    {
+     "nazwa": "Text/ranks.txt",
+     "rozmiar": 256,
+     "sha256": "ce0b69b8df44cf83e350e3cc6e744bd41a805c9f85fa703f457bdd3ea0206a97"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "u:cd1e795cbd13": {
+   "gra": "Oceanhorn: Monster of Uncharted Seas [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3267",
+   "sprawdzono": "2026-12-02T19:26:37.254Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Oceanhorn_PL.zip",
+   "rozmiar": 15553511,
+   "sha256": "4fa439e28611cdcee84d82d4977b8ff1129d136b0b62e1531daa2e65e374ea4e",
+   "werdykt": "🟢"
+  },
+  "u:c12f0469d8e4": {
+   "gra": "The Cave [PC]",
+   "autor": "bemberg",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2240",
+   "sprawdzono": "2026-12-02T19:27:01.816Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The_Cave_Spolszczenie.zip",
+   "rozmiar": 382181080,
+   "sha256": "307945f68d105dfb42f23d06ea35fd18d4f6380067bb8c00da1bfc699c0b3861",
+   "werdykt": "🟢"
+  },
+  "u:a678e2909849": {
+   "gra": "Tenchu: Shadow Assassins [Nintendo Wii]",
+   "autor": "maximo",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3127",
+   "sprawdzono": "2026-12-02T19:28:10.685Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TSA-PL [Wii].rar",
+   "rozmiar": 40589402,
+   "sha256": "7029c3e98a39a809b8b456913143b5b3bb77aed73c75378d1cb84c23fafc888c",
+   "werdykt": "🟢"
+  },
+  "u:5183ec329b8f": {
+   "gra": "Super Mario Galaxy [Nintendo Wii]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3827",
+   "sprawdzono": "2026-12-02T19:28:24.509Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (9) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "smg1pl.zip",
+   "rozmiar": 9902513,
+   "sha256": "a71e3bf53751c3f0908dca3391a20dd615ab85e14ea31786ca65db7ed35dd34c",
+   "werdykt": "🟢"
+  },
+  "u:40b65fbdb467": {
+   "gra": "Super Mario Galaxy 2 [Nintendo Wii]",
+   "autor": "Voxar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3844",
+   "sprawdzono": "2026-12-02T19:28:42.177Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (9) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "smg2pl.zip",
+   "rozmiar": 9704825,
+   "sha256": "4630ae85fc1087467e3703b908f19fe64e71a979519e381dd7ec3764f0b24239",
+   "werdykt": "🟢"
+  },
+  "u:e7b5ad683240": {
+   "gra": "12 Labours of Hercules [PC]",
+   "autor": "Marek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3817",
+   "sprawdzono": "2026-12-02T19:29:00.436Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "12 Labours of Hercules VIII - wersja polska.rar",
+   "rozmiar": 3595625,
+   "sha256": "946fe130c1053937136d149bd20688ccab2dc0c580133066fe0cabd0e06ee00d",
+   "werdykt": "🟢"
   }
  }
 }
