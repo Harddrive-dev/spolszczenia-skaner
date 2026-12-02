@@ -6539,6 +6539,248 @@
    "rozmiar": 19728133,
    "sha256": "269d6c2be97b13ae21116d9c988cdcfb72481510129e084c570b918a1996a971",
    "werdykt": "🟢"
+  },
+  "u:deae59d65938": {
+   "gra": "Pokémon Red [Game Boy / GBC]",
+   "autor": "Cin25",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-red/",
+   "sprawdzono": "2026-12-02T17:40:38.882Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gb_pokemonred.zip",
+   "rozmiar": 58678,
+   "sha256": "c60caae0994c2a6c535a9882c4dc66bcaabcb62bc41366ded1e805a96e897bbc",
+   "werdykt": "🟢"
+  },
+  "u:e87cf97c7ce1": {
+   "gra": "Pokémon SoulSilver [Nintendo NDS]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pokemon-soulsilver/",
+   "sprawdzono": "2026-12-02T17:40:43.964Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ssplv1.zip",
+   "rozmiar": 12165742,
+   "sha256": "83903df3177ba10dc495c622336831076bf118202009be2177391d5b659350af",
+   "werdykt": "🟢"
+  },
+  "u:4d1aa61b516f": {
+   "gra": "Prince of Persia [Nintendo NES]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/prince-of-persia/",
+   "sprawdzono": "2026-12-02T17:40:57.722Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Prince of Persia (U) [!].ips",
+   "rozmiar": 1579,
+   "sha256": "1eb3eb8b3b7eb113b1792fe13bf66203707404ad337a8ad62de90b1fa2d0e302",
+   "werdykt": "🟢"
+  },
+  "u:954cae913907": {
+   "gra": "Prince of Persia: The Forgotten Sands [Nintendo NDS]",
+   "autor": "Cierpa",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/prince-of-persia-the-forgotten-sands/",
+   "sprawdzono": "2026-12-02T17:41:02.720Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "poptfspl.rar",
+   "rozmiar": 190553,
+   "sha256": "c0971242b2249137fde8e5d296118a78dfddbbe78980f276de751d5e2ecdec60",
+   "werdykt": "🟢"
+  },
+  "u:03303f278e45": {
+   "gra": "Prison Tycoon 2: Maximum Security [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/prison-tycoon-2-maximum-security/",
+   "sprawdzono": "2026-12-02T17:41:08.276Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "PrisonTycoon2PLv1.0.exe",
+   "rozmiar": 1326605,
+   "sha256": "d18bdd1666bc9ffda149322ed66540b737ced3c27d9cf455f2457ef4dea47d7b",
+   "werdykt": "🟢"
+  },
+  "u:4aff722823e8": {
+   "gra": "Psychonauts [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/psychonauts/",
+   "sprawdzono": "2026-12-02T17:41:14.849Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Psychonauts PL.exe",
+   "rozmiar": 958553,
+   "sha256": "2975b89d16d47d3a1384dcf757e5503131f7e280b261bfd0fcda31cc2d8f81cf",
+   "werdykt": "🟢"
+  },
+  "u:b52f7d8e3dc3": {
+   "gra": "Psychotoxic [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/psychotoxic/",
+   "sprawdzono": "2026-12-02T17:41:21.013Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "PsychotoxicPLv1.0.exe",
+   "rozmiar": 1271934,
+   "sha256": "3d6be43bcbd10c916e8e6cce22b83f2f2af1ecefada01e26870821a1b5135581",
+   "werdykt": "🟢"
+  },
+  "u:22a7e5d5214a": {
+   "gra": "PT Boats [PC]",
+   "autor": "Iron Squad",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/pt-boats/",
+   "sprawdzono": "2026-12-02T17:41:26.939Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "PTBoats_spolszczenie.exe",
+   "rozmiar": 4430335,
+   "sha256": "e48fe7ca2b8025322868c9e8cd67e9845f23ffedd13d519db22ab67ecf32ff2d",
+   "werdykt": "🟢"
+  },
+  "u:e72529a83d7d": {
+   "gra": "Ranma 1/2: Treasure of The Red Cat Gang [Nintendo SNES]",
+   "autor": "mziab",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/ranma-12-treasure-of-the-red-cat-gang/",
+   "sprawdzono": "2026-12-02T17:41:34.362Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ranmapl.zip",
+   "rozmiar": 87657,
+   "sha256": "fee05d10821d628af920f52a55eb7c154246b7a94cf98b19cfa114308d7ccdaa",
+   "werdykt": "🟢"
+  },
+  "u:9cda128079b0": {
+   "gra": "Rayman [Sony PSX]",
+   "autor": "Antanta",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/rayman/",
+   "sprawdzono": "2026-12-02T17:41:39.440Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenierayman.zip",
+   "rozmiar": 10540385,
+   "sha256": "25504fea7d60c229b7e1b4cba5b5e534a6c5cb8b8c2dc416c6ae345939d8c49f",
+   "werdykt": "🟢"
   }
  }
 }
