@@ -13651,6 +13651,246 @@
    "rozmiar": 116381,
    "sha256": "791fa40a7a7147c2fb5a50b4a0fdef7c9db9393fef680ae51946023c9809f571",
    "werdykt": "🟢"
+  },
+  "u:d38d5d9452da": {
+   "gra": "Disciples III: Reincarnation [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2108",
+   "sprawdzono": "2026-12-02T19:30:48.413Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Disciples_III_Reincarnation_PC_BDiP_pl.zip",
+   "rozmiar": 538792583,
+   "sha256": "a776a72c199494d17ddf9ba917cc9f54eeb0206b0d442d1c3b67c610bdbdd497",
+   "werdykt": "🟢"
+  },
+  "u:aa31d6e7c79a": {
+   "gra": "Candle [PC]",
+   "autor": "tomo92s",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3467",
+   "sprawdzono": "2026-12-02T19:33:20.854Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Candle_PL_1.0.exe",
+   "rozmiar": 24999635,
+   "sha256": "95841be918a73350392ec73fbfe4f3fbfc562c13a17c7091681ee6f45105d6f7",
+   "werdykt": "🟢"
+  },
+  "u:57e96ff6e560": {
+   "gra": "A Hat in Time [PC]",
+   "autor": "Viuys",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3368",
+   "sprawdzono": "2026-12-02T19:33:45.350Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Czapka w Czasie - Spolszczenie [1.0.6].rar",
+   "rozmiar": 428741,
+   "sha256": "ef2fdb90271eaba6174ef4d331d7cb14995c6b7620fbcc67628b7f6cd382647c",
+   "werdykt": "🟢"
+  },
+  "u:b8f2a3a6b2ca": {
+   "gra": "UFO: Enemy Unknown (1994) [PC]",
+   "autor": "nekhomanta",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=571",
+   "sprawdzono": "2026-12-02T19:33:52.501Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ufo_pl.zip",
+   "rozmiar": 473187,
+   "sha256": "0bc0fbc24b1c812e7405f928cc16c79cf7564a5428227a9744fbaf5935d20ec7",
+   "werdykt": "🟢"
+  },
+  "u:1531aa1942de": {
+   "gra": "Silent Hill: Homecoming [PC, Xbox 360]",
+   "autor": "Manuel Czaszka",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=486",
+   "sprawdzono": "2026-12-02T19:33:58.339Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "SHXbox.rar",
+   "rozmiar": 292214,
+   "sha256": "0ed1893171d4bb00c394f3bb9251a982338b7e0cfe253d4fb5e76e88d159ed89",
+   "werdykt": "🟢"
+  },
+  "u:22081df570d5": {
+   "gra": "Kero Blaster [PC]",
+   "autor": "kubikill",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3192",
+   "sprawdzono": "2026-12-02T19:34:04.081Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "KeroBlasterPL.zip",
+   "rozmiar": 103462,
+   "sha256": "faa7e8848feb63700e2be4c76def9ec911f43e561411e99abfe148ffe79bb10e",
+   "werdykt": "🟢"
+  },
+  "u:eec98aca5bb3": {
+   "gra": "Loom [PC]",
+   "autor": "Rael",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=424",
+   "sprawdzono": "2026-12-02T19:34:13.986Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Loom_Linux.zip",
+   "rozmiar": 139803,
+   "sha256": "4a2b5a889700ff4c973e1191d7a19d41120ec2ef76c83030e91c77af03358b71",
+   "werdykt": "🟢"
+  },
+  "u:89c82b822b35": {
+   "gra": "Craft The World [PC]",
+   "autor": "sb8gapi",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2707",
+   "sprawdzono": "2026-12-02T19:34:19.268Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie CraftTheWorld.zip",
+   "rozmiar": 9237197,
+   "sha256": "d4eb15f7e8ffcf4558a67a9edb11e6d88ff651bf220ea1d489592e3a98d8718f",
+   "werdykt": "🟢"
+  },
+  "u:7e68c2079f1c": {
+   "gra": "Puzzle Quest: Galactrix [PC]",
+   "autor": "Aleksander Wielki",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2776",
+   "sprawdzono": "2026-12-02T19:34:37.856Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Puzzle_Quest_Galactrix_PL.zip",
+   "rozmiar": 25456486,
+   "sha256": "6ff585f7bdda18e31c9518c8205428bf9e7117e4bd1ab408bec6b8001dc429e9",
+   "werdykt": "🟢"
+  },
+  "u:e5c1d23b30a8": {
+   "gra": "DISTRAINT [PC]",
+   "autor": "ikskoks",
+   "wersja": "—",
+   "url": "https://ikskoks.pl/download/distraint-spolszczenie/",
+   "sprawdzono": "2026-12-02T19:35:14.477Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DISTRAINT - spolszczenie.zip",
+   "rozmiar": 231727,
+   "sha256": "b7fd31b4ca7291d7aded971db3c9a42a3737bb5e2d8d5ec2a901611ab40aa884",
+   "werdykt": "🟢"
   }
  }
 }
