@@ -28,7 +28,7 @@ on:
         default: ""
 permissions:
   contents: write               # zapis skan-wyniki.json
-  actions: read                 # sprawdzenie, czy dzisiejszy codzienny skan już był
+  actions: write                # anulowanie pominiętego przebiegu; sprawdzenie, czy dzisiejszy codzienny skan już był
 concurrency:
   group: skan
   cancel-in-progress: false
@@ -49,7 +49,11 @@ jobs:
           n=$(gh api "repos/${{ github.repository }}/actions/workflows/skan.yml/runs?created=%3E%3D$od&per_page=50" \
                --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and .display_title == "Codzienny skan" and .conclusion != "cancelled")] | length' || echo 0)
           echo "Codziennych przebiegów w ostatnich 18 h: $n"
-          if [ "${n:-0}" -gt 0 ]; then echo "pomin=1" >> "$GITHUB_OUTPUT"; else echo "pomin=0" >> "$GITHUB_OUTPUT"; fi
+          if [ "${n:-0}" -gt 0 ]; then
+            echo "pomin=1" >> "$GITHUB_OUTPUT"
+            # (2.12) pominięty przebieg sam się anuluje – inaczej liczył się jak prawdziwy i zegar w Supabase pomijał następny (2.12 w nocy nie było skanu)
+            gh api -X POST "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/cancel" || true
+          else echo "pomin=0" >> "$GITHUB_OUTPUT"; fi
   skan:
     needs: straz
     if: needs.straz.outputs.pomin != '1'
