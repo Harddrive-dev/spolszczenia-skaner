@@ -3107,6 +3107,242 @@
    "rozmiar": 2617,
    "sha256": "cf0d924d73abc52ba7f5f775cef7231067c8d8848a3d60a56066de2ae87473db",
    "werdykt": "🟢"
+  },
+  "u:f0f67dd3d528": {
+   "gra": "Fighting Force 2 [Dreamcast]",
+   "autor": "Pavlik",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/fighting-force-2/",
+   "sprawdzono": "2026-12-02T16:13:31.109Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dc_fighting_force2.rar",
+   "rozmiar": 4100,
+   "sha256": "54206db317dd079806d83b59d61d0ca7a1ee5d9e439628b24728b82a81d3c7be",
+   "werdykt": "🟢"
+  },
+  "u:b56a4195b5b5": {
+   "gra": "Final Fantasy [Nintendo NES]",
+   "autor": "BezNazwy",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy/",
+   "sprawdzono": "2026-12-02T16:13:36.168Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FFv1.1.rar",
+   "rozmiar": 271482,
+   "sha256": "e4f7905c9e1f31d3177598f8f4de910cd522ad92429a2aa0e8c8cf0aa6d9be76",
+   "werdykt": "🟢"
+  },
+  "u:fe9109e70439": {
+   "gra": "Final Fantasy (steam) [PC]",
+   "autor": "Czoklit i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-pixel-remaster/",
+   "sprawdzono": "2026-12-02T16:13:42.946Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "finalfantasypixelremasterspolszczenie.zip",
+   "rozmiar": 12052077,
+   "sha256": "8a5dd7cf9bec61da9ef9b7081a36840752d8b7fc72a1fbbae52996e7599895ab",
+   "werdykt": "🟢"
+  },
+  "u:2c20e0d410d9": {
+   "gra": "Final Fantasy III [Nintendo NDS]",
+   "autor": "rev i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-iii/",
+   "sprawdzono": "2026-12-02T16:13:59.621Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFIIIPL_deesowiec.info_.rar",
+   "rozmiar": 9538643,
+   "sha256": "ff14c8be06b90ecc33970ef19948b554b11d37cd523726051ed808aadd195545",
+   "werdykt": "🟢"
+  },
+  "u:3674f5dae0b5": {
+   "gra": "Final Fantasy IV [Nintendo SNES]",
+   "autor": "Araki i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-iv/",
+   "sprawdzono": "2026-12-02T16:14:08.910Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ff4_pl.zip",
+   "rozmiar": 54405,
+   "sha256": "9aa66ab6f01ae529afdc2a88f1352df9dcef76d3f9fcb305e32996c1090fe517",
+   "werdykt": "🟢"
+  },
+  "u:d3c2f9541821": {
+   "gra": "Final Fantasy IX (Sony PSX) [Sony PSX]",
+   "autor": "RPG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-ix/",
+   "sprawdzono": "2026-12-02T16:14:13.985Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (3) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "finalfantasy9.zip",
+   "rozmiar": 2597517,
+   "sha256": "fdccde1ea6b6aaaae261951cb80fca6cbc95f4f1a576aec57f323b0357fc38ad",
+   "werdykt": "🟢"
+  },
+  "u:da356974442b": {
+   "gra": "Final Fantasy V [Nintendo SNES]",
+   "autor": "Jaro997",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-v/",
+   "sprawdzono": "2026-12-02T16:14:22.041Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ff5-1-2.zip",
+   "rozmiar": 76645,
+   "sha256": "74708f94fad9aac308216a5a94439bd584bd8b775de65f5557db0d4713187979",
+   "werdykt": "🟢"
+  },
+  "u:e8f1a1efb2f9": {
+   "gra": "Final Fantasy VI [Nintendo SNES]",
+   "autor": "Rusty_Can",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-vi/",
+   "sprawdzono": "2026-12-02T16:14:27.140Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ff6pl.1.00beta.zip",
+   "rozmiar": 87493,
+   "sha256": "f97ce1f1ee723e34939f028970f26b794e19db90ff5aaae2dcd5ab64caa169e6",
+   "werdykt": "🟢"
+  },
+  "u:72da97c12161": {
+   "gra": "Final Fantasy VII [Sony PSX]",
+   "autor": "Browar",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-vii/",
+   "sprawdzono": "2026-12-02T16:14:32.112Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ffviipl.rar",
+   "rozmiar": 10001549,
+   "sha256": "0dcbf311e0921c38776140ab24d9a397b2807172eb23e4c6e081b42baf894989",
+   "werdykt": "🟢"
+  },
+  "u:3e277c1ea6fb": {
+   "gra": "Final Fantasy VIII (Sony PSX) [Sony PSX]",
+   "autor": "Robin i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/download/final-fantasy-viii-psx/",
+   "sprawdzono": "2026-12-02T16:14:41.171Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ff8psxpl.7z",
+   "rozmiar": 156513223,
+   "sha256": "478287b057df033e9556f23dc57cc80b652301526161c6db3187bad5bac6f48e",
+   "werdykt": "🟢"
   }
  }
 }
