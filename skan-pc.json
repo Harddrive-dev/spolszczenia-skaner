@@ -17567,6 +17567,286 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:pascal-s-wager-definitive-edition": {
+   "gra": "Pascal's Wager: Definitive Edition",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/O742HJKR#wNzVXlx2FLZYf8Lk_FDUoA",
+   "sprawdzono": "2026-12-03T11:00:16.295Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "PascalsWager_V1.0_Vetix_instalator.zip",
+   "rozmiar": 70956417,
+   "sha256": "0cccd561335d299bc90a3c8a64635df7d6e4a49d117678728aaf2ed4e31347d2",
+   "werdykt": "🟢"
+  },
+  "vet:patrician4": {
+   "gra": "Patrician 4",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/72xkDC4K#EKsEuS2Y665OiTIb4ZxX7w",
+   "sprawdzono": "2026-12-03T11:00:54.972Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Patrician4_PL_spolszczenie.zip",
+   "rozmiar": 286211,
+   "sha256": "372f3b036c0f7fde8ae5c2e7aa5e1b30f234adc5476fcd3e14bb44ac2852b5ac",
+   "werdykt": "🟢"
+  },
+  "vet:persona-5-strikers": {
+   "gra": "Persona 5 Strikers",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/2ygk3KqJ#rnec3c_wrI58jH0T9MZ9Sw",
+   "sprawdzono": "2026-12-03T11:01:00.958Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Persona5StrikersPodmiana_V1.0_Vetix.zip, Persona5Strikers_V1.0_Vetix.zip)",
+   "rozmiar": 181519272,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Persona5StrikersPodmiana_V1.0_Vetix.zip",
+     "rozmiar": 90758361,
+     "sha256": "ca6c069e63575f7c64c58eb134ee958d01c7914d7cee60a34165f77a5d9e5ab0"
+    },
+    {
+     "nazwa": "Persona5Strikers_V1.0_Vetix.zip",
+     "rozmiar": 90760911,
+     "sha256": "a77a27c5ea10f6440f3db9345eb03e8026b6388c3f1269cc3be34b79e82bec44"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:powerwash-simulator": {
+   "gra": "PowerWash Simulator",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/bvInyaTb#W2N5jBNXJNjIsWtDzs1vsg",
+   "sprawdzono": "2026-12-03T11:02:15.543Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PowerWashSimulator_V1.0_Vetix.zip",
+   "rozmiar": 42584983,
+   "sha256": "3a555ea90b026cb837653a92061a2f37db23da3fd894d8d90a6ff4e879b1c9c1",
+   "werdykt": "🟢"
+  },
+  "vet:pumpkin-jack": {
+   "gra": "Pumpkin Jack",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/b64hHRDQ#yfppcW6n0RPH5OyFBoUmcQ",
+   "sprawdzono": "2026-12-03T11:02:41.559Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PumpkinJack_Spolszczenie_V1.0_MisstGun.zip",
+   "rozmiar": 598902,
+   "sha256": "fbec990168f586a2c2e85e774f761811cddd43df05130414b5795438ba941c5f",
+   "werdykt": "🟢"
+  },
+  "vet:recore-definitive-edition": {
+   "gra": "ReCore: Definitive Edition",
+   "autor": "Vetix",
+   "wersja": "1,0",
+   "url": "https://mega.nz/folder/nu5lwY7Y#MQ2i7P_4EbIQ7OAgsLMXRA",
+   "sprawdzono": "2026-12-03T11:02:46.025Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (ReCore_PL_pliki_v1.0.zip, VetSpolszczenia_v1.0.zip)",
+   "rozmiar": 1107207,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "ReCore_PL_pliki_v1.0.zip",
+     "rozmiar": 628897,
+     "sha256": "372180c6f589efd3a1675bdf8f49710552b5057adc140d61bfce07b391c903ad"
+    },
+    {
+     "nazwa": "VetSpolszczenia_v1.0.zip",
+     "rozmiar": 478310,
+     "sha256": "340c4ba7f0c7938314fc545f539cf96351cfdeba1a737be3d6afa09efca164f8"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:risk-of-rain-2": {
+   "gra": "Risk of Rain 2",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/P7JlQbBD#FdqkA_DecbjColQQUJDxAQ",
+   "sprawdzono": "2026-12-03T11:02:51.870Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (RiskOfRain2_V1.2_Vetix_do_podmiany.zip, RiskOfRain2_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 46136412,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "RiskOfRain2_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 23065605,
+     "sha256": "cc694139185cc8e3a1d0b8d5a849e5c9cb98e55d9606d96041e45e43ff2e1179"
+    },
+    {
+     "nazwa": "RiskOfRain2_V1.2_Vetix_instalator.zip",
+     "rozmiar": 23070807,
+     "sha256": "e1e322bb15df75466461903b107e160d66061a2e38a6ccc223644cb009e22ad0"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:rock-bottom": {
+   "gra": "Rock Bottom",
+   "autor": "Misstgun",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/fuQHHbTZ#JkS1Vxx46Rgwzrp-zXC0FQ",
+   "sprawdzono": "2026-12-03T11:03:18.034Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RockBottom_V1.1_Misstgun.zip",
+   "rozmiar": 148528765,
+   "sha256": "4d9db4aafa923de0ee640f483bbf24c2a1b912675c32e1d4d1e8c9a39e5875c2",
+   "werdykt": "🟢"
+  },
+  "vet:runescape-dragonwilds": {
+   "gra": "RuneScape: Dragonwilds",
+   "autor": "Vetix",
+   "wersja": "1.8",
+   "url": "https://mega.nz/folder/7vwGDbKY#rx27U7CPoNoxXWUC3nhMTg",
+   "sprawdzono": "2026-12-03T11:03:34.746Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "RSDragonwilds_V1.8_Vetix.zip",
+   "rozmiar": 26097938,
+   "sha256": "cdca3ba42ae6495ffe329be3043ea24ff37e3a190392b38ac1f77ef13a2536cb",
+   "werdykt": "🟢"
+  },
+  "vet:scarlet-nexus": {
+   "gra": "SCARLET NEXUS",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/mqohzbAA#dDk2r9fjqPa1E2yq3fD8XA",
+   "sprawdzono": "2026-12-03T11:03:54.494Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Scarlet_Nexus_Spolszczenie_PL_v1.1_Vetix.zip",
+   "rozmiar": 47519934,
+   "sha256": "66b4e96705f293539f32a63c6459af2c4661606dd5932f7c5d526c5e6b026d14",
+   "werdykt": "🟢"
   }
  }
 }
