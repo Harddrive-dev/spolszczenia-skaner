@@ -18141,6 +18141,265 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:the-bureau-xcom-declassified": {
+   "gra": "The Bureau: XCOM Declassified",
+   "autor": "Vetix",
+   "wersja": "1.3",
+   "url": "https://mega.nz/folder/qiJxCJBD#p60JBRrd4-oMwc61FOGZmQ",
+   "sprawdzono": "2026-12-03T11:08:12.353Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "The_Bureau_XCOM_Declassified_SPOLSZCZENIE_v1.3_Vetix_do_podmiany.zip",
+   "rozmiar": 858766,
+   "sha256": "a1114f091a441c6b0398e7a1669b1dcc839c358a38fa8051cac0c76b1ba5a5a5",
+   "werdykt": "🟢"
+  },
+  "vet:the-dark-pictures-anthology-man-of-medan": {
+   "gra": "The Dark Pictures Anthology: Man of Medan",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/OngCHbaS#9jWTQQTzv4zj2BujSPju2g",
+   "sprawdzono": "2026-12-03T11:08:18.360Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_ManOfMedan_V1.0_Vetix.zip",
+   "rozmiar": 42719337,
+   "sha256": "7d8d2c29b1eb6e1ab088af0b4dfa89950c38eaad8be362e1f0d1800e476b731c",
+   "werdykt": "🟢"
+  },
+  "vet:the-dark-pictures-anthology-the-devil-in-me": {
+   "gra": "The Dark Pictures Anthology: The Devil in Me",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/T3o0jDoR#-Lb2OG-aSVn4iXc30RdO1A",
+   "sprawdzono": "2026-12-03T11:08:45.895Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (9) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie_DevilInMe_V1.0_Vetix.zip",
+   "rozmiar": 296032940,
+   "sha256": "b3cd0798d18d1a5db84047cb772b9529d391e9872388cbaa6e46183db6c5144a",
+   "werdykt": "🟢"
+  },
+  "vet:the-dark-queen-of-mortholme": {
+   "gra": "The Dark Queen of Mortholme",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/irAnVAjS#VlXeWc4SQpHZ0c5RvHucow",
+   "sprawdzono": "2026-12-03T11:09:45.699Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Mortholme_Spolszczenie_V1.0_Misstgun.zip",
+   "rozmiar": 48134,
+   "sha256": "378b19449217f57e6a14b7e0647d631ca9947746272fef34008810414b282765",
+   "werdykt": "🟢"
+  },
+  "vet:the-guild-1-remake-europa-1410": {
+   "gra": "The Guild 1 Remake: Europa 1410",
+   "autor": "Vetix",
+   "wersja": "1.3",
+   "url": "https://mega.nz/folder/PihlXZrK#peVJfyh4tuYp5Dx7vGYA0A",
+   "sprawdzono": "2026-12-03T11:09:50.218Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Europa1410_V1.3_Vetix_instalator.zip, Europa1410_V1.3_Vetix_do_podmiany.zip)",
+   "rozmiar": 2175204,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Europa1410_V1.3_Vetix_instalator.zip",
+     "rozmiar": 1089491,
+     "sha256": "f1816548727dc39402015e2e17d8dc702a61eab193bf246116b30e53b725fe3d"
+    },
+    {
+     "nazwa": "Europa1410_V1.3_Vetix_do_podmiany.zip",
+     "rozmiar": 1085713,
+     "sha256": "52a219297b381af106bfdda8d72b8fcb5791a1403a18a165e225e47ad66519f2"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:the-gunk": {
+   "gra": "The Gunk",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/bnpR1Q7B#fvD8bUk6aqTYiGtjQfKPxQ",
+   "sprawdzono": "2026-12-03T11:09:56.480Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_TheGunk_V1.0_Vetix&Kamilek005.zip",
+   "rozmiar": 888157,
+   "sha256": "c243d05cc1f027de605a5913964eab8b33f5b213ed19b3fdcd275ec5ae02bf81",
+   "werdykt": "🟢"
+  },
+  "vet:the-hundred-line": {
+   "gra": "The Hundred Line -Last Defense Academy-",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yi4k1KZZ#aEsKHinFeeSe_Psb0zm-QQ",
+   "sprawdzono": "2026-12-03T11:10:01.163Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "TheHundredLine_V1.0_Vetix+Undertaker.zip",
+   "rozmiar": 244586625,
+   "sha256": "a3f1d5a6dacde7a494aeb3defe3be262db0336a024f9027bfb5d504299e3bcd1",
+   "werdykt": "🟢"
+  },
+  "vet:the-legend-of-heroes-trails-beyond-the-horizon": {
+   "gra": "The Legend of Heroes: Trails beyond the Horizon",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/Gi4GyJbB#cuQjVVnmNAg7Q5dEXteMaA",
+   "sprawdzono": "2026-12-03T11:10:29.160Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Instalator Spolszczenie_TbtH_v1.1_Vetix.zip",
+   "rozmiar": 237717074,
+   "sha256": "54af4d1dcafbb8d0f044ff79432582beaa6ad825fb34bd3daf5de4dd1fa0ab73",
+   "werdykt": "🟢"
+  },
+  "vet:the-mortuary-assistant": {
+   "gra": "The Mortuary Assistant",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/eqRCCBpJ#MFUylzF-TA6TMK6NVwLkRQ",
+   "sprawdzono": "2026-12-03T11:10:51.392Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TheMortuaryAssistant_V1.0_Vetix.zip",
+   "rozmiar": 87917778,
+   "sha256": "cc193ce5f78a56aace746554488d6e84a24e641363f56127e3ee5640fa6e7baa",
+   "werdykt": "🟢"
+  },
+  "vet:the-seven-deadly-sins-origin": {
+   "gra": "The Seven Deadly Sins: Origin",
+   "autor": "Misstgun",
+   "wersja": "1.8",
+   "url": "https://mega.nz/folder/P3Iy2QjK#EVrBlOPMtsi4O-gFt8zStw",
+   "sprawdzono": "2026-12-03T11:11:38.104Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com, github.com",
+     "ściąga pliki z: shared.akamai.steamstatic.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.8_MisstGun.rar",
+   "rozmiar": 3788216,
+   "sha256": "4a22162098bd008b821bfab5b67e0ea618d95ff58d09e913d9e4cccb461ddc52",
+   "werdykt": "🟢"
   }
  }
 }
