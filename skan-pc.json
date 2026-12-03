@@ -25218,6 +25218,256 @@
    "rozmiar": 5633409,
    "sha256": "a44320bd8a5ab41b1dce1f664d7b9f7904ceb1cefc98c90897f4ce65041595d5",
    "werdykt": "🟢"
+  },
+  "bz:vader_immortal": {
+   "gra": "Vader Immortal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/folder/6UtwDQYB#0jwf5jFK_XdKLx2hJ5ItPQ",
+   "sprawdzono": "2026-12-03T14:06:46.750Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
+   "rozmiar": 559749,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
+     "rozmiar": 196161,
+     "sha256": "7daaeda6889777e8cf464bc4ecc17d98fadafc048b5bee3d85a9263c5af662c5"
+    },
+    {
+     "nazwa": "Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
+     "rozmiar": 164774,
+     "sha256": "85e7147ed098f29e51fceedf3869be056605f621c676763486b3555506abf4f3"
+    },
+    {
+     "nazwa": "Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
+     "rozmiar": 198814,
+     "sha256": "db3438ff5edd5a887c05c4cc12f7c19bdf4f907920e0de53146dc5f91679f41c"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:darwin_s_paradox": {
+   "gra": "Darwin's Paradox!",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/rfqe37olmqjnn/Darwin+Paradox",
+   "sprawdzono": "2026-12-03T14:06:53.463Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-04-14-13-36_P.pak",
+   "rozmiar": 182616,
+   "sha256": "8574a364bbf23500545821a472a41ddd5304ae40272ab0ee200ae0ed37e70b1c",
+   "werdykt": "🟢"
+  },
+  "bz:back_to_the_dawn": {
+   "gra": "Back to the Dawn",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://www.mediafire.com/folder/4v8tmdlbipgy7/Back+To+The+Dawn",
+   "sprawdzono": "2026-12-03T14:06:59.776Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-back-to-the-dawn.zip",
+   "rozmiar": 3112272,
+   "sha256": "32ad7d6fcbfa10557804999be98a8d242c3c64a49389bb6ec47a11d3de49b9be",
+   "werdykt": "🟢"
+  },
+  "bz:life_is_strange_reunion": {
+   "gra": "Life is Strange: Reunion",
+   "autor": "devdev0294",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/file/upshljh3k9gc9m1/LIS-RE-v3.rar/file",
+   "sprawdzono": "2026-12-03T14:07:08.668Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "LIS-RE-v3.rar",
+   "rozmiar": 3080896,
+   "sha256": "f27a7f5dfac3de29c99548f091ee95275ffd13eba0af4b6f88fd911d76bb9e5f",
+   "werdykt": "🟢"
+  },
+  "bz:norse_oath_of_blood": {
+   "gra": "Norse: Oath of Blood",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://mega.nz/folder/LUdTRTKY#v5xWQ7mZkZDQaeYoPszQvg",
+   "sprawdzono": "2026-12-03T14:07:16.767Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-03-30-10-00.zip",
+   "rozmiar": 1778079,
+   "sha256": "c53ab497e6c4c2f3efdff593336587285d75f74e28c2a01b7ad86f457d8f2fe2",
+   "werdykt": "🟢"
+  },
+  "bz:star_wars_tales_from_the_galaxy_s_edge": {
+   "gra": "Star Wars: Tales from the Galaxy's Edge",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://mega.nz/folder/PclhmDxJ#L-CkRm4JDdvXiSpEUGBltg",
+   "sprawdzono": "2026-12-03T14:07:26.177Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch.439699.com.ilmxlab.tales.obb",
+   "rozmiar": 1039636,
+   "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2",
+   "werdykt": "🟢"
+  },
+  "bz:icarus": {
+   "gra": "Icarus",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/folder/w49zh778q04ad/Icarus",
+   "sprawdzono": "2026-12-03T14:07:34.141Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-03-07-19-07_P.zip",
+   "rozmiar": 1125614,
+   "sha256": "33da5de0922148a6b9421b72134052769a9e680338c9d24ee473c69ef81afd7a",
+   "werdykt": "🟢"
+  },
+  "bz:romeo_is_a_deadman": {
+   "gra": "Romeo is a DeadMan",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://www.mediafire.com/file/rbqehfekegxueci/RiaDM.zip/file",
+   "sprawdzono": "2026-12-03T14:07:41.022Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RiaDM.zip",
+   "rozmiar": 22290806,
+   "sha256": "8c1b6612abcf315fce29d5c69e49f5de5ea59138a4da0e2e7a81ec633da2d274",
+   "werdykt": "🟢"
+  },
+  "bz:ghost_of_a_tale": {
+   "gra": "Ghost of a Tale",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/file/srbmsjduw868cye/GoaT_Data.zip/file",
+   "sprawdzono": "2026-12-03T14:08:02.494Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GoaT_Data.zip",
+   "rozmiar": 83655967,
+   "sha256": "680f85b64577ded3e178de6bba9849c6c7007e04dc9b722c6b61a4968cb6beeb",
+   "werdykt": "🟢"
+  },
+  "bz:deadly_premonition": {
+   "gra": "Deadly Premonition",
+   "autor": "wolf_packwp",
+   "wersja": "2026-08-13 09:21:24",
+   "url": "https://bazarowespolszczenia.pl/files/1479801007419555854-6fb60e09-dp_A.zip",
+   "sprawdzono": "2026-12-03T14:08:50.556Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "1479801007419555854-6fb60e09-dp_A.zip",
+   "rozmiar": 620133,
+   "sha256": "1ed0f6f4e1057dafaba6209b8bb537fe301bcc39fc67655b1af410cefdba6dcc",
+   "werdykt": "🟢"
   }
  }
 }
