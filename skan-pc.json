@@ -23719,6 +23719,286 @@
    "rozmiar": 16694941,
    "sha256": "10fb5e7011275b97b9fc970a403843bef49ad38ebad4eefa217eea2205f1f429",
    "werdykt": "🟢"
+  },
+  "bz:final_fantasy_tactics_the_ivalice_chronicles": {
+   "gra": "Final Fantasy Tactics: The Ivalice Chronicles",
+   "autor": ".niux",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/file/8w7fshx89jtwaq9/FFT_IC_PL.zip/file",
+   "sprawdzono": "2026-12-03T13:22:15.020Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "FFT_IC_PL.zip",
+   "rozmiar": 955559,
+   "sha256": "3afc129e9f90edefea5aa3e1af821715ebb6aba55ee9d76b115bb010bc885a5c",
+   "werdykt": "🟢"
+  },
+  "bz:agent_64_spies_never_die": {
+   "gra": "Agent 64: Spies Never Die",
+   "autor": ".niux",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://www.mediafire.com/file/uruzc8zb74hoeiz/Agent64-PL-1.0.zip/file",
+   "sprawdzono": "2026-12-03T13:22:22.093Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Agent64-PL-1.0.zip",
+   "rozmiar": 10567441,
+   "sha256": "61486efc85d3dd4033a33fa0d28722c825391dc47563ba8e66b8cc3dc544e739",
+   "werdykt": "🟢"
+  },
+  "bz:scarlet_deer_inn": {
+   "gra": "Scarlet Deer Inn",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://www.mediafire.com/folder/s7nurr01xzkgw/Scarlet+Deer+Inn",
+   "sprawdzono": "2026-12-03T13:22:39.800Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 1493972,
+   "sha256": "7ea8757675c186b0f13ce1027b904be9e611a366a7a89ed8c5233bf29209834b",
+   "werdykt": "🟢"
+  },
+  "bz:chop_chop_inc": {
+   "gra": "Chop Chop Inc.",
+   "autor": "cevsky",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/6281du9o9suzm/Chop_Chop_Inc",
+   "sprawdzono": "2026-12-03T13:22:48.624Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Chop_Chop_Inc_Spolszczenie_PL_v1.0.1.zip",
+   "rozmiar": 1633327,
+   "sha256": "8de8e9a1f7cb741753df74d25dc331109e0f458818ca8605eebce2647a0f14ec",
+   "werdykt": "🟢"
+  },
+  "bz:kynseed": {
+   "gra": "Kynseed",
+   "autor": ".niux",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/file/stx7xrd7jrsjnks/Spolszczenie-Kynseed-v1.1.zip/file",
+   "sprawdzono": "2026-12-03T13:22:58.832Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie-Kynseed-v1.1.zip",
+   "rozmiar": 1906661,
+   "sha256": "e048e50e2327ced2b90e248d4244a61f72e9a54a63314d989fce0cd5af711fa1",
+   "werdykt": "🟢"
+  },
+  "bz:rogue_galaxy": {
+   "gra": "Rogue Galaxy",
+   "autor": ".niux",
+   "wersja": "2026-09-13 22:38:02",
+   "url": "https://www.mediafire.com/file/gtyzd2hu7z2rbml/Spolszczenie_Rogue_Galaxy_PS2_v1.2.zip/file",
+   "sprawdzono": "2026-12-03T13:23:10.387Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie Rogue Galaxy PS2 v1.2.zip",
+   "rozmiar": 1735177,
+   "sha256": "079c29c17f657a6ba31c084bd4b42f756ad2e0b553194b575f02f15439e745c2",
+   "werdykt": "🟢"
+  },
+  "bz:nier_replicant": {
+   "gra": "NieR Replicant",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 12:15:08",
+   "url": "https://drive.google.com/file/d/12uubrseuPMZq4mxR8dOX0uIjHfzNQiWg/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:23:18.659Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NieR_Replicant_PL_7396468-korekta.zip",
+   "rozmiar": 391372219,
+   "sha256": "65315f169332adb1c041b3e9408392f5437760d1a3c9c5318719b76b5b7fda73",
+   "werdykt": "🟢"
+  },
+  "bz:fears_to_fathom_seria": {
+   "gra": "Fears to Fathom - seria",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/zp32ywisqyli6/Fears+to+Fathom",
+   "sprawdzono": "2026-12-03T13:24:41.481Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "5 plików (episode 1.zip, episode 2.zip, episode 3.zip…)",
+   "rozmiar": 113853871,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "episode 1.zip",
+     "rozmiar": 6639131,
+     "sha256": "8b701f0ea665ab82352d176fc0fcd2a81389fc58aed404a0df75854addedd955"
+    },
+    {
+     "nazwa": "episode 2.zip",
+     "rozmiar": 16115604,
+     "sha256": "7b44d004ce8be2e56ae4624397f6a80fee2312df679eb89106afe835ad31bf92"
+    },
+    {
+     "nazwa": "episode 3.zip",
+     "rozmiar": 16472965,
+     "sha256": "01a3efe05bcc5e3f00014ec105ce1906bf32dac98836954fbe50959e4f040c72"
+    },
+    {
+     "nazwa": "episode 4.zip",
+     "rozmiar": 27814658,
+     "sha256": "fcb5270da4262588c5f0a23623f128487c579650b7184a9bdd4f78cab03b1695"
+    },
+    {
+     "nazwa": "episode 5.zip",
+     "rozmiar": 46811513,
+     "sha256": "a91206977ceef021bf3a4f6452159530f9e30486554ff48004abcd3796dd24d7"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:schedule_i": {
+   "gra": "Schedule I",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://www.mediafire.com/folder/qfemy4ptx1eqq/Schedule+1",
+   "sprawdzono": "2026-12-03T13:26:57.615Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (218) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v7.zip",
+   "rozmiar": 33888206,
+   "sha256": "fee1aed3d42b6896dfa14cdce8910264226ad4e6ad7302b23772c699ce272a7c",
+   "werdykt": "🟢"
+  },
+  "bz:post_trauma": {
+   "gra": "Post Trauma",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://www.mediafire.com/file/2whkz5ib1ibwx0n/SPOLSZCZENIE_2026-08-08-01-12_P.pak/file",
+   "sprawdzono": "2026-12-03T13:27:35.167Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-08-08-01-12_P.pak",
+   "rozmiar": 429398,
+   "sha256": "506c9e31b68d978ba214a43b518689ba4d667a552d2113f32c614a47cdc99094",
+   "werdykt": "🟢"
   }
  }
 }
