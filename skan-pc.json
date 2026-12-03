@@ -16370,6 +16370,284 @@
    "rozmiar": 45590162,
    "sha256": "5e6216caf3626f7ac48f27a7d6e989e588f362190273ef7ee2190e97f7973d39",
    "werdykt": "🟢"
+  },
+  "vet:fire-emblem-engage": {
+   "gra": "Fire Emblem Engage",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/a2IyAbpJ#c0PMqKMqZ6S5qqYTly4Ulg",
+   "sprawdzono": "2026-12-03T10:37:23.285Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Fire_Emblem_Engage_Spolszczenie_V1.0_Vetix&Undertaker.zip",
+   "rozmiar": 50419848,
+   "sha256": "186055b4c027679b4566bb35126d12b984a25e0751ff932dc3bd06fd9e835a28",
+   "werdykt": "🟢"
+  },
+  "vet:forager": {
+   "gra": "Forager",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/evAhzDaC#Nu4ibKUCcrMFUM-VgNiJnA",
+   "sprawdzono": "2026-12-03T10:37:53.552Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_Forager_PL_V1.0_Vetix.zip",
+   "rozmiar": 666595,
+   "sha256": "a9ed29584f186b9ae1c60a006ee5a1483a9d49f1801df05fcf9b3f592f613282",
+   "werdykt": "🟢"
+  },
+  "vet:forspoken": {
+   "gra": "Forspoken",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/mzhU3TKb#IuU4DL15cCCIBziVwI5umw",
+   "sprawdzono": "2026-12-03T10:37:58.205Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie_Forspoken_V1.0_Vetix.zip",
+   "rozmiar": 27054341,
+   "sha256": "aa7d3d2436649e9bfcc6486ab47d3068da7f08331e9d05de1c332aa55889dfc6",
+   "werdykt": "🟢"
+  },
+  "vet:grime": {
+   "gra": "GRIME",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yn5SFZrS#KnRttsLzx22oe-uDI3hahg",
+   "sprawdzono": "2026-12-03T10:38:15.549Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_GRIME_PL_V1.0_Vetix.zip",
+   "rozmiar": 96330803,
+   "sha256": "e6c00556ad19232eda1e37381d995b710c99f000d1e716f80809e537cdc40816",
+   "werdykt": "🟢"
+  },
+  "vet:grime-ii": {
+   "gra": "GRIME II",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/zrgmxKqY#HHA6K2Q44f2ghTrbVP96Uw",
+   "sprawdzono": "2026-12-03T10:39:00.710Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (GRIMEII_V1.1_Vetix_instalator.zip, GRIMEII_V1.1_Vetix_do_podmiany.zip)",
+   "rozmiar": 15117355,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "GRIMEII_V1.1_Vetix_instalator.zip",
+     "rozmiar": 562407,
+     "sha256": "c01bf142eb7755e0cb13f56c38f9468dccbbcefeaaf2132b9c1ef9fcfe4c6506"
+    },
+    {
+     "nazwa": "GRIMEII_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 14554948,
+     "sha256": "a5066a410164a4c93d37d4a74e78ed675dae2695d4e537ea01b6fb20e540a0ac"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:garfield-escape-from-monday": {
+   "gra": "Garfield - Escape from Monday",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/erAFSCzQ#uDC9ySkEbdbKYQQY00tnvg",
+   "sprawdzono": "2026-12-03T10:39:14.186Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_MondayDreams_V1.0_Vetix+Lisa_.zip",
+   "rozmiar": 1657022,
+   "sha256": "fff9f7b61e708d779cf466381fa74711f11edbe309779e09555930a253eb1fbd",
+   "werdykt": "🟢"
+  },
+  "vet:golf-with-your-friends": {
+   "gra": "Golf With Your Friends",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CyBQgSYA#zd6hC7JQOj1ktLlMdp8ERw",
+   "sprawdzono": "2026-12-03T10:39:28.288Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (GolfWithYourFriends_V1.0_Vetix_instalator.zip, GolfWithYourFriends_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 389094958,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "GolfWithYourFriends_V1.0_Vetix_instalator.zip",
+     "rozmiar": 81168606,
+     "sha256": "3ec3f688fb2b25ff87fe1e45d0b864d36b685500782c2c134b489d013de17072"
+    },
+    {
+     "nazwa": "GolfWithYourFriends_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 307926352,
+     "sha256": "51ae406e2ee5e795524162e0a02ea992acd81485d0ace5bb463aa56d7fe39167"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:hitman-world-of-assassination": {
+   "gra": "HITMAN World of Assassination",
+   "autor": "Vetix",
+   "wersja": "1.7",
+   "url": "https://mega.nz/folder/Tuh1HJZI#K4wyA3Hpfwy5_0rPFMAZgg",
+   "sprawdzono": "2026-12-03T10:40:39.219Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip, Spolszczenie-Hitman-WoA-1.7_Vetix.zip)",
+   "rozmiar": 115629037,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip",
+     "rozmiar": 57823919,
+     "sha256": "cb013609d8f43b0b3272d4993edb2c7cc7f602f5f7266247951f25cc6dfaa643"
+    },
+    {
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix.zip",
+     "rozmiar": 57805118,
+     "sha256": "7a874e3adf848066cf8e8d96899d0fa6ccb24df8ccddfc1929fd0bb8410bf67b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:hearth-and-hamlet": {
+   "gra": "Hearth and Hamlet",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://www.dropbox.com/scl/fo/xd123bfliqa0797yaezny/AD56xwkBHr9ho7Imonjuo0M?rlkey=4pitxio8qbhnbp8i44urmkz1k&st=7dngwgi3&dl=0",
+   "sprawdzono": "2026-12-03T10:41:30.921Z",
+   "skaner": "pc-1",
+   "zrodlo": "Dropbox (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Hearth-.zip",
+   "rozmiar": 823477959,
+   "sha256": "a197ac8e4915be7ba18f0fdb5512ee363a022bf170bf1c3328345f05156b9855",
+   "werdykt": "🟢"
+  },
+  "vet:hole-is-mine": {
+   "gra": "Hole Is Mine",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/WmRizDJA#XtlrxSQJGbzfz9PYlOfXZA",
+   "sprawdzono": "2026-12-03T10:44:02.703Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Hole_Is_Mine_PL_V1.0_Vetix.zip",
+   "rozmiar": 67380946,
+   "sha256": "02969236678cdb10666e3fa6ea20f0f144146512784116851f10eca26b575644",
+   "werdykt": "🟢"
   }
  }
 }
