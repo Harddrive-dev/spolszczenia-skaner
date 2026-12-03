@@ -22673,6 +22673,290 @@
    "rozmiar": 1266405,
    "sha256": "eda4bf52507d0c9931ab8d0a5566cd95653f0a9969f6c7d07d3e85f301829ec7",
    "werdykt": "🟢"
+  },
+  "bz:runescape_dragonwilds": {
+   "gra": "RuneScape: Dragonwilds",
+   "autor": "kofii12345",
+   "wersja": "2026-09-15 14:38:57",
+   "url": "https://www.mediafire.com/folder/hwsaec2tp0bro/RuneScape+Dragonwilds",
+   "sprawdzono": "2026-12-03T12:44:33.198Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 3733861,
+   "sha256": "0567f082025bfcb6882416c8e80bdb45b58eaadd575639f8514a98b8c5e760b4",
+   "werdykt": "🟢"
+  },
+  "bz:out_and_about": {
+   "gra": "Out and About",
+   "autor": "kofii12345",
+   "wersja": "2026-09-14 15:44:21",
+   "url": "https://www.mediafire.com/folder/1orcpkjcg4js4/Out+and+About",
+   "sprawdzono": "2026-12-03T12:45:03.549Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-09-14-17-40_P.pak",
+   "rozmiar": 2663111,
+   "sha256": "24d35d2043f7b3ede913bc2c8705b8ff273739a64f4237dcce0a1167fcdac070",
+   "werdykt": "🟢"
+  },
+  "bz:the_house_in_fata_morgana": {
+   "gra": "The House in Fata Morgana",
+   "autor": "kofii12345",
+   "wersja": "2026-09-12 21:16:00",
+   "url": "https://www.mediafire.com/folder/30zrvo0pxv0pl/House+in+Fata+Morgana",
+   "sprawdzono": "2026-12-03T12:45:20.112Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (switch-v1.zip, v2.zip)",
+   "rozmiar": 23016813,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "switch-v1.zip",
+     "rozmiar": 10361749,
+     "sha256": "8bde9ddf748f20f4881b59e02d6aa33542fa84cd92c59e7eae737baf2458ee96"
+    },
+    {
+     "nazwa": "v2.zip",
+     "rozmiar": 12655064,
+     "sha256": "3b37fa0ba684c004eafd4a968b9748f6554bab8d466a4161a7a22749b1ed78a7"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:cabernet": {
+   "gra": "Cabernet",
+   "autor": "kofii12345",
+   "wersja": "2026-09-11 10:37:18",
+   "url": "https://www.mediafire.com/folder/av7nmixinutt3/Cabernet",
+   "sprawdzono": "2026-12-03T12:48:32.298Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (pc-v2.zip, switch-v2.zip)",
+   "rozmiar": 94172919,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v2.zip",
+     "rozmiar": 44911491,
+     "sha256": "57cdb59effa3f0149860e79ecf84c21309cccf9e81fc28edd3e91ff49ce64b6b"
+    },
+    {
+     "nazwa": "switch-v2.zip",
+     "rozmiar": 49261428,
+     "sha256": "b8364c3f336e63a442707381268a8ff5df2fdc802ea81e068e2b8a9e2a0c9127"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:volkolak_the_will_of_gods": {
+   "gra": "Volkolak: The Will of Gods",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-10 23:33:47",
+   "url": "https://drive.google.com/file/d/1iwv7wH9_ZBD5-4XBsYwzbRPDyuX5XXW-/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:49:46.405Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Volkolak_PL_1.0.3.3.zip",
+   "rozmiar": 2797005,
+   "sha256": "9bc867563f35ed55ff35b45ba762865356ccc49b5ce9d295e34b8d24251a3e35",
+   "werdykt": "🟢"
+  },
+  "bz:welcome_to_elderfield": {
+   "gra": "Welcome to Elderfield",
+   "autor": "cevsky",
+   "wersja": "2026-10-31 10:07:17",
+   "url": "https://www.mediafire.com/folder/v1bjtfke3bqz2/Welcome_to_Elderfield_PL",
+   "sprawdzono": "2026-12-03T12:49:57.037Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "2 plików (Welcome_to_Elderfield_PL_v0.92_RELEASE.zip, Welcome_to_Elderfield_PL_v0.92_Setup.exe)",
+   "rozmiar": 15859559,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Welcome_to_Elderfield_PL_v0.92_RELEASE.zip",
+     "rozmiar": 7373348,
+     "sha256": "3147e1bc4a3adeeb44de764cb8754cd0150fa974dccd8b18db656e83b0f81866"
+    },
+    {
+     "nazwa": "Welcome_to_Elderfield_PL_v0.92_Setup.exe",
+     "rozmiar": 8486211,
+     "sha256": "83aa149d6dfcb6d40a9996659a606c22fbaffab98257b878cb281630c7e60469"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:1000xresist": {
+   "gra": "1000xRESIST",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-09 21:36:32",
+   "url": "https://drive.google.com/file/d/1UQLGLyjhZ6FJaapcRcV_7ZYLGenG_2G2/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:50:18.903Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (219) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "1000xRESIST_PL_1.0.3.zip",
+   "rozmiar": 36990204,
+   "sha256": "1dd41056ae8dbaeee1579a4eca79bb763c1c442ae325da2f39e67ed90f0c2f56",
+   "werdykt": "🟢"
+  },
+  "bz:metal_gear_solid_v_ground_zeroes": {
+   "gra": "Metal Gear Solid V: Ground Zeroes",
+   "autor": "kofii12345",
+   "wersja": "2026-09-09 13:35:01",
+   "url": "https://www.mediafire.com/folder/p6dg0b9sf165c/Ground+Zeroes",
+   "sprawdzono": "2026-12-03T12:50:46.756Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 1802834,
+   "sha256": "135eee3635446d57ee6a3bc2e414193ec14019df9e9573172a39d8d8c5176e58",
+   "werdykt": "🟢"
+  },
+  "bz:mewgenics": {
+   "gra": "Mewgenics",
+   "autor": "kofii12345",
+   "wersja": "2026-09-09 11:13:54",
+   "url": "https://www.mediafire.com/folder/e8p2upaqxxshk/Mewgenics",
+   "sprawdzono": "2026-12-03T12:50:55.230Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "spolszczenie-v17.zip",
+   "rozmiar": 1318838,
+   "sha256": "a2ef5740af04b5fbee4698f89b4c0e08b2e3a7869ab1611f5a61d50218889d37",
+   "werdykt": "🟢"
+  },
+  "bz:code_vein_ii": {
+   "gra": "Code Vein II",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-09 10:20:28",
+   "url": "https://drive.google.com/file/d/1HzHtKcjfe-EfIooaF0I1az0FUv8jp6k9/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:51:08.655Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "code_vein_ii_2.0.1.0_mask_of_idris_BazarowePL_v2.zip",
+   "rozmiar": 11738954,
+   "sha256": "75eea5541fe09b2fe143e57290bcc6192471d16b4eab29f615070c3460b66065",
+   "werdykt": "🟢"
   }
  }
 }
