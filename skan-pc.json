@@ -21755,6 +21755,426 @@
    "rozmiar": 1870759,
    "sha256": "ccf7697cc416875a62696fed4eee29c307657449765f23570aaefc9f7689e4e5",
    "werdykt": "🟢"
+  },
+  "bz:dreams_in_the_witch_house": {
+   "gra": "Dreams in the Witch House",
+   "autor": "bearded1305",
+   "wersja": "2026-09-27 21:14:53",
+   "url": "https://www.mediafire.com/file/x7tuul90l53h853/DreamsInTheWitchHouse_Polish_1.0-rc7.zip/file",
+   "sprawdzono": "2026-12-03T12:13:45.930Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "DreamsInTheWitchHouse_Polish_1.0-rc7.zip",
+   "rozmiar": 171826967,
+   "sha256": "f92400fa32f6ca32afea389f618628e06c34b48da9a7671c8979c56c8b080531",
+   "werdykt": "🟢"
+  },
+  "bz:restory_chill_electronics_repair": {
+   "gra": "Restory: Chill Electronics Repair",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-27 13:27:45",
+   "url": "https://drive.google.com/file/d/1WCRr7hAaNqg1rN3qGphV-oCTlecLBvsR/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:14:11.448Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Restory_PL_1.1.1-unbreakable.zip",
+   "rozmiar": 2730648,
+   "sha256": "68d84d9ae4c972f6a4a5f81b29f7a7f4b3b6728a0e5470465dcba34c9da39a00",
+   "werdykt": "🟢"
+  },
+  "bz:the_legend_of_zelda_tears_of_the_kingdom": {
+   "gra": "The Legend of Zelda: Tears of The Kingdom",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-09-27 11:14:52",
+   "url": "https://drive.google.com/drive/folders/1_RWpHVPf3gY0ZrVGkHQ36RmjSwAJgPzT?usp=sharing",
+   "sprawdzono": "2026-12-03T12:14:20.326Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "11 plików (Zelda_TOTK_PL_switch_emulator_1.4.2-v3.2.zip, Zelda_TOTK_PL_switch_emulator_1.4.3-v2.zip, Zelda_TOTK_PL_switch_konsola_1.4.2-v3.2.zip…)",
+   "rozmiar": 144299541,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_emulator_1.4.2-v3.2.zip",
+     "rozmiar": 12911512,
+     "sha256": "48112c3236938a9fc7998e096660360a7c54daf46b720f511b3340e8ac3c7658"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_emulator_1.4.3-v2.zip",
+     "rozmiar": 12910606,
+     "sha256": "7b953758987779e88d1693a156de9279a9f7f3e61b269e35a77560a1b57b721c"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.2-v3.2.zip",
+     "rozmiar": 13173776,
+     "sha256": "50104935711d742c366d828a9b4f37bec54a7229bc1b2b3a8d67ba341fa6c5c6"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.3-v3.2.zip",
+     "rozmiar": 12960020,
+     "sha256": "5f3c817ec4e2be6429bfc5aad513c93d195004346375f7d744a6fce13bebc37a"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_emulator_1.2.1.zip",
+     "rozmiar": 12900434,
+     "sha256": "f8d5fe6e756d3c04c9a23512e2f8e6f9d5e6088ecce1738171c0642f5a26f1af"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.2.1.zip",
+     "rozmiar": 12900649,
+     "sha256": "8c0ccbd2d700825095ead4159530b408cd2ba423be3d7bb996b0c796792811d6"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_emulator_1.4.3.zip",
+     "rozmiar": 12912624,
+     "sha256": "a02ca4ae0bbd2e5bbd4ade29bd905a7f8ae449c893a4cf499b1596de3f0d03a3"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.3-romfslite-v2.zip",
+     "rozmiar": 13877604,
+     "sha256": "1a669929878b5b2ea46701c0d474fc5fdb7fb02818b4b3167e5a54aa22d9cf75"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.3-romfslite.zip",
+     "rozmiar": 13879471,
+     "sha256": "7ee589e82c57b5584749819c500171f5d087a5c14b1a5c7b0318a54e34c21c74"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.3-v3.1.zip",
+     "rozmiar": 12960001,
+     "sha256": "f0973575f09996797c56e4ee6e16204a44f2f77ff56d7896a09b11959e04fbdf"
+    },
+    {
+     "nazwa": "Zelda_TOTK_PL_switch_konsola_1.4.3.zip",
+     "rozmiar": 12912844,
+     "sha256": "9ea8dc18600fd91d13bf9e851bbeda23c11c7b5e2da46e70f0b641bcf700d0d5"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:judgement": {
+   "gra": "Judgement",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-27 09:29:11",
+   "url": "https://drive.google.com/file/d/1Mc-IThI0kSeWczt7AI8y2vXmNTQp2FNc/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:16:03.029Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Judgment_PL_10792091_2026-09-20_v3.zip",
+   "rozmiar": 10734083,
+   "sha256": "84401dbdd25c7e5583beeef0bbb59561e2f54caca0e598f813c7456305c33dfa",
+   "werdykt": "🟢"
+  },
+  "bz:yoshi_s_woolly_world": {
+   "gra": "Yoshi's Woolly World",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-26 17:58:26",
+   "url": "https://drive.google.com/drive/folders/1qKplH0rDbaKfKcEyhK6-pXwygJg-o1os?usp=sharing",
+   "sprawdzono": "2026-12-03T12:16:15.846Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (YoshisWoollyWorld_PL_cemu_EUR.zip, YoshisWoollyWorld_PL_wiiu_EUR.zip)",
+   "rozmiar": 2999027,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "YoshisWoollyWorld_PL_cemu_EUR.zip",
+     "rozmiar": 1500364,
+     "sha256": "b28957d62c02b977392d6118aa1b418dcf9b6a1c1233be6a3ee2e389f1a44027"
+    },
+    {
+     "nazwa": "YoshisWoollyWorld_PL_wiiu_EUR.zip",
+     "rozmiar": 1498663,
+     "sha256": "2a3e4594d8437554338e6fc764b0685847a31c18481d3421f9b9f6d80341f5a1"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:zelda_breath_of_the_wild": {
+   "gra": "Zelda: Breath of The Wild",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-09-26 14:55:33",
+   "url": "https://drive.google.com/drive/folders/1BYMmnKpOt8jMjxeo3GCPAOa_5p4K6I_Y?usp=sharing",
+   "sprawdzono": "2026-12-03T12:16:27.721Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "30 plików (botw-mod-porter.zip, Zelda_BOTW_PL_cemu_EUR-v4.zip, Zelda_BOTW_PL_cemu_USA-v4.zip…)",
+   "rozmiar": 711668690,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "botw-mod-porter.zip",
+     "rozmiar": 32469,
+     "sha256": "22819ca01dd051df9aa9e8e7000b70981e4de73b4b8f219eb5d1261a0e014d7a"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_EUR-v4.zip",
+     "rozmiar": 35493558,
+     "sha256": "d1afe357f061193cc732dc6cfc0facab8d71d01b9c782df0184486e35e76c50f"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_USA-v4.zip",
+     "rozmiar": 35496087,
+     "sha256": "205b9b793f12a0e4a08385b3c57fdfd448dda6d3512c42fa68703d01ec8d0655"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.6.0-v4.zip",
+     "rozmiar": 38764520,
+     "sha256": "9759e2ae5d1d5fd1fd626a3fd89949243d696cfd2c00f77f1ca183c7a0814f77"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.9.0-v4.zip",
+     "rozmiar": 39036335,
+     "sha256": "41506e787c5403e903342ccf3cd935342781f09f2c17b3d81cb73e2b6f2e0d44"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_konsola_1.9.0-v4.zip",
+     "rozmiar": 39036730,
+     "sha256": "eb0233f621dce7d06a175590eee99fe2264e0d57a41677ff0e21c921277186a2"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_EUR-v4.zip",
+     "rozmiar": 35493305,
+     "sha256": "660ec135937ee76540e91ca7a4eb777e9cd00369e5a9a8894d232603bf223b8b"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_USA-v4.zip",
+     "rozmiar": 35495887,
+     "sha256": "2e17a727de8503dbf711a9e769adeac387b455a20bb9448db82293a0f766d1b3"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_ikona_konsola_EUR.zip",
+     "rozmiar": 81140,
+     "sha256": "5ac3fb909dbb07c0543ed2865908ed902e8b8a7483e784ed5d6186371032c011"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_ikona_konsola_USA.zip",
+     "rozmiar": 79802,
+     "sha256": "26f79728866d087508c5b05a5bfa5f8d4595b0236a81c4fa929e4aa27701460d"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_EUR.zip",
+     "rozmiar": 2993707,
+     "sha256": "dbbd692b20229bf9023f5049de0da82441febd84b01abb0091fcc7aa719d3160"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_USA.zip",
+     "rozmiar": 3011675,
+     "sha256": "3c06d2eb6607ad969ca12ecdf93844f61a4839a308360fc2174de84e861a31b8"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.6.0.zip",
+     "rozmiar": 6881594,
+     "sha256": "9b902cf36c02714e16565d4d942942a4de9301db801ac0bb7825abf0301dcf5b"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.9.0.zip",
+     "rozmiar": 6931249,
+     "sha256": "7cf6d21cf293a10ed971c3f70787c9947fc455079004c00bd1efbef80fadb99d"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_konsola_1.6.0.zip",
+     "rozmiar": 6881818,
+     "sha256": "74e5a61f3b95269488a0720ffed326c8b910820b3a817c49c5a8ce4abcacee08"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_konsola_1.9.0.zip",
+     "rozmiar": 6931526,
+     "sha256": "79c52c53ad589a29c0c05e843126beffbaed68832c415b0219f9f2b75286f82a"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_EUR.zip",
+     "rozmiar": 2993254,
+     "sha256": "4002da1fe15cb8b8b68e6800ef481d0eaab333fe8c7725ef68058cd7ce950fc7"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_USA.zip",
+     "rozmiar": 3011242,
+     "sha256": "70b4acb00d66c967c0cc40f8bb71bbe1ea5af7d31835f78b14b6db0e64ac7fcb"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_EUR-zgrafikami.zip",
+     "rozmiar": 32085496,
+     "sha256": "2efa1442a1add03f4c5585f2c1e10fe6fc8c3df28ee22ed01e028d70a32e0de3"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_USA-zgrafikami.zip",
+     "rozmiar": 32104113,
+     "sha256": "f6e077e635cf0db6a6dfdc24372fc3a2a70ef1fbd334d9a18613b1096885a964"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.9.0-zgrafikami.zip",
+     "rozmiar": 39059831,
+     "sha256": "3a0f0ed002d32bb796017de0bcd3ab54dc51d18cd6c7707cec085f1f5d20af07"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_konsola_1.9.0-zgrafikami.zip",
+     "rozmiar": 39060250,
+     "sha256": "ac8227f79279a899dc81c0dc406ca4f3f17988cafbbbd668e5e916c272a0cbf4"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_EUR-zgrafikami.zip",
+     "rozmiar": 32085271,
+     "sha256": "26d9fdba7e597e535571fea2630fa9b52d682cb04981f6c6e28e94302358d9d0"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_USA-zgrafikami.zip",
+     "rozmiar": 32103941,
+     "sha256": "62204f10171771f5a03ad2288a16bcd45be88b7ae5fcdc1ed38309299367416c"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_EUR-v3.zip",
+     "rozmiar": 32089364,
+     "sha256": "df9bb52a2cb0961f3ec53e55e0689deb887c8434a05fb4fd4319afc921d86854"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_cemu_USA-v3.zip",
+     "rozmiar": 32103494,
+     "sha256": "a96c6d5638c70253fc51be6eea187f4ae03c8ec10c60bc7d6973988b015c2392"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_emulator_1.9.0-v3.zip",
+     "rozmiar": 39069105,
+     "sha256": "19eab09a0aafb2abcbb4c0488974bf19f7b7d99c8c2979483a2314c8c938b668"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_switch_konsola_1.9.0-v3.zip",
+     "rozmiar": 39069510,
+     "sha256": "57615178de7f982763cd4a5bd3d44cbd6b964deffc9cff4ef759d55e9733f8b5"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_EUR-v3.zip",
+     "rozmiar": 32089118,
+     "sha256": "a1c597b48af7f35566ca337e1f6a7f7148cb604509aa82b3bb5d48357b0cfadc"
+    },
+    {
+     "nazwa": "Zelda_BOTW_PL_wiiu_USA-v3.zip",
+     "rozmiar": 32103299,
+     "sha256": "cc22a8b31921028383b0c008797851b8a59fd7fd06437d13a08b4016d51355d9"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:warhammer_40_000_mechanicus_ii": {
+   "gra": "Warhammer 40,000: Mechanicus II",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-25 21:37:30",
+   "url": "https://drive.google.com/file/d/1eCAN8yQXI7kSOC7EBdkdAE99_fbxLmwO/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:23:03.466Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (218) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Mechanicus2_PL_1.1.0.zip",
+   "rozmiar": 34719361,
+   "sha256": "3f53118f1715c6f651dd25bf5cf296aa6b4784a42d46392080da0f47d6d3f5f7",
+   "werdykt": "🟢"
+  },
+  "bz:timesplitters_future_perfect_ps2": {
+   "gra": "TimeSplitters: Future Perfect (PS2)",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-25 18:43:52",
+   "url": "https://drive.google.com/file/d/1Kc5hHFIxZko_EHuKbDp7_cAJjAhq_Ioc/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:23:30.097Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TimeSplitters_Future_Perfect_PL_Astra_1.1.zip",
+   "rozmiar": 10352948,
+   "sha256": "d2f3a00cc956d9a8d21675d4c14364594efd754698c494b6daa058f6093da843",
+   "werdykt": "🟢"
   }
  }
 }
