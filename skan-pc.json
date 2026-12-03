@@ -21124,6 +21124,318 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:fire_emblem_three_houses": {
+   "gra": "Fire Emblem: Three Houses",
+   "autor": ".niux",
+   "wersja": "2026-10-05 21:44:15",
+   "url": "https://www.mediafire.com/file/46tg8ugmq4a09hk/FireEmblemThreeHouses_BazaroweSpolszczenie_v0.89_Eden.zip/file",
+   "sprawdzono": "2026-12-03T12:03:05.332Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FireEmblemThreeHouses_BazaroweSpolszczenie_v0.89_Eden.zip",
+   "rozmiar": 31937422,
+   "sha256": "a76722cc36ae1dad35c2066fa85bfbd0707df376f1d4d1c0f87ccde1d8d7248d",
+   "werdykt": "🟢"
+  },
+  "bz:sovereign_tower": {
+   "gra": "Sovereign Tower",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-04 19:22:11",
+   "url": "https://drive.google.com/file/d/195I3SokoJLTwrcPdWzBfPnuMaU5QC5Gq/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:03:45.772Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "sovereign_tower_pl_1.1.1.zip",
+   "rozmiar": 1520012,
+   "sha256": "2daf6031fe78378801cf5c8bb0237dbbf514c51055db86a9f6db477e4d69a815",
+   "werdykt": "🟢"
+  },
+  "bz:super_mario_odyssey": {
+   "gra": "Super Mario Odyssey",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-04 18:46:47",
+   "url": "https://drive.google.com/drive/folders/1fQJymgfzc8x-Vi92aVyeGswViSXWs-1K?usp=sharing",
+   "sprawdzono": "2026-12-03T12:03:51.668Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (SuperMarioOdyssey_PL_Atmosphere_1.4.1_v1.0.2.zip, SuperMarioOdyssey_PL_Eden_1.4.1_v1.0.2.zip, SuperMarioOdyssey_PL_Atmosphere_1.4.1_v1.0.1.zip…)",
+   "rozmiar": 20507520,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SuperMarioOdyssey_PL_Atmosphere_1.4.1_v1.0.2.zip",
+     "rozmiar": 7825173,
+     "sha256": "73e8b86023757362400ed4204d6f7205bda2eda4cf73f64f17f8add2501be4cb"
+    },
+    {
+     "nazwa": "SuperMarioOdyssey_PL_Eden_1.4.1_v1.0.2.zip",
+     "rozmiar": 7824750,
+     "sha256": "08f3e04e4b5693ff7f6612bb58e97e4b1fd5a1659548da6a497bbadc79589711"
+    },
+    {
+     "nazwa": "SuperMarioOdyssey_PL_Atmosphere_1.4.1_v1.0.1.zip",
+     "rozmiar": 2428961,
+     "sha256": "d610b7fc082dd98eea92dea06ee5747d92dbb4a614c9ea748effd665302efe18"
+    },
+    {
+     "nazwa": "SuperMarioOdyssey_PL_Eden_1.4.1_v1.0.1.zip",
+     "rozmiar": 2428636,
+     "sha256": "1691b13b4bbf89167f9148b62fa3d4247b4e3bb1e8d1d0151168ace51b0cc8ff"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:paper_mario_the_thousand_year_door": {
+   "gra": "Paper Mario™: The Thousand-Year Door",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-04 17:31:37",
+   "url": "https://drive.google.com/drive/folders/1FfRfWdFQUQ7KLLM8Uv5SIlt_iTiJKOnl?usp=sharing",
+   "sprawdzono": "2026-12-03T12:04:16.788Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (PaperMarioTTYD_PL_Atmosphere_1.0.1_v2.0.1.zip, PaperMarioTTYD_PL_Eden_1.0.1_v2.0.1.zip, PaperMarioTTYD_PL_Atmosphere_1.0.1_v2.0.0.zip…)",
+   "rozmiar": 11887569,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "PaperMarioTTYD_PL_Atmosphere_1.0.1_v2.0.1.zip",
+     "rozmiar": 2974130,
+     "sha256": "b452f03ac40af8bfe9f2c27f5ec4d87616417e276884be523773f7df1402fa69"
+    },
+    {
+     "nazwa": "PaperMarioTTYD_PL_Eden_1.0.1_v2.0.1.zip",
+     "rozmiar": 2969606,
+     "sha256": "0e6c0e7e1b260f8054107dd4a2a33b5babfa49eaeb2dce5cd872ca51bec509da"
+    },
+    {
+     "nazwa": "PaperMarioTTYD_PL_Atmosphere_1.0.1_v2.0.0.zip",
+     "rozmiar": 2974178,
+     "sha256": "d03f27ce1f06e1e5c796cc7ab955dc66a69072675dbc08e8d9cba02c3a2ff9d0"
+    },
+    {
+     "nazwa": "PaperMarioTTYD_PL_Eden_1.0.1_v2.0.0.zip",
+     "rozmiar": 2969655,
+     "sha256": "56e47de3feb3975596250de947782e4f6d21ce4f9b39e7c01393197027fdaf04"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:luigi_mansion_3": {
+   "gra": "Luigi Mansion 3",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-04 17:46:30",
+   "url": "https://drive.google.com/drive/folders/1OUb2MntZlbf1IYoYcTb6cXouDzFD1lpn?usp=sharing",
+   "sprawdzono": "2026-12-03T12:04:43.259Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (LuigisMansion3_PL_Atmosphere_1.4.0_v1.0.0.zip, LuigisMansion3_PL_Eden_1.4.0_v1.0.0.zip)",
+   "rozmiar": 40835512,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "LuigisMansion3_PL_Atmosphere_1.4.0_v1.0.0.zip",
+     "rozmiar": 20417769,
+     "sha256": "94ff4137ca659a144abbda473fe7aeb3d2d8ccc306489dd32d7eed11e1561ad5"
+    },
+    {
+     "nazwa": "LuigisMansion3_PL_Eden_1.4.0_v1.0.0.zip",
+     "rozmiar": 20417743,
+     "sha256": "e7250a3b219341bed362b969b580bd7f2d2af65abf421d441d20ec9282476f08"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:catherine_classic": {
+   "gra": "Catherine Classic",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-04 15:36:43",
+   "url": "https://drive.google.com/file/d/1fjK0tqqy-VJddKAdjVmRAT17vliImho9/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:05:11.615Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Catherine_Classic_PL_1.1.1_Windows_SteamDeck.zip",
+   "rozmiar": 262188884,
+   "sha256": "c1cee53a3c5a48866a9cf5f7e805d0058acf749acc581f79fa217f9fa35e2fc7",
+   "werdykt": "🟢"
+  },
+  "bz:patapon": {
+   "gra": "Patapon",
+   "autor": "kofii12345",
+   "wersja": "2026-10-02 12:17:27",
+   "url": "https://www.mediafire.com/folder/muxu9yz0onn0c/Patapon",
+   "sprawdzono": "2026-12-03T12:06:39.814Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Patapon.zip",
+   "rozmiar": 418679,
+   "sha256": "92c2a426df44bbf1caa3522ecf01e0d861542901c9c5e4c5d44b592074e83d15",
+   "werdykt": "🟢"
+  },
+  "bz:dread_delusion": {
+   "gra": "Dread Delusion",
+   "autor": ".niux",
+   "wersja": "2026-10-01 20:19:22",
+   "url": "https://www.mediafire.com/file/34gfdxc9plxtttx/DreadDelusion_PC-Deck_PL_v2.0.zip/file",
+   "sprawdzono": "2026-12-03T12:06:46.353Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "DreadDelusion_PC-Deck_PL_v2.0.zip",
+   "rozmiar": 2778456,
+   "sha256": "b157f2d6a28204e2b3e08ee12ae0823b682946a63b092fc4b29c479bc926920e",
+   "werdykt": "🟢"
+  },
+  "bz:mario_rabbids_sparks_of_hope": {
+   "gra": "Mario + Rabbids Sparks of Hope",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-01 11:22:46",
+   "url": "https://drive.google.com/drive/folders/1twgcmL-Z4vc_vJIFLTZuLLPknUOSq0W5?usp=sharing",
+   "sprawdzono": "2026-12-03T12:06:54.480Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (MarioRabbidsSparksPL_1.6.2225577_Atmosphere.zip, MarioRabbidsSparksPL_1.6.2225577_Eden.zip)",
+   "rozmiar": 568972171,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MarioRabbidsSparksPL_1.6.2225577_Atmosphere.zip",
+     "rozmiar": 284486043,
+     "sha256": "922d1fdf4c0b0d7faf111ab30890eb958cd3269b16e4310cfff002c07ebc28f5"
+    },
+    {
+     "nazwa": "MarioRabbidsSparksPL_1.6.2225577_Eden.zip",
+     "rozmiar": 284486128,
+     "sha256": "39942d1eff5a2b1ffc45af8ed35e7aee73553d6b8ba0ca7517d30d8efa75d862"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:doloc_town": {
+   "gra": "Doloc Town",
+   "autor": "kofii12345",
+   "wersja": "2026-10-01 09:32:20",
+   "url": "https://www.mediafire.com/folder/nrdn6g9jgec72/Doloc+Town",
+   "sprawdzono": "2026-12-03T12:08:02.732Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v3.zip",
+   "rozmiar": 5095318,
+   "sha256": "8e2821d63cbb8874a65752642e901e1fa843e50d7472165adeca484eff9ac7a2",
+   "werdykt": "🟢"
   }
  }
 }
