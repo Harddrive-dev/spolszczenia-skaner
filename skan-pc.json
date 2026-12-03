@@ -22421,6 +22421,258 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:the_seance_of_blake_manor": {
+   "gra": "The Seance of Blake Manor",
+   "autor": "bearded1305",
+   "wersja": "2026-11-02 18:58:57",
+   "url": "https://www.mediafire.com/file/1689gyvl9a8ndwm/TSoBM_Spolszczenie_PL_v1.2.2.zip/file",
+   "sprawdzono": "2026-12-03T12:34:45.099Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TSoBM_Spolszczenie_PL_v1.2.2.zip",
+   "rozmiar": 4551554,
+   "sha256": "9c313627cea2962b69bfc7ccb36f427a6b5f403c3fbc633f88516103850217ee",
+   "werdykt": "🟢"
+  },
+  "bz:fatal_claw": {
+   "gra": "Fatal Claw",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-21 05:54:44",
+   "url": "https://drive.google.com/file/d/1BDbIBLSWYDtXPrGQa2Usadyc4jjuzbUH/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:35:53.672Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Fatal_Claw_BazaroweSpolszczenie_v1.1_gra_1.0.58.zip",
+   "rozmiar": 5633329,
+   "sha256": "01aa3e80e1219197238362d27c13d50437517078ccd8945db55877462ac2105b",
+   "werdykt": "🟢"
+  },
+  "bz:celestial_return": {
+   "gra": "Celestial Return",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-09-18 20:17:00",
+   "url": "https://drive.google.com/file/d/11S76kdXK_ZeYCnosLOnyWbTsh7XY6pde/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:37:05.890Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "CelestialReturn_PL_2.0.zip",
+   "rozmiar": 765864662,
+   "sha256": "504623b0351a58b90643146d82110a6dceceb31ae2b2aa70b7416a4a10d3cab5",
+   "werdykt": "🟢"
+  },
+  "bz:yakuza_like_a_dragon": {
+   "gra": "Yakuza: Like a Dragon",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-18 14:25:54",
+   "url": "https://drive.google.com/file/d/11NBvaL3Bp7i37k4rEfClMSMHfR6OlZrJ/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:40:20.827Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Yakuza_Like_a_Dragon_PL_7362542_2026-09-18.zip",
+   "rozmiar": 27631466,
+   "sha256": "77d0008de09849b9140e9537bb7e7aed2b6e8ee98a2afd0594307dd61d631497",
+   "werdykt": "🟢"
+  },
+  "bz:flash_made_flesh": {
+   "gra": "Flesh Made Fear",
+   "autor": ".niux",
+   "wersja": "2026-09-17 18:53:57",
+   "url": "https://www.mediafire.com/file/sypg5jtvs7rqn46/FleshMadeFear_PC-Deck_PL_v0.9.2.zip/file",
+   "sprawdzono": "2026-12-03T12:41:34.382Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FleshMadeFear_PC-Deck_PL_v0.9.2.zip",
+   "rozmiar": 2334185,
+   "sha256": "39e3bc77c276684d8a9bd53927a175fa6897d12669a2dca3d219134fb62220fb",
+   "werdykt": "🟢"
+  },
+  "bz:1666_amsterdam": {
+   "gra": "1666: Amsterdam",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-17 09:02:56",
+   "url": "https://drive.google.com/file/d/1ktZ2JIjKdjYHLOZ1jWBNtRAE_jc9svTD/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:42:03.349Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "1666Amsterdam_PL_v2.0_gra0.2.1.zip",
+   "rozmiar": 3659067,
+   "sha256": "88767d36eefc8dc785ff821fc202eae52047b1433ef7b28f11bc44e5057d36c2",
+   "werdykt": "🟢"
+  },
+  "bz:blackwood": {
+   "gra": "Blackwood",
+   "autor": "kofii12345",
+   "wersja": "2026-09-17 07:41:15",
+   "url": "https://www.mediafire.com/folder/4j5nap5megq7p/Blackwood",
+   "sprawdzono": "2026-12-03T12:42:32.380Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 361399,
+   "sha256": "4ff14677214d1b1259d45987c5a2242b10066e9606e384edac62fd557396c823",
+   "werdykt": "🟢"
+  },
+  "bz:aethermancer": {
+   "gra": "Aethermancer",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-16 17:41:58",
+   "url": "https://drive.google.com/file/d/11JL8iM5jtPCQUl1lpnV-wodmJp8LiUcS/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:43:02.168Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "aethermancer_pl_1.0.2_gra_0.7.3.0.zip",
+   "rozmiar": 2838727,
+   "sha256": "a720f7bd57a5356b88b8eeac1389fff7c7a34278532362eb4239248a58431699",
+   "werdykt": "🟢"
+  },
+  "bz:hail_to_the_rainbow": {
+   "gra": "Hail to the Rainbow",
+   "autor": "kofii12345",
+   "wersja": "2026-09-16 09:35:18",
+   "url": "https://www.mediafire.com/folder/rdaj6x0dhg7qo/Hail+to+the+Rainbow",
+   "sprawdzono": "2026-12-03T12:43:36.831Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 353331,
+   "sha256": "db2277f3ca26663eea655da1771882697a5f6ac919941ff9a07f86b76b5c8752",
+   "werdykt": "🟢"
+  },
+  "bz:cosmic_fear": {
+   "gra": "Cosmic Fear",
+   "autor": "kofii12345",
+   "wersja": "2026-09-15 21:53:14",
+   "url": "https://www.mediafire.com/folder/gotvxm87aotjs/Cosmic+Fear",
+   "sprawdzono": "2026-12-03T12:44:09.136Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 1266405,
+   "sha256": "eda4bf52507d0c9931ab8d0a5566cd95653f0a9969f6c7d07d3e85f301829ec7",
+   "werdykt": "🟢"
   }
  }
 }
