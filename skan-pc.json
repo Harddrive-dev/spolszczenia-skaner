@@ -15533,9 +15533,9 @@
   "vet:call-of-duty-2-big-red-one": {
    "gra": "Call of Duty 2: Big Red One",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/fmBSiSTY#8ES6jHsdZAXiEzXad4x4Xw",
-   "sprawdzono": "2026-12-03T10:11:28.209Z",
+   "sprawdzono": "2026-12-03T10:22:43.148Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -15548,9 +15548,9 @@
     "znalezione": [],
     "opis": []
    },
-   "plik": "COD2_Big_Red_One_Spolszczenie_1.0.11.zip",
-   "rozmiar": 2057531,
-   "sha256": "b0a01695e0073ffbb42669b24639a0fbf5c2455370044d14975a63630a383e0b",
+   "plik": "COD2_Big_Red_One_Spolszczenie_V1.1_Misstgun.zip",
+   "rozmiar": 2059583,
+   "sha256": "244b897f0843488e21e150af4de849874f9c00b5b54d72d5e3e8005ca913f8ee",
    "werdykt": "🟢"
   },
   "vet:cat-quest-ii": {
@@ -15576,6 +15576,244 @@
    "plik": "CatQuestII_V1.0_Vetix+Lisa+Magik4.zip",
    "rozmiar": 63271964,
    "sha256": "f5efb23c39021a8395ec350564e8475965cc0c3af9a04df6e1579c83b6fe823a",
+   "werdykt": "🟢"
+  },
+  "vet:cat-quest-iii": {
+   "gra": "Cat Quest III",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/mm4AXLba#4OyRVQsWJgBXkADDVJOctw",
+   "sprawdzono": "2026-12-03T10:22:48.310Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "CatQuestIII_V1.0_Vetix&Lisa_&Magik_4.zip",
+   "rozmiar": 40153149,
+   "sha256": "84b756e41575e502539907605d3ec4a5905e520b3a3f5ba57a893f1bb3e3834f",
+   "werdykt": "🟢"
+  },
+  "vet:catherine-classic": {
+   "gra": "Catherine Classic",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DzIGDagC#JpZ5LewJBJzGx1JhtGtHow",
+   "sprawdzono": "2026-12-03T10:23:12.650Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (Catherine_Classic_PL_V1.0_Vetix_Podmiana.zip, Catherine_Classic_PL_V1.0_Vetix_Instalator.zip)",
+   "rozmiar": 403653175,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Catherine_Classic_PL_V1.0_Vetix_Podmiana.zip",
+     "rozmiar": 201801988,
+     "sha256": "805efa95e4faeda94a3820eaa48704d61f31dfcf8479b626d7407ddb1ec400f2"
+    },
+    {
+     "nazwa": "Catherine_Classic_PL_V1.0_Vetix_Instalator.zip",
+     "rozmiar": 201851187,
+     "sha256": "630ed217b456665c8adf46b2a3b8abe94d5e42d0d1b6015808916e0a9a45919f"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:core-keeper": {
+   "gra": "Core Keeper",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/2vI0QC6Z#ADbmnfTIgq_Df4s1epQwCA",
+   "sprawdzono": "2026-12-03T10:24:39.212Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CoreKeeper_V1.0_Vetix.zip",
+   "rozmiar": 310649,
+   "sha256": "94224403f6b3a38b3008c94b9e600df89d00465fb40caa5322a5307c8abc1bbb",
+   "werdykt": "🟢"
+  },
+  "vet:crown-siege": {
+   "gra": "Crown Siege",
+   "autor": "Misstgun",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/uzwzxZpC#hLVdDUijrWSYml4wN59dDQ",
+   "sprawdzono": "2026-12-03T10:24:43.744Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CrownSiege_Spolszczenie_V1.1_Misstgun_g.zip",
+   "rozmiar": 9410307,
+   "sha256": "07375de51c4ac2d36d48937e77468433d94eb90a45472e160311a5c3e7f55a4a",
+   "werdykt": "🟢"
+  },
+  "vet:crownhold": {
+   "gra": "Crownhold",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://www.dropbox.com/scl/fo/pgc8xh03ab6lzzwdvo6qs/AJCHrESYVNqMEMompYLntTc?rlkey=gyvyq0uhsbej4jvuqis0yhbq8&st=jhl939oc&dl=0",
+   "sprawdzono": "2026-12-03T10:24:55.174Z",
+   "skaner": "pc-1",
+   "zrodlo": "Dropbox (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Crownhold.zip",
+   "rozmiar": 119649607,
+   "sha256": "37f7f80615e94f36cf04717b9c9947bee0f6e46a4daf94129a71f503039d1851",
+   "werdykt": "🟢"
+  },
+  "vet:dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
+   "gra": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+   "autor": "Vetix",
+   "wersja": "Alfa",
+   "url": "https://mega.nz/folder/L7AzgQDB#M9lzx97lgfKjPm4qmyTS5Q",
+   "sprawdzono": "2026-12-03T10:25:39.663Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_DQXI_S_Alfa_Vetix.zip",
+   "rozmiar": 30861313,
+   "sha256": "41aaf226fbac4791240595f956c0698a90e7fd12cfd689b29fc5818dcbaf3c70",
+   "werdykt": "🟢"
+  },
+  "vet:date-everything": {
+   "gra": "Date Everything!",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/PiAlUDiT#ofrLcPYZ9VHLknrUSlhaHg",
+   "sprawdzono": "2026-12-03T10:26:01.564Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_Date_Everything_PL_v1.0_DO_PODMIANY.zip, Spolszczenie_Date_Everything_PL_v1.0-_INSTALATOR.zip)",
+   "rozmiar": 720250531,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Date_Everything_PL_v1.0_DO_PODMIANY.zip",
+     "rozmiar": 360123731,
+     "sha256": "3a616a1cdfe2b3863f6d3072b00c8c70cf414a8d139af8356b009d12190fa204"
+    },
+    {
+     "nazwa": "Spolszczenie_Date_Everything_PL_v1.0-_INSTALATOR.zip",
+     "rozmiar": 360126800,
+     "sha256": "34020c7164d7b4c04eb58555cbfd19ddfce4c34956b333bee43faf31391edf59"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:daymare-1998": {
+   "gra": "Daymare: 1998",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/S2I3zaRR#eR4P0WShxNG8tqywjKvgBQ",
+   "sprawdzono": "2026-12-03T10:27:15.302Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Daymare1998_Spolszczenie_PL_V1.0_Vetix&Lisa_.zip",
+   "rozmiar": 20711514,
+   "sha256": "52fb824eb4dcd1c71ef97a3b5a97247392e4c53337569a15de3b3c44ec30dae0",
+   "werdykt": "🟢"
+  },
+  "vet:deathwatchers": {
+   "gra": "DeathWatchers",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/n6I3Ab5D#FZc_81xVSbOvh1UcHN-IfQ",
+   "sprawdzono": "2026-12-03T10:27:39.060Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "DEATHWATCHERS_V1.0_Vetix.zip",
+   "rozmiar": 178277414,
+   "sha256": "82d4925447cec11a436606755ba0b404d760bba7496453590f897383cdd6d030",
    "werdykt": "🟢"
   }
  }
