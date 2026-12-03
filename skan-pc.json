@@ -18691,6 +18691,264 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:ender_magnolia_bloom_in_the_mist": {
+   "gra": "ENDER MAGNOLIA: Bloom in the Mist",
+   "autor": "bearded1305",
+   "wersja": "2026-12-02 17:27:09",
+   "url": "https://mega.nz/file/IYAw2IhY#gi7Wc9O3ia6rF4eSJCoQ4AxqG-AApf39u2ofG2bLmBk",
+   "sprawdzono": "2026-12-03T11:15:18.835Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "EnderMagnolia_PL_1.0.0.zip",
+   "rozmiar": 2181257,
+   "sha256": "89b9a499b299ada497fa086743be738beaa182eda45c7b1daa8f05f33c33cbc1",
+   "werdykt": "🟢"
+  },
+  "bz:hela_of_mice_magic": {
+   "gra": "Hela: of Mice & Magic",
+   "autor": "kofii12345",
+   "wersja": "2026-12-02 14:58:02",
+   "url": "https://www.mediafire.com/folder/xsgqc1rlsufx8/Hela",
+   "sprawdzono": "2026-12-03T11:15:23.443Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v2.zip",
+   "rozmiar": 3694950,
+   "sha256": "590cf3dd4797aba86ef2547c5d2bbb219966ba86e0410f85e472b207eef76fc3",
+   "werdykt": "🟢"
+  },
+  "bz:octopath_traveler": {
+   "gra": "Octopath Traveler",
+   "autor": "kofii12345",
+   "wersja": "2026-12-02 12:49:54",
+   "url": "https://www.mediafire.com/folder/1s5zr45b2az4k/Octopath+Traveler",
+   "sprawdzono": "2026-12-03T11:15:31.410Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-12-02-13-46_P.zip",
+   "rozmiar": 15885580,
+   "sha256": "d2070a88baea47db164eb963f3bbf75f0e14ab26abfb73824b7db8b5d0e64f67",
+   "werdykt": "🟢"
+  },
+  "bz:the_midnight_walk": {
+   "gra": "The Midnight Walk",
+   "autor": "kofii12345",
+   "wersja": "2026-12-02 12:44:15",
+   "url": "https://www.mediafire.com/folder/xudr3fnf3333k/The+Midnight+Walk",
+   "sprawdzono": "2026-12-03T11:15:47.452Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-12-02-13-24_P.pak",
+   "rozmiar": 450246,
+   "sha256": "87ab54cbe0e11eb1e56f5712362dffd94b6191d64a4edb39d8bbe7f2667409c3",
+   "werdykt": "🟢"
+  },
+  "bz:fallen_aces": {
+   "gra": "Fallen Aces",
+   "autor": "bearded1305",
+   "wersja": "2026-12-02 13:04:30",
+   "url": "https://mega.nz/file/JIgnSJTQ#ydHx-KKgp5XblEUtLKUnMXI6KjWPupE2h6Gi_r9J2rw",
+   "sprawdzono": "2026-12-03T11:15:53.378Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FallenAces_PL_0.8.2.zip",
+   "rozmiar": 68566754,
+   "sha256": "fa1954acfe3f66a18277c0b6fbb7891dc685ba3f2c9f26cc2bca9b24516e9658",
+   "werdykt": "🟢"
+  },
+  "bz:ufo_50": {
+   "gra": "UFO 50",
+   "autor": "bearded1305",
+   "wersja": "2026-12-01 21:28:47",
+   "url": "https://mega.nz/file/4RQCHJgA#v6gQdhRmnO38pfvONpz-wwwdY2iMVRW2wX4_LFuOnqA",
+   "sprawdzono": "2026-12-03T11:16:34.308Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "UFO50_PL_1.0.0.zip",
+   "rozmiar": 9807808,
+   "sha256": "c3647c531ab5bc3ca61eb8f4821743e6687381f81a8183534385757f7f9c30a8",
+   "werdykt": "🟢"
+  },
+  "bz:huntdown": {
+   "gra": "Huntdown",
+   "autor": "kofii12345",
+   "wersja": "2026-11-29 18:06:07",
+   "url": "https://www.mediafire.com/folder/053ttmdjdr8tg/Huntdown",
+   "sprawdzono": "2026-12-03T11:16:51.871Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v4.zip",
+   "rozmiar": 120613,
+   "sha256": "ac7ecbd452301dde43f90cd1a17c2fc6bd66487d95737474b26613dc457a3a2c",
+   "werdykt": "🟢"
+  },
+  "bz:mindcop": {
+   "gra": "Mindcop",
+   "autor": "bearded1305",
+   "wersja": "2026-11-27 14:57:06",
+   "url": "https://mega.nz/file/4MoUCSKI#qnvzuJuOydUdSL-XS8F9fJsEWkvaexIykBZSHzzUYdU",
+   "sprawdzono": "2026-12-03T11:16:57.855Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Mindcop_Spolszczenie_v0.9.1.zip",
+   "rozmiar": 120786670,
+   "sha256": "bb5d1e7efdcae2c0d9ed6aaab62748afdcea1a499ed3b5de6423c0d9d21a5bb4",
+   "werdykt": "🟢"
+  },
+  "bz:moss_the_forgotten_relic": {
+   "gra": "Moss: The Forgotten Relic",
+   "autor": "kofii12345",
+   "wersja": "2026-11-27 11:17:38",
+   "url": "https://www.mediafire.com/folder/emnu48fl860s1/Moss+Relic",
+   "sprawdzono": "2026-12-03T11:17:12.844Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (MossCollection-Dubbing_PL_P.pak, SPOLSZCZENIE_2026-11-27-12-13_P.pak)",
+   "rozmiar": 32723776,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MossCollection-Dubbing_PL_P.pak",
+     "rozmiar": 32500132,
+     "sha256": "ac30327d92eeecdd449ec2dd54084d510148d4d27bbc27262e7365ea7fd306e2"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_2026-11-27-12-13_P.pak",
+     "rozmiar": 223644,
+     "sha256": "c62dcfaf06cd8c36983133bc9f6f2962d1d7229d6b8ca2bf49e1c9ace4c74a47"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:milki_delivery": {
+   "gra": "Milki Delivery",
+   "autor": "bearded1305",
+   "wersja": "2026-11-26 13:16:58",
+   "url": "https://mega.nz/file/NNJXBACK#zbpaUSlJgh8aeTzW3e852GcjXggP-RQlTVQOIrCDq7U",
+   "sprawdzono": "2026-12-03T11:17:23.176Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MilkiDelivery_PL_0.9.0.zip",
+   "rozmiar": 973662,
+   "sha256": "db24ffcc9d94aa4d61a724992b9a19ac85745da7bcaf63564f21a7083325e390",
+   "werdykt": "🟢"
   }
  }
 }
