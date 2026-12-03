@@ -16648,6 +16648,352 @@
    "rozmiar": 67380946,
    "sha256": "02969236678cdb10666e3fa6ea20f0f144146512784116851f10eca26b575644",
    "werdykt": "🟢"
+  },
+  "vet:humanitz": {
+   "gra": "HumanitZ",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Xqh2jKBb#MjAWCu0GgovQ5dN9tBQ49w",
+   "sprawdzono": "2026-12-03T10:44:42.048Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (HumanitZ_V1.0_Vetix_do_podmiany.zip, HumanitZ_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 283812300,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "HumanitZ_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 141904536,
+     "sha256": "858c7138056bcb4bc20c58c6cb23cf7cc34a5c5259950f23f4dee0479f7ebdd0"
+    },
+    {
+     "nazwa": "HumanitZ_V1.0_Vetix_instalator.zip",
+     "rozmiar": 141907764,
+     "sha256": "2d9d62414e158de5d9bfa5c3efdbceefcee64000d73347e8e134e0a6266e3df9"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:icy-tower": {
+   "gra": "Icy Tower",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/m2YmQZjA#louHF7ehw005BbX2ffysLw",
+   "sprawdzono": "2026-12-03T10:45:19.699Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "IcyTower_V1.1_Vetix+Rogal.zip",
+   "rozmiar": 27743232,
+   "sha256": "e66f419a7d390a223002ec6a262bdfe7b133c279b4f3480b2a0b27f78c109903",
+   "werdykt": "🟢"
+  },
+  "vet:in-sound-mind": {
+   "gra": "In Sound Mind",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/i2JHhaIL#4q-qmfXKpgcoU6ENQ2hqAg",
+   "sprawdzono": "2026-12-03T10:45:38.043Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (Spolszczenie_In_Sound_Mind_PL_v1.0_INSTALATOR.zip, Spolszczenie_In_Sound_Mind_PL_v1.0_do_podmiany.zip)",
+   "rozmiar": 286563140,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_In_Sound_Mind_PL_v1.0_INSTALATOR.zip",
+     "rozmiar": 1269026,
+     "sha256": "b401709b1bf9b1e2694b5312b861b9a8e1207cb5ac1ecc304a1be60c4fb46f9f"
+    },
+    {
+     "nazwa": "Spolszczenie_In_Sound_Mind_PL_v1.0_do_podmiany.zip",
+     "rozmiar": 285294114,
+     "sha256": "0d917de1450cb24df926521e4e0dfb0ec1c56078be72106c4d9bcf75c21c4a59"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:indiana-jones-and-the-infernal-machine": {
+   "gra": "Indiana Jones and the Infernal Machine",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/23RRgShC#MMLbLW-rkpezMFXiLePWFg",
+   "sprawdzono": "2026-12-03T10:47:08.800Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_Indiana_Jones_Infernal_Machine_PL_v1.0_INSTALATOR.zip, Spolszczenie_Indiana_Jones_Infernal_Machine_PL_v1.0_do_podmiany.zip)",
+   "rozmiar": 210998,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Indiana_Jones_Infernal_Machine_PL_v1.0_INSTALATOR.zip",
+     "rozmiar": 110266,
+     "sha256": "ecad3cbce2954bd96cb5d7b3997c436cbd5a45b56a21ea15b42dcbd77e58211a"
+    },
+    {
+     "nazwa": "Spolszczenie_Indiana_Jones_Infernal_Machine_PL_v1.0_do_podmiany.zip",
+     "rozmiar": 100732,
+     "sha256": "845b7f4f0c0a42405c85fcef6a53393870056c1177cb12007248e9e5f3db1d05"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:kingdom-inc": {
+   "gra": "Kingdom Inc.",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/uzoFzJCQ#XV3dQEAzI4SUOxyOKibiEA",
+   "sprawdzono": "2026-12-03T10:47:19.524Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "KingdomInc_V1.0_Vetix.zip",
+   "rozmiar": 119612,
+   "sha256": "b8c616fc6302b5ee601b1b485ec7dd859de84986cb763f205589ab0bd109b472",
+   "werdykt": "🟢"
+  },
+  "vet:kingdom-two-crowns": {
+   "gra": "Kingdom Two Crowns",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/7mQXUIJB#jMR1pPO1zcaSt9HN64HsrA",
+   "sprawdzono": "2026-12-03T10:47:23.565Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (KingdomTwoCrowns_V1.1_Vetix_do_podmiany.zip, KingdomTwoCrowns_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 111594695,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KingdomTwoCrowns_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 26014557,
+     "sha256": "e6778d520b3c64f36033d0d76af4ce7981941cf8f7c0a12dac10a927e1d4394e"
+    },
+    {
+     "nazwa": "KingdomTwoCrowns_V1.1_Vetix_instalator.zip",
+     "rozmiar": 85580138,
+     "sha256": "a29e374fe7c92d99b3b315159145ac009d2edebacc295f7997a24ef42e8410c6"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:kingdom-classic": {
+   "gra": "Kingdom: Classic",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/O3JBhJBY#UbT2NgM4TyZN50_DdxxFxg",
+   "sprawdzono": "2026-12-03T10:48:32.494Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (KingdomClassic_V1.0_Vetix_instalator.zip, KingdomClassic_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 10200779,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KingdomClassic_V1.0_Vetix_instalator.zip",
+     "rozmiar": 8276203,
+     "sha256": "ecf25bf418f969ba7d5bd896523498c02782003c1491ed88cbeda3f002d32c17"
+    },
+    {
+     "nazwa": "KingdomClassic_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 1924576,
+     "sha256": "7785814ec0a3412765fb57e40c8c490dcd7f8ea6693db3f4ee473ae48379d281"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:kingdom-new-lands": {
+   "gra": "Kingdom: New Lands",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/mjRlSSKK#mn4XzMgr4KzAo0LOCe_oEA",
+   "sprawdzono": "2026-12-03T10:48:43.725Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (KingdomNewLands_V1.0_Vetix_do_podmiany.zip, KingdomNewLands_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 56301607,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KingdomNewLands_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 634919,
+     "sha256": "efeab4444871dc3d59245acc76cb73904a521557bbf6dc37396886e582349f87"
+    },
+    {
+     "nazwa": "KingdomNewLands_V1.0_Vetix_instalator.zip",
+     "rozmiar": 55666688,
+     "sha256": "34d1aa9cb642c526cc5ac1a1291b8fc699517ede0602ec568775b615a4949555"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:kingdoms-of-amalur-re-reckoning": {
+   "gra": "Kingdoms of Amalur: Re-Reckoning",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/ympSiLKK#1byooNKQpZFApcbQ6VuOkQ",
+   "sprawdzono": "2026-12-03T10:49:17.449Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip, Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip)",
+   "rozmiar": 1048953633,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip",
+     "rozmiar": 6866957,
+     "sha256": "61363d113514fc351acd7a9923a1a19178e3bff278b51bd55280fe601c92b905"
+    },
+    {
+     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip",
+     "rozmiar": 1042086676,
+     "sha256": "378cd95e81316d102176a9ee335db5c88fc7a54060330276662ab98518bac80a"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:kona": {
+   "gra": "Kona",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/vqwgzBqB#FIrz_4dLgLKTtVAkKUUUrQ",
+   "sprawdzono": "2026-12-03T10:50:57.622Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Kona_SPOLSZCZENIE_v1.1_Vetix&Kamil005_do_podmiany.zip, Kona_SPOLSZCZENIE_v1.1_Vetix&Kamil005_INSTALATOR.zip)",
+   "rozmiar": 239792380,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Kona_SPOLSZCZENIE_v1.1_Vetix&Kamil005_do_podmiany.zip",
+     "rozmiar": 119891147,
+     "sha256": "c5ed986d6a67e76a03e9d6320aec574bd0d234aa3869ce7deb5120cd858dec17"
+    },
+    {
+     "nazwa": "Kona_SPOLSZCZENIE_v1.1_Vetix&Kamil005_INSTALATOR.zip",
+     "rozmiar": 119901233,
+     "sha256": "fa39d3a8077b7a70be36767f6e0c0e0c35da2ffd410c134c8e8f0602583b48a7"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
