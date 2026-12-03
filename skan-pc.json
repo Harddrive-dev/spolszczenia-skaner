@@ -24505,6 +24505,248 @@
    "rozmiar": 26227345,
    "sha256": "6c611e5ef9dad192f73080c3a4cba0a8365e0552a455fb066359e9a0188dc4b4",
    "werdykt": "🟢"
+  },
+  "bz:the_stanley_parable": {
+   "gra": "The Stanley Parable",
+   "autor": "kofii12345",
+   "wersja": "2026-10-30 10:18:47",
+   "url": "https://mega.nz/folder/OANSmZYL#xPk2BVY5T-xDJomjSbJi2g",
+   "sprawdzono": "2026-12-03T13:40:54.598Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dubbing.zip",
+   "rozmiar": 317351391,
+   "sha256": "e5d5bf11e5aa131fd63ccf7e05f5d4bb6485d73859ddac5a222a4ae90bf67971",
+   "werdykt": "🟢"
+  },
+  "bz:professor_layton_and_pandora_s_box": {
+   "gra": "Professor Layton and Pandora's Box",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://www.mediafire.com/folder/8n9h7wgqfyrib/Professor+Layton+and+Pandora's+Box",
+   "sprawdzono": "2026-12-03T13:41:39.973Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 27612976,
+   "sha256": "20fc9153a77f1f8b76cf705f85234bc5fec5c84070971cafd41be03e919c386f",
+   "werdykt": "🟢"
+  },
+  "bz:tormented_souls": {
+   "gra": "Tormented Souls",
+   "autor": "kofii12345",
+   "wersja": "2026-07-15 07:04:37",
+   "url": "https://www.mediafire.com/folder/3sasarcz932o7/Tormented+Souls",
+   "sprawdzono": "2026-12-03T13:42:10.219Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 3959644,
+   "sha256": "c461a683b9e5551b8ccf572b4552ab2202f85f9c2a88ee4053888a5635c7c5a9",
+   "werdykt": "🟢"
+  },
+  "bz:dragon_quest_iii_hd_2d_remake": {
+   "gra": "Dragon Quest III HD-2D Remake",
+   "autor": "diablos88xd",
+   "wersja": "2026-07-04 19:13:12",
+   "url": "https://www.mediafire.com/file/yd65au87x1jqeuu/Dragon_Quest_III_HD-2D_Remake_PL.rar/file",
+   "sprawdzono": "2026-12-03T13:42:25.253Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dragon Quest III HD-2D Remake PL.rar",
+   "rozmiar": 10633885,
+   "sha256": "99b29fdd3545a27967e90905e916dc59745ac88a1cb8feca1423d078885b5ac4",
+   "werdykt": "🟢"
+  },
+  "bz:shadowrun_returns": {
+   "gra": "Shadowrun Returns",
+   "autor": "robertboomer79",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://drive.google.com/drive/folders/1G6h8LHK3LufNyevdTMlZcFLHOFCjhqyu?usp=sharing",
+   "sprawdzono": "2026-12-03T13:42:33.561Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Shadowrun_Return_Epic_v2.zip",
+   "rozmiar": 78059617,
+   "sha256": "b31681edfbd3d39e665e3433ee2dcce4d4371fed1946d093d186bab60b928a8e",
+   "werdykt": "🟢"
+  },
+  "bz:the_adventures_of_elliot_the_millennium_tales": {
+   "gra": "The Adventures of Elliot: The Millennium Tales",
+   "autor": "kofii12345",
+   "wersja": "2026-06-20 11:02:45",
+   "url": "https://www.mediafire.com/folder/6o488ttaqpcxf/The+Adventures+of+Elliot",
+   "sprawdzono": "2026-12-03T13:44:24.757Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 27371081,
+   "sha256": "2ccf76742f305c359b9b547527bf1d330317c3fc788c520944b9b676d28ed54f",
+   "werdykt": "🟢"
+  },
+  "bz:bravely_default_flying_fairy_hd_remaster": {
+   "gra": "Bravely Default Flying Fairy HD Remaster",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/file/n72wnekkbshs1t8/Bravely_Default_Flying_Fairy_HD_Remaster_PL.rar/file",
+   "sprawdzono": "2026-12-03T13:44:58.689Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bravely Default Flying Fairy HD Remaster PL.rar",
+   "rozmiar": 1466398,
+   "sha256": "26f29783ddbab3c00819b45d8c36d600c082e69b8ccb59f6b7b6b5bc609bc2d7",
+   "werdykt": "🟢"
+  },
+  "bz:into_the_radius": {
+   "gra": "Into the Radius",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/4cttcfsryhil6/Into+the+Radius",
+   "sprawdzono": "2026-12-03T13:45:08.739Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
+     "rozpakowuje archiwum",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v3.zip",
+   "rozmiar": 18224680,
+   "sha256": "e9063cd6e96ba23c0b0b065fd3fd7be74953bff3dcfebc6b708a6b2b4f4c46be",
+   "werdykt": "🟢"
+  },
+  "bz:journey_to_foundation": {
+   "gra": "Journey to Foundation",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/rwm6jgxmxqxne/Journey+to+Foundation",
+   "sprawdzono": "2026-12-03T13:45:35.254Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
+     "rozpakowuje archiwum",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 20929028,
+   "sha256": "f0c5e323b1594a3d9cd4cd3af08c4b91e694eed33283260b6fd341a0caa6f8d2",
+   "werdykt": "🟢"
+  },
+  "bz:visions_of_mana": {
+   "gra": "Visions of Mana",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://www.mediafire.com/folder/cw8iga2t105oy/Visions+of+Mana",
+   "sprawdzono": "2026-12-03T13:46:09.036Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-06-09-19-48_P.pak",
+   "rozmiar": 7764886,
+   "sha256": "437be1e9eb3bedc66a8c4242cffa82e457fb6e4a8f85400cd6c8a8aafa6305a2",
+   "werdykt": "🟢"
   }
  }
 }
