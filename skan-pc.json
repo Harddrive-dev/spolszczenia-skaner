@@ -19906,6 +19906,292 @@
    "rozmiar": 3794342,
    "sha256": "2bb514f103dceae3f75f512cc0e7f19d6a87a17aa2f44d2679f2fbda7a7b9fe6",
    "werdykt": "🟢"
+  },
+  "bz:fall_of_porcupine": {
+   "gra": "Fall of Porcupine",
+   "autor": "kofii12345",
+   "wersja": "2026-10-27 20:01:10",
+   "url": "https://www.mediafire.com/folder/xwfyq3djrbeo9/Fall+of+Porcupine",
+   "sprawdzono": "2026-12-03T11:37:29.627Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 2024912,
+   "sha256": "2715dc8ee5b3e0a8ee39bd0efdcf50b6a9fd67867735a9e53aecccd8ada5eb3d",
+   "werdykt": "🟢"
+  },
+  "bz:centum": {
+   "gra": "Centum",
+   "autor": "kofii12345",
+   "wersja": "2026-10-26 09:33:37",
+   "url": "https://www.mediafire.com/folder/ochkjrs5ccgxw/Centum",
+   "sprawdzono": "2026-12-03T11:37:37.658Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 984703,
+   "sha256": "9c03f39801f6cd9aa028b4a5a629ce603f4c5c797716e026a88f788beb2e31d9",
+   "werdykt": "🟢"
+  },
+  "bz:the_lion_s_song": {
+   "gra": "The Lion's Song",
+   "autor": "bearded1305",
+   "wersja": "2026-10-23 08:55:32",
+   "url": "https://e.pcloud.link/publink/show?code=XZmRmX7ZXEKONzdWNj5Od19XVnYAMS57yCjy",
+   "sprawdzono": "2026-12-03T11:37:45.414Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "TheLionsSong_PL_0.1.zip",
+   "rozmiar": 44813603,
+   "sha256": "b03af30c1c4b9784af87fd465980b2b3b388e5e7d9aec1f07de9727a9b6db4fb",
+   "werdykt": "🟢"
+  },
+  "bz:day_of_the_tentacle_remastered": {
+   "gra": "Day of the Tentacle Remastered",
+   "autor": "bearded1305",
+   "wersja": "2026-10-23 09:24:44",
+   "url": "https://e.pcloud.link/publink/show?code=XZbzmX7ZfkO8hQKMKefb5n3OaczTTzJo8DX7",
+   "sprawdzono": "2026-12-03T11:38:09.576Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "DayOfTheTentacleRemastered_PL_0.3.0.zip",
+   "rozmiar": 31364563,
+   "sha256": "ad873452eb2a15b7cc60596c81758740f69ba7c6a3c5c3941542b886b2970456",
+   "werdykt": "🟢"
+  },
+  "bz:the_legend_of_heroes_trails_in_the_sky_the_3rd": {
+   "gra": "The Legend of Heroes: Trails in The Sky the 3rd",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-23 06:58:36",
+   "url": "https://drive.google.com/drive/folders/1qSkaXX3zxZPokoY1lgmVP29zjhjgyeLD?usp=sharing",
+   "sprawdzono": "2026-12-03T11:38:27.521Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (trails3-update.json, trails_in_the_sky_3rd__pc-steam-x64__g-steam-public-b9572202__pl-PL-t1.0.2-r1.zip)",
+   "rozmiar": 88191972,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "trails3-update.json",
+     "rozmiar": 583,
+     "sha256": "22b7fd96a81eac6a77c1c7fd4ad82237492a831c5037032f57b2894d56dc04bf"
+    },
+    {
+     "nazwa": "trails_in_the_sky_3rd__pc-steam-x64__g-steam-public-b9572202__pl-PL-t1.0.2-r1.zip",
+     "rozmiar": 88191389,
+     "sha256": "c7811bf1895c60b19b2309ff46695466f98c2d7d9769d95a76d3c855cfe11460"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:dragonsword_awakening": {
+   "gra": "DragonSword: Awakening",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-23 06:55:32",
+   "url": "https://drive.google.com/drive/folders/1J7pyE9lEefKfzgVS5gxLT0Akw56JK_aA?usp=sharing",
+   "sprawdzono": "2026-12-03T11:39:35.944Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "dragonsword_awakening__pc-steam-x64__g-steam-public-b25959946__pl-PL-t1.0.0-r1.zip",
+   "rozmiar": 13235250,
+   "sha256": "277035ffb03f0b71fd0d3df2bd8468ac5c3b030603d7e352747edaaec8a14087",
+   "werdykt": "🟢"
+  },
+  "bz:final_fantasy_resonance_port": {
+   "gra": "Final Fantasy Resonance [PORT]",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-22 21:32:13",
+   "url": "https://drive.google.com/drive/folders/1iYlY_tN2yeg7s3OFUo34A2d1LxVH3F9s?usp=sharing",
+   "sprawdzono": "2026-12-03T11:39:54.045Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "final_fantasy_resonance__switch-layeredfs-arm64__g-switch-1.0.1-v65536__pl-PL-t1.0.0-r1.zip",
+   "rozmiar": 73035049,
+   "sha256": "4211b032ffae4eae78f0c54c0a72a94958eb5c5c48205250e9d6b40e1428db0b",
+   "werdykt": "🟢"
+  },
+  "bz:phoenix_wright_ace_attorney_trilogy": {
+   "gra": "Phoenix Wright: Ace Attorney Trilogy",
+   "autor": "kofii12345",
+   "wersja": "2026-10-21 10:59:07",
+   "url": "https://www.mediafire.com/folder/44nl5l5xdt52h/Ace+Attorney+Trilogy",
+   "sprawdzono": "2026-12-03T11:40:35.704Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v3.0.zip",
+   "rozmiar": 119970527,
+   "sha256": "02da56537e503e1ae65e0379287149bfec1be33c9a9edb6b7ba819a140baf9ee",
+   "werdykt": "🟢"
+  },
+  "bz:cast_n_chill": {
+   "gra": "Cast n Chill",
+   "autor": "kofii12345",
+   "wersja": "2026-10-21 10:27:22",
+   "url": "https://www.mediafire.com/folder/qtz9c6nx4i583/Cast+n+Chill",
+   "sprawdzono": "2026-12-03T11:40:51.727Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Cast-n-Chill.zip",
+   "rozmiar": 87702,
+   "sha256": "58cde2119150d9b7b0e3cc7345d6fd8dd60ac54b2cf634606111204ca4ec30c2",
+   "werdykt": "🟢"
+  },
+  "bz:octopath_traveler_ii": {
+   "gra": "Octopath Traveler II",
+   "autor": "kofii12345",
+   "wersja": "2026-10-20 13:09:59",
+   "url": "https://www.mediafire.com/folder/m6bujr2vwihpl/Octopath+Traveler+2",
+   "sprawdzono": "2026-12-03T11:40:57.528Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (napisy-v7.zip, switch-v7.zip)",
+   "rozmiar": 10623975,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "napisy-v7.zip",
+     "rozmiar": 8241242,
+     "sha256": "9fad4282008cb2d90607d80903bd2481960ed3ebf045ad6d7b97f596b06cbf70"
+    },
+    {
+     "nazwa": "switch-v7.zip",
+     "rozmiar": 2382733,
+     "sha256": "90560057683578e724e60283aeb329172a52a80d39a4809ac2ffeecd34a4aa8d"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
