@@ -26678,6 +26678,33 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:demons_roots": {
+   "gra": "Demons Roots",
+   "autor": "kofii12345",
+   "wersja": "2026-12-03 17:45:57",
+   "url": "https://www.mediafire.com/folder/y0fj8cagcier4/Demons+Roots",
+   "sprawdzono": "2026-12-03T19:31:41.953Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-demons-roots.zip",
+   "rozmiar": 1760822,
+   "sha256": "55af689e3a6454e57430bda906a3005478b6fe58a5e3c36862bc9ada9dddb336",
+   "werdykt": "🟢"
   }
  }
 }
