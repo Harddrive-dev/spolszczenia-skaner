@@ -25892,10 +25892,10 @@
    "gra": "Asgard’s Wrath 2",
    "autor": "kofii12345",
    "wersja": "2026-12-02 21:48:15",
-   "url": "https://mega.nz/folder/HBMCWDxZ#g9A39sGBSO8d4qapRyOssQ",
-   "sprawdzono": "2026-12-03T16:24:25.297Z",
+   "url": "https://www.mediafire.com/folder/n6ook2055zxah/Asgard's+Wrath+2",
+   "sprawdzono": "2026-12-03T16:57:44.749Z",
    "skaner": "pc-1",
-   "zrodlo": "Mega (folder)",
+   "zrodlo": "MediaFire (folder)",
    "clam": {
     "wynik": "czysty"
    },
@@ -25904,36 +25904,23 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
    },
-   "plik": "5 plików (v0.3/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb, v0.2/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb, v0.1/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb…)",
-   "rozmiar": 21980162,
+   "plik": "2 plików (dubbing_v2.rar, napisy_v6.zip)",
+   "rozmiar": 467751574,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "v0.3/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
-     "rozmiar": 4359024,
-     "sha256": "d603a83b24834eb7197e9496da12503b9e8c16adde5135d363d40a9b39bf6189"
+     "nazwa": "dubbing_v2.rar",
+     "rozmiar": 466300187,
+     "sha256": "0318a5ff2ee40a6b6acd79ddc6a98f72c57a434d2df0ba0cd2ebfc888d5693a9"
     },
     {
-     "nazwa": "v0.2/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
-     "rozmiar": 4359024,
-     "sha256": "200dd508412a32c7057389a900ce59a3356c67bc0b033c8d45016e25097f077b"
-    },
-    {
-     "nazwa": "v0.1/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
-     "rozmiar": 4543040,
-     "sha256": "93c08692f7b2c606157f307745443a5135a7db235530a6af38ff716bea0df2ba"
-    },
-    {
-     "nazwa": "v0.4/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
-     "rozmiar": 4358916,
-     "sha256": "36644b69efabcef50d726986e6423057c638980f223c002915b364fe0d545b1e"
-    },
-    {
-     "nazwa": "v0.5/patch.pakchunk56-Android_ASTC.com.Sanzaru.Wrath2.obb",
-     "rozmiar": 4360158,
-     "sha256": "a72ad88fc01d0efca4d3b158552ada852d10769dce28ef29967d29a3dff9c27c"
+     "nazwa": "napisy_v6.zip",
+     "rozmiar": 1451387,
+     "sha256": "5c193737d2c1ee191b3787aa4b56630ee915d305c8f54fc5d08e9383dd0eba49"
     }
    ],
    "werdykt": "🟢"
