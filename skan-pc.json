@@ -22957,6 +22957,254 @@
    "rozmiar": 11738954,
    "sha256": "75eea5541fe09b2fe143e57290bcc6192471d16b4eab29f615070c3460b66065",
    "werdykt": "🟢"
+  },
+  "bz:code_vein": {
+   "gra": "Code Vein",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-08 22:29:10",
+   "url": "https://drive.google.com/file/d/1HDLpU4omJHEfoToZ4UiY3XJ3L-mGQztR/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:51:46.711Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "CodeVein_Spolszczenie_PL.zip",
+   "rozmiar": 1468407,
+   "sha256": "aba09a4299c2b038a435b34529f850cf1e308f0faea3723e3d98056c80a82ae8",
+   "werdykt": "🟢"
+  },
+  "bz:spiritfarer_port": {
+   "gra": "Spiritfarer [PORT]",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-08 17:39:30",
+   "url": "https://drive.google.com/file/d/18Uuc43qUHN6dbb4kUzS9TMFIDHQrQEHc/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:52:00.197Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "spiritfarer.zip",
+   "rozmiar": 2574396,
+   "sha256": "f269dfabcc005a1058c15241c5268da3c9842f63dc5adc3a17608ba193e97dc9",
+   "werdykt": "🟢"
+  },
+  "bz:deadly_premonition_2_a_blessing_in_disguise": {
+   "gra": "Deadly Premonition 2: A Blessing in Disguise",
+   "autor": "wolf_packwp",
+   "wersja": "2026-09-06 18:01:03",
+   "url": "https://www.mediafire.com/file/s3kfiekmeuoa1dd/dp2.zip/file",
+   "sprawdzono": "2026-12-03T12:52:23.486Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dp2.zip",
+   "rozmiar": 23473462,
+   "sha256": "48e19790fdc53bd8554b7c202f180a051bc832e741bc040f08c57b3854d8f6df",
+   "werdykt": "🟢"
+  },
+  "bz:potionomics": {
+   "gra": "Potionomics",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-06 16:28:14",
+   "url": "https://drive.google.com/file/d/1WlHxYFnJb-7Dip84xCOv5uTdakfO_lLR/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:53:45.183Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Potionomics_PL.zip",
+   "rozmiar": 1155273,
+   "sha256": "8a2e07044ec4483ecaea17bb232eb83f53b98a45b024024171ae7b8d744f24f3",
+   "werdykt": "🟢"
+  },
+  "bz:zero_parades": {
+   "gra": "Zero Parades",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-06 11:45:56",
+   "url": "https://drive.google.com/file/d/12HYB263dKIrGjrDJWKrlRpZG3f37asu6/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:53:59.780Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (447) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "zeroparades_pl.zip",
+   "rozmiar": 201023033,
+   "sha256": "8feaf6eda86f9819a69614f67d3a83082c062e20ab99b8b6682f649020ed0673",
+   "werdykt": "🟢"
+  },
+  "bz:wheelmates": {
+   "gra": "Wheelmates",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-06 10:29:53",
+   "url": "https://drive.google.com/file/d/1e-80atadp1OROFtHOnFeF3-lnakdvy0s/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:56:45.626Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "wheelmates_PL_1.0.zip",
+   "rozmiar": 133092,
+   "sha256": "61aeae1a6655b50aaca6757b8f35d40af10e99390a328be5e34312bc77984ad1",
+   "werdykt": "🟢"
+  },
+  "bz:triangle_strategy": {
+   "gra": "Triangle Strategy",
+   "autor": ".niux",
+   "wersja": "2026-09-03 22:38:20",
+   "url": "https://www.mediafire.com/file/c9y07tggifcd0qf/TriangleStrategy-PL-PC-v1.3.zip/file",
+   "sprawdzono": "2026-12-03T12:56:51.939Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TriangleStrategy-PL-PC-v1.3.zip",
+   "rozmiar": 8448471,
+   "sha256": "394d6996d7395874347c5433c560d934f7abd6df762cf026e7ef2fca84ea73f2",
+   "werdykt": "🟢"
+  },
+  "bz:sudeki": {
+   "gra": "Sudeki",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-05 14:40:51",
+   "url": "https://drive.google.com/file/d/1j0gXPrNwsUHP5FjGa9S9ZZX3L19B3Yd6/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:57:29.245Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Sudeki-spolszczenie-PL-1.0.zip",
+   "rozmiar": 921229,
+   "sha256": "637bd5605a8b8f87365782f554b0fe85bd192c1e4731e77efd725539e5d175f0",
+   "werdykt": "🟢"
+  },
+  "bz:silly_polly_beast": {
+   "gra": "Silly Polly Beast",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-05 14:53:10",
+   "url": "https://drive.google.com/file/d/1per7b2t3tfeFU24sLtOgLQ_gufDfejpF/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:57:39.889Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Silly_Polly_Beast_PL_1.2.zip",
+   "rozmiar": 31668695,
+   "sha256": "c72cf352d6aa2bf59c56d9ebc8613d3208cb188b3c8768230c6a74fe335b2197",
+   "werdykt": "🟢"
+  },
+  "bz:divinum": {
+   "gra": "Divinum",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-31 20:24:27",
+   "url": "https://drive.google.com/file/d/1SCrf1RN0LqIegOI30h6rSbtgfbfhpCwZ/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:59:29.396Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Divinum_PL_v1.2_gra_1.0.3c.zip",
+   "rozmiar": 101426897,
+   "sha256": "501412dcf7f063ac940740f297f7eb518dc580bb218578362aafcec4a6ffc0b0",
+   "werdykt": "🟢"
   }
  }
 }
