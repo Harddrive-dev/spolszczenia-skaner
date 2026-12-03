@@ -23205,6 +23205,268 @@
    "rozmiar": 101426897,
    "sha256": "501412dcf7f063ac940740f297f7eb518dc580bb218578362aafcec4a6ffc0b0",
    "werdykt": "🟢"
+  },
+  "bz:norco": {
+   "gra": "NORCO",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-05 14:54:27",
+   "url": "https://drive.google.com/file/d/1FqjsSsrg6WGPBy1K-FqQzKlub1aaZcPo/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:01:53.168Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NORCO_BazarowePL_v1.0.0-gra22763880-alt.zip",
+   "rozmiar": 2692195,
+   "sha256": "927ecd7e5b0aff3621df13ae951a53a26e1248c07c13629d26f39aa368843799",
+   "werdykt": "🟢"
+  },
+  "bz:death_s_door": {
+   "gra": "Death's Door",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-27 22:52:55",
+   "url": "https://drive.google.com/file/d/1C3MvGlpWznnsN_6IK8qhe1hWH5JUsi3P/view?usp=drive_link",
+   "sprawdzono": "2026-12-03T13:02:06.828Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "DeathsDoor_PL.zip",
+   "rozmiar": 2778219,
+   "sha256": "72233dd9784241a3dcd43ad75c2c645b51f79e924b7714425f84694890e452ad",
+   "werdykt": "🟢"
+  },
+  "bz:tactics_ogre_reborn": {
+   "gra": "Tactics Ogre: Reborn",
+   "autor": ".niux",
+   "wersja": "2026-08-28 09:23:54",
+   "url": "https://www.mediafire.com/file/0a4mub96vo6hq7g/TacticsOgreReborn_PC-Deck_PL_v0.9.2.zip/file",
+   "sprawdzono": "2026-12-03T13:02:18.735Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "TacticsOgreReborn_PC-Deck_PL_v0.9.2.zip",
+   "rozmiar": 51096177,
+   "sha256": "6b6cb3cb902f9920b41f7712d4145828e6e1e8ed2b89d6ceb4f6f8037ffad52e",
+   "werdykt": "🟢"
+  },
+  "bz:dark_rites_of_arkham": {
+   "gra": "Dark Rites of Arkham",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-27 06:50:19",
+   "url": "https://drive.google.com/file/d/1V3HrWWEjAnEo3ar7wgA7MSmrLSxQ-nvL/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:04:30.347Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Dark_Rites_of_Arkham_BazaroweSpolszczenie_v1.0.zip",
+   "rozmiar": 566888,
+   "sha256": "139cbfb8405d4f8dbe329d999e573414fe4d2434aa44a3ef7b9021dea2b30091",
+   "werdykt": "🟢"
+  },
+  "bz:aliens_fireteam_elite_2": {
+   "gra": "Aliens: Fireteam Elite 2",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-05 14:47:08",
+   "url": "https://drive.google.com/file/d/1w0_IOLiNhOAb3juVGCggIDBgS6RYoRh6/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:04:38.932Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "AFE2_Spolszczenie_v1.0_build24828799.zip",
+   "rozmiar": 3373244,
+   "sha256": "3a5da35f92fd50f58f8f2b857b81c80395e4c3dcf5ede376edefaba35715dfef",
+   "werdykt": "🟢"
+  },
+  "bz:battletech": {
+   "gra": "BATTLETECH",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-09 17:23:21",
+   "url": "https://drive.google.com/file/d/11PJZJNeyjYt3KCeUzkSBSWRBEHJ0dHoK/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:05:03.933Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Battletech_Spolszczenie_v1.7_gra_1.9.1.zip",
+   "rozmiar": 92976362,
+   "sha256": "bfbd63bad2eb35b038e9969a0856459828ab2e7bba13817ac6b17f5455c0cb2b",
+   "werdykt": "🟢"
+  },
+  "bz:maseylia_echoes_of_the_past": {
+   "gra": "Maseylia: Echoes of The Past",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-24 15:59:29",
+   "url": "https://drive.google.com/file/d/1z-2UOE1DRBTrUneVVOtjqplg0Y_5JvHV/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:07:24.531Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (219) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Maseylia_PL_1.0.0.zip",
+   "rozmiar": 36013552,
+   "sha256": "72abed02299a90d50cd18f84cf9822a78a456e12361cd879d8980787044d9df1",
+   "werdykt": "🟢"
+  },
+  "bz:kingdom_hearts_iii": {
+   "gra": "Kingdom Hearts III",
+   "autor": "kofii12345",
+   "wersja": "2026-08-22 16:51:30",
+   "url": "https://www.mediafire.com/folder/fjcahonvzqbgv/Kingdom+Hearts+3",
+   "sprawdzono": "2026-12-03T13:08:48.204Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v4.zip",
+   "rozmiar": 3916678,
+   "sha256": "4b2798bf83808b863765f9bc8ced65ca570ff9f1fc6054e5091303e3e4790067",
+   "werdykt": "🟢"
+  },
+  "bz:999_nine_hours_nine_persons_nine_doors": {
+   "gra": "999: Nine Hours, Nine Persons, Nine Doors",
+   "autor": "kofii12345",
+   "wersja": "2026-08-16 12:46:05",
+   "url": "https://www.mediafire.com/folder/nac239v6fnmts/999",
+   "sprawdzono": "2026-12-03T13:09:07.822Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (nds.zip, pc.zip)",
+   "rozmiar": 2761353,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "nds.zip",
+     "rozmiar": 1357259,
+     "sha256": "e2224e02068d1dd16c06b471cd2e4c013a0eaf3f658f5d67025b6cda70ddffd1"
+    },
+    {
+     "nazwa": "pc.zip",
+     "rozmiar": 1404094,
+     "sha256": "530ef99056fab91486fbed8eff99b3e7bdf47f832888d8e221c8a30faed7ff65"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:resident_evil_hd": {
+   "gra": "Resident Evil HD",
+   "autor": "kofii12345",
+   "wersja": "2026-09-19 09:01:33",
+   "url": "https://www.mediafire.com/folder/3qhng9y5eqxjj/Resident+Evil+HD",
+   "sprawdzono": "2026-12-03T13:09:31.596Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 32460117,
+   "sha256": "86284f4a53e95e88ccb4f48843b41c3d517293bbea9a37004b10869fd568f01c",
+   "werdykt": "🟢"
   }
  }
 }
