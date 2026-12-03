@@ -23467,6 +23467,258 @@
    "rozmiar": 32460117,
    "sha256": "86284f4a53e95e88ccb4f48843b41c3d517293bbea9a37004b10869fd568f01c",
    "werdykt": "🟢"
+  },
+  "bz:ghost_trick": {
+   "gra": "Ghost Trick",
+   "autor": "kofii12345",
+   "wersja": "2026-08-15 16:52:34",
+   "url": "https://www.mediafire.com/folder/ianqkscxy5n6o/Ghost+Trick",
+   "sprawdzono": "2026-12-03T13:11:19.821Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 28105756,
+   "sha256": "d188aaa7ff71aceff82117f974d087ee59f7af4c013b4fcd45499e8abc7e96b9",
+   "werdykt": "🟢"
+  },
+  "bz:static_dread_the_lighthouse": {
+   "gra": "Static Dread: The Lighthouse",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 21:33:28",
+   "url": "https://drive.google.com/file/d/14F71BBMUjXLkty3rCsu7TEDqk-hPhB5N/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:12:15.598Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Static_Dread_Lighthouse_PL_22243634.zip",
+   "rozmiar": 11527815,
+   "sha256": "1678b7da32c7bc0bf32cbbf33fea7ed6e7d132e580c6417e16e385642018decb",
+   "werdykt": "🟢"
+  },
+  "bz:static_dread": {
+   "gra": "Static Dread: The Submarine",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-25 16:02:59",
+   "url": "https://drive.google.com/file/d/1-ems00hJXuXeREDnYuy5CfvKY5Kb8xB9/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:12:58.904Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Static_Dread_PL_v1.0_7135374773439653993.zip",
+   "rozmiar": 6191828,
+   "sha256": "ba6453055fc3d4c0324bb29c7ec88154873997aa46091598e3c1418f1b9b70c8",
+   "werdykt": "🟢"
+  },
+  "bz:duskfade": {
+   "gra": "Duskfade",
+   "autor": ".niux",
+   "wersja": "2026-08-14 14:30:48",
+   "url": "https://www.mediafire.com/file/uv58w7wpohoxgbp/Duskfade_PC-Deck_PL_v1.0.zip/file",
+   "sprawdzono": "2026-12-03T13:13:22.127Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Duskfade_PC-Deck_PL_v1.0.zip",
+   "rozmiar": 1473841,
+   "sha256": "e8a529e254f4d1a8b98f47d6908ddcad2bbf110d1bbd147b526b01ce547d48f7",
+   "werdykt": "🟢"
+  },
+  "bz:gears_tactics": {
+   "gra": "Gears Tactics",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 17:30:15",
+   "url": "https://drive.google.com/file/d/15bH8fy_o_ayA0BgIs6BPIl4tKtylF5so/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:13:36.624Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GearsTactics_PL_korekta_v1.1.zip",
+   "rozmiar": 10801439,
+   "sha256": "dbfc00d287f1acac2b2a15496c3605d241cb1da500337e544c6d1449e802cdf9",
+   "werdykt": "🟢"
+  },
+  "bz:echoes_of_mystralia": {
+   "gra": "Echoes of Mystralia",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 20:34:46",
+   "url": "https://drive.google.com/file/d/12kyzQLA8VzYp3q-oiSG_YhwnDWrZH017/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:14:27.637Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Echoes_PL_24662307.zip",
+   "rozmiar": 420025271,
+   "sha256": "3d86d32cd4c6d197915d2e67aa4ef39e3726a0dd0c197b0d00435623a5b6b175",
+   "werdykt": "🟢"
+  },
+  "bz:rue_valley": {
+   "gra": "Rue Valley",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 22:06:00",
+   "url": "https://drive.google.com/file/d/1x7r8J1UA66Wx31wQCBsqrJMMtKjiIknc/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:17:34.911Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Rue_Valley_PL_21669970-korekta_v2.zip",
+   "rozmiar": 36851628,
+   "sha256": "d5ec28e30619e427c08ebdfd0623e8c2984f6c9a72920de8d4d1589a29e6fbe9",
+   "werdykt": "🟢"
+  },
+  "bz:assemble_with_care": {
+   "gra": "Assemble with Care",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://www.mediafire.com/folder/5nowpsy81taoj/Assemble+with+Care",
+   "sprawdzono": "2026-12-03T13:19:46.653Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 173044,
+   "sha256": "bf97dc87275cb99ac889378d4214b09d74beead679dd416cecf514643de416b3",
+   "werdykt": "🟢"
+  },
+  "bz:professor_layton_and_the_azran_legacy": {
+   "gra": "Professor Layton and the Azran Legacy",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://www.mediafire.com/folder/t52etkk049371/Professor+Layton+and+the+Azran+Legacy",
+   "sprawdzono": "2026-12-03T13:19:54.826Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 151236473,
+   "sha256": "55163342adbaa8382251f4cbf44461ec1da80cda3b2a8cf34d3ba03acae26ed9",
+   "werdykt": "🟢"
+  },
+  "bz:date_everything": {
+   "gra": "Date Everything!",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:18",
+   "url": "https://www.mediafire.com/folder/fwee5sap83fam/Date+Everything",
+   "sprawdzono": "2026-12-03T13:20:38.022Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 16694941,
+   "sha256": "10fb5e7011275b97b9fc970a403843bef49ad38ebad4eefa217eea2205f1f429",
+   "werdykt": "🟢"
   }
  }
 }
