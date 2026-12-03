@@ -19584,6 +19584,328 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:cairn": {
+   "gra": "Cairn",
+   "autor": "kofii12345",
+   "wersja": "2026-11-02 14:31:41",
+   "url": "https://www.mediafire.com/folder/h5ndrjlfjjf4s/Cairn",
+   "sprawdzono": "2026-12-03T11:30:47.997Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Cairn.zip",
+   "rozmiar": 629488,
+   "sha256": "79303874a6d38f355e261db472baf5fe60ef106f00ef5c92908f71447ea4e9bc",
+   "werdykt": "🟢"
+  },
+  "bz:trails_in_the_sky_2nd_chapter": {
+   "gra": "Trails in The Sky 2nd Chapter",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-11-01 10:46:23",
+   "url": "https://drive.google.com/drive/folders/1h7DBMNJpTuINT0DP_bZ9BQZuXoKlMW1b?usp=sharing",
+   "sprawdzono": "2026-12-03T11:30:57.887Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "12 plików (trails_in_the_sky_2nd__pc-steam-x64__g-steam-public-b25721473__pl-PL-t5.0.1-r6.zip, trails_in_the_sky_2nd__pc-steam-x64__g-steam-public-b26290169__pl-PL-t5.0.2-r1.zip, TrailsInTheSky2nd_PL-Switch-gra1.0.3-v5-Atmosphere.zip…)",
+   "rozmiar": 353874491,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "trails_in_the_sky_2nd__pc-steam-x64__g-steam-public-b25721473__pl-PL-t5.0.1-r6.zip",
+     "rozmiar": 37258327,
+     "sha256": "12dbecb022dc25fe9e69d1a87995a759b14f086281bdc6e46ae20e3e2d779b72"
+    },
+    {
+     "nazwa": "trails_in_the_sky_2nd__pc-steam-x64__g-steam-public-b26290169__pl-PL-t5.0.2-r1.zip",
+     "rozmiar": 37269382,
+     "sha256": "bbc8c0c072dbabbfcec4d6ab00f27f10b13833fe03157539288a2ebb99114744"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-gra1.0.3-v5-Atmosphere.zip",
+     "rozmiar": 22834039,
+     "sha256": "bb27e3440612db27f68137f1ea18080a753c4f4301977c9dbe1838d105ff2029"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-gra1.0.3-v5-Eden.zip",
+     "rozmiar": 22473449,
+     "sha256": "2d292c7097755150f82c8ed20d73dbabcfeeaa6522a0a0f0e510030a64f601d5"
+    },
+    {
+     "nazwa": "trails_in_the_sky_2nd__pc-steam-x64__g-steam-public-b25721473__pl-PL-t5.0.1-r3.zip",
+     "rozmiar": 37252178,
+     "sha256": "5c4d885fd66dde6f7653280b3b02dbe99e8348039d701ac6019b179fdae6b1e6"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-gra1.03.2-v3.zip",
+     "rozmiar": 35587783,
+     "sha256": "fbf14270b31967dda6bf5d0d822634006ef3028f1fb296c9c2229f9d7f1de63f"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-gra1.03.2-v4.zip",
+     "rozmiar": 35585917,
+     "sha256": "91f64cf2f3db724a276c89c100596f892fbbd5a0cb0d0dfdb05de184c9f6983d"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-gra1.03.2-v5.zip",
+     "rozmiar": 35587501,
+     "sha256": "d26f9c9752f22a7d3dfce668d2311392e99a7dac361e6ade5641d84d76b5bf26"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-atmosphere-1.0.3-fix5.zip",
+     "rozmiar": 22249889,
+     "sha256": "b0003f4b33dee1e0839b326057b239c08e5927512f67d5b102a6b7739182f94c"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-gra1.0.3-v3-Eden.zip",
+     "rozmiar": 22472338,
+     "sha256": "91c268c5d1ec981da22553dd8201ff5af62f39bb7cd74e6c626c5625249bc039"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-gra1.0.3-v4-Atmosphere.zip",
+     "rozmiar": 22831805,
+     "sha256": "0ce6c1d80e81743d56f4562e7bfbd857a61e34e01cb97fb0497a385e5f4701dd"
+    },
+    {
+     "nazwa": "TrailsInTheSky2nd_PL-Switch-gra1.0.3-v4-Eden.zip",
+     "rozmiar": 22471883,
+     "sha256": "4c4d982218712641052faffe9604d43f870b4e12a6420316892f092f5fc0674f"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:metal_slug_tactics": {
+   "gra": "Metal Slug Tactics",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 16:43:24",
+   "url": "https://e.pcloud.link/publink/show?code=XZAEwX7ZKEvQQfl12786CX7iCb3L8SPJFXfV",
+   "sprawdzono": "2026-12-03T11:34:54.990Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MetalSlugTactics_PL_1.0.1-rc3.zip",
+   "rozmiar": 45882427,
+   "sha256": "9a60bd4cad76f5658ca9bd40708d17f36ff0bcbc51e3dd4d0dca156a933786dc",
+   "werdykt": "🟢"
+  },
+  "bz:roots_of_pacha": {
+   "gra": "Roots of Pacha",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 16:40:47",
+   "url": "https://e.pcloud.link/publink/show?code=XZNtwX7ZRvW4zfM07iJ1t6OqTM0g2yHmjXqy",
+   "sprawdzono": "2026-12-03T11:35:24.961Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "RootsOfPacha_PL_v1.0.2_RC3_Windows.zip",
+   "rozmiar": 1898280,
+   "sha256": "f623a9b7a93ac720527a97e0232798c2af76c355828705dbcad38456191190d9",
+   "werdykt": "🟢"
+  },
+  "bz:bug_fables_the_everlasting_sapling": {
+   "gra": "Bug Fables: The Everlasting Sapling",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 15:43:27",
+   "url": "https://e.pcloud.link/publink/show?code=XZDxwX7ZUofRDMraVJYblQoD8VUM2HDgUFpy",
+   "sprawdzono": "2026-12-03T11:35:30.874Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BugFables_PL_RC3.zip",
+   "rozmiar": 80769228,
+   "sha256": "1f777cc72c72acabc5c34eec41ef5f6bcc18dd72b0488a802c2d6cdeb361ae73",
+   "werdykt": "🟢"
+  },
+  "bz:toem": {
+   "gra": "TOEM",
+   "autor": "bearded1305",
+   "wersja": "2026-10-31 15:24:17",
+   "url": "https://e.pcloud.link/publink/show?code=XZ5PwX7ZRhserx8SlgfzGIj9c6NYjHi0XhMk",
+   "sprawdzono": "2026-12-03T11:36:13.535Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "TOEM_PL_RC7.zip",
+   "rozmiar": 3715725,
+   "sha256": "c4465c013d97a635adcf429c6ec7994d012220acc5497ee4eec39277031e9546",
+   "werdykt": "🟢"
+  },
+  "bz:shin_megami_tensei_persona": {
+   "gra": "Shin Megami Tensei: Persona",
+   "autor": "kofii12345",
+   "wersja": "2026-10-28 13:27:54",
+   "url": "https://www.mediafire.com/folder/56c9a2r9y1rvv/Persona",
+   "sprawdzono": "2026-12-03T11:36:26.871Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 1388068,
+   "sha256": "94e335e4833b4aaaf6793a6b603ea35c32ed750c05c1e09571934e4f169feb66",
+   "werdykt": "🟢"
+  },
+  "bz:professor_layton_and_the_curious_village": {
+   "gra": "Professor Layton and the Curious Village",
+   "autor": "kofii12345",
+   "wersja": "2026-10-27 20:25:55",
+   "url": "https://www.mediafire.com/folder/yx326nwdepbec/Professor+Layton+and+the+Curious+Village",
+   "sprawdzono": "2026-12-03T11:36:34.500Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v8.zip",
+   "rozmiar": 1940711,
+   "sha256": "a7c9b52eab3337e2d5ace17ac9d631c9066a3a559f3f729c8452dc2bdc6fd73d",
+   "werdykt": "🟢"
+  },
+  "bz:beast_of_reincarnation": {
+   "gra": "Beast of Reincarnation",
+   "autor": "kofii12345",
+   "wersja": "2026-10-27 20:16:09",
+   "url": "https://www.mediafire.com/folder/w2sstow1nqopv/Beast+of+Reincarnation",
+   "sprawdzono": "2026-12-03T11:36:43.074Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "napisy-1.1.2.0.zip",
+   "rozmiar": 56935401,
+   "sha256": "4811aa71486fc49f32dfcbd209e344c32f7dd87f58d2a91b32ab373347cf3ccb",
+   "werdykt": "🟢"
+  },
+  "bz:jeanne_d_arc": {
+   "gra": "Jeanne d'Arc",
+   "autor": "kofii12345",
+   "wersja": "2026-10-27 20:08:28",
+   "url": "https://www.mediafire.com/folder/cy8r4hf6k6jno/Jeanne+d'Arc",
+   "sprawdzono": "2026-12-03T11:37:17.729Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Jeanne-dArc.zip",
+   "rozmiar": 3794342,
+   "sha256": "2bb514f103dceae3f75f512cc0e7f19d6a87a17aa2f44d2679f2fbda7a7b9fe6",
+   "werdykt": "🟢"
   }
  }
 }
