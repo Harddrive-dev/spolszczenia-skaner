@@ -15447,9 +15447,9 @@
   "vet:black-desert": {
    "gra": "Black Desert",
    "autor": "Vetix",
-   "wersja": "1.12",
+   "wersja": "1.13",
    "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
-   "sprawdzono": "2026-12-03T10:10:52.115Z",
+   "sprawdzono": "2026-12-03T16:13:37.173Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -15465,9 +15465,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
-   "rozmiar": 36547290,
-   "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b",
+   "plik": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
+   "rozmiar": 36770535,
+   "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda",
    "werdykt": "🟢"
   },
   "vet:blades-of-fire": {
@@ -16204,9 +16204,9 @@
   "vet:eve-online": {
    "gra": "Eve Online",
    "autor": "Vetix",
-   "wersja": "1.4",
+   "wersja": "1.5",
    "url": "https://mega.nz/folder/Gn4z2TRa#4VyaO92tthN9z6M4rSnNEw",
-   "sprawdzono": "2026-12-03T10:35:01.802Z",
+   "sprawdzono": "2026-12-03T16:14:01.651Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16223,9 +16223,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "EVE-Spolszczenie-V1.4_Vetix.zip",
-   "rozmiar": 9481493,
-   "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db",
+   "plik": "EVE-Spolszczenie-V1.5_Vetix.zip",
+   "rozmiar": 9487977,
+   "sha256": "77d0de1098e838481ac84de06997db93d2f2ffad7c8b44ff7e13e156265a9f05",
    "werdykt": "🟢"
   },
   "vet:evil-genius-2-world-domination-2": {
@@ -17266,9 +17266,9 @@
   "vet:melvor-idle-2-a-runescape-adventure": {
    "gra": "Melvor Idle 2: A RuneScape Adventure",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/GuBwiRTA#5mkac0pauZAsicAlFuHpMA",
-   "sprawdzono": "2026-12-03T10:55:44.477Z",
+   "sprawdzono": "2026-12-03T16:15:35.101Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17283,19 +17283,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (MelvorIdle2_V1.0_Vetix_instalator.zip, MelvorIdle2_V1.0_Vetix_do_podmiany.zip)",
-   "rozmiar": 1103260,
+   "plik": "2 plików (MelvorIdle2_V1.1_Vetix_instalator.zip, MelvorIdle2_V1.1_Vetix_do_podmiany.zip)",
+   "rozmiar": 1048406,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "MelvorIdle2_V1.0_Vetix_instalator.zip",
-     "rozmiar": 553509,
-     "sha256": "65c18cd61e58445c73079f39b0a7dcc1aba4d5bacbd796b6b263497a4d30b58d"
+     "nazwa": "MelvorIdle2_V1.1_Vetix_instalator.zip",
+     "rozmiar": 526074,
+     "sha256": "ad6f8bd5048e78ba65203fad139c51e33d5ff34fc1c676cacf6d10a843b9d3e3"
     },
     {
-     "nazwa": "MelvorIdle2_V1.0_Vetix_do_podmiany.zip",
-     "rozmiar": 549751,
-     "sha256": "24ae0f98cbe33e382c684f3fb4380ec7569aa342148993f387eb82889f339b7d"
+     "nazwa": "MelvorIdle2_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 522332,
+     "sha256": "d7d10b590c3b7b2a1d65c913a9590938216493a8b5fe98fa0ff2a84ae8689932"
     }
    ],
    "werdykt": "🟢"
@@ -25824,6 +25824,68 @@
    "plik": "WindowsNoEditor_P.pak",
    "rozmiar": 746089,
    "sha256": "7de43db9ba52fb9afd7890e7899a99859e17d1fb0c9e293d674f53322ff44eb6",
+   "werdykt": "🟢"
+  },
+  "vet:kingdom-eighties": {
+   "gra": "Kingdom Eighties",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/W7YgxChB#rglW4YlBbQHmWoeC-FBM0w",
+   "sprawdzono": "2026-12-03T16:14:09.941Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (KingdomEighties_V1.0_Vetix_do_podmiany.zip, KingdomEighties_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 98193879,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KingdomEighties_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 39218948,
+     "sha256": "3613d82bf9de059cdc58f08b5dde7fe272bff71cb66c3043c1cb2d99cce8da7c"
+    },
+    {
+     "nazwa": "KingdomEighties_V1.0_Vetix_instalator.zip",
+     "rozmiar": 58974931,
+     "sha256": "4923e5f83c170173b0041352fc1ab9d49c52706d32d964c0dea4625d34e5035b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:enigma_of_fear": {
+   "gra": "Enigma of Fear",
+   "autor": "bearded1305",
+   "wersja": "2026-12-03 09:58:55",
+   "url": "https://mega.nz/file/gAIm0b4R#vc1SWkoSTp_-4-rLzkFdY20uGgqJu6842R32lzE_ihk",
+   "sprawdzono": "2026-12-03T16:15:40.660Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Enigma_of_Fear_PL_v1.0.0.zip",
+   "rozmiar": 178184063,
+   "sha256": "d1f171a4137fe961cd61e79be6ac6ebc5712a5d32d0e43d399d40eb7874a4b2e",
    "werdykt": "🟢"
   }
  }
