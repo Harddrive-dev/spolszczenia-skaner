@@ -26705,6 +26705,316 @@
    "rozmiar": 1760822,
    "sha256": "55af689e3a6454e57430bda906a3005478b6fe58a5e3c36862bc9ada9dddb336",
    "werdykt": "🟢"
+  },
+  "bz:ninja_gaiden_ragebound": {
+   "gra": "Ninja Gaiden - Ragebound",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://mega.nz/folder/LFFVWKLQ#eNrcNa4aBjXGXZSdyKeLTA",
+   "sprawdzono": "2026-12-03T19:32:00.746Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (steam-gog/spolszczenie.rar, plikigog/translations_compiled.json, plikigog/plikigog.rar…)",
+   "rozmiar": 30694133,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "steam-gog/spolszczenie.rar",
+     "rozmiar": 14791782,
+     "sha256": "2d6091c3f4d770c83d1a7661a3ba3fe85bdf4d7c7b98dd0bef469ca492610e45"
+    },
+    {
+     "nazwa": "plikigog/translations_compiled.json",
+     "rozmiar": 358927,
+     "sha256": "d04d68d0e38d1aee512d832b5180d448ee276765171775e08073e22cb038c1f1"
+    },
+    {
+     "nazwa": "plikigog/plikigog.rar",
+     "rozmiar": 761232,
+     "sha256": "590c206f554f366376157ab279ea54912006ad8098bd959d90f48f36262a1a87"
+    },
+    {
+     "nazwa": "gamepass/spolszczenie.rar",
+     "rozmiar": 14782192,
+     "sha256": "81f5ef607e9383f9530e99cef0f459bfc6789d2974c56fd036475900fb7385e8"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:marvel_s_iron_man_vr": {
+   "gra": "Marvel's Iron Man VR",
+   "autor": "kofii12345",
+   "wersja": "2026-01-27 17:26:45",
+   "url": "https://mega.nz/folder/DdkHkIJA#bgZh4ZuELbu59YNoDy7YcA",
+   "sprawdzono": "2026-12-03T19:32:14.267Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (Audio_en-US.obb, v1/spolszczenie_napisy.rar, v2/spolszczenie_napisy.rar)",
+   "rozmiar": 815827588,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Audio_en-US.obb",
+     "rozmiar": 757454930,
+     "sha256": "3df9e79e9f5b960d1c73effb40e06f9f4a53f09bf069fd297e4cf18a17385a28"
+    },
+    {
+     "nazwa": "v1/spolszczenie_napisy.rar",
+     "rozmiar": 29186597,
+     "sha256": "c020ccd12c2d2ee915f0a2546aa5d26a6c588d8b69cf315de07b4152416a74da"
+    },
+    {
+     "nazwa": "v2/spolszczenie_napisy.rar",
+     "rozmiar": 29186061,
+     "sha256": "2b95431ca78a545ce8fedef283a0bd6764717fb6f38e249066c4c05467c4522e"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:this_bed_we_made": {
+   "gra": "This Bed We Made",
+   "autor": "kofii12345",
+   "wersja": "2026-01-23 17:21:43",
+   "url": "https://mega.nz/folder/WNsAER4J#O0TViMFshR18EFKyzQa_rw",
+   "sprawdzono": "2026-12-03T19:33:40.375Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_P.pak",
+   "rozmiar": 2412494,
+   "sha256": "e9a6601533d6dddd6394b63c79efbb532a56268c32771d6e4c749f9e5d66ae28",
+   "werdykt": "🟢"
+  },
+  "bz:still_wakes_the_deep": {
+   "gra": "Still Wakes the Deep",
+   "autor": "kofii12345",
+   "wersja": "2026-01-23 17:11:05",
+   "url": "https://mega.nz/file/XYsh3ZQZ#PbtzvJjCBe6WFrJaX3wYifUbwN7vq7so5pWsLXHr5LQ",
+   "sprawdzono": "2026-12-03T19:33:45.152Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Habitat-Windows_P.pak",
+   "rozmiar": 1214148,
+   "sha256": "ddfecaaa3a927e6a8f0f24597bfb614203c20c95a70337845b6e137636244ed6",
+   "werdykt": "🟢"
+  },
+  "bz:killer_frequency": {
+   "gra": "Killer Frequency",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://mega.nz/folder/6EtWEKDT#lphsub2bwrxa3wV1fcztPg",
+   "sprawdzono": "2026-12-03T19:33:48.838Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (pc/localization-string-tables-english(en)_assets_all_fac3c2d0e1a3abbc2b91aa7aeacf659d.bundle, quest/localization-string-tables-english(en)_assets_all_b1929c02664125b029a9fbfba398eac7.bundle)",
+   "rozmiar": 543528,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc/localization-string-tables-english(en)_assets_all_fac3c2d0e1a3abbc2b91aa7aeacf659d.bundle",
+     "rozmiar": 271773,
+     "sha256": "ff8dd835e72db17e307ddaf85ae6b7144fece130033b4c59808e5db54e0c85a3"
+    },
+    {
+     "nazwa": "quest/localization-string-tables-english(en)_assets_all_b1929c02664125b029a9fbfba398eac7.bundle",
+     "rozmiar": 271755,
+     "sha256": "df2b8ee06bd877f7be9e277097de5cbd2d1d2af8d6687ef777281be731e9b2bb"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:7th_guest_vr": {
+   "gra": "7th Guest VR",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://mega.nz/folder/rZk31KoR#qfgC3iDUoXX7It4vnDKGUA",
+   "sprawdzono": "2026-12-03T19:33:54.173Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (Windows/SigBypasser_v1.1-1416-1-1-0-1763833513.zip, Windows/SPOLSZCZENIE_2026-01-18-09-56_P.pak, Quest/overflow2.66.com.VertigoGames.The7thGuestVR.obb)",
+   "rozmiar": 644723,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Windows/SigBypasser_v1.1-1416-1-1-0-1763833513.zip",
+     "rozmiar": 264623,
+     "sha256": "92d79619dc96d8193b1162104b6c13d799443e82073c03d82fc60eb57d5204f9"
+    },
+    {
+     "nazwa": "Windows/SPOLSZCZENIE_2026-01-18-09-56_P.pak",
+     "rozmiar": 189697,
+     "sha256": "5e5f5b7ee816d066848fe240437b694010de549b96d90c46db3a9308939f6f5c"
+    },
+    {
+     "nazwa": "Quest/overflow2.66.com.VertigoGames.The7thGuestVR.obb",
+     "rozmiar": 190403,
+     "sha256": "7f1152fe75b64beb9877827133bec217a7742c2002bcbb7330586ad3b96defe9"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:medal_of_honor_above_and_beyond": {
+   "gra": "Medal of Honor: Above and Beyond",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/file/OV0WwAxA#iHnOY-u7F5Lwb07qa3Fkq1ICXNkK6WH6uWvO3nRU-m4",
+   "sprawdzono": "2026-12-03T19:34:01.270Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch.20.12297.com.Virtuos.R6DLM.obb",
+   "rozmiar": 1265969,
+   "sha256": "8e02fd1b52acb5326fb3b1cd1d4da8b8df924718915ac98e8ba5d08105330f96",
+   "werdykt": "🟢"
+  },
+  "bz:the_walking_dead_saints_sinners": {
+   "gra": "The Walking Dead Saints & Sinners",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://mega.nz/file/7RsE0DhY#sCFe6FMWUNef4rIszrMXVxc1qfDAAGR0ZWTDPZKb4aI",
+   "sprawdzono": "2026-12-03T19:34:06.237Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v3.rar",
+   "rozmiar": 845915,
+   "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909",
+   "werdykt": "🟢"
+  },
+  "bz:the_walking_dead_saints_sinners_chapter_2_retribution": {
+   "gra": "The Walking Dead: Saints & Sinners - Chapter 2: Retribution",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://mega.nz/file/XZ9mlDqJ#3IWtZwxBGV3WXRe2mLm8R7w25X4bpYTm8E9-JjuQ-c0",
+   "sprawdzono": "2026-12-03T19:34:11.984Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v3.rar",
+   "rozmiar": 665281,
+   "sha256": "8dc01ae71c60faf77f196e781fb3175c6e6859b053254e3af565cf28f85930f5",
+   "werdykt": "🟢"
+  },
+  "bz:red_matter_2": {
+   "gra": "Red Matter 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/LMFzBBCb#Bs7i71-pvqMN28C_ItzADw",
+   "sprawdzono": "2026-12-03T19:34:15.619Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (overflow2.com.VerticalRobot.RedMatter2.obb, PC_POLSKA_CZCIONKA.rar)",
+   "rozmiar": 3552800,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "overflow2.com.VerticalRobot.RedMatter2.obb",
+     "rozmiar": 3389165,
+     "sha256": "32d10186712c3ebb1f25402310d24be10705f527aca81cc5a9a9bcdc42c03c0f"
+    },
+    {
+     "nazwa": "PC_POLSKA_CZCIONKA.rar",
+     "rozmiar": 163635,
+     "sha256": "3478ce882b6c4a67b6cb038a08da5cc89913efe5485331bdf8e6f9b1354e010d"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
