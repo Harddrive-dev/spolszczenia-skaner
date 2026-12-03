@@ -17847,6 +17847,300 @@
    "rozmiar": 47519934,
    "sha256": "66b4e96705f293539f32a63c6459af2c4661606dd5932f7c5d526c5e6b026d14",
    "werdykt": "🟢"
+  },
+  "vet:soulcalibur-vi": {
+   "gra": "SOULCALIBUR VI",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/u7Zm3Tpa#GmBr64h7rTuN2hb-l_Wcbg",
+   "sprawdzono": "2026-12-03T11:04:21.898Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (SOULCALIBUR_VI_SPOLSZCZENIE_do_podmiany.zip, SOULCALIBUR_VI_SPOLSZCZENIE_INSTALATOR.zip)",
+   "rozmiar": 4110738,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SOULCALIBUR_VI_SPOLSZCZENIE_do_podmiany.zip",
+     "rozmiar": 2054528,
+     "sha256": "0bcef5fbc30112e20d92762975149bbf69ab2fdc97f80348dd92fce1f52fc9ec"
+    },
+    {
+     "nazwa": "SOULCALIBUR_VI_SPOLSZCZENIE_INSTALATOR.zip",
+     "rozmiar": 2056210,
+     "sha256": "29b4b55bf6548f1b0c575b9fd5cb5015baea05dd2c6815eece8285b5c9bf6a90"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:shenmue-i-ii-2": {
+   "gra": "Shenmue I & II",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/i2RzAT7J#e3WocViSMLII47Gm3aV5Dw",
+   "sprawdzono": "2026-12-03T11:04:29.106Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "shenmue_1_i_2_spolszczenie_v1.1.zip",
+   "rozmiar": 11922301,
+   "sha256": "9fd6e41030d3e1825fa325ce4d88a5fe59cfc341efc2c8e90f936cbe70c3cf2c",
+   "werdykt": "🟢"
+  },
+  "vet:shenmue-iii": {
+   "gra": "Shenmue III",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/j6ghBYJb#QHLu778PnLM0iBh29xAsOw",
+   "sprawdzono": "2026-12-03T11:04:45.777Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Shenmue3_Spolszczenie_V1.0_Vetix&Pavlik.zip",
+   "rozmiar": 64804775,
+   "sha256": "be82df81811e93a2df52dbac2a946b74ea33c1bd50d4ca178d8252a466f2dd7d",
+   "werdykt": "🟢"
+  },
+  "vet:soulstice": {
+   "gra": "Soulstice",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/O7xEAYJD#-4igFrUOL6fCVXkXlrQshw",
+   "sprawdzono": "2026-12-03T11:05:24.212Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (Soulstice_SPOLSZCZENIE_V1.1_Vetix.zip, Soulstice_SPOLSZCZENIE_V1.1_Vetix_do_podmiany.zip)",
+   "rozmiar": 529189,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Soulstice_SPOLSZCZENIE_V1.1_Vetix.zip",
+     "rozmiar": 266896,
+     "sha256": "041ea8ea3cb0308da3123285332d34c60a8f1e2033e47e5aef616f64dd2ef991"
+    },
+    {
+     "nazwa": "Soulstice_SPOLSZCZENIE_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 262293,
+     "sha256": "4ee234b1adcaf5601790b57bdb8c6662511f52e0baafd8048e035e4d7ac5d3f6"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:space-hulk-deathwing-enhanced-edition": {
+   "gra": "Space Hulk: Deathwing Enhanced Edition",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/fjZA2B5D#_7t0cq9JkCxPvJQxcYNxOw",
+   "sprawdzono": "2026-12-03T11:05:29.403Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SpaceHulk_Deathwing_EE_V1.1_Vetix.zip",
+   "rozmiar": 317066,
+   "sha256": "2abf26cce8edda1ef11ca2537312e430937dc7e8464dbd20d37efcc6c7aa2387",
+   "werdykt": "🟢"
+  },
+  "vet:starsector": {
+   "gra": "Starsector",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
+   "sprawdzono": "2026-12-03T11:05:33.549Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "prosi o uprawnienia administratora",
+     "rozpakowuje archiwum",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
+     "program Java w paczce: starfarer.api.jar (sprawdza go ClamAV)"
+    ]
+   },
+   "plik": "2 plików (Starsector_V1.1_Vetix_instalator.zip, Starsector_V1.1_Vetix_do_podmiany.zip)",
+   "rozmiar": 36418739,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Starsector_V1.1_Vetix_instalator.zip",
+     "rozmiar": 20104150,
+     "sha256": "a33e78af9b838c276a37d2d135573d97fb7023d178acf88c259b0e70bef2dfce"
+    },
+    {
+     "nazwa": "Starsector_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 16314589,
+     "sha256": "cfdbcb1bb33e2a5b0bb0e5e98aa36aa381059224b1ba2119acc0acb607f35b6b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:stranger-of-paradise-final-fantasy-origin": {
+   "gra": "Stranger Of Paradise Final Fantasy Origin",
+   "autor": "Vetix",
+   "wersja": "1.4",
+   "url": "https://mega.nz/folder/f3BxRR6R#TinSgwKHuvm5XCNdYXY5EA",
+   "sprawdzono": "2026-12-03T11:06:49.788Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-SoP-FFO-V1.4_Vetix.zip",
+   "rozmiar": 15546114,
+   "sha256": "02ec1958d4fbbdea262509b264c3d7b4f9564c89e9958988ab5555063bb5f09b",
+   "werdykt": "🟢"
+  },
+  "vet:stygian-outer-gods": {
+   "gra": "Stygian Outer Gods",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/6nYBgaKL#nP0KOjiH9jQfSEnN3aXBeQ",
+   "sprawdzono": "2026-12-03T11:07:01.379Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "prosi o uprawnienia administratora"
+    ]
+   },
+   "plik": "StygianOuterGods_V1.0_Vetix.zip",
+   "rozmiar": 17663549,
+   "sha256": "a83052d54aa75f6136dcb5e968633827d87582b492f00998204df235fb3b6011",
+   "werdykt": "🟢"
+  },
+  "vet:tcg-card-shop-simulator": {
+   "gra": "TCG Card Shop Simulator",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DiBGWTSC#ZXCxW9p1M-4OfOamkvn6BQ",
+   "sprawdzono": "2026-12-03T11:07:15.416Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TCGCardShopSimulator_V1.0_Vetix.zip",
+   "rozmiar": 55191292,
+   "sha256": "eb4884a707ea0cd2b4eb0adbd5fad5994b25715e280254d35e96aae99155ec77",
+   "werdykt": "🟢"
+  },
+  "vet:terrible-lizards": {
+   "gra": "Terrible Lizards",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/X6AwGYzL#bNqO7jHD0hjtM4lH5LSLag",
+   "sprawdzono": "2026-12-03T11:07:48.364Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (TerribleLizards_V1.0_Vetix+Lisa_do_podmiany.zip, TerribleLizards_V1.0_Vetix+Lisa_instalator.zip)",
+   "rozmiar": 39508801,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "TerribleLizards_V1.0_Vetix+Lisa_do_podmiany.zip",
+     "rozmiar": 19752532,
+     "sha256": "39d4ab458ae2971d158d32bdd7efc7af393080fc965ec869767149a75dbbce6b"
+    },
+    {
+     "nazwa": "TerribleLizards_V1.0_Vetix+Lisa_instalator.zip",
+     "rozmiar": 19756269,
+     "sha256": "8dacab058fbbd20e6072670e4a118404e9a1ae37e8c9ac940dd3ac7392800a76"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
