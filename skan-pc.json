@@ -27015,6 +27015,46 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:red_matter": {
+   "gra": "Red Matter",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/rYESiYyR#BQPkhQcbQksnKl9AK-_0hg",
+   "sprawdzono": "2026-12-03T19:34:25.698Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (patch.0.com.VerticalRobot.RedMatter.obb, PC_POLSKA_CZCIONKA.rar, PC_ALL_IN_ONE/hypnos-WindowsNoEditor_P.pak)",
+   "rozmiar": 9542431,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "patch.0.com.VerticalRobot.RedMatter.obb",
+     "rozmiar": 3317456,
+     "sha256": "da87801a6aa2ae7bc893585691573e0a3865ba036ccbfa95e41d51fdd26a2da3"
+    },
+    {
+     "nazwa": "PC_POLSKA_CZCIONKA.rar",
+     "rozmiar": 163635,
+     "sha256": "3478ce882b6c4a67b6cb038a08da5cc89913efe5485331bdf8e6f9b1354e010d"
+    },
+    {
+     "nazwa": "PC_ALL_IN_ONE/hypnos-WindowsNoEditor_P.pak",
+     "rozmiar": 6061340,
+     "sha256": "78d44461e1dcfa1c1997c397c9ffd6b5f0a40e4f4f91b7857882b68fb91fd730"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
