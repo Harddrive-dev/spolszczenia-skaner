@@ -18400,6 +18400,297 @@
    "rozmiar": 3788216,
    "sha256": "4a22162098bd008b821bfab5b67e0ea618d95ff58d09e913d9e4cccb461ddc52",
    "werdykt": "🟢"
+  },
+  "vet:the-thing-that-happened": {
+   "gra": "The Thing That Happened",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/jzJVCa7S#Kw3Vg7owhV7CCM13vPacxA",
+   "sprawdzono": "2026-12-03T11:11:45.517Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (TheThingThatHappened_V1.1_Vetix_do_podmiany.zip, TheThingThatHappened_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 2133288,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "TheThingThatHappened_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 1064721,
+     "sha256": "13d0ec79f80842ca635c3cefd51cda12eeafa0546b8950e7161927db8d311c6d"
+    },
+    {
+     "nazwa": "TheThingThatHappened_V1.1_Vetix_instalator.zip",
+     "rozmiar": 1068567,
+     "sha256": "16799be7b541fc6cd8e82173c38c083407c900ad5bfdb6d5461f04ef725f6dd5"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:the-witch-s-bakery": {
+   "gra": "The Witch's Bakery",
+   "autor": "Misstgun",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/jvoHTAbY#7YeziStUweV4esBspXorog",
+   "sprawdzono": "2026-12-03T11:11:51.788Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TheWitchsBakery_Spolszczenie 1.2.zip",
+   "rozmiar": 24387209,
+   "sha256": "4ba30b97ebec44789a123bdab4aab77e748193d31b810726f4383cf5a4d8dc5b",
+   "werdykt": "🟢"
+  },
+  "vet:unknown-9-awakening": {
+   "gra": "Unknown 9: Awakening",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/izJHEZqA#z0idwjKJFLEeFo1K5OR40g",
+   "sprawdzono": "2026-12-03T11:12:09.629Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (VetSpolszczenia_v1.0.zip, VetSpolszczenia_v1.0_do-podmiany.zip)",
+   "rozmiar": 3118352,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "VetSpolszczenia_v1.0.zip",
+     "rozmiar": 1915409,
+     "sha256": "2a8dabeee883b21a96067b9eb7a64422eecc1a03f6d9ed3402e7a7e98d5633d2"
+    },
+    {
+     "nazwa": "VetSpolszczenia_v1.0_do-podmiany.zip",
+     "rozmiar": 1202943,
+     "sha256": "649d7dd13522d346059655b4724f3c73992cae845d263345dd292763a14f1e41"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:wildfrost": {
+   "gra": "Wildfrost",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/XzAnxLzZ#5pvzlsg0jBnGfv00SKLV5g",
+   "sprawdzono": "2026-12-03T11:12:16.870Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "3 plików (Across the Obelisk/AcrossTheObelisk_V1.0_Vetix.zip, Wildfrost/Spolszczenie_Wildfrost_V1.0_Vetix.zip, Wildfrost/Spolszczenie_Wildfrost_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 284982393,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Across the Obelisk/AcrossTheObelisk_V1.0_Vetix.zip",
+     "rozmiar": 15021374,
+     "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f"
+    },
+    {
+     "nazwa": "Wildfrost/Spolszczenie_Wildfrost_V1.0_Vetix.zip",
+     "rozmiar": 35261083,
+     "sha256": "0d13c09420dd2f797565ff9ccf3428aa517c90d05d204509cc22467213dae3eb"
+    },
+    {
+     "nazwa": "Wildfrost/Spolszczenie_Wildfrost_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 234699936,
+     "sha256": "576afec4f012baac34d030ffebfadd37aa6c14b68aa588aaa3b692f8e94e8ff5"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:yooka-replaylee": {
+   "gra": "Yooka-Replaylee",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/f6ZzyZBS#cT0431PovL5tBr2DxZoXOw",
+   "sprawdzono": "2026-12-03T11:13:02.822Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Yooka-Replaylee_V1.1_Vetix&Lisa.zip",
+   "rozmiar": 3925556,
+   "sha256": "545529ffb0d8e4b6a41833f715fd8f526618d707a384c383f7e4197932ebc881",
+   "werdykt": "🟢"
+  },
+  "vet:you-know-the-drill": {
+   "gra": "You Know The Drill",
+   "autor": "Misstgun",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/DipEmACZ#d7V2dlVHJN7ENhiMOQPXeQ",
+   "sprawdzono": "2026-12-03T11:13:09.301Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "You_Know_The_Drill_Spolszczenie_V1.2_Misstgun.zip",
+   "rozmiar": 41409,
+   "sha256": "29df5a61477c7a4695dd0b74d985a8dabc538479b74426d874cd2a0bf0a23e74",
+   "werdykt": "🟢"
+  },
+  "vet:zoria-age-of-shattering": {
+   "gra": "Zoria: Age of Shattering",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/WuxmAKYR#Upsik8MTJhaTD80Yc8Rj8Q",
+   "sprawdzono": "2026-12-03T11:13:13.344Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Zoria-Spolszczenie-PL-1.1-Vetix.zip",
+   "rozmiar": 1321470,
+   "sha256": "8496532d23974b6ce0fcb20ead068ed758f4d8252726a5ded21b7845b4b9c5d8",
+   "werdykt": "🟢"
+  },
+  "vet:over-the-hill": {
+   "gra": "over the hill",
+   "autor": "Misstgun",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/3uRU3TyS#opKaj5XZgLBi_ayQUE3VwA",
+   "sprawdzono": "2026-12-03T11:13:19.813Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "OverTheHill_Spolszczenie_V1.1_Misstgun&Lisa_&,Magic4.zip",
+   "rozmiar": 123837323,
+   "sha256": "4b82ad49a1c6f667b7fa44e3aa178d8a9a4dd5e6aa35dd18bf21bd5286736fbf",
+   "werdykt": "🟢"
+  },
+  "vet:fable-anniversary": {
+   "gra": "Fable Anniversary",
+   "autor": "Vetix",
+   "wersja": "1.7",
+   "url": "https://mega.nz/folder/TmpiBAYR#d0lIgCcXzz0AiJt9egkauQ",
+   "sprawdzono": "2026-12-03T11:13:36.262Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Fable_Anniversary_PL_v1.7.zip",
+   "rozmiar": 2890307,
+   "sha256": "a9a81d090046c584b321918f73296485f7d128b13e140766ad1e1434624351e0",
+   "werdykt": "🟢"
+  },
+  "vet:trails-in-the-sky-1st-chapter": {
+   "gra": "Trails in the sky 1st chapter",
+   "autor": "Vetix",
+   "wersja": "1.3",
+   "url": "https://mega.nz/folder/j3ZlVAhJ#5ix6IMxvf45R6on8Zk9bfg",
+   "sprawdzono": "2026-12-03T11:13:41.785Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Instalator Spolszczenie_TutS_v1.3_Vetix.zip, Do Podmiany Spolszczenie_TitS_v1.3_Vetix.zip)",
+   "rozmiar": 173145535,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Instalator Spolszczenie_TutS_v1.3_Vetix.zip",
+     "rozmiar": 87633637,
+     "sha256": "54916fe4ffc2364dfc664d3991d1299b6d1946f6d3bbf752f64abbe8a4775d76"
+    },
+    {
+     "nazwa": "Do Podmiany Spolszczenie_TitS_v1.3_Vetix.zip",
+     "rozmiar": 85511898,
+     "sha256": "3a1b6fea010d275c3285b2ab86f349dff2ccbab40c705fb2c6e85c8e5c0e81c7"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
