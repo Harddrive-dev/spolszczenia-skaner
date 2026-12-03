@@ -195,7 +195,7 @@ var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start�
  duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
  nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
  uwagi:"Pliki, w których antywirus albo nasz czujnik coś znalazł. 🔴 = na stronie „Pobierz” jest wstrzymane.",
- kopia:"Spolszczenia, które już są w kopii.",blad:"Inne błędy – program spróbuje jeszcze raz przy następnym uruchomieniu (albo kliknij „Spróbuj”).","":"Wszystko z katalogu, VetSpolszczenia i Bazarowych."};
+ kopia:"Spolszczenia, które już są w kopii.",blad:"Inne błędy – program spróbuje jeszcze raz przy następnym uruchomieniu (albo kliknij „Spróbuj”). Pliki z Mega zatrzymane przez limit transferu są w „Czeka” – program próbuje co godzinę.","":"Wszystko z katalogu, VetSpolszczenia i Bazarowych."};
 function narz(k,t,o){$(k).className="kr "+(o.stan||"");$(t).textContent=o.opis||""}
 function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   $("wer").textContent="wersja "+s.wersja;

@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.0 (2.12.2026)";
+const WERSJA = "1.2.1 (3.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -112,6 +112,11 @@ async function wczytajListe() {
 // duze = ponad 1 GB (czeka na zgodę); nie_dziala = martwy link; blad = inny błąd (program spróbuje jeszcze raz przy następnym starcie)
 const BLAD_RECZNE = /strona bez linku|captcha|logowania|HTTP 403|obrazek|zamiast pliku|nie da się pobrać pliku|link Mega bez klucza/i;
 const BLAD_DUZE = /za duży|za dużo danych/i;
+// (1.2.1) Mega daje za darmo tylko kilka GB na kilka godzin (błąd 509). Taki plik nie idzie do „Błędów” – czeka, a program sam próbuje co godzinę.
+const BLAD_LIMIT = /HTTP 509|over ?quota|bandwidth limit|limit transferu/i;
+const LIMIT_PRZERWA = 60 * 60000;
+const zMega = p => /^https?:\/\/(www\.)?mega(\.co)?\.nz\//i.test(p.link || "");
+const wstrzymany = p => Date.now() < (ST.megaDo || 0) && (zMega(p) || BLAD_LIMIT.test(ST.kopia.proby[p.klucz]?.blad || ""));
 const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|ERROR: Download failed for|plik usunięty|File not found|ENOTFOUND|zły adres/i;   // (2.12) „chunk download failed” (megatools, certyfikat) to nie martwy link
 function wersjaWKopii(p) {
   const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
@@ -138,6 +143,7 @@ function stan(p) {
     if (BLAD_DUZE.test(pr.blad)) return "duze";
     if (BLAD_RECZNE.test(pr.blad)) return "reczne";
     if (BLAD_MARTWY.test(pr.blad)) return "nie_dziala";
+    if (BLAD_LIMIT.test(pr.blad)) return "czeka";               // (1.2.1) limit transferu Mega – próbujemy znowu co godzinę (patrz wstrzymany())
     return ST.sesja.has(p.klucz) ? "blad" : "czeka";            // inny błąd – jedna próba na uruchomienie programu
   }
   if (p.tylkoRecznie) return "reczne";
@@ -362,7 +368,7 @@ function nastepny() {
     const p = ST.lista.find(x => x.klucz === ST.pilne[0]); ST.pilne.shift();
     if (p && stan(p) !== "kopia" && stan(p) !== "praca") return p;
   }
-  return ST.lista.find(p => stan(p) === "czeka");
+  return ST.lista.find(p => stan(p) === "czeka" && !wstrzymany(p));
 }
 async function praca() {
   if (ST.dziala) return; if (!folderKopii()) { log("Najpierw wybierz folder kopii.", "uw"); return; }
@@ -371,8 +377,22 @@ async function praca() {
     for (;;) {
       if (ST.stop) break;
       if (wolneMiejsce() < 3 * GB) { log("Na dysku z kopią zostało mniej niż 3 GB – zatrzymuję. Zwolnij miejsce albo wybierz inny dysk.", "zl"); break; }
-      const p = nastepny(); if (!p) { log("Gotowe – wszystko, co dało się pobrać automatycznie, jest w kopii. Reszta czeka na liście „Do pobrania ręcznie” i „Duże pliki”.", "ok"); break; }
+      const p = nastepny();
+      if (!p) {
+        const naLimit = ST.lista.filter(x => stan(x) === "czeka" && wstrzymany(x)).length;
+        if (!naLimit) { log("Gotowe – wszystko, co dało się pobrać automatycznie, jest w kopii. Reszta czeka na liście „Do pobrania ręcznie” i „Duże pliki”.", "ok"); break; }
+        // (1.2.1) zostały tylko pliki z Mega – czekamy na odnowienie limitu (bez zamykania programu)
+        log(`Reszta gotowa. ${naLimit} ${naLimit === 1 ? "plik czeka" : "plików czeka"} na limit Mega – następna próba o ${new Date(ST.megaDo).toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit" })}. Program może zostać włączony (⏸ Zatrzymaj przerywa czekanie).`, "uw");
+        await wyslijWyniki();
+        while (!ST.stop && Date.now() < ST.megaDo && !ST.pilne.length) await spij(5000);
+        if (!ST.stop && !ST.pilne.length) log("Limit Mega mógł się odnowić – próbuję ponownie.");
+        continue;
+      }
       await zrobJeden(p);
+      if (BLAD_LIMIT.test(ST.kopia.proby[p.klucz]?.blad || "") && !(Date.now() < (ST.megaDo || 0))) {
+        ST.megaDo = Date.now() + LIMIT_PRZERWA;
+        log("Mega: wyczerpany darmowy limit transferu (błąd 509). Pliki z Mega odkładam na godzinę, reszta idzie dalej.", "uw");
+      }
       if (ST.doWyslania >= 10 || Date.now() - ST.ostatnieWyslanie > 10 * 60000) await wyslijWyniki();
       await spij(3000);                                         // grzecznie dla serwerów autorów
     }

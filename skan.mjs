@@ -360,7 +360,7 @@ function siedem() { for (const k of ["7zz", "7z"]) { try { execFileSync(k, ["i"]
 const SZ = siedem();
 function zawartosc(plik) {
   if (SZ) {
-    const out = execFileSync(SZ, ["l", "-slt", "-p-", ...(process.platform === "win32" ? ["-sccUTF-8"] : []), plik], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 120000 }).replace(/\r/g, "");   // Windows: \r\n
+    const out = execFileSync(SZ, ["l", "-slt", "-p-", ...(process.platform === "win32" ? ["-sccUTF-8"] : []), plik], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 120000, stdio: ["ignore", "pipe", "pipe"] }).replace(/\r/g, "");   // Windows: \r\n; stderr do nas, nie na konsolę (3.12 – „Cannot open the file as archive” przy .exe/.ips)
     const wpisy = out.split(/\n\n/).map(b => Object.fromEntries(b.split("\n").map(l => l.split(" = ")).filter(x => x.length === 2)))
       .filter(w => w.Path && w.Size !== undefined && w.Folder !== "+");
     return wpisy.slice(1).map(w => ({ nazwa: w.Path, rozmiar: +w.Size || 0, haslo: w.Encrypted === "+" }));
