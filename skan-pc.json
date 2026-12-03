@@ -22175,6 +22175,252 @@
    "rozmiar": 10352948,
    "sha256": "d2f3a00cc956d9a8d21675d4c14364594efd754698c494b6daa058f6093da843",
    "werdykt": "🟢"
+  },
+  "bz:kernel_hearts": {
+   "gra": "Kernel Hearts",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-25 17:41:17",
+   "url": "https://drive.google.com/file/d/1EUQVLNT8QtdYQ5S2za4S5Fdy1lZt6RA9/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:24:11.849Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Kernel_Hearts_PL.zip",
+   "rozmiar": 1021280,
+   "sha256": "33e863faee83df1caf9d6ba3102b338a11da1b68b3de0424acbe25d295869e9d",
+   "werdykt": "🟢"
+  },
+  "bz:zelda_skyward_sword_hd_nie_ai": {
+   "gra": "Legend of Zelda: Skyward Sword HD",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-09-25 16:07:41",
+   "url": "https://drive.google.com/file/d/1dcXeWj0TYDhQbJq0HaiT-puebs0WCPvU/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:24:17.262Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Zelda_Skyward_Sword_HD_Switch_Port_v1.2.zip",
+   "rozmiar": 57741680,
+   "sha256": "2ad4c4c5236a270a176db57a86e57e6f5a24d90b61d82c1d0c814a7f6a8c9799",
+   "werdykt": "🟢"
+  },
+  "bz:shroom_and_gloom_early_access": {
+   "gra": "Shroom and Gloom (Early Access)",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-25 15:42:36",
+   "url": "https://drive.google.com/file/d/1WeDIR-PIQvQE8XNTIBYDgc6HFWhdiCNk/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:24:51.786Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (218) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ShroomAndGloom_PL_v0.6.41-fix.zip",
+   "rozmiar": 34749054,
+   "sha256": "9fc55dc3f63a8fc881083ee4c34c4d1e9a77e92d48687cf0539aa2b8c60dd0de",
+   "werdykt": "🟢"
+  },
+  "bz:sin_reloaded": {
+   "gra": "SiN Reloaded",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-25 08:31:04",
+   "url": "https://drive.google.com/file/d/1kIS5xiAYOWEqjJVK8vYqYrYIm70IQQod/view?usp=sharing",
+   "sprawdzono": "2026-12-03T12:25:20.017Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "sin_reloaded_pl.zip",
+   "rozmiar": 218419,
+   "sha256": "c57cd43be46a0ebd2c8390d48906524d8e91f1034ce9f81a10bb21eb453c3411",
+   "werdykt": "🟢"
+  },
+  "bz:state_of_decay_2": {
+   "gra": "State of Decay 2",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-24 18:55:20",
+   "url": "https://drive.google.com/drive/folders/12R2ki-tmcqSEMRQIz5QHG8MDV6suh4jU?usp=sharing",
+   "sprawdzono": "2026-12-03T12:25:28.274Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "!_spolszczenie_PL.pak",
+   "rozmiar": 4338090,
+   "sha256": "115e86b24faa7d8219aca458460ac944b77a47caf224aabeda1cc58a8975ed72",
+   "werdykt": "🟢"
+  },
+  "bz:bye_sweet_carole": {
+   "gra": "Bye Sweet Carole",
+   "autor": "kofii12345",
+   "wersja": "2026-09-24 15:07:41",
+   "url": "https://www.mediafire.com/folder/6f06nthc0gngl/Bye+Sweet+Carole",
+   "sprawdzono": "2026-12-03T12:25:34.666Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (pc-v2.zip, switch-v2.zip)",
+   "rozmiar": 219097483,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v2.zip",
+     "rozmiar": 16331656,
+     "sha256": "3b306475e10102c6eb4ab757c4182dc24509c1c2de3d1d7f09bc2ffa48468984"
+    },
+    {
+     "nazwa": "switch-v2.zip",
+     "rozmiar": 202765827,
+     "sha256": "10bf83ee543b0f81b9ada0b2b00cdaf85a7846be3fb29f79bce6bede20ca9677"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:trails_in_the_sky_1st_chapter_t_umaczenie_the_legend_of_heroes": {
+   "gra": "Trails in the Sky 1st Chapter (Tłumaczenie \"The Legend of Heroes\")",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-23 20:45:13",
+   "url": "https://drive.google.com/drive/folders/1lBrou2BARUG1EyONFX9EeP4494Q10bPt?usp=sharing",
+   "sprawdzono": "2026-12-03T12:27:05.975Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "3 plików (TrailsInTheSky1st_PL-v3-Switch-test3.zip, TrailsInTheSky1st_PL-v3.zip, TrailsInTheSky1st_PL-v4.zip)",
+   "rozmiar": 130176408,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "TrailsInTheSky1st_PL-v3-Switch-test3.zip",
+     "rozmiar": 27286743,
+     "sha256": "16fca92811e578e3623e5b6fecc90ceff487debc75ab8ff4b193714a126b58b2"
+    },
+    {
+     "nazwa": "TrailsInTheSky1st_PL-v3.zip",
+     "rozmiar": 51444613,
+     "sha256": "20c395c79ff9b2e1c3735ea051cc19e1def9c58fe93e47ebc8cbae974bba8bd7"
+    },
+    {
+     "nazwa": "TrailsInTheSky1st_PL-v4.zip",
+     "rozmiar": 51445052,
+     "sha256": "b31ac6e243cadc3cc7280caee1c2c1b71702fe0f46801ce005d03be5e29c1607"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:metal_gear_solid_4": {
+   "gra": "Metal Gear Solid 4",
+   "autor": "kofii12345",
+   "wersja": "2026-09-22 09:52:52",
+   "url": "https://www.mediafire.com/folder/gs7sfpz1lugpu/Metal+Gear+Solid+4",
+   "sprawdzono": "2026-12-03T12:32:32.331Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "3 plików (pc-v10.zip, pc-v11.zip, spolszczenie-switch.zip)",
+   "rozmiar": 23648945,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v10.zip",
+     "rozmiar": 9426580,
+     "sha256": "998c9cb7a36305c17a0b949fbae79221aca71e817bd98117a957b8d1876b6257"
+    },
+    {
+     "nazwa": "pc-v11.zip",
+     "rozmiar": 9427447,
+     "sha256": "05b62a0e184a237bb3e9cd05a761b4fb844fbb7cb548f950e107a317c216fe28"
+    },
+    {
+     "nazwa": "spolszczenie-switch.zip",
+     "rozmiar": 4794918,
+     "sha256": "539500447372ac1018f0d0f778b12d6fff39d948b5daa4602e41ddc003dc2a23"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
