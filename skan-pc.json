@@ -25468,6 +25468,304 @@
    "rozmiar": 620133,
    "sha256": "1ed0f6f4e1057dafaba6209b8bb537fe301bcc39fc67655b1af410cefdba6dcc",
    "werdykt": "🟢"
+  },
+  "bz:coral_island": {
+   "gra": "Coral Island",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/0y7lartv5p40j/Coral+Island",
+   "sprawdzono": "2026-12-03T14:09:01.219Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (SigBypasser_v1.1-1416-1-1-0-1763833513.zip, SPOLSZCZENIE_2026-08-17-12-35_P.pak)",
+   "rozmiar": 46931317,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SigBypasser_v1.1-1416-1-1-0-1763833513.zip",
+     "rozmiar": 264623,
+     "sha256": "92d79619dc96d8193b1162104b6c13d799443e82073c03d82fc60eb57d5204f9"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_2026-08-17-12-35_P.pak",
+     "rozmiar": 46666694,
+     "sha256": "349a253b75896e0d6d6f8d8d4d7ce8e5dfdc55dad632024e02f8850c8880533a"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:home_sweet_home": {
+   "gra": "Home Sweet Home",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://mega.nz/folder/DV0TVbaR#h2oA7B7X5YtM5PDlEYGOtA",
+   "sprawdzono": "2026-12-03T14:09:17.148Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-02-24-07-57_P.pak",
+   "rozmiar": 267609,
+   "sha256": "ac8c26396c9413ca081e1944e316d83d2979140a6982370a399c316e10da69ba",
+   "werdykt": "🟢"
+  },
+  "bz:a_i_l_a": {
+   "gra": "A.I.L.A",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://mega.nz/folder/DVUQAJ5Q#kwGzo9WYcqkjvaX8A0zSRQ",
+   "sprawdzono": "2026-12-03T14:09:24.319Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-02-11-13-01_P.pak",
+   "rozmiar": 571376,
+   "sha256": "78bfdfa23333642c8ef84f1d871ad7025f4cef8694f37e3d39c305c4ee6c2f44",
+   "werdykt": "🟢"
+  },
+  "bz:marvel_s_deadpool_vr": {
+   "gra": "Marvel's Deadpool VR",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://www.mediafire.com/folder/t89ixlorvdnb6/Deadpool+VR",
+   "sprawdzono": "2026-12-03T14:09:57.354Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v12.zip",
+   "rozmiar": 7748795,
+   "sha256": "c000502d1d2e9f0e584830b34e9179849e1495e1e6afebfb8653a84f89923d32",
+   "werdykt": "🟢"
+  },
+  "bz:ghost_town": {
+   "gra": "Ghost Town",
+   "autor": "kofii12345",
+   "wersja": "2026-06-19 12:15:03",
+   "url": "https://www.mediafire.com/folder/420c0wf74srow/Ghost+Town",
+   "sprawdzono": "2026-12-03T14:10:15.213Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: github.com",
+     "rozpakowuje archiwum",
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "3 plików (dubbing.zip, localisation-translations_assets_all.bundle, localisation-translations_assets_all.bundle)",
+   "rozmiar": 51067154,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 48414260,
+     "sha256": "e81df2d6fa354db1d7f05ef02766b257e4d83eb2e38b3646cdf01bba45a4c9b5"
+    },
+    {
+     "nazwa": "localisation-translations_assets_all.bundle",
+     "rozmiar": 1958544,
+     "sha256": "d3538a4d72cd7b19b33acdb5600c5f6ce3fb41e8a5c3dcff5e680f792ab00656"
+    },
+    {
+     "nazwa": "localisation-translations_assets_all.bundle",
+     "rozmiar": 694350,
+     "sha256": "5641867cb62e786c49d62599708fb648e7eba0dc40fdaa302e1f92947a820244"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:trover_saves_the_universe": {
+   "gra": "Trover Saves the Universe",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://www.mediafire.com/folder/d61xwj2s54tbe/Trover+Saves+The+Universe",
+   "sprawdzono": "2026-12-03T14:10:51.801Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (dubbing_P.rar, PC.zip, quest.zip)",
+   "rozmiar": 315040543,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing_P.rar",
+     "rozmiar": 311644915,
+     "sha256": "1225c3ca40d3911cf08f86301cd0fa49bd6ddbf9c2e466d3a353d401a5aef9b6"
+    },
+    {
+     "nazwa": "PC.zip",
+     "rozmiar": 2485846,
+     "sha256": "3a03d9f4b9113b2d9c7281b3c3a37bb29aa50b5237743dc03e590b8882f02075"
+    },
+    {
+     "nazwa": "quest.zip",
+     "rozmiar": 909782,
+     "sha256": "385af19ccc23d063c513c9e54613659412304f317539f5f84efaeb0cbf97f892"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:skydance_s_behemoth": {
+   "gra": "Skydance's Behemoth",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:37",
+   "url": "https://mega.nz/file/OdFXUAaY#jHrtlHunLolmEhQhNP767Pj5quyy5jQiczGZCoZzsS8",
+   "sprawdzono": "2026-12-03T14:11:58.165Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "overflow7.55911500.com.SDI.BHM.obb",
+   "rozmiar": 655892,
+   "sha256": "2e01148581ed54bdf926f7cdbb21da2190b85700c124121d997102b4f9125731",
+   "werdykt": "🟢"
+  },
+  "bz:moss_2": {
+   "gra": "Moss 2",
+   "autor": "kofii12345",
+   "wersja": "2026-06-29 10:48:57",
+   "url": "https://www.mediafire.com/folder/vgy2kz0kips84/Moss+2",
+   "sprawdzono": "2026-12-03T14:12:02.191Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Moss 2.zip",
+   "rozmiar": 31651934,
+   "sha256": "a0b8dead391633490b9ce243e1b6bf9d6238af66fa4a4df3d7c3fbb12f60cd66",
+   "werdykt": "🟢"
+  },
+  "bz:maestro": {
+   "gra": "Maestro",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/folder/vRUEDbrD#jUiBPBjUQIevO5qYa5fayQ",
+   "sprawdzono": "2026-12-03T14:12:22.047Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch.384.io.doublejack.maestro.obb",
+   "rozmiar": 200036,
+   "sha256": "b8536aab1be32f89d2603e14a0f51cd5e82e5cd9d4f53bb5bcfacc70af65d326",
+   "werdykt": "🟢"
+  },
+  "bz:moss": {
+   "gra": "Moss",
+   "autor": "kofii12345",
+   "wersja": "2026-06-25 13:14:55",
+   "url": "https://www.mediafire.com/folder/amg02soevzcbz/Moss",
+   "sprawdzono": "2026-12-03T14:12:31.198Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (patch.151047.com.polyarc.MossGame.obb, pakchunk0-PC_ASTC_P.pak, patch.151047.com.polyarc.MossGame.obb)",
+   "rozmiar": 16426436,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "patch.151047.com.polyarc.MossGame.obb",
+     "rozmiar": 8111026,
+     "sha256": "3e4dc73005d13cf0eb8d006711d9d163276dd8dd7a7878b16d5444373bebecb0"
+    },
+    {
+     "nazwa": "pakchunk0-PC_ASTC_P.pak",
+     "rozmiar": 8110536,
+     "sha256": "634860027e303dcee26f0f82e431cb2c1078da12c59344ba3e51ce9146bc3e5a"
+    },
+    {
+     "nazwa": "patch.151047.com.polyarc.MossGame.obb",
+     "rozmiar": 204874,
+     "sha256": "b4b82ec9bfd70c186d762dcba50c2a3a7c32656f938cf8971fc9c3b8a0a519b9"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
