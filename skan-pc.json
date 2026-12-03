@@ -19274,6 +19274,316 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:moomin_midsummer_madness": {
+   "gra": "Moomin: Midsummer Madness",
+   "autor": "kofii12345",
+   "wersja": "2026-11-17 21:03:39",
+   "url": "https://www.mediafire.com/folder/3m7rq50e16c44/Moomin+Midsummer+Madness+on+Steam",
+   "sprawdzono": "2026-12-03T11:22:45.887Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 3430692,
+   "sha256": "cb618abd7edc10cfbbcadb2c7ebc9c72b3628abf5410813c9bf6774effd710ce",
+   "werdykt": "🟢"
+  },
+  "bz:playable_archive": {
+   "gra": "Playable Archive",
+   "autor": "kofii12345",
+   "wersja": "2026-11-14 14:34:09",
+   "url": "https://www.mediafire.com/folder/0tk844420pdm7/Playable+Archive",
+   "sprawdzono": "2026-12-03T11:23:02.866Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Playable-Archive.zip",
+   "rozmiar": 1235339,
+   "sha256": "bc1bcf9ac13682400bed8db186e7388af98e044b46ac3834f78353ef4da84369",
+   "werdykt": "🟢"
+  },
+  "bz:the_necromancer_s_tale": {
+   "gra": "The Necromancer’s Tale",
+   "autor": "kofii12345",
+   "wersja": "2026-11-12 13:38:45",
+   "url": "https://www.mediafire.com/folder/jx07ca6sgdpge/The+Necromancer's+Tale",
+   "sprawdzono": "2026-12-03T11:23:10.142Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-The-Necromancers-Tale_FONTY.zip",
+   "rozmiar": 26092587,
+   "sha256": "47d11a9afce06d964eb2180161bd33773b54e00c5bb7c728283a783567cdbbbe",
+   "werdykt": "🟢"
+  },
+  "bz:retrospace": {
+   "gra": "Retrospace",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-11-11 22:09:26",
+   "url": "https://drive.google.com/drive/folders/1cZ_DXrCSCf5yowvVg92RLxl9eiDDTalc?usp=sharing",
+   "sprawdzono": "2026-12-03T11:23:36.095Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (4) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (368) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (retrospace__pc-windows-steam-x64__g-steam-public-b25753711__pl-PL-t1.0.4-r1.zip, retrospace__pc-windows-steam-x64__g-steam-public-b26103731__pl-PL-t1.0.5-r1.zip)",
+   "rozmiar": 148355486,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "retrospace__pc-windows-steam-x64__g-steam-public-b25753711__pl-PL-t1.0.4-r1.zip",
+     "rozmiar": 74168693,
+     "sha256": "2c16d8d1a0c3831f906260a57a990925c53fd43c5059709d5dae111865b78083"
+    },
+    {
+     "nazwa": "retrospace__pc-windows-steam-x64__g-steam-public-b26103731__pl-PL-t1.0.5-r1.zip",
+     "rozmiar": 74186793,
+     "sha256": "9292bb5b6f9180cbc1b38136731021c986c6fda7808b4068d2281f4c1d0c730b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:crypt_custodian": {
+   "gra": "Crypt Custodian",
+   "autor": "bearded1305",
+   "wersja": "2026-11-11 09:31:38",
+   "url": "https://www.mediafire.com/file/2r7nsn5emm76pez/CryptCustodian_Spolszczenie_v1.1.zip/file",
+   "sprawdzono": "2026-12-03T11:27:40.092Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "CryptCustodian_Spolszczenie_v1.1.zip",
+   "rozmiar": 154767156,
+   "sha256": "013405c68880406329b9f99ad9ae5667c3b555a32955f006de33dc40f860fa19",
+   "werdykt": "🟢"
+  },
+  "bz:fire_emblem_awakening": {
+   "gra": "Fire Emblem Awakening",
+   "autor": "kofii12345",
+   "wersja": "2026-11-09 12:28:21",
+   "url": "https://www.mediafire.com/folder/4mgqxlf2iczqd/Fire+Emblem+Awakening",
+   "sprawdzono": "2026-12-03T11:28:06.852Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "5 plików (INSTRUKCJA WGRYWANIA MODA DO GIER 3DS.pdf, v2.zip, v3.zip…)",
+   "rozmiar": 19570465,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "INSTRUKCJA WGRYWANIA MODA DO GIER 3DS.pdf",
+     "rozmiar": 307203,
+     "sha256": "bd5780d3d60e8e126e4fd429c07226d921f9c035228d351d138f19813db83ede"
+    },
+    {
+     "nazwa": "v2.zip",
+     "rozmiar": 4373672,
+     "sha256": "5422d0cd3be3a1db51bc6510fff054017409c55d54f6c8d139ee7d1a133d0842"
+    },
+    {
+     "nazwa": "v3.zip",
+     "rozmiar": 4598961,
+     "sha256": "2593aa2ba9a0a157c71392921077d438c193d58d516e3c3541b2487a488f649c"
+    },
+    {
+     "nazwa": "v4.zip",
+     "rozmiar": 5060365,
+     "sha256": "e80020344fa15db060d4c46e2fbeadc51c854f1c44155e2e6e47d082d9fb72b5"
+    },
+    {
+     "nazwa": "v5.zip",
+     "rozmiar": 5230264,
+     "sha256": "f2ddc3258e2caf9e444c1ec3d23d4ae99ad44a6874bb3fcbddcbad32a1bf5c0b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:death_s_gambit_afterlife": {
+   "gra": "Death's Gambit: Afterlife",
+   "autor": "bearded1305",
+   "wersja": "2026-11-08 21:59:09",
+   "url": "https://e.pcloud.link/publink/show?code=XZrnyV7ZfVbjN0x84TJ7465ad3iRuulOcBSX",
+   "sprawdzono": "2026-12-03T11:28:45.626Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "DeathsGambit_PL_WinLinux_1.1.zip",
+   "rozmiar": 284108106,
+   "sha256": "f65861e063d81609cf89f3e1e3b6a0786d98cb1ff691bb3094579266a011dc93",
+   "werdykt": "🟢"
+  },
+  "bz:arco": {
+   "gra": "Arco",
+   "autor": "bearded1305",
+   "wersja": "2026-11-12 19:18:16",
+   "url": "https://mega.nz/file/AFYmVbqb#wNrB5tu4q0afyyG0lfF3AP4qQZYW17fqH1DIlwX099w",
+   "sprawdzono": "2026-12-03T11:29:52.845Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Arco_PL_1.2-RC2.zip",
+   "rozmiar": 1827946,
+   "sha256": "aa1663f938f400971c77c365b24bbe0961fcb594f16468476034b3a4fc52ef45",
+   "werdykt": "🟢"
+  },
+  "bz:islets": {
+   "gra": "Islets",
+   "autor": "bearded1305",
+   "wersja": "2026-11-06 22:11:32",
+   "url": "https://e.pcloud.link/publink/show?code=XZDaiX7ZGhcCB7vAd5V50KBeEgqy1JXi1YbX",
+   "sprawdzono": "2026-12-03T11:29:57.517Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Islets_PL_RC15.zip",
+   "rozmiar": 108145156,
+   "sha256": "1200f777d88b58051fe8eb29b6fdf94c717a0600f00831360367a40192144a16",
+   "werdykt": "🟢"
+  },
+  "bz:phantom_blade_zero": {
+   "gra": "Phantom Blade Zero",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-11-04 13:55:17",
+   "url": "https://drive.google.com/drive/folders/1yfNdWtW0gi2UZNVWXfCbOgmfVovmJLzT?usp=sharing",
+   "sprawdzono": "2026-12-03T11:30:15.878Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (phantom_blade_zero__pc-steam-x64__g-steam-public-b26266538__pl-PL-t1.0.0-r7.zip, phantom_blade_zero__pc-steam-x64__g-steam-public-b26367565__pl-PL-t1.0.1-r1.zip)",
+   "rozmiar": 24845783,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "phantom_blade_zero__pc-steam-x64__g-steam-public-b26266538__pl-PL-t1.0.0-r7.zip",
+     "rozmiar": 12422611,
+     "sha256": "74d3e5bb67dfa7c84c67739fc571dda8e20eda997219356b10877b46351be363"
+    },
+    {
+     "nazwa": "phantom_blade_zero__pc-steam-x64__g-steam-public-b26367565__pl-PL-t1.0.1-r1.zip",
+     "rozmiar": 12423172,
+     "sha256": "e8764f71c060e19221ddf09b75e31a3c0dc397dc5c56392dda5a121924932111"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
