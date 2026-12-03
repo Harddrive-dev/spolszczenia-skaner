@@ -26457,6 +26457,240 @@
    "rozmiar": 41309510,
    "sha256": "0da001702708b0389131f8c188f79a995fb70393ce310ca3f7ae5e4d6cadbbc0",
    "werdykt": "🟢"
+  },
+  "bz:the_forgotten_city": {
+   "gra": "The Forgotten City",
+   "autor": "kofii12345",
+   "wersja": "2026-09-25 13:43:50",
+   "url": "https://mega.nz/folder/OEUA0JJS#-5hY3Tvxt2OLQ9D-sZAvGQ",
+   "sprawdzono": "2026-12-03T16:36:16.306Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "7 plików (SPOLSZCZENIE_2026-01-18-21-46_P.pak, archive/v1.rar, archive/v2.rar…)",
+   "rozmiar": 6148383,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-01-18-21-46_P.pak",
+     "rozmiar": 1406016,
+     "sha256": "0426d8747c3c6ac713bd5b2be394753721ed50bfa4b015fe62fd7c2e81b364a8"
+    },
+    {
+     "nazwa": "archive/v1.rar",
+     "rozmiar": 484049,
+     "sha256": "8982944c55246a793abe2d45b55ae10d3986bc147d27cf841f4e784270e67d68"
+    },
+    {
+     "nazwa": "archive/v2.rar",
+     "rozmiar": 481525,
+     "sha256": "a91bd01970c6417e23661c142b86f72d6a54bd363e38b45af3c4412de425b378"
+    },
+    {
+     "nazwa": "archive/v3.rar",
+     "rozmiar": 482636,
+     "sha256": "b0e58569a180c724ac5120ee69a1860b530c524bf3cb4add13a2888288a6bf06"
+    },
+    {
+     "nazwa": "archive/v4.rar",
+     "rozmiar": 482083,
+     "sha256": "6761f97e9379bdb66d32befb8240b50950f3851828bc8eb20927a0c96420dd58"
+    },
+    {
+     "nazwa": "archive/SPOLSZCZENIE_2026-01-18-15-12_P.pak",
+     "rozmiar": 1406063,
+     "sha256": "b13f686b7217d066267ecb23dd2ca8ceb85884ef36649be0f9d6eaf06ae8dd75"
+    },
+    {
+     "nazwa": "archive/SPOLSZCZENIE_2026-01-18-20-32_P.pak",
+     "rozmiar": 1406011,
+     "sha256": "d0c818d428a9a1d3c63f6f5e325c78375fba271fe6e4f82bf167bf9ac345145d"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:dragon_quest_viii": {
+   "gra": "Dragon Quest VIII",
+   "autor": ".niux",
+   "wersja": "2026-10-19 08:00:16",
+   "url": "https://mega.nz/file/d5F0lJpI#FDC97-SosROaHKduew72Oq79Jcd1rsZxbH8SC2l7UnM",
+   "sprawdzono": "2026-12-03T16:36:28.215Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DQ8_Spolszczenie_PL_v1.2.zip",
+   "rozmiar": 3687886,
+   "sha256": "9f3e88e45da6e1f796386d7d5fdd6fcce414b0d8a761af9650e5fe60b8eb5581",
+   "werdykt": "🟢"
+  },
+  "bz:1348_ex_voto": {
+   "gra": "1348 Ex Voto",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://mega.nz/folder/7cUnjBSK#RpdxBCb8lvXGlEBJDDKwnA",
+   "sprawdzono": "2026-12-03T16:36:38.631Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-03-12-16-53_P.pak",
+   "rozmiar": 295404,
+   "sha256": "ae0facc13e84487b78b8c919321faa275805bf92d0bab6613bebe33606d7eca4",
+   "werdykt": "🟢"
+  },
+  "bz:luto": {
+   "gra": "Luto",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://mega.nz/folder/DFthjIYC#paUzxYrCx8jEPpIkTRCEAw",
+   "sprawdzono": "2026-12-03T16:36:46.112Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie_v2.zip",
+   "rozmiar": 474681,
+   "sha256": "eea85b7cf033599368050bbfeda00b0f6c907042361883016eb6914092b45af7",
+   "werdykt": "🟢"
+  },
+  "bz:reach": {
+   "gra": "Reach",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:34",
+   "url": "https://mega.nz/folder/PclwVboS#pGhW3mQ-3DEptzRl_KECSA",
+   "sprawdzono": "2026-12-03T16:36:51.761Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (Quest.zip, WINDOWS.zip)",
+   "rozmiar": 2295070,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Quest.zip",
+     "rozmiar": 1681453,
+     "sha256": "e8f393e36579a173d9acf38f81c9a0754b715ab9aeeba6e411bfb1d97a2ee990"
+    },
+    {
+     "nazwa": "WINDOWS.zip",
+     "rozmiar": 613617,
+     "sha256": "4761be33e849525c43d09c8df5d7cb4a14c3256d3a54ac1a2460db48def97bfd"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:wanderstop": {
+   "gra": "Wanderstop",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/folder/vJ1hjZjJ#nSr7VZvEO9pYyUFkmtgxDw",
+   "sprawdzono": "2026-12-03T16:36:58.568Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (SPOLSZCZENIE_V3.zip, SPOLSZCZENIE_V4.zip)",
+   "rozmiar": 29953563,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_V3.zip",
+     "rozmiar": 14951627,
+     "sha256": "5c5f25dfab73822e877e21651f91bc48eca32b1255ebcace9c9dfae13c03508c"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_V4.zip",
+     "rozmiar": 15001936,
+     "sha256": "b9c6d2b0fbb9ad6dff8290847abffae2cb945cd1c81a6fc79c3e45e967535563"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:high_on_life_2": {
+   "gra": "High on Life 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://mega.nz/folder/GdcVxbCJ#U1l0u1kOVAPBEw1SJXfc8Q",
+   "sprawdzono": "2026-12-03T16:37:29.135Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (SPOLSZCZENIE_2026-02-20-18-04_P.pak, SPOLSZCZENIE_2026-02-23-15-46_P.pak)",
+   "rozmiar": 16992043,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-20-18-04_P.pak",
+     "rozmiar": 8496041,
+     "sha256": "f1375955aab0b60ee1eb08e54f7c8f26b60304c9c4d78cefeb7d6429db4b4fe8"
+    },
+    {
+     "nazwa": "SPOLSZCZENIE_2026-02-23-15-46_P.pak",
+     "rozmiar": 8496002,
+     "sha256": "79be7b1b5ffbcf60298557c22814236630934a69f096237f022603224840071e"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
