@@ -23999,6 +23999,247 @@
    "rozmiar": 429398,
    "sha256": "506c9e31b68d978ba214a43b518689ba4d667a552d2113f32c614a47cdc99094",
    "werdykt": "🟢"
+  },
+  "bz:akatori": {
+   "gra": "Akatori",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://drive.google.com/file/d/1_oykv0Ta2auVu3bwtXHKncakGSUSyWk7/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:27:44.278Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Akatori_PL_24583991.zip",
+   "rozmiar": 93852811,
+   "sha256": "1f5762c924fa0bec12365bcc8f7a1f7864e5d6c4d3b033a686f1b6b282e6de10",
+   "werdykt": "🟢"
+  },
+  "bz:gemini_rue": {
+   "gra": "Gemini Rue",
+   "autor": "kofii12345",
+   "wersja": "2026-08-07 14:00:22",
+   "url": "https://www.mediafire.com/folder/hzm4941zm8qen/Gemini+Rue",
+   "sprawdzono": "2026-12-03T13:29:16.209Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "gemini_v1.zip",
+   "rozmiar": 94972132,
+   "sha256": "53e2c9bd4cc8034eabd1c6e711d536ce8dfc8320947d866be0386054039a1659",
+   "werdykt": "🟢"
+  },
+  "bz:brutal_legend": {
+   "gra": "Brutal Legend",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/folder/w25buosufytt9/Brutal+Legend",
+   "sprawdzono": "2026-12-03T13:30:38.340Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v1.zip",
+   "rozmiar": 11858305,
+   "sha256": "b664a72eee71964413caeda8c999b4165148db771f03721a9557e543020399f8",
+   "werdykt": "🟢"
+  },
+  "bz:fatal_frame_ii_crimson_butterfly_remake": {
+   "gra": "Fatal Frame II: Crimson Butterfly Remake",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/0usfpc7g53u6q/Fatal+Frame+2+Remake",
+   "sprawdzono": "2026-12-03T13:30:56.482Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v3.zip",
+   "rozmiar": 31366152,
+   "sha256": "621a75dac992dba78c4462401bb6f88dc2968d643cd6eaaa19c995ff25e3eb8c",
+   "werdykt": "🟢"
+  },
+  "bz:tales_of_kenzera_zau": {
+   "gra": "Tales of Kenzera: ZAU",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://drive.google.com/file/d/12x6BMtWLtRSLcn524oQXlqf9QXgTl_XD/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:31:31.266Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ZAU_PL_v1.zip",
+   "rozmiar": 676466,
+   "sha256": "abf19d43967c76230aa1062638b762b17941a8a0ccc0c2b7b2997e3757a6a952",
+   "werdykt": "🟢"
+  },
+  "bz:citizen_sleeper": {
+   "gra": "Citizen Sleeper",
+   "autor": ".niux",
+   "wersja": "2026-08-13 09:21:17",
+   "url": "https://www.mediafire.com/file/y6rl9rlie1alpjr/Spolszczenie-CitizenSleeper-PC.zip/file",
+   "sprawdzono": "2026-12-03T13:31:38.079Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-CitizenSleeper-PC.zip",
+   "rozmiar": 92794375,
+   "sha256": "9ce70bde9a0077af5ae5934dbb66afc7f7eeca0cde8b453d37ffae7b1837198f",
+   "werdykt": "🟢"
+  },
+  "bz:kill_the_shadow": {
+   "gra": "Kill The Shadow",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://drive.google.com/file/d/12KE_9qPZWo6-sl37jRCDC7HmGWB61kzY/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:33:05.896Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "kts_pl.zip",
+   "rozmiar": 1504517,
+   "sha256": "e3a64177a349f11f615b8f170e0fc2848e510ea80ea4b7523149f023fd787f16",
+   "werdykt": "🟢"
+  },
+  "bz:moldrise": {
+   "gra": "MOLDRISE",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:32",
+   "url": "https://www.mediafire.com/folder/ged35ionim8et/Moldrise",
+   "sprawdzono": "2026-12-03T13:33:15.631Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 8527078,
+   "sha256": "555a328b65965e3f0f18744efefc26196c36e1b762653b11247bd8c6a6d0ccec",
+   "werdykt": "🟢"
+  },
+  "bz:wuchang_fallen_feathers": {
+   "gra": "Wuchang: Fallen Feathers",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:41",
+   "url": "https://drive.google.com/file/d/1DO_fDxFE6B8g-TMQvJp5yMLLLVpV5su4/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:33:30.336Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "wuchang_pl.zip",
+   "rozmiar": 1365298,
+   "sha256": "27b3f87450b66b48a30bf65491a37f6a3b1f6cbd43de745721958bce5072d1f3",
+   "werdykt": "🟢"
+  },
+  "bz:foghorns_drown": {
+   "gra": "Foghorns Drown",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/i6wdfjyrxelit/Foghorns+Drown",
+   "sprawdzono": "2026-12-03T13:33:41.138Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 8665456,
+   "sha256": "bc070fa92ba7beebdc0c7ad16f15fc3d949e59c312ff8faf31b455f929e320e2",
+   "werdykt": "🟢"
   }
  }
 }
