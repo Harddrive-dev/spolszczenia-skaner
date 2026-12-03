@@ -18949,6 +18949,331 @@
    "rozmiar": 973662,
    "sha256": "db24ffcc9d94aa4d61a724992b9a19ac85745da7bcaf63564f21a7083325e390",
    "werdykt": "🟢"
+  },
+  "bz:psychonauts_2": {
+   "gra": "Psychonauts 2",
+   "autor": "kofii12345",
+   "wersja": "2026-11-26 11:30:01",
+   "url": "https://www.mediafire.com/folder/2o8a9hylsmscn/Psychonauts+2",
+   "sprawdzono": "2026-12-03T11:17:30.029Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Psychonauts2-WinGDK_Napisy_PL_P.pak",
+   "rozmiar": 19386961,
+   "sha256": "9356d1483b94c35761133114f3db62449d9905b26047467b15c65430c722c9ce",
+   "werdykt": "🟢"
+  },
+  "bz:game_center_cx_arino_s_challenge_1_2_replay": {
+   "gra": "Game Center CX Arino's Challenge 1+2 Replay",
+   "autor": "kofii12345",
+   "wersja": "2026-11-24 11:50:54",
+   "url": "https://www.mediafire.com/folder/pnewnf32ixhcz/RGC+Replay",
+   "sprawdzono": "2026-12-03T11:17:42.002Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RGC_Replay_PL.zip",
+   "rozmiar": 816930522,
+   "sha256": "b82a5ce19db3bea057bdd1529240ed700fe14a55b7404294d46c974d7d06c117",
+   "werdykt": "🟢"
+  },
+  "bz:unmetal": {
+   "gra": "UnMetal",
+   "autor": "kofii12345",
+   "wersja": "2026-11-24 11:12:22",
+   "url": "https://www.mediafire.com/folder/e53dw3jmcwt4o/UnMetal",
+   "sprawdzono": "2026-12-03T11:19:14.211Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (dubbing_ai.zip, napisy.zip)",
+   "rozmiar": 144090691,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing_ai.zip",
+     "rozmiar": 143944508,
+     "sha256": "6679fe3679b9f00b55b8490e2e6f9cb76f3b52ca4b9edfb3b9bf35dda84ad965"
+    },
+    {
+     "nazwa": "napisy.zip",
+     "rozmiar": 146183,
+     "sha256": "1dd10cabaf9970ac0d8738cc68551cc576cadbf8725760083122e101df7f911f"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:stray_gods": {
+   "gra": "Stray Gods",
+   "autor": "kofii12345",
+   "wersja": "2026-11-24 09:51:03",
+   "url": "https://www.mediafire.com/folder/8m1oi8200o0nk/Stray+Gods",
+   "sprawdzono": "2026-12-03T11:19:38.550Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-11-24-10-46_P.pak",
+   "rozmiar": 3435962,
+   "sha256": "50cfdfa80b155c472e36f294582d62022fdd0f490d88667cc11ed4f6512dbd4d",
+   "werdykt": "🟢"
+  },
+  "bz:mina_the_hollower": {
+   "gra": "Mina the Hollower",
+   "autor": "kofii12345",
+   "wersja": "2026-11-23 21:23:36",
+   "url": "https://www.mediafire.com/folder/ob64tp8y81sqy/Mina+the+Hollower",
+   "sprawdzono": "2026-12-03T11:19:45.296Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "3 plików (Spolszczenie-Mina-the-Hollower-Switch-Atmosphere.zip, Spolszczenie-Mina-the-Hollower-Switch-Emu.zip, v7.zip)",
+   "rozmiar": 18432568,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-Mina-the-Hollower-Switch-Atmosphere.zip",
+     "rozmiar": 8951602,
+     "sha256": "ed7c4d2ccad0c535eb285c78e5617cf676aa4d8d438d06554d9fd73de6664245"
+    },
+    {
+     "nazwa": "Spolszczenie-Mina-the-Hollower-Switch-Emu.zip",
+     "rozmiar": 8951830,
+     "sha256": "c0a3f2ea5a77c5f98b98dc93383dcaf26855bf2b6d4b4e209584e0261cf8c9a5"
+    },
+    {
+     "nazwa": "v7.zip",
+     "rozmiar": 529136,
+     "sha256": "e742dc9d0a6011c6f002cca829e81dcb35f1da75087701776234b7f55472e2da"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:dressmaker": {
+   "gra": "Dressmaker",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-11-23 20:04:39",
+   "url": "https://drive.google.com/drive/folders/11S7VsYUfm1DRytySV-_34MI85Lei9JZM?usp=sharing",
+   "sprawdzono": "2026-12-03T11:20:12.882Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (26) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "dressmaker__pc-steam-x64__g-steam-public-b26869276__pl-PL-t1.0.3-r1.zip",
+   "rozmiar": 13662585,
+   "sha256": "69f913b86f53b969acd6d9dea88557826c9cc53f58e1dcbaa9385ca1dd78e33c",
+   "werdykt": "🟢"
+  },
+  "bz:order_of_the_sinking_star": {
+   "gra": "Order of the Sinking Star",
+   "autor": "kofii12345",
+   "wersja": "2026-11-23 13:15:31",
+   "url": "https://www.mediafire.com/folder/yfiui6fhxvlar/Order+of+the+Sinking+Star",
+   "sprawdzono": "2026-12-03T11:20:47.888Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "4 plików (napisy-v5.zip, napisy-v6.zip, v7.zip…)",
+   "rozmiar": 2969957,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "napisy-v5.zip",
+     "rozmiar": 729388,
+     "sha256": "c5aecbf2aab0a788f097225ac602f7ad1349d50deee881c3de3c2281b2b311b7"
+    },
+    {
+     "nazwa": "napisy-v6.zip",
+     "rozmiar": 752856,
+     "sha256": "1a4f432bc02567e9c0cef2b6110230a105fc804c84578683343b656a408ba6eb"
+    },
+    {
+     "nazwa": "v7.zip",
+     "rozmiar": 753126,
+     "sha256": "d8f59260656b572a8d40668b7e58a8e486018b179e1109afd7abb44215a08d87"
+    },
+    {
+     "nazwa": "v8.zip",
+     "rozmiar": 734587,
+     "sha256": "978228df0e9a6c538a8a526c9faabd6e1b902b599446e7023a7437fe8b037503"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:signalis": {
+   "gra": "Signalis",
+   "autor": "kofii12345",
+   "wersja": "2026-11-23 13:02:54",
+   "url": "https://www.mediafire.com/folder/ahqvqipvevago/Signalis",
+   "sprawdzono": "2026-12-03T11:21:04.288Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie-SIGNALIS-PC.zip, Spolszczenie-SIGNALIS-Switch.zip)",
+   "rozmiar": 49455080,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-SIGNALIS-PC.zip",
+     "rozmiar": 160968,
+     "sha256": "2836f8227b5b0392c4fe2c236a21cf1b8256201e846468d6aa324b154a664e93"
+    },
+    {
+     "nazwa": "Spolszczenie-SIGNALIS-Switch.zip",
+     "rozmiar": 49294112,
+     "sha256": "618531df143083cd6d2b0c8f757caa96ae08a409ec763adda7517ea9fc9a8607"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:anger_foot": {
+   "gra": "Anger Foot",
+   "autor": "kofii12345",
+   "wersja": "2026-11-23 12:27:23",
+   "url": "https://www.mediafire.com/folder/98h2rwi9dfaj0/Anger+Foot",
+   "sprawdzono": "2026-12-03T11:21:35.653Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 1735303,
+   "sha256": "9aefebcf3f143087a090976180f0658f5dd793a1d25fc8acc049f2d4db2da599",
+   "werdykt": "🟢"
+  },
+  "bz:radiolight": {
+   "gra": "Radiolight",
+   "autor": "kofii12345",
+   "wersja": "2026-11-17 21:06:55",
+   "url": "https://www.mediafire.com/folder/1paysha7o1zuy/Radiolight",
+   "sprawdzono": "2026-12-03T11:22:02.856Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (dubbing-v2.zip, v2.zip)",
+   "rozmiar": 73320426,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing-v2.zip",
+     "rozmiar": 73174311,
+     "sha256": "05dae3411c5e74f0bf030f6233fb49e38e4171c8d62dbde9a14fd543d367e675"
+    },
+    {
+     "nazwa": "v2.zip",
+     "rozmiar": 146115,
+     "sha256": "904af8e547ef825c60537884148b121273eef5554759b8a070130b73ab6d68ca"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
