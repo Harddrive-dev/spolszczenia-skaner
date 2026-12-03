@@ -24747,6 +24747,212 @@
    "rozmiar": 7764886,
    "sha256": "437be1e9eb3bedc66a8c4242cffa82e457fb6e4a8f85400cd6c8a8aafa6305a2",
    "werdykt": "🟢"
+  },
+  "bz:fatekepeer": {
+   "gra": "Fatekepeer",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/fvdpairmbrszf/Fatekeeper",
+   "sprawdzono": "2026-12-03T13:46:18.723Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie_early_access.zip",
+   "rozmiar": 1683900,
+   "sha256": "30a50ae06f05754b7412d2ab587f644ceadc036d6b8fdca93b9a6f21f9b52262",
+   "werdykt": "🟢"
+  },
+  "bz:it_reaches": {
+   "gra": "It Reaches",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/7gyfiz9ythuqh/It+Reaches",
+   "sprawdzono": "2026-12-03T13:46:26.338Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie.zip",
+   "rozmiar": 2234636,
+   "sha256": "eb61731902b8f4f10a2fce9bc0f41f174405e51a26b1bcbe914dda77f11c2fb9",
+   "werdykt": "🟢"
+  },
+  "bz:suikoden_ii_hd_remaster": {
+   "gra": "Suikoden II HD Remaster",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:38",
+   "url": "https://www.mediafire.com/file/x2ujp3ajdjad3dr/Suikoden_I%2526II_HD_Remaster_Spolszczenie.rar/file",
+   "sprawdzono": "2026-12-03T13:46:35.551Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Suikoden I&II HD Remaster Spolszczenie.rar",
+   "rozmiar": 10973732,
+   "sha256": "06e6b324d5a6e0cbb1b34367cb4f29894fcfa0b700652100a1c77d70b1a11b3d",
+   "werdykt": "🟢"
+  },
+  "bz:haven": {
+   "gra": "Haven",
+   "autor": "diablos88xd",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/file/1lhq5ilymiizuoi/Haven_Spolszczenie_v.1.1.302s.rar/file",
+   "sprawdzono": "2026-12-03T13:46:44.757Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Haven Spolszczenie v.1.1.302s.rar",
+   "rozmiar": 8173579,
+   "sha256": "4c2fb59a5fe2ca48da286306227d4dead2857534a1698accd1fa60ec9bdaef27",
+   "werdykt": "🟢"
+  },
+  "bz:warhammer_40_000_mechanicus": {
+   "gra": "Warhammer 40,000: Mechanicus",
+   "autor": "robertboomer79",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://drive.google.com/drive/folders/1YYIuLxMPuFA-X5lm5y2S3de4ur85k8zZ?usp=sharing",
+   "sprawdzono": "2026-12-03T13:46:53.117Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (LanguageSource-PL-FINAL_2026-05-16-ver1.txt, mechanicus_pl_gog_v1.zip, mechanicus_pl_steam_v1.zip)",
+   "rozmiar": 562409295,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "LanguageSource-PL-FINAL_2026-05-16-ver1.txt",
+     "rozmiar": 16262231,
+     "sha256": "051e1921d0732b8e9ae6e7fcdb892ace04977f2b987ab61d50590bb1609c636d"
+    },
+    {
+     "nazwa": "mechanicus_pl_gog_v1.zip",
+     "rozmiar": 273067588,
+     "sha256": "d1ba9770198c45c181fde83da77199687d019dda7ccc7bf150d08fcbd0845207"
+    },
+    {
+     "nazwa": "mechanicus_pl_steam_v1.zip",
+     "rozmiar": 273079476,
+     "sha256": "b9b37c70ea2367bd49871d667461fc2cd203e4b5380ff19476def64e3cae9da1"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:a_fisherman_s_tale_2": {
+   "gra": "A Fisherman's Tale 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://www.mediafire.com/folder/hyyyud6w9osgb/A+Fisherman's+Tale+2",
+   "sprawdzono": "2026-12-03T13:52:16.122Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "plik": "2 plików (dubbing.zip, patch.59.com.innerspacevr.theseus.obb)",
+   "rozmiar": 78500469,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 77905062,
+     "sha256": "44f2e2ef076ea48ffe8fe6e9ef3b46ab63072ca1d6010a8cb581cf5ecde48cbe"
+    },
+    {
+     "nazwa": "patch.59.com.innerspacevr.theseus.obb",
+     "rozmiar": 595407,
+     "sha256": "d32a931cd9ae9f0a4b6eb6efd57243a56ecc5640772cd024d68d1b76671cbd77"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:a_fisherman_s_tale": {
+   "gra": "A Fisherman's Tale",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:15",
+   "url": "https://www.mediafire.com/folder/dwojm8iq6jc2q/A+Fisherman's+Tale",
+   "sprawdzono": "2026-12-03T13:54:30.488Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "plik": "2 plików (dubbing.zip, patch.25.com.innerspacevr.afishermanstale.obb)",
+   "rozmiar": 59010284,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 58518446,
+     "sha256": "a136e2a3c22d5825361e42336858d2372535e607cef76796d11c9c254049ca4f"
+    },
+    {
+     "nazwa": "patch.25.com.innerspacevr.afishermanstale.obb",
+     "rozmiar": 491838,
+     "sha256": "cd71f27eae331449b8d9831b51e9aae1f8f03daa2b1b67e7e6a4bb99871db2be"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
