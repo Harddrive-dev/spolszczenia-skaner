@@ -20482,6 +20482,323 @@
    "rozmiar": 4806467,
    "sha256": "bdcdcdaa6d044f59cd09434db272a704d2019f49d4da81458dae191dbb430008",
    "werdykt": "🟢"
+  },
+  "bz:simulacra_2": {
+   "gra": "SIMULACRA 2",
+   "autor": "bearded1305",
+   "wersja": "2026-11-13 13:48:08",
+   "url": "https://mega.nz/file/BI5BGKDB#LJ4XzKP445kj8_-MSQ8R2bbl14b3x6Xl9u1t4o4_ZcI",
+   "sprawdzono": "2026-12-03T11:46:30.525Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SIMULACRA2_PL_0.3.zip",
+   "rozmiar": 38595067,
+   "sha256": "6571a1acd27bc4c572dd8a925bb19db5ac6f889341ebf215fc24822a82d482a9",
+   "werdykt": "🟢"
+  },
+  "bz:lil_guardsman": {
+   "gra": "Lil' Guardsman",
+   "autor": "bearded1305",
+   "wersja": "2026-10-15 12:37:09",
+   "url": "https://e.pcloud.link/publink/show?code=XZt5ok7ZxqOSn4Sdk6faWU2ntTqK3pudQnPy",
+   "sprawdzono": "2026-12-03T11:47:19.286Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LilGuardsman_PL_0.2.0.zip",
+   "rozmiar": 70585444,
+   "sha256": "4787d2270b3fecfdb1e3801e997a56218b6ad000d7f5c4a73d1a77083b0566d5",
+   "werdykt": "🟢"
+  },
+  "bz:anvil_saga": {
+   "gra": "Anvil Saga",
+   "autor": "bearded1305",
+   "wersja": "2026-10-14 10:00:52",
+   "url": "https://e.pcloud.link/publink/show?code=XZn7ik7ZBVIv3TYurMfhjUARy0GlR0KtJKFy",
+   "sprawdzono": "2026-12-03T11:48:01.960Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "AnvilSaga_PL_0.1.0.zip",
+   "rozmiar": 6139931,
+   "sha256": "ed3f9fe99363a80b4bb519536b2d12e93d760b325f4c62e19596eaaf7b641a7c",
+   "werdykt": "🟢"
+  },
+  "bz:galvatein_adventurer_s_guild": {
+   "gra": "Galvatein: Adventurer's Guild",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-13 14:24:44",
+   "url": "https://drive.google.com/drive/folders/1xNXXHqyXzSan5VySW_r0a-cWmmPzjJsd?usp=sharing",
+   "sprawdzono": "2026-12-03T11:48:09.271Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (galvatein-update.json, galvatein__pc-steam-x64__g-steam-public-b25574003__pl-PL-t1.0.1-r1.zip)",
+   "rozmiar": 305217612,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "galvatein-update.json",
+     "rozmiar": 587,
+     "sha256": "71ed33e41365dad7770c74bf6ca644b8f8237387ba0356f51d3eb8dc406e2efb"
+    },
+    {
+     "nazwa": "galvatein__pc-steam-x64__g-steam-public-b25574003__pl-PL-t1.0.1-r1.zip",
+     "rozmiar": 305217025,
+     "sha256": "480395a3a889c23cb4c543d69afee5cfede3293b27703bcdb4d436df82069c5b"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:lost_judgement": {
+   "gra": "Lost Judgement",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-13 10:10:09",
+   "url": "https://drive.google.com/drive/folders/1mPVwUmrNV_MeXg5skDWKyhUnd2doR4cO?usp=sharing",
+   "sprawdzono": "2026-12-03T11:49:08.910Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "lost_judgment__pc-steam-x64__g-steam-public-b10792513__pl-PL-t4.0.1-r3.zip",
+   "rozmiar": 180085067,
+   "sha256": "b81e39c402c31ae9fdd16b4c2fb5a2fe6be884e2389ab5102ac81ff51b0bd6a1",
+   "werdykt": "🟢"
+  },
+  "bz:simulacra": {
+   "gra": "SIMULACRA",
+   "autor": "bearded1305",
+   "wersja": "2026-11-13 13:43:55",
+   "url": "https://mega.nz/file/8V4xGCbJ#fuSadKonzTIUw3XrNe3Su48dx3oI3rRZiUtH1ohXLV8",
+   "sprawdzono": "2026-12-03T11:49:39.385Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "SIMULACRA_spolszczenie_0.9.0.zip",
+   "rozmiar": 26248531,
+   "sha256": "d18efe0798402c749d7d0ca60c20ce040abf3fad7b4614afad6f7e33b39ebd87",
+   "werdykt": "🟢"
+  },
+  "bz:beacon_pines": {
+   "gra": "Beacon Pines",
+   "autor": "bearded1305",
+   "wersja": "2026-11-12 19:23:05",
+   "url": "https://mega.nz/file/VRgj2CDB#4f3tf7WQFjyGgaZjhS4XQgnJYg4jy_OuRKPxQXEdZS4",
+   "sprawdzono": "2026-12-03T11:50:05.111Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BeaconPines_PL_v0.9.3.zip",
+   "rozmiar": 122498176,
+   "sha256": "731d0ac91dc4de1d3b8707e2fe24eb17574b661f19b307fcb0a1041e40da1eac",
+   "werdykt": "🟢"
+  },
+  "bz:chained_echoes": {
+   "gra": "Chained Echoes",
+   "autor": "kofii12345",
+   "wersja": "2026-10-12 10:23:10",
+   "url": "https://www.mediafire.com/folder/1szh2fudeaonn/Chained+Echoes",
+   "sprawdzono": "2026-12-03T11:50:24.955Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (pc-v6.zip, switch-v6.zip)",
+   "rozmiar": 184945500,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v6.zip",
+     "rozmiar": 26618952,
+     "sha256": "5f444e3511f975a7fbaf25570f7a1dc1bbe49ce78dc77672d29eb8352a0dd192"
+    },
+    {
+     "nazwa": "switch-v6.zip",
+     "rozmiar": 158326548,
+     "sha256": "c99f327def62909f385f0be9c66797d366f8099ae4ac0a918371e84ea7b38751"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:bluey_s_quest_for_the_gold_pen": {
+   "gra": "Bluey's Quest for the Gold Pen",
+   "autor": "kofii12345",
+   "wersja": "2026-10-12 09:27:24",
+   "url": "https://www.mediafire.com/folder/3zpq74q45qhgd/Bluey's+Quest+for+the+Gold+Pen",
+   "sprawdzono": "2026-12-03T11:51:17.808Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (v1.zip, switch-napisy-v1.zip)",
+   "rozmiar": 51642847,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "v1.zip",
+     "rozmiar": 20263973,
+     "sha256": "bd3d1247b5e62365051cc4d7995a48909fe56e9192f1c43d12dec178a751eac2"
+    },
+    {
+     "nazwa": "switch-napisy-v1.zip",
+     "rozmiar": 31378874,
+     "sha256": "7f7ac194e58f4a9fbdd9e33f3717721f2baaa9006bb0c177f1d9d21ecf6ca51a"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:disney_dreamlight_valley": {
+   "gra": "Disney Dreamlight Valley",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-11 15:53:02",
+   "url": "https://drive.google.com/drive/folders/1z3ehB9My4ZT1T_7HRK7JbLllG_63N_Jq?usp=sharing",
+   "sprawdzono": "2026-12-03T11:51:52.913Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (11) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (ddv-update.json, disney_dreamlight_valley__pc-steam-x64__g-steam-public-b25620874__pl-PL-t1.0.0-r1.zip)",
+   "rozmiar": 61737394,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "ddv-update.json",
+     "rozmiar": 588,
+     "sha256": "08278be88142e95d9c6094aab096ae31ab257bc4fdd6355d3aaf9848db289d0f"
+    },
+    {
+     "nazwa": "disney_dreamlight_valley__pc-steam-x64__g-steam-public-b25620874__pl-PL-t1.0.0-r1.zip",
+     "rozmiar": 61736806,
+     "sha256": "c1d6fe0f1edb316f042e85a681dd9c03d272a9b7c7bdf85bd233f199c6c627f6"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
