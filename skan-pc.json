@@ -25766,6 +25766,52 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:wanderer_the_fragments_of_fate": {
+   "gra": "Wanderer: The Fragments of Fate",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:40",
+   "url": "https://mega.nz/file/KMNxGIJJ#bKYoEwHt4buLMRQR1k9FGQl_P7FSgu8xuFK-iKi4Lt8",
+   "sprawdzono": "2026-12-03T14:12:56.184Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "overflow5.2060001.com.MightyEyes.Wanderer.obb",
+   "rozmiar": 946059,
+   "sha256": "08f7f87927559106c3ab2a483beb53370f037d8fdf57411613fe577c615137b4",
+   "werdykt": "🟢"
+  },
+  "bz:asgard_s_wrath": {
+   "gra": "Asgard's Wrath",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:16",
+   "url": "https://mega.nz/file/KV0XWTLJ#pfuOf-D-HJAUZZ33fpW-Z6FvrrpHnWjFpUl6worgdZI",
+   "sprawdzono": "2026-12-03T14:13:00.057Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "WindowsNoEditor_P.pak",
+   "rozmiar": 746089,
+   "sha256": "7de43db9ba52fb9afd7890e7899a99859e17d1fb0c9e293d674f53322ff44eb6",
+   "werdykt": "🟢"
   }
  }
 }
