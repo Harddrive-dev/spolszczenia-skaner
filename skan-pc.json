@@ -20799,6 +20799,331 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:yakuza_0": {
+   "gra": "Yakuza 0",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-09 14:27:05",
+   "url": "https://drive.google.com/drive/folders/113Jo0VifPw7u8AuvmAuk7q3viVEh6hZy?usp=sharing",
+   "sprawdzono": "2026-12-03T11:54:34.315Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (yakuza0-update.json, yakuza_0__pc-steam-x64__g-steam-public-b4746539__pl-PL-t1.0.1-r1.zip)",
+   "rozmiar": 219676631,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "yakuza0-update.json",
+     "rozmiar": 581,
+     "sha256": "3fdf4fc8e2f1f7522ca747349cdeecd836f6f6e878a3b7ce8cc9dc796b773d0c"
+    },
+    {
+     "nazwa": "yakuza_0__pc-steam-x64__g-steam-public-b4746539__pl-PL-t1.0.1-r1.zip",
+     "rozmiar": 219676050,
+     "sha256": "5dd3174307346a27c1d73d84bb8fcd22c551969491c631a05846ff7da2e39232"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:terminator_dark_fate_defiance": {
+   "gra": "Terminator Dark Fate - Defiance",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-08 09:08:38",
+   "url": "https://drive.google.com/drive/folders/1wuCobkjTzib24lyzvv_DTIPOtGtaUjFr?usp=sharing",
+   "sprawdzono": "2026-12-03T11:55:29.627Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "terminator_dark_fate_defiance__pc-steam-x64__g-steam-public-b25776633__pl-PL-t1.0.2-r1.zip",
+   "rozmiar": 15330762,
+   "sha256": "4e973ed363970af20736cf5763230d1793d1487d08942b5c36790626729abb83",
+   "werdykt": "🟢"
+  },
+  "bz:songs_of_glimmerwick": {
+   "gra": "Songs of Glimmerwick",
+   "autor": "kofii12345",
+   "wersja": "2026-10-07 17:46:37",
+   "url": "https://www.mediafire.com/folder/oln8350405vdd/Songs+of+Glimmerwick",
+   "sprawdzono": "2026-12-03T11:56:00.859Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "napisy-v2.zip",
+   "rozmiar": 23903139,
+   "sha256": "9b97589f565c832f2d92179c7dda4d7059b2f3eb6398a7b8413c54e9538f35be",
+   "werdykt": "🟢"
+  },
+  "bz:inscryption": {
+   "gra": "Inscryption",
+   "autor": "kofii12345",
+   "wersja": "2026-10-07 17:46:29",
+   "url": "https://www.mediafire.com/folder/0x4d1vbsbfw90/Inscryption",
+   "sprawdzono": "2026-12-03T11:56:20.641Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (pc-v2.1.zip, switch-2.1.zip)",
+   "rozmiar": 212399396,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v2.1.zip",
+     "rozmiar": 56157378,
+     "sha256": "b3f3a13e0972c2fd483e39b19deaa13e4235aaf5ce914fb3d0365c2a171b0c80"
+    },
+    {
+     "nazwa": "switch-2.1.zip",
+     "rozmiar": 156242018,
+     "sha256": "5675a81db653b04928bf091dd33068ee092b9af3dacb9111c53fa493dfd15a73"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:assassin_s_creed_nexus_vr": {
+   "gra": "Assassin's Creed Nexus VR",
+   "autor": "kofii12345",
+   "wersja": "2026-10-07 10:28:07",
+   "url": "https://www.mediafire.com/folder/42yn07src2w62/Assassin's+Creed+Nexus+VR",
+   "sprawdzono": "2026-12-03T11:57:32.194Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: github.com",
+     "rozpakowuje archiwum",
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-assassins-creed-nexus-vr.zip",
+   "rozmiar": 12879336,
+   "sha256": "6ddee48bc1c31d9315d4a5baf0732d0220f4ddd61a7400aa11f15e67768495e0",
+   "werdykt": "🟢"
+  },
+  "bz:seven_mansions_z_owrogi_usmiech": {
+   "gra": "Seven Mansions: Złowrogi Uśmiech",
+   "autor": ".niux",
+   "wersja": "2026-10-06 23:01:09",
+   "url": "https://mega.nz/file/xoMR2YQS#6t5Okf9LOq4SSXqg76ExBHID0Qq8ojNd7BTySkK8xjI",
+   "sprawdzono": "2026-12-03T11:57:57.981Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Seven Mansions PL - Bazarowe Spolszczenia.zip",
+   "rozmiar": 627601936,
+   "sha256": "c240f707ed7d9056665db38b0c80b26f832314543228aa484c59e7138234f620",
+   "werdykt": "🟢"
+  },
+  "bz:well_dweller": {
+   "gra": "Well Dweller",
+   "autor": ".niux",
+   "wersja": "2026-10-06 14:28:29",
+   "url": "https://www.mediafire.com/file/39gb3lncmca5m7q/WellDweller_PC-Deck_PL_v0.70.zip/file",
+   "sprawdzono": "2026-12-03T12:00:18.303Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "WellDweller_PC-Deck_PL_v0.70.zip",
+   "rozmiar": 114288653,
+   "sha256": "612ec59f602b1afff5804bbeeb2adc318067d34acbb4b9702cc0fd6e1eb69504",
+   "werdykt": "🟢"
+  },
+  "bz:scorched_sun": {
+   "gra": "Scorched Sun",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-06 13:13:29",
+   "url": "https://drive.google.com/drive/folders/1It8oN6_Fa61OdNYU7phiQLa0ZglbiaBp?usp=sharing",
+   "sprawdzono": "2026-12-03T12:01:26.069Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "scorched_sun__pc-steam-x64__g-steam-public-b25550802__pl-PL-t1.0.1-r1.zip",
+   "rozmiar": 11874786,
+   "sha256": "5672f9b622889de365f27bc18a4dc6729364e7ea05eeac1db8b813a85fb9f9b4",
+   "werdykt": "🟢"
+  },
+  "bz:bravely_default_ii": {
+   "gra": "Bravely Default II",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-06 12:18:52",
+   "url": "https://drive.google.com/drive/folders/1NMyvsLeR7tPUqs5yZ7yjpVcZeGdC56bO?usp=sharing",
+   "sprawdzono": "2026-12-03T12:01:42.270Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "3 plików (bravely_default_ii__pc-steam-x64__g-steam-public-b6204549__pl-PL-t1.1.0-r2.zip, bravely_default_ii__switch-atmosphere-arm64__g-switch-v0__pl-PL-t1.1.0-r1.zip, bravely_default_ii__switch-emulator-arm64__g-switch-v0__pl-PL-t1.1.0-r1.zip)",
+   "rozmiar": 46708530,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "bravely_default_ii__pc-steam-x64__g-steam-public-b6204549__pl-PL-t1.1.0-r2.zip",
+     "rozmiar": 15552788,
+     "sha256": "8816b75b53830654162bfcea236a66fe3e2693a1d3003e713d0d9f388db0a530"
+    },
+    {
+     "nazwa": "bravely_default_ii__switch-atmosphere-arm64__g-switch-v0__pl-PL-t1.1.0-r1.zip",
+     "rozmiar": 15577803,
+     "sha256": "996bc7915228b74583abffd7e4ab66cad436b62a75e4b4c7b1cbe10aa5e0acb5"
+    },
+    {
+     "nazwa": "bravely_default_ii__switch-emulator-arm64__g-switch-v0__pl-PL-t1.1.0-r1.zip",
+     "rozmiar": 15577939,
+     "sha256": "4698c3e81a5f3295b41085fb6cca0b707ce88b489a33bf7d796bd4149aed61f2"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:luigi_mansion_2_hd": {
+   "gra": "Luigi Mansion 2 HD",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-06 07:22:16",
+   "url": "https://drive.google.com/drive/folders/1mmUJe-BGwSNDorCMTPt74K1kWzDJEfhu?usp=sharing",
+   "sprawdzono": "2026-12-03T12:02:30.970Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (luigis_mansion_2_hd__switch-atmosphere-arm64__g-switch-v0__pl-PL-t1.0.0-r1.zip, luigis_mansion_2_hd__switch-emulator-arm64__g-switch-v0__pl-PL-t1.0.0-r1.zip)",
+   "rozmiar": 26794651,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "luigis_mansion_2_hd__switch-atmosphere-arm64__g-switch-v0__pl-PL-t1.0.0-r1.zip",
+     "rozmiar": 13397316,
+     "sha256": "7c37fe8de7cd3b2ca32e4b46e8133d95a319af4f719d9d27bca7609b44d587a5"
+    },
+    {
+     "nazwa": "luigis_mansion_2_hd__switch-emulator-arm64__g-switch-v0__pl-PL-t1.0.0-r1.zip",
+     "rozmiar": 13397335,
+     "sha256": "48c47f3a4a454a826046599742675e471cf5eb49ee1279833eb2739b9c21c894"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
