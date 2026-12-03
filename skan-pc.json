@@ -24240,6 +24240,271 @@
    "rozmiar": 8665456,
    "sha256": "bc070fa92ba7beebdc0c7ad16f15fc3d949e59c312ff8faf31b455f929e320e2",
    "werdykt": "🟢"
+  },
+  "bz:granblue_fantasy_relink": {
+   "gra": "Granblue Fantasy: Relink",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-14 17:35:41",
+   "url": "https://drive.google.com/file/d/1AsalGB7WjTA3c03E_mrI-e0acdR98BKc/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:33:59.539Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (190) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "granblue_fantasy_relink-2.0.4-korekta.zip",
+   "rozmiar": 45885968,
+   "sha256": "03584ff3e40e9fcf0186a626fc285172c63a8d51945ce0d8d91710bca2d33fc5",
+   "werdykt": "🟢"
+  },
+  "bz:kona": {
+   "gra": "Kona",
+   "autor": "kofii12345",
+   "wersja": "2026-11-04 15:37:00",
+   "url": "https://www.mediafire.com/folder/dhzlt9xckmb48/Kona",
+   "sprawdzono": "2026-12-03T13:36:10.242Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "v3.zip",
+   "rozmiar": 6235311,
+   "sha256": "bac7658bcc9678a3511b84a45e59004ebb241af7f9c8d604e8de3f450b268860",
+   "werdykt": "🟢"
+  },
+  "bz:how_many_dudes": {
+   "gra": "How Many Dudes?",
+   "autor": "leonardinio",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://drive.google.com/drive/folders/1T9ykkBE70rNl6Bi-GsMg6jotuGPdZqWR",
+   "sprawdzono": "2026-12-03T13:36:24.649Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "How-Many-Dudes-spolszczenie-PL-v2-20260802.rar",
+   "rozmiar": 417812,
+   "sha256": "34cba60e0d670b5ac5582c438da8e87c013cdb46a097d31ea132748ef579aa90",
+   "werdykt": "🟢"
+  },
+  "bz:hand_of_fate_hordes": {
+   "gra": "Hand of Fate: Hordes",
+   "autor": "leonardinio",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://drive.google.com/drive/folders/1VNaJW9fOpUUBI8ILPiLzYOhHdyovk0Q9",
+   "sprawdzono": "2026-12-03T13:36:31.313Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (Hand of Fate Hordes  aktualne spolszczenie.rar, HordesOfFate_Polish_pl_DisplayFix_RC1.rar, HordesOfFate_Polski_Dubbing_Final.rar…)",
+   "rozmiar": 108211292,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Hand of Fate Hordes  aktualne spolszczenie.rar",
+     "rozmiar": 51153585,
+     "sha256": "6ca5cacaab5324ab1683c21436dd01fc27d31031384813336f559bbfae6674c8"
+    },
+    {
+     "nazwa": "HordesOfFate_Polish_pl_DisplayFix_RC1.rar",
+     "rozmiar": 421558,
+     "sha256": "076668a42abfe7ec47365e1738108e8f5c6f5ab0869e36c5f074cd6228abfed8"
+    },
+    {
+     "nazwa": "HordesOfFate_Polski_Dubbing_Final.rar",
+     "rozmiar": 56218337,
+     "sha256": "40c6a8f1b13c04aa9e563b136bbe11bddd55c020f9dbc288426ca45a002103c0"
+    },
+    {
+     "nazwa": "How-Many-Dudes-spolszczenie-PL-v2-20260802.rar",
+     "rozmiar": 417812,
+     "sha256": "34cba60e0d670b5ac5582c438da8e87c013cdb46a097d31ea132748ef579aa90"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:escape_from_duckov": {
+   "gra": "Escape from Duckov",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:25",
+   "url": "https://www.mediafire.com/folder/bu5zg1uiaobk5/Escape+from+Duckov",
+   "sprawdzono": "2026-12-03T13:37:15.856Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 80473807,
+   "sha256": "a480995b1657ba878a0ccc04f52a9c01a046db15865d22667ca8114cadc03961",
+   "werdykt": "🟢"
+  },
+  "bz:dragon_quest_vii_reimagined": {
+   "gra": "Dragon Quest VII Reimagined",
+   "autor": "oktopoganini",
+   "wersja": "2026-08-13 09:21:24",
+   "url": "https://drive.google.com/file/d/1wLKczW1La73ZWzSTAGA2_37eGTNHi2Nd/view?usp=sharing",
+   "sprawdzono": "2026-12-03T13:38:33.050Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "dq7r_pl.zip",
+   "rozmiar": 2663148,
+   "sha256": "10f88a7ea563e57cc2ef7ea3239614cca1d4a1a7090339432dcf5cfed03b265a",
+   "werdykt": "🟢"
+  },
+  "bz:tears_of_metal": {
+   "gra": "Tears of Metal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/q0ws82le4yqaj/Tears+of+Metal",
+   "sprawdzono": "2026-12-03T13:38:43.297Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v5.zip",
+   "rozmiar": 98895342,
+   "sha256": "3fd977dfc41ee52930042db20a62ae0d84a40686dbe31f2ec5a40678a4bf797b",
+   "werdykt": "🟢"
+  },
+  "bz:tormented_souls_2": {
+   "gra": "Tormented Souls 2",
+   "autor": "kofii12345",
+   "wersja": "2026-07-26 07:41:06",
+   "url": "https://www.mediafire.com/folder/20e6kzzdaf3jg/Tormented+Souls+2",
+   "sprawdzono": "2026-12-03T13:40:17.502Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v1.zip",
+   "rozmiar": 1011569,
+   "sha256": "bb9be3be3cbba6b284039dba58080867dcff3e0277ecf64525bd1ebfeb4bf6f1",
+   "werdykt": "🟢"
+  },
+  "bz:dead_weight": {
+   "gra": "Dead Weight",
+   "autor": "cevsky",
+   "wersja": "2026-08-13 09:21:18",
+   "url": "https://www.mediafire.com/folder/xwc23mv44e6or/Dead_Weight_PL",
+   "sprawdzono": "2026-12-03T13:40:24.734Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Dead_Weight_PL_V3_4_Setup.exe",
+   "rozmiar": 30413310,
+   "sha256": "f581835c8d20fa27d935e4947256ae4a7abe12ee1eac7344943b9af5ed87cc74",
+   "werdykt": "🟢"
+  },
+  "bz:the_alley": {
+   "gra": "The Alley",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/7z2ghwozasvts/The+Alley",
+   "sprawdzono": "2026-12-03T13:40:43.365Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-07-24-13-54_P.pak",
+   "rozmiar": 26227345,
+   "sha256": "6c611e5ef9dad192f73080c3a4cba0a8365e0552a455fb066359e9a0188dc4b4",
+   "werdykt": "🟢"
   }
  }
 }
