@@ -17286,6 +17286,287 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:momodora-reverie-under-the-moonlight": {
+   "gra": "Momodora: Reverie Under The Moonlight",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/jywyGbTT#0PqdfdCtp9cY-NAdJVXQ5w",
+   "sprawdzono": "2026-12-03T10:55:52.510Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie Momodora RUTM.rar",
+   "rozmiar": 11682946,
+   "sha256": "ed1df79e686aa0659e391225e5986f5f2ac9f1d574cc3a66d099034721e64b84",
+   "werdykt": "🟢"
+  },
+  "vet:ninja-gaiden-2-black": {
+   "gra": "NINJA GAIDEN 2 Black",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/nyJChYBT#kxLEmTu_Y96bCCGe7gKXAg",
+   "sprawdzono": "2026-12-03T10:56:02.588Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (VetSpolszczenia_v1.0.zip, NINJA_GAIDEN_2_Black_PL_pliki_do_podmiany.zip)",
+   "rozmiar": 1025851086,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "VetSpolszczenia_v1.0.zip",
+     "rozmiar": 1182069,
+     "sha256": "08e8db6f671d9352225f411b96e35dbe67c751345fb0db4613bca3ca244ef738"
+    },
+    {
+     "nazwa": "NINJA_GAIDEN_2_Black_PL_pliki_do_podmiany.zip",
+     "rozmiar": 1024669017,
+     "sha256": "ee4ee5dbad7a6b00f8aad3a184757cf372028d74837632c64f5fc7a88424a864"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:ninja-gaiden-4": {
+   "gra": "NINJA GAIDEN 4",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/n2pDyQII#4ThzvgJUGBIdvDxsaAvmmA",
+   "sprawdzono": "2026-12-03T10:57:11.871Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NG4_Spolszczenie_V1.1_Vetix.zip",
+   "rozmiar": 65013111,
+   "sha256": "0ee065bc5758723ed91b73928c45b9bf3ebfcb2492e9ead00f54057a0b82867d",
+   "werdykt": "🟢"
+  },
+  "vet:new-super-lucky-s-tale": {
+   "gra": "New Super Lucky's Tale",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/file/SyZWURyT#fEYNzRLtb0QacA9aPj9Sh8vY31G-nDYFL8mkPvl40KM",
+   "sprawdzono": "2026-12-03T10:57:43.979Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "NSLT_Spolszczenie_V1.0_Vetix&Rogal.zip",
+   "rozmiar": 288511015,
+   "sha256": "9306c587a25036763084bf0da6dcadbc791ca299e00ade7753d6951afa23774d",
+   "werdykt": "🟢"
+  },
+  "vet:ni-no-kuni-wrath-of-the-white-witch-remastered": {
+   "gra": "Ni no Kuni Wrath of the White Witch Remastered",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/e3hERTgQ#1TjP59s_0Dr8dPucnXkfdw",
+   "sprawdzono": "2026-12-03T10:58:14.285Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "NiNoKuni_Spolszczenie_PL_v1.1_Vetix.zip",
+   "rozmiar": 195293477,
+   "sha256": "dfcaa160c43407a2dc8d4a599caf2d6cddf453333052eef0256507ff07b751cb",
+   "werdykt": "🟢"
+  },
+  "vet:nier-replicant": {
+   "gra": "NieR Replicant™",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/fjRnGCQQ#IdCYuUksG2g2Ff-GIumsOQ",
+   "sprawdzono": "2026-12-03T10:59:04.555Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "NieR Replicant V1.1_Vetix.zip",
+   "rozmiar": 7393902,
+   "sha256": "b458f63c69252343cbed36df6dad019d77efdda069aec2c5a55f040930219d59",
+   "werdykt": "🟢"
+  },
+  "vet:nioh-3": {
+   "gra": "Nioh 3",
+   "autor": "Vetix",
+   "wersja": "1.4",
+   "url": "https://mega.nz/folder/qqRlzIBB#lDeZuOMWmetdVbYe1lpWIQ",
+   "sprawdzono": "2026-12-03T10:59:12.547Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_Nioh_3_PL_Vetix_v1.4_INSTALATOR.zip, Spolszczenie_Nioh_3_PL_Vetix_v1.4_do_podmiany.zip)",
+   "rozmiar": 250982651,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Nioh_3_PL_Vetix_v1.4_INSTALATOR.zip",
+     "rozmiar": 17585519,
+     "sha256": "c2d41507569148b5d98ddb1ac7f293b1b4de65f7e70239790e75dc28d33d3a1e"
+    },
+    {
+     "nazwa": "Spolszczenie_Nioh_3_PL_Vetix_v1.4_do_podmiany.zip",
+     "rozmiar": 233397132,
+     "sha256": "1fec09c2297ba142710a8294b4f15f588f281b7793beb06d20f3de4dc1350cf9"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:overlord-raising-hell": {
+   "gra": "Overlord: Raising Hell",
+   "autor": "Misstgun",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/32YilJrY#1jnJdVFmbNcHIKAGaALNgA",
+   "sprawdzono": "2026-12-03T10:59:46.667Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Overlord_Raising_Hell_Spolszczenie_V1.1_MisstGun.zip",
+   "rozmiar": 298996,
+   "sha256": "9a0fb2ddd4517769bddc1a60a8e3ecf3d7d431634e137409d0b6bf59a812e5d8",
+   "werdykt": "🟢"
+  },
+  "vet:oxygen-not-included": {
+   "gra": "Oxygen Not Included",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/PvRWmCqL#RYoRky8QTyc46kmuSHtSew",
+   "sprawdzono": "2026-12-03T10:59:50.933Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "ONI_Spolszczenie_V1.0_Vetix.zip",
+   "rozmiar": 4001360,
+   "sha256": "54e752b847f646057b6ce14cc3c3dd35f78686b2a3557b76c78b6ecffb92493c",
+   "werdykt": "🟢"
+  },
+  "vet:palia": {
+   "gra": "Palia",
+   "autor": "Vetix",
+   "wersja": "1.7",
+   "url": "https://mega.nz/folder/vuAkFRrb#oUUDfSl99TuwSI46I8q4wg",
+   "sprawdzono": "2026-12-03T10:59:58.675Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Palia_V1.7_Vetix_instalator.zip, Palia_V1.7_Vetix_do_podmiany.zip)",
+   "rozmiar": 20417196,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Palia_V1.7_Vetix_instalator.zip",
+     "rozmiar": 10210483,
+     "sha256": "35dddf08d7608f79dec744c923392138d5b4094b245a6ba80f8b4e63e11d1900"
+    },
+    {
+     "nazwa": "Palia_V1.7_Vetix_do_podmiany.zip",
+     "rozmiar": 10206713,
+     "sha256": "ba48ecf482d0292281b9c57f2eb62511b937a54fb55534fdfc67aee65bf98747"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
