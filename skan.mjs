@@ -69,6 +69,9 @@ export function rozwiaz(url) {
   if (h === "mediafire.com" && /^\/folder\//.test(u.pathname)) { const f = (u.pathname.match(/^\/folder\/(\w+)/) || [])[1]; return f ? { folder: "mf", id: f, rodzaj: "MediaFire (folder)" } : { blad: "folder MediaFire bez numeru" }; }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
+  // (3.12) GitHub: strona projektu albo wydań (bez gotowego linku do pliku) → pliki z najnowszego wydania przez publiczne API
+  const gh = h === "github.com" && u.pathname.match(/^\/([\w.-]+)\/([\w.-]+?)(?:\.git)?(?:\/releases(?:\/latest|\/tag\/([^/]+))?)?\/?$/);
+  if (gh && !/^(orgs|sponsors|features|about|login|topics|marketplace|settings|notifications)$/i.test(gh[1])) return { github: `${gh[1]}/${gh[2]}`, tag: gh[3] ? decodeURIComponent(gh[3]) : "", rodzaj: "GitHub (wydanie)" };
   return { adres: url, rodzaj: ROZSZ.test(u.pathname) ? "bezpośredni link" : "strona", strona: !ROZSZ.test(u.pathname) };
 }
 // strona (np. MediaFire albo strona autora) – szukamy na niej linku do archiwum
@@ -114,6 +117,7 @@ export function linkiZeStrony(html, baza) {
     if (/^https?:$/.test(u.protocol)) linki.push(u);
   }
   const h = u => u.hostname.replace(/^www\./, "");
+  let hBazy = ""; try { hBazy = h(new URL(baza)); } catch { /* bez */ }
   const zasob = u => /\.(ico|png|jpe?g|gif|svg|webp|css|js|woff2?|ttf|json|xml)$/i.test(u.pathname);   // ikonki, style, skrypty strony – to nie spolszczenie
   const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl"));
   // <a …> z atrybutem download albo z nazwą archiwum w treści (np. GPP /?gppdl=<numer>, załączniki forum phpBB)
@@ -131,6 +135,7 @@ export function linkiZeStrony(html, baza) {
     ...linki.filter(u => u.searchParams.has("gppdl") || u.searchParams.has("wpdmdl")),       // 3. przyciski „Pobierz” GPP / WordPress Download Manager
     ...linki.filter(u => plikNaHostingu(u) || (h(u) === "github.com" && /\/releases\/download\//.test(u.pathname))),  // 4. znany hosting plików
     ...zNazwy,                                                                              // 5. link z nazwą archiwum w treści (załącznik forum)
+    ...(/(^|\.)grajpopolsku\.pl$/i.test(hBazy) ? linki.filter(u => h(u) === "github.com" && rozwiaz(u.href).github) : []),   // 5b. (3.12) wątek na forum GPP z linkiem do projektu na GitHubie
     naTejStronie(linki, baza),                                                              // 6. przycisk pobierania na tej samej stronie
     wpdmPrzycisk(html, baza),                                                               // 7. WordPress Download Manager rysowany skryptem
   ].filter(Boolean).filter(u => !zasob(u) || ROZSZ.test(u.pathname));
@@ -488,6 +493,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
     if (pr.result !== 0 || !pr.hosts?.length || !pr.path) throw new Error(`pCloud: ${pr.error || "brak pliku (może to folder)"}`.slice(0, 120));
     roz.adres = `https://${pr.hosts[0]}${pr.path}`;
   }
+  if (roz.github) return { zrodlo: info.zrodlo, pliki: await sciagnijGithub(roz, folder) };
   const cel = path.join(folder, "plik");
   const s = await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
@@ -513,6 +519,29 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
   const docel = path.join(folder, nazwa);
   if (docel !== cel) fs.renameSync(cel, docel);
   return { zrodlo: info.zrodlo, pliki: [{ sciezka: docel, nazwa: s.nazwa, rozmiar: s.rozmiar, sha256: s.sha256 }] };
+}
+
+// (3.12) GitHub: pliki (archiwa) z najnowszego wydania projektu – publiczne API, bez logowania. Gdy plików jest kilka, pierwszeństwo mają
+// te z „pl / pol / spolszcz” w nazwie; inaczej bierzemy wszystkie archiwa (najwyżej 4). Projekt bez wydań = „strona bez linku do pliku”.
+async function sciagnijGithub(roz, folder) {
+  const api = async sc => { const r = await fetch(`https://api.github.com/repos/${roz.github}/${sc}`, { headers: { "user-agent": UA, accept: "application/vnd.github+json", ...(process.env.GITHUB_TOKEN ? { authorization: "Bearer " + process.env.GITHUB_TOKEN } : {}) }, signal: AbortSignal.timeout(30000) });
+    if (r.status === 403 || r.status === 429) throw new Error("GitHub: limit zapytań – spróbuję później"); return r.ok ? await r.json() : null; };
+  let wyd = await api(roz.tag ? `releases/tags/${encodeURIComponent(roz.tag)}` : "releases/latest");
+  if (!wyd && !roz.tag) wyd = ((await api("releases?per_page=5")) || []).find(w => (w.assets || []).length) || null;   // same wydania „pre-release”
+  let pliki = ((wyd && wyd.assets) || []).filter(a => ROZSZ.test(a.name) && a.state !== "starter");
+  if (!pliki.length) throw new Error("GitHub: strona bez linku do pliku (projekt bez wydań z plikami)");
+  const pl = pliki.filter(a => /(^|[^a-z])(pl|pol|polish|polski)([^a-z]|$)|spolszcz/i.test(a.name));
+  pliki = (pl.length ? pl : pliki).slice(0, 4);
+  const out = [];
+  for (const [i, a] of pliki.entries()) {
+    if (a.size > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(a.size / 1048576)} MB)`);
+    const tmp = path.join(folder, "plik" + i), s = await sciagnij(a.browser_download_url, tmp);
+    if (s.html) { fs.rmSync(tmp, { force: true }); throw new Error("GitHub: zamiast pliku przyszła strona"); }
+    const nazwa = String(a.name).replace(/[<>:"/\\|?*\x00-\x1f]+/g, "_").replace(/[. ]+$/, "").slice(0, 120) || "plik" + i, docel = path.join(folder, nazwa);
+    fs.renameSync(tmp, docel); out.push({ sciezka: docel, nazwa: a.name, rozmiar: s.rozmiar, sha256: s.sha256 });
+    await spij(1000);
+  }
+  return out;
 }
 
 // pobiera i sprawdza plik spod linku (chmura): ClamAV + czujnik, potem plik jest usuwany
