@@ -24953,6 +24953,271 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:goblin_vyke_the_thief_tycoon": {
+   "gra": "Goblin Vyke: The Thief Tycoon",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:30",
+   "url": "https://www.mediafire.com/folder/g4vqqq5p7d97d/Goblin+Vyke",
+   "sprawdzono": "2026-12-03T13:56:50.030Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "instalator.zip",
+   "rozmiar": 43362369,
+   "sha256": "35ba6993829929043033def74b8636f3ead64deed2293cf51deb011ce373136f",
+   "werdykt": "🟢"
+  },
+  "bz:industria": {
+   "gra": "Industria",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/6gqjuon1i7tsy/Industria",
+   "sprawdzono": "2026-12-03T13:59:00.550Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_2026-04-30-10-51_P.pak",
+   "rozmiar": 103533,
+   "sha256": "e409034e750001db06750d2ffb70af299b2dc84f5154d33ca9d489481df8e038",
+   "werdykt": "🟢"
+  },
+  "bz:industria_2": {
+   "gra": "Industria 2",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:31",
+   "url": "https://www.mediafire.com/folder/59ua3yb3a6zzt/Industria+2",
+   "sprawdzono": "2026-12-03T13:59:07.371Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie_v3.zip",
+   "rozmiar": 1629913,
+   "sha256": "bc970da75febd55d96ba4f56362f07b5d62ffb5048a44f65be57189a700f846a",
+   "werdykt": "🟢"
+  },
+  "bz:dave_the_diver": {
+   "gra": "Dave the Diver",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:18",
+   "url": "https://www.mediafire.com/folder/mqvvstjqyvobl/Dave+the+Diver",
+   "sprawdzono": "2026-12-03T13:59:21.366Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "szuka folderu gry w bibliotece Steam",
+     "ściąga pliki z: api.github.com"
+    ]
+   },
+   "plik": "Spolszczenie-DaveTheDiver.zip",
+   "rozmiar": 3638431,
+   "sha256": "ede10e11c9017182753ee985b74a81b0b91ea711feb2961ac2e68df44b1f83d9",
+   "werdykt": "🟢"
+  },
+  "bz:nocturnal": {
+   "gra": "Nocturnal",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://www.mediafire.com/folder/8avmtr5ngjf8c/Nocturnal",
+   "sprawdzono": "2026-12-03T13:59:45.061Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (manual.rar, steam-build_22921258.rar)",
+   "rozmiar": 32494880,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "manual.rar",
+     "rozmiar": 88842,
+     "sha256": "3095906b031c40c767e24c6ce577d87cc9b4c567461afd50d484f3dff73b4d89"
+    },
+    {
+     "nazwa": "steam-build_22921258.rar",
+     "rozmiar": 32406038,
+     "sha256": "f681ace0b141661cf739426d7f94949642b2160ea10b3cc56464eadab090401d"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:opus_prism_peak": {
+   "gra": "OPUS: Prism Peak",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:33",
+   "url": "https://www.mediafire.com/folder/gd103498dmjtl/Opus+Prism+Peak",
+   "sprawdzono": "2026-12-03T14:00:25.951Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "instalator.zip",
+   "rozmiar": 43695417,
+   "sha256": "3c18ed86332a172599f0835bba6e88e1cf299582d2b465a8a5ce68b4ada0b45c",
+   "werdykt": "🟢"
+  },
+  "bz:lisa_the_painful": {
+   "gra": "Lisa: The Painful",
+   "autor": "kofii12345",
+   "wersja": "2026-04-21 13:42:39",
+   "url": "https://www.mediafire.com/folder/pdujdb0y39lbh/Lisa",
+   "sprawdzono": "2026-12-03T14:02:36.096Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (legacy.zip, manual.rar, steam.rar)",
+   "rozmiar": 53105414,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "legacy.zip",
+     "rozmiar": 12863472,
+     "sha256": "5a1ee4f5c22a9cc021bd918465fe229200f2e3fe819886cf3b416888874918d2"
+    },
+    {
+     "nazwa": "manual.rar",
+     "rozmiar": 1369706,
+     "sha256": "e850bff7b876f93e1b28d5b556b5c42fc540384c043d70e0f022fcd21b393127"
+    },
+    {
+     "nazwa": "steam.rar",
+     "rozmiar": 38872236,
+     "sha256": "0634d5ab49062f3f3ee877d6c92bf5cd527e9e43febd24ce1878794112543fb6"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:banquet_for_fools": {
+   "gra": "Banquet for Fools",
+   "autor": "wolf_packwp",
+   "wersja": "2026-11-16 18:21:06",
+   "url": "https://www.mediafire.com/file/liw6nkttmr7czf2/Banquet_for_Fools_PL.zip/file",
+   "sprawdzono": "2026-12-03T14:05:17.539Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (81) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Banquet for Fools_PL.zip",
+   "rozmiar": 31137699,
+   "sha256": "4722d9b276f6e3ad86624ca1de3a1c5913f9d2c7cfe8b73057b0ce602e8dfbb5",
+   "werdykt": "🟢"
+  },
+  "bz:the_expanse_a_telltale_series": {
+   "gra": "The Expanse: A Telltale Series",
+   "autor": "kofii12345",
+   "wersja": "2026-08-13 09:21:39",
+   "url": "https://www.mediafire.com/folder/mbixenrmmddqn/The+Expanse+A+Telltale+Series",
+   "sprawdzono": "2026-12-03T14:06:26.754Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SPOLSZCZENIE_P.rar",
+   "rozmiar": 1082421,
+   "sha256": "f647a58ba284f3ad9e741118335921d7d9e460125266cb3b665931d3dffd89e0",
+   "werdykt": "🟢"
+  },
+  "bz:samson": {
+   "gra": "Samson",
+   "autor": "kofii12345",
+   "wersja": "2026-04-09 18:22:42",
+   "url": "https://www.mediafire.com/folder/rrisoel4xqg7a/Samson",
+   "sprawdzono": "2026-12-03T14:06:33.186Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "samson-1.zip",
+   "rozmiar": 5633409,
+   "sha256": "a44320bd8a5ab41b1dce1f664d7b9f7904ceb1cefc98c90897f4ce65041595d5",
+   "werdykt": "🟢"
   }
  }
 }
