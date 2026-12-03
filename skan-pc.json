@@ -15815,6 +15815,295 @@
    "rozmiar": 178277414,
    "sha256": "82d4925447cec11a436606755ba0b404d760bba7496453590f897383cdd6d030",
    "werdykt": "🟢"
+  },
+  "vet:definitely-not-fried-chicken-2": {
+   "gra": "Definitely Not Fried Chicken",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/76BnGDQK#rTSF0f3GrN9U5RK9g3ji1w",
+   "sprawdzono": "2026-12-03T10:29:49.426Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (DefinitelyNotFriedChicken_V1.1_Vetix_instalator.zip, DefinitelyNotFriedChicken_V1.1_Vetix_do_podmiany.zip)",
+   "rozmiar": 227608557,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DefinitelyNotFriedChicken_V1.1_Vetix_instalator.zip",
+     "rozmiar": 4439683,
+     "sha256": "6fc448fc6b73a9ed646ac5d62e0f45df66d1f77113cb87894bf907e6e8090f4d"
+    },
+    {
+     "nazwa": "DefinitelyNotFriedChicken_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 223168874,
+     "sha256": "aa6a505ef7e83946af0fcdcb115bf25002d418a02aa2ee8db29a73d12658a353"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:dementium-ii": {
+   "gra": "Dementium II HD",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/XnIGCbga#396TG-CcCJLyBqVN5KKVDg",
+   "sprawdzono": "2026-12-03T10:31:15.134Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
+   "rozmiar": 31134670,
+   "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243",
+   "werdykt": "🟢"
+  },
+  "vet:demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles": {
+   "gra": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/azpzgboI#mLS6GElV1wl0uiEuzAHtkw",
+   "sprawdzono": "2026-12-03T10:31:33.463Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (DemonSlayerTheHinokamiChronicles_V1.0_Vetix_do_podmiany.zip, DemonSlayerTheHinokamiChronicles_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 125672841,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 62834497,
+     "sha256": "54c02c7dc14c1c5af6b9a3421e36bbdc9cade5f4ced5d3e14cbd069f2b1fa548"
+    },
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles_V1.0_Vetix_instalator.zip",
+     "rozmiar": 62838344,
+     "sha256": "2c14d43f40be7200f4a5b64b34de8abfeb885966713a7ddafa5f36536c46eb31"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2": {
+   "gra": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DnwzjAiD#NInag4RiQqxJ9Sd-Kl8-4Q",
+   "sprawdzono": "2026-12-03T10:32:24.561Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_do_podmiany.zip, DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 369693513,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 184844816,
+     "sha256": "147275ebeb04652b03dfd3aeeb7c2bd5368daba135a9f2809c585c5961a17c24"
+    },
+    {
+     "nazwa": "DemonSlayerTheHinokamiChronicles2_V1.0_Vetix_instalator.zip",
+     "rozmiar": 184848697,
+     "sha256": "da9fd34338e564b9a893957dd5ef8febb6e7117e80c48f25432bedba2bb48446"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:devil-may-cry-4-special-edition": {
+   "gra": "Devil May Cry 4 Special Edition",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/myZEgBZb#11VRh4c4BHshv2tC9Ldr3A",
+   "sprawdzono": "2026-12-03T10:32:43.316Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DMC4SE_Spolszczenie_V1.0_Vetix.zip",
+   "rozmiar": 154279351,
+   "sha256": "035fe144907e1b6e37f035e0e378337544aa454d2d0780adebfd6c4187e2c6a3",
+   "werdykt": "🟢"
+  },
+  "vet:digimon-story-time-stranger": {
+   "gra": "Digimon Story Time Stranger",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/PuBjWCyZ#MZctb7u5EAd3o93BaxcGUQ",
+   "sprawdzono": "2026-12-03T10:33:02.124Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Digimon_Story_Time_Stranger_V1.0_Vetix.zip",
+   "rozmiar": 10781748,
+   "sha256": "f12115a80d6eef20b3f131c0ba09b78a10ee467441db489a2fbc569cb74c5d94",
+   "werdykt": "🟢"
+  },
+  "vet:dinkum": {
+   "gra": "Dinkum",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/y2xREBpS#rocWo0LeVW7S1hggOzaJtw",
+   "sprawdzono": "2026-12-03T10:33:11.582Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Dinkum_PL_V1.2_Vetix.zip",
+   "rozmiar": 25872621,
+   "sha256": "b6904ea19c4a829615cd1ab0a18fbd1cbc30bee1be7d4389ae3c5b320005c9d0",
+   "werdykt": "🟢"
+  },
+  "vet:dino-crisis-2": {
+   "gra": "Dino Crisis 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/GiYgFTaK#_3nKg0S8ZlNh9Ze0raDg8A",
+   "sprawdzono": "2026-12-03T10:33:27.999Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (6) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (DinoCrisis2_V1.0_Vetix&Pavlik_instalator.zip, DinoCrisis2_V1.0_Vetix&Pavlik_do_podmiany.zip)",
+   "rozmiar": 103198441,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DinoCrisis2_V1.0_Vetix&Pavlik_instalator.zip",
+     "rozmiar": 51602041,
+     "sha256": "23bb0d338dad488b5a8471a2947527588ba83a13d0a2c89af15f01104d6fb704"
+    },
+    {
+     "nazwa": "DinoCrisis2_V1.0_Vetix&Pavlik_do_podmiany.zip",
+     "rozmiar": 51596400,
+     "sha256": "ac8cd86cb2586f44ab897c94fa9dabc054e222dc35026b566b4bfce36513fae6"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:drillbound": {
+   "gra": "Drillbound",
+   "autor": "Misstgun",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/r2wR3ZbC#uuLMp4aJzgoniufnWpeI9g",
+   "sprawdzono": "2026-12-03T10:34:18.636Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Drillbound_Spolszczenie_V1.2_Misstgun.zip",
+   "rozmiar": 9976942,
+   "sha256": "89bbb7c51f351f451d473b608c0ac2ebcc6d018004da6d1b2d129483ad1a8bea",
+   "werdykt": "🟢"
+  },
+  "vet:dungeons-dragons-dark-alliance": {
+   "gra": "Dungeons & Dragons: Dark Alliance",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/OvQHBAqK#IjieS9tZvaEaOl6ciM1YOw",
+   "sprawdzono": "2026-12-03T10:34:32.414Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DarkAlliance_V1.0_Vetix+Hektor.zip",
+   "rozmiar": 1248564,
+   "sha256": "2b87055fb173565a4987337ea8ca531260ff70b85e6f5f9d4c41005e3fd964d4",
+   "werdykt": "🟢"
   }
  }
 }
