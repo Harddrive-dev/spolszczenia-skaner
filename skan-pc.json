@@ -16994,6 +16994,298 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:lightning-returns-final-fantasy-xiii": {
+   "gra": "LIGHTNING RETURNS: FINAL FANTASY® XIII",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/6iBUXDDR#08mvM-nlAGS6LES8TJsYwQ",
+   "sprawdzono": "2026-12-03T10:51:32.089Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_LightningReturns_V1.1_Vetix.zip",
+   "rozmiar": 24921763,
+   "sha256": "9bd49571a1864d746997eb0d44a9a45a092f0bb28df69043726b15d54e797ad5",
+   "werdykt": "🟢"
+  },
+  "vet:lake": {
+   "gra": "Lake",
+   "autor": "Vetix",
+   "wersja": "1.5",
+   "url": "https://mega.nz/folder/7vg0BSbJ#vus0BCPdfy3VEAMF01N8cw",
+   "sprawdzono": "2026-12-03T10:51:47.526Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Lake_V1.5_Vetix&Kamilek005.zip",
+   "rozmiar": 11796996,
+   "sha256": "da17d4cff2ddc733852cb238e0c286bc50ae7b4fb54d861336a0bb206442d5bb",
+   "werdykt": "🟢"
+  },
+  "vet:lara-croft-and-the-guardian-of-light": {
+   "gra": "Lara Croft and the Guardian of Light",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CjJR1Jqb#E_LQxlaiP14A2Ejhll3Jfg",
+   "sprawdzono": "2026-12-03T10:51:58.164Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_LCGoL_Bez_Cenzury_V1.0_Vetix&Mhkage.zip, Spolszczenie_LCGoL_Cenzura_V1.0_Vetix&Mhkage.zip)",
+   "rozmiar": 16738240,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_LCGoL_Bez_Cenzury_V1.0_Vetix&Mhkage.zip",
+     "rozmiar": 8369112,
+     "sha256": "4b3d87af07c14097fb83bbc8096612f753705b069741f8cced8c0520e5ba6e79"
+    },
+    {
+     "nazwa": "Spolszczenie_LCGoL_Cenzura_V1.0_Vetix&Mhkage.zip",
+     "rozmiar": 8369128,
+     "sha256": "bb0e161f073f45109ef11d72d7e7b1e2ee563b8b3a213b1e3744a2087a73fdfe"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:lil-gator-game": {
+   "gra": "Lil Gator Game",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/2qJl3JLa#rIlpxIHgV3TZp2pfaCHibQ",
+   "sprawdzono": "2026-12-03T10:52:10.582Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "LilGator_Spolszczenie.zip",
+   "rozmiar": 160036113,
+   "sha256": "8a50ad9e9f90226481b42140534e8078a9baa1b700a289925220e47f12f40b6c",
+   "werdykt": "🟢"
+  },
+  "vet:lost-ark": {
+   "gra": "Lost Ark",
+   "autor": "Vetix",
+   "wersja": "1.8",
+   "url": "https://mega.nz/folder/PuphnLwS#tsjmtg1E0IYeAsVryZKnvg",
+   "sprawdzono": "2026-12-03T10:52:29.184Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
+     "ściąga pliki z: api.github.com, github.com",
+     "ściąga pliki",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_LostArk_PL_V1.8_Vetix.zip",
+   "rozmiar": 9660178,
+   "sha256": "052c0aa216867ca8f393aa6cf45b7df8de263d3db6d9fb1b70ea5fb15171bd7e",
+   "werdykt": "🟢"
+  },
+  "vet:lost-in-random": {
+   "gra": "Lost in Random",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/qz4HjYKA#CfYnTJt9XBwFJbXfCPY9pw",
+   "sprawdzono": "2026-12-03T10:52:37.765Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "LostInRandom_V1.0_Vetix.zip",
+   "rozmiar": 52060652,
+   "sha256": "28cc0cbf42499acbfed4e8393d1f390923178511bba00f87128a6defac8388f5",
+   "werdykt": "🟢"
+  },
+  "vet:lucius-ii": {
+   "gra": "Lucius II",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/LvxRTZgZ#ZCjBS1-oS7XWEZF4fg1wlw",
+   "sprawdzono": "2026-12-03T10:53:08.210Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (LuciusII_V1.2_Vetix_do_podmiany.zip, LuciusII_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 117061865,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "LuciusII_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 58643284,
+     "sha256": "26669134fe01f22d010e8e02d26d5ef5fec4c2b240fba9ca8cf83318e0a58783"
+    },
+    {
+     "nazwa": "LuciusII_V1.2_Vetix_instalator.zip",
+     "rozmiar": 58418581,
+     "sha256": "44d93804c6e8eeed72affc77da25aaa7e15d057f251b8468a8d7771d1a3ad040"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:metal-gear-rising-revengeance": {
+   "gra": "METAL GEAR RISING: REVENGEANCE",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/OvYQmATC#IT55r90-lqXWZTLDY3hnlQ",
+   "sprawdzono": "2026-12-03T10:54:17.200Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Metal_Gear_Rising_Revengeance_SPOLSZCZENIE_v1.0_Vetix_do_podmiany.zip",
+   "rozmiar": 738109624,
+   "sha256": "b5f03ceb56f98a3524ba5746d4bdf5865c911949e3a53827131b722a3617ba4a",
+   "werdykt": "🟢"
+  },
+  "vet:metal-gear-solid-4-guns-of-the-patriots-master-collection-versio": {
+   "gra": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/7nIFmKTY#syEBpMOwOXdKUvBWbZMtlA",
+   "sprawdzono": "2026-12-03T10:55:31.439Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (MGS4_PL_1.0_Installer.exe, MGS4_PL_1.1_Installer.exe)",
+   "rozmiar": 13335552,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MGS4_PL_1.0_Installer.exe",
+     "rozmiar": 6667776,
+     "sha256": "890a02b1a0d6f728ad426bf05e8193bb746a61eb770e2e6618f38f4fa46bdb1a"
+    },
+    {
+     "nazwa": "MGS4_PL_1.1_Installer.exe",
+     "rozmiar": 6667776,
+     "sha256": "98f9a1e2847680765ef2aff62f1d7422fa7594664f14e9ab60a47ba4e0b2db93"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:melvor-idle-2-a-runescape-adventure": {
+   "gra": "Melvor Idle 2: A RuneScape Adventure",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/GuBwiRTA#5mkac0pauZAsicAlFuHpMA",
+   "sprawdzono": "2026-12-03T10:55:44.477Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (MelvorIdle2_V1.0_Vetix_instalator.zip, MelvorIdle2_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 1103260,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MelvorIdle2_V1.0_Vetix_instalator.zip",
+     "rozmiar": 553509,
+     "sha256": "65c18cd61e58445c73079f39b0a7dcc1aba4d5bacbd796b6b263497a4d30b58d"
+    },
+    {
+     "nazwa": "MelvorIdle2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 549751,
+     "sha256": "24ae0f98cbe33e382c684f3fb4380ec7569aa342148993f387eb82889f339b7d"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
