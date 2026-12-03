@@ -15133,9 +15133,9 @@
   "vet:across-the-obelisk": {
    "gra": "Across the Obelisk",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/rrZ2yIJa#DmhArJDwVQTrdivr_dS-kw",
-   "sprawdzono": "2026-12-03T10:06:32.018Z",
+   "sprawdzono": "2026-12-03T16:13:08.099Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -15147,12 +15147,25 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "AcrossTheObelisk_V1.0_Vetix.zip",
-   "rozmiar": 15021374,
-   "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f",
+   "plik": "2 plików (AcrossTheObelisk_V1.1_Vetix_do_podmiany.zip, AcrossTheObelisk_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 41121806,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "AcrossTheObelisk_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 20558133,
+     "sha256": "74124a41f37e486dc052da5095077d73919a41b45e9b9520e48f7e7db6b46dfa"
+    },
+    {
+     "nazwa": "AcrossTheObelisk_V1.1_Vetix_instalator.zip",
+     "rozmiar": 20563673,
+     "sha256": "620d85dcaa401bf7448a95b4f34cf87393e443014660714f5011e615250ffd23"
+    }
+   ],
    "werdykt": "🟢"
   },
   "vet:amenti": {
