@@ -20192,6 +20192,296 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:twisted_tower": {
+   "gra": "Twisted Tower",
+   "autor": "kofii12345",
+   "wersja": "2026-10-20 08:31:10",
+   "url": "https://www.mediafire.com/folder/zdi80hesqb910/Twisted+Tower",
+   "sprawdzono": "2026-12-03T11:41:16.471Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v9.zip",
+   "rozmiar": 15896173,
+   "sha256": "086ff684ffa2fd794b7a6d7a2b1211715e6ddd2fbb62b2415e6f73504a470232",
+   "werdykt": "🟢"
+  },
+  "bz:esoteric_ebb": {
+   "gra": "Esoteric Ebb",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-19 17:14:06",
+   "url": "https://drive.google.com/drive/folders/1iHl2rER61dD5pkIr-RN5JxL6jFx_WxGq?usp=sharing",
+   "sprawdzono": "2026-12-03T11:41:30.844Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "esoteric_ebb__pc-steam-x64__g-steam-localization-b25937589__pl-PL-t4.0.2-r1.zip",
+   "rozmiar": 69436031,
+   "sha256": "6ff31d9ac8e7699617a191f56430eafc3e929a6681954454ad8ecb09741d04de",
+   "werdykt": "🟢"
+  },
+  "bz:slender_threads": {
+   "gra": "Slender Threads",
+   "autor": "bearded1305",
+   "wersja": "2026-10-19 06:04:37",
+   "url": "https://e.pcloud.link/publink/show?code=XZH8JX7ZScWiAYkTxTFWfxnwRWXcUQ3GKMeX",
+   "sprawdzono": "2026-12-03T11:42:21.664Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SlenderThreads_PL_0.1.0.zip",
+   "rozmiar": 50464241,
+   "sha256": "414d44032c03011c3b94a014b08ac5e0298268c19a2ae48f3c7fd7e783b6eb87",
+   "werdykt": "🟢"
+  },
+  "bz:unicorn_overlord": {
+   "gra": "Unicorn Overlord",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-18 19:20:01",
+   "url": "https://drive.google.com/drive/folders/1_4TndiyNCxIehsd3okLwsLej5Z-DXwus?usp=sharing",
+   "sprawdzono": "2026-12-03T11:42:51.361Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (unicorn_overlord__switch-atmosphere-arm64__g-switch-1.05-v262144__pl-PL-t1.0.0-r1.zip, unicorn_overlord__switch-emulator-arm64__g-switch-1.05-v262144__pl-PL-t1.0.0-r1.zip)",
+   "rozmiar": 912575953,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "unicorn_overlord__switch-atmosphere-arm64__g-switch-1.05-v262144__pl-PL-t1.0.0-r1.zip",
+     "rozmiar": 456287999,
+     "sha256": "c863c919fd9bc219637221ddfec1b470b38599d0f6534ed6b837f2bdfc798692"
+    },
+    {
+     "nazwa": "unicorn_overlord__switch-emulator-arm64__g-switch-1.05-v262144__pl-PL-t1.0.0-r1.zip",
+     "rozmiar": 456287954,
+     "sha256": "0d7a1e72aeb910e45f2df43f4a75f868180951ada95440b234fe7cfab0188ae6"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:pale_coins": {
+   "gra": "Pale Coins",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-18 17:54:36",
+   "url": "https://drive.google.com/drive/folders/1SMbB9cF9BJ3h7UoMzx0An6WoJT-ZA1UM?usp=sharing",
+   "sprawdzono": "2026-12-03T11:44:46.795Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (11) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "pale_coins__pc-steam-x64__g-steam-public-b24573801__pl-PL-t1.0.0-r2.zip",
+   "rozmiar": 12190171,
+   "sha256": "0312e2d483e36622a7a14d808567d3c8dcf53249dcb168e9aa4a957ada73f0bf",
+   "werdykt": "🟢"
+  },
+  "bz:yakuza_0_director_s_cut": {
+   "gra": "Yakuza 0: Director's Cut",
+   "autor": "pogo_pierrot",
+   "wersja": "2026-10-18 15:18:44",
+   "url": "https://drive.google.com/drive/folders/1LB1moV5UkqwWBnqGafKJCof1Q2vvfLf3?usp=sharing",
+   "sprawdzono": "2026-12-03T11:45:05.173Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: drive, drive.google.com, drive.usercontent.google.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (yakuza0dc-update.json, yakuza_0_dc__pc-steam-x64__g-steam-public-b21476300__pl-PL-t1.2.1-r1.zip)",
+   "rozmiar": 72811293,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "yakuza0dc-update.json",
+     "rozmiar": 586,
+     "sha256": "9442b70fdd25a2371fc3320e81a76e26fac6d3eb03a53c11aceb708ae0dd2463"
+    },
+    {
+     "nazwa": "yakuza_0_dc__pc-steam-x64__g-steam-public-b21476300__pl-PL-t1.2.1-r1.zip",
+     "rozmiar": 72810707,
+     "sha256": "bab29d769fbefbc7d21e0223c33090779bebf7d89341739b23c8e211042500f2"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:the_boys_vr": {
+   "gra": "The Boys VR",
+   "autor": "kofii12345",
+   "wersja": "2026-10-17 10:40:07",
+   "url": "https://www.mediafire.com/folder/1x6fs9knhtvs2/The+Boys+VR",
+   "sprawdzono": "2026-12-03T11:45:59.545Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: github.com",
+     "rozpakowuje archiwum",
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-the-boys-1.1.0.345.zip",
+   "rozmiar": 2000322,
+   "sha256": "d93e5619510894cea0ac1d3547d1887c6b888307d5e6842169c229ca6e1d8b9d",
+   "werdykt": "🟢"
+  },
+  "bz:party_hard": {
+   "gra": "Party Hard",
+   "autor": "bearded1305",
+   "wersja": "2026-10-16 17:42:13",
+   "url": "https://e.pcloud.link/publink/show?code=XZYdkX7ZRvnwXYgWeOpTbi1Ok1tsrSwqYhKV",
+   "sprawdzono": "2026-12-03T11:46:07.908Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "PartyHard_PL_0.3.zip",
+   "rozmiar": 1711533,
+   "sha256": "95304fac4cda1bb9bfdeeae395a630e715bee8e811ebac38f9787b9a473f5660",
+   "werdykt": "🟢"
+  },
+  "bz:tenebris_somnia": {
+   "gra": "Tenebris Somnia",
+   "autor": "cevsky",
+   "wersja": "2026-11-30 16:13:07",
+   "url": "https://www.mediafire.com/folder/6p7gph1cnev9o/Tenebris_Somnia",
+   "sprawdzono": "2026-12-03T11:46:13.023Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Tenebris_PL_P.pak",
+   "rozmiar": 233253,
+   "sha256": "5f434798f17d501129bf5915930ef6d0e9b645f411866dff93137239efdede8e",
+   "werdykt": "🟢"
+  },
+  "bz:roadwarden": {
+   "gra": "Roadwarden",
+   "autor": "bearded1305",
+   "wersja": "2026-10-15 13:57:58",
+   "url": "https://e.pcloud.link/publink/show?code=XZbeok7ZHi3yXLaPc1huM6cUQvJBJ7QISTLk",
+   "sprawdzono": "2026-12-03T11:46:19.035Z",
+   "skaner": "pc-1",
+   "zrodlo": "pCloud",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Roadwarden_PL_0.1.zip",
+   "rozmiar": 4806467,
+   "sha256": "bdcdcdaa6d044f59cd09434db272a704d2019f49d4da81458dae191dbb430008",
+   "werdykt": "🟢"
   }
  }
 }
