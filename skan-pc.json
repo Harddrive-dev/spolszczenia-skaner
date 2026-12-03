@@ -16104,6 +16104,272 @@
    "rozmiar": 1248564,
    "sha256": "2b87055fb173565a4987337ea8ca531260ff70b85e6f5f9d4c41005e3fd964d4",
    "werdykt": "🟢"
+  },
+  "vet:dungeons-3": {
+   "gra": "Dungeons 3",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/iz5AQRCQ#w--GJNdiJiUrEKyJbuwjXA",
+   "sprawdzono": "2026-12-03T10:34:39.770Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dungeons3_spolszczenie_PL_v1.0_Vetix.zip",
+   "rozmiar": 6093369,
+   "sha256": "63dd19ddcc2bd3807cc6ed5697361d430767ce841489d5ece4fc35715719eb7c",
+   "werdykt": "🟢"
+  },
+  "vet:e-shop-tycoon": {
+   "gra": "E-Shop Tycoon",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/O6xmRLpA#UbRoCB1YryAHOZc0qU-AXA",
+   "sprawdzono": "2026-12-03T10:34:47.644Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_E-Shop_Tycoon_PL_v1.2_INSTALATOR.zip, Spolszczenie_E-Shop_Tycoon_PL_v1.2_do_podmiany.zip)",
+   "rozmiar": 186897,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_E-Shop_Tycoon_PL_v1.2_INSTALATOR.zip",
+     "rozmiar": 94582,
+     "sha256": "8a70d6b9fc49a13f8757dffc4dc9f5b5d9b1c915e61d366a67ef60a0794e7dc3"
+    },
+    {
+     "nazwa": "Spolszczenie_E-Shop_Tycoon_PL_v1.2_do_podmiany.zip",
+     "rozmiar": 92315,
+     "sha256": "d1932c5ff27b6d05bc593653f0807192486806b80b02ab6a84af3cbd2b94d8d0"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:eternal-strands": {
+   "gra": "Eternal Strands",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/y3YXhR6Z#Aqvy5cuL4qVr6v7zZrysNA",
+   "sprawdzono": "2026-12-03T10:34:52.748Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Eternal_Strands_PL_Vetix.zip",
+   "rozmiar": 7017064,
+   "sha256": "d2f1e6d300d849670caa624b28dc0a42616f3387f1e3de257df289e6fba291a0",
+   "werdykt": "🟢"
+  },
+  "vet:eve-online": {
+   "gra": "Eve Online",
+   "autor": "Vetix",
+   "wersja": "1.4",
+   "url": "https://mega.nz/folder/Gn4z2TRa#4VyaO92tthN9z6M4rSnNEw",
+   "sprawdzono": "2026-12-03T10:35:01.802Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com, github.com",
+     "ściąga pliki z: binaries.eveonline.com",
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "EVE-Spolszczenie-V1.4_Vetix.zip",
+   "rozmiar": 9481493,
+   "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db",
+   "werdykt": "🟢"
+  },
+  "vet:evil-genius-2-world-domination-2": {
+   "gra": "Evil Genius 2: World Domination",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/zzRCkTRT#MLAlet63iIMpBNY_UG1rtw",
+   "sprawdzono": "2026-12-03T10:35:10.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Evil_Genius_2_PL_V1.0_Vetix.zip",
+   "rozmiar": 973403,
+   "sha256": "2e056eca30a44972c5da4f3b01b04ff9de035ba5fbee343177cfa5cf88816aec",
+   "werdykt": "🟢"
+  },
+  "vet:fantasy-life-i-the-girl-who-steals-time": {
+   "gra": "FANTASY LIFE i: The Girl Who Steals Time",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/iuoUADCB#LS_1kuflTGQH6CaS3xaqlQ",
+   "sprawdzono": "2026-12-03T10:35:17.878Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Spolszczenie_FantasyLifei_V1.0_Vetix.zip",
+   "rozmiar": 49834233,
+   "sha256": "e783323a797d2b4b16842bc4562dda4aca55dcd0cc0208818c5797f63ffde287",
+   "werdykt": "🟢"
+  },
+  "vet:fatal-frame-project-zero-mask-of-the-lunar-eclipse": {
+   "gra": "FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/D2BSXQhZ#2FaORk_J50_ILkVmMZ9mYg",
+   "sprawdzono": "2026-12-03T10:35:54.738Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Fatal_Frame_MotLE_V1.0_Vetix.zip",
+   "rozmiar": 28034809,
+   "sha256": "b5329f7a27ca396662d2c8385b586a363783354f5de631c4e37a28667e8e2f5f",
+   "werdykt": "🟢"
+  },
+  "vet:1": {
+   "gra": "FATAL FRAME II Crimson Butterfly REMAKE",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Huh3nTTb#6dBRExayUr4aOb_KXsIClA",
+   "sprawdzono": "2026-12-03T10:36:16.831Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "archive_06.lnk to plik danych gry (nie skrót Windows)"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip, Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 15006435,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 7503842,
+     "sha256": "472d2af8cdf1ee01bb88853f8575798366b6201a19a9c6bf88975ac5ff329be3"
+    },
+    {
+     "nazwa": "Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 7502593,
+     "sha256": "367c4fd351d59a6763e09b6647b4d2f29227f272fe019d062f0c0d2013cbf461"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:final-fantasy-type-0-hd": {
+   "gra": "FINAL FANTASY TYPE-0 HD",
+   "autor": "Vetix",
+   "wersja": "1.2",
+   "url": "https://mega.nz/folder/Dv4zwaqI#g2zDAk6Qqyw54rUVokIS0w",
+   "sprawdzono": "2026-12-03T10:36:31.067Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_FFType0HD_V1.2_Vetix.zip",
+   "rozmiar": 23221373,
+   "sha256": "7d636c1165360fbe11d04564b0b8cfc63187e631ad3f40cb9fff9b923ca99644",
+   "werdykt": "🟢"
+  },
+  "vet:fell-seal-arbiter-s-mark": {
+   "gra": "Fell Seal: Arbiter's Mark",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/TjpzgBhT#KuhjmbBJmI8U-pGQMQQfAQ",
+   "sprawdzono": "2026-12-03T10:36:52.169Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FellSeal_V1.0_Vetix+xionix.zip",
+   "rozmiar": 45590162,
+   "sha256": "5e6216caf3626f7ac48f27a7d6e989e588f362190273ef7ee2190e97f7973d39",
+   "werdykt": "🟢"
   }
  }
 }
