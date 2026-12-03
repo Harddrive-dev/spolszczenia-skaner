@@ -21436,6 +21436,325 @@
    "rozmiar": 5095318,
    "sha256": "8e2821d63cbb8874a65752642e901e1fa843e50d7472165adeca484eff9ac7a2",
    "werdykt": "🟢"
+  },
+  "bz:mario_rabbids_kingdom_battle": {
+   "gra": "Mario + Rabbids Kingdom Battle",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-01 08:13:10",
+   "url": "https://drive.google.com/drive/folders/1YWZp-fqX9Y50Z2OgDsDIsMjHJLJX2xRG?usp=sharing",
+   "sprawdzono": "2026-12-03T12:08:20.027Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (MarioRabbids_PL_v2.1_1.9.589692_Atmosphere.zip, MarioRabbids_PL_v2.1_1.9.589692_Eden.zip, MarioRabbids_PL_v2_1.9.589692_Atmosphere.zip…)",
+   "rozmiar": 228170988,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MarioRabbids_PL_v2.1_1.9.589692_Atmosphere.zip",
+     "rozmiar": 68139091,
+     "sha256": "4959a1b755c3b0642edba1f8704fb8389a644217bf9dd6fadc81cf72d33c39de"
+    },
+    {
+     "nazwa": "MarioRabbids_PL_v2.1_1.9.589692_Eden.zip",
+     "rozmiar": 68139080,
+     "sha256": "42011317e6bac394d420d2575d0e3c2dff5365d931b32b6a32091e4fa17efb02"
+    },
+    {
+     "nazwa": "MarioRabbids_PL_v2_1.9.589692_Atmosphere.zip",
+     "rozmiar": 45946471,
+     "sha256": "e8700710e9351415429bc6e9930d31004056f2dd6ebad590e447539dc4ca9eff"
+    },
+    {
+     "nazwa": "MarioRabbids_PL_v2_1.9.589692_Eden.zip",
+     "rozmiar": 45946346,
+     "sha256": "d96acd3c79e6a71f6fd838ff088341d2fed996dc2882d8e39f27cef6b8f6fa47"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:the_legend_of_zelda_echoes_of_wisdom": {
+   "gra": "The Legend of Zelda: Echoes of Wisdom",
+   "autor": "oktopoganini",
+   "wersja": "2026-10-01 06:33:03",
+   "url": "https://drive.google.com/drive/folders/1ByDCmwY_omUe0ZKpZy09e5TREtSwzS0N?usp=sharing",
+   "sprawdzono": "2026-12-03T12:10:17.915Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "6 plików (Zelda_Echoes_of_Wisdom_PL_Atmosphere_1.1.0_v1.0.3.zip, Zelda_Echoes_of_Wisdom_PL_Eden_1.1.0_v1.0.3.zip, Zelda_Echoes_of_Wisdom_PL_Atmosphere_1.1.0_v1.0.0.zip…)",
+   "rozmiar": 8772299,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Atmosphere_1.1.0_v1.0.3.zip",
+     "rozmiar": 1495421,
+     "sha256": "86a22f2f3b8c00c305a57ce3243cc093c804f66defb66122dd95fac421f463f6"
+    },
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Eden_1.1.0_v1.0.3.zip",
+     "rozmiar": 1487249,
+     "sha256": "754ce8b95b6fd7c2d60584ae1a5c48bb70642bb1ec0ffa091a5d9741c7a43aba"
+    },
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Atmosphere_1.1.0_v1.0.0.zip",
+     "rozmiar": 1409569,
+     "sha256": "d6420846b2693318966117e9a0979d71a9555f36e66d6be3dedcff2ed40a3bb8"
+    },
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Atmosphere_1.1.0_v1.0.2.zip",
+     "rozmiar": 1493152,
+     "sha256": "c81167d371c499859e6a32460467e1ee774cece18d1d71aa7463cfdcf82b57ef"
+    },
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Eden_1.1.0_v1.0.0.zip",
+     "rozmiar": 1401660,
+     "sha256": "cbc76b058cfccf261ef6a4a246ba01a08cb9e074fe9a73d7b661804916e520e6"
+    },
+    {
+     "nazwa": "Zelda_Echoes_of_Wisdom_PL_Eden_1.1.0_v1.0.2.zip",
+     "rozmiar": 1485248,
+     "sha256": "5292100863152c706d36933f26fe1145f15305b0369681bf1de289489289b03d"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:the_legend_of_zelda_links_awakening": {
+   "gra": "The Legend of Zelda: Links Awakening",
+   "autor": "oktopoganini",
+   "wersja": "2026-09-30 21:46:04",
+   "url": "https://drive.google.com/drive/folders/1eiI31BK-GsnE3leBD3oNGM6SFaiYkxIo?usp=sharing",
+   "sprawdzono": "2026-12-03T12:10:51.248Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (Zelda_Links_Awakening_PL_Atmosphere_1.0.1_v1.0.2.zip, Zelda_Links_Awakening_PL_Eden_1.0.1_v1.0.2.zip, Zelda_Links_Awakening_PL_Atmosphere_1.0.1_v1.0.0.zip…)",
+   "rozmiar": 1785470,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Zelda_Links_Awakening_PL_Atmosphere_1.0.1_v1.0.2.zip",
+     "rozmiar": 447509,
+     "sha256": "aeb587e0ab280a312364e0c08b68119ec057e8fe314ba3a6906e7866b3d85786"
+    },
+    {
+     "nazwa": "Zelda_Links_Awakening_PL_Eden_1.0.1_v1.0.2.zip",
+     "rozmiar": 446200,
+     "sha256": "b110c4ccc2d14d91d71425b7d2b77cdd04f06a0f19cee1e6205ff0a9b48d3096"
+    },
+    {
+     "nazwa": "Zelda_Links_Awakening_PL_Atmosphere_1.0.1_v1.0.0.zip",
+     "rozmiar": 446535,
+     "sha256": "4866833bc9889d7c8f88b7e66c92208536c07a414ea3c7c1c6c9e31ecb35f1f2"
+    },
+    {
+     "nazwa": "Zelda_Links_Awakening_PL_Eden_1.0.1_v1.0.0.zip",
+     "rozmiar": 445226,
+     "sha256": "1db8e05e76f6dff6f90017b7d255cbf81315b899d908508511bd3f44af564531"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:skald_against_the_black_priory": {
+   "gra": "SKALD: Against the Black Priory",
+   "autor": ".niux",
+   "wersja": "2026-09-30 20:50:53",
+   "url": "https://www.mediafire.com/file/nxpfbtc3ps4b1q2/SKALD_Spolszczenie_PL_v1.4.0.zip/file",
+   "sprawdzono": "2026-12-03T12:11:07.405Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (19) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SKALD_Spolszczenie_PL_v1.4.0.zip",
+   "rozmiar": 2295914,
+   "sha256": "34c8f897523bb58c290480b5cbbc4ae4502fc7db7ff89fa1ceed6bbf9c3170a2",
+   "werdykt": "🟢"
+  },
+  "bz:kingdom_hearts_hd_1_5_2_5": {
+   "gra": "Kingdom Hearts HD 1.5+2.5",
+   "autor": "kofii12345",
+   "wersja": "2026-09-30 10:09:26",
+   "url": "https://www.mediafire.com/folder/34ql4wyixfhjp/KINGDOM+HEARTS+HD+1.5+2.5",
+   "sprawdzono": "2026-12-03T12:11:20.345Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "v3.zip",
+   "rozmiar": 22733579,
+   "sha256": "e7d74bc054777e0bd6d27f65f24a943ab1a23b50a06673658e7afa32a50a3b48",
+   "werdykt": "🟢"
+  },
+  "bz:gta_chinatown_wars": {
+   "gra": "GTA: Chinatown Wars",
+   "autor": ".niux",
+   "wersja": "2026-09-30 10:05:31",
+   "url": "https://www.mediafire.com/file/2m86bxa97vz862m/GTA_CTW_DS_PL_v1.0.zip/file",
+   "sprawdzono": "2026-12-03T12:12:08.907Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GTA_CTW_DS_PL_v1.0.zip",
+   "rozmiar": 298715,
+   "sha256": "c569b268c22e92cc2e53db52b2b8a22b530da82161aacdb9dbdbb8648ac02f43",
+   "werdykt": "🟢"
+  },
+  "bz:unavowed": {
+   "gra": "Unavowed",
+   "autor": "kofii12345",
+   "wersja": "2026-09-30 09:32:57",
+   "url": "https://www.mediafire.com/folder/fb86pasjv5qu2/Unavowed",
+   "sprawdzono": "2026-12-03T12:12:15.104Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "v6.zip",
+   "rozmiar": 32815689,
+   "sha256": "2bd9145a1b9647fbcad906a4bbd592cc310704790e0a2b3ebc612fedbbdb24b5",
+   "werdykt": "🟢"
+  },
+  "bz:pokemon_ultra_sun": {
+   "gra": "Pokémon Ultra Sun / Ultra Moon",
+   "autor": ".niux",
+   "wersja": "2026-09-30 09:05:05",
+   "url": "https://www.mediafire.com/file/brexk45is8ro91u/PokemonUltraSun_3DS_PL_v0.9.zip/file",
+   "sprawdzono": "2026-12-03T12:12:40.778Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PokemonUltraSun_3DS_PL_v0.9.zip",
+   "rozmiar": 243938506,
+   "sha256": "d0ee34e6d2c12c1f5e98b49418a0d518ab1e9b9a28498d4362c7502c74d520d6",
+   "werdykt": "🟢"
+  },
+  "bz:i_was_a_teenage_exocolonist": {
+   "gra": "I Was a Teenage Exocolonist",
+   "autor": "bearded1305",
+   "wersja": "2026-09-30 10:10:30",
+   "url": "https://www.mediafire.com/file/38rxm8h75k3zqa5/IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip/file",
+   "sprawdzono": "2026-12-03T12:13:19.046Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (16) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip",
+   "rozmiar": 7772087,
+   "sha256": "9a5b16df6995e078f065846ef47bf33b4196c7231193cb3359a8ad00a30174a6",
+   "werdykt": "🟢"
+  },
+  "bz:look_outside": {
+   "gra": "Look Outside",
+   "autor": "kofii12345",
+   "wersja": "2026-09-29 05:46:51",
+   "url": "https://www.mediafire.com/folder/x368tqvsqhuwm/Look+Outside",
+   "sprawdzono": "2026-12-03T12:13:35.627Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-look-outside.zip",
+   "rozmiar": 1870759,
+   "sha256": "ccf7697cc416875a62696fed4eee29c307657449765f23570aaefc9f7689e4e5",
+   "werdykt": "🟢"
   }
  }
 }
