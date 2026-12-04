@@ -27979,6 +27979,29 @@
    "rozmiar": 250230232,
    "sha256": "6be9a869acbebd8082bce54b0df81617a70702fcc1e7e8f510d60a108a92750b",
    "werdykt": "🟢"
+  },
+  "u:de8de9dd271e": {
+   "gra": "Balrum [PC]",
+   "autor": "Chalinator",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3503",
+   "sprawdzono": "2026-12-04T17:31:02.401Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "pl.zip",
+   "rozmiar": 361978,
+   "sha256": "d2ee7de83b532cc6bbd13648977d98b280d2412a2df74fc0ee7ec9585dc70f11",
+   "werdykt": "🟢"
   }
  }
 }
