@@ -28119,6 +28119,31 @@
    "rozmiar": 49307027,
    "sha256": "1521bfe2470dd82be2165003b07055c7a31d02d664bc5454af205c1a1875d597",
    "werdykt": "🟢"
+  },
+  "u:4f974c1642e4": {
+   "gra": "Brothers in Arms: Hell's Highway [PC]",
+   "autor": "From Poland",
+   "wersja": "1.0.0",
+   "url": "https://www.nexusmods.com/brothersinarmshellshighway/mods/3",
+   "sprawdzono": "2026-12-04T17:53:16.374Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-3-1-0-0-1720568441.7z",
+   "rozmiar": 70148235,
+   "sha256": "80ddadb156cd3000b9f17924b75bab0fa92ca99deef5902e8a286d6acf2e66e2",
+   "werdykt": "🟢"
   }
  }
 }
