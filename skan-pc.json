@@ -27782,6 +27782,33 @@
    "rozmiar": 2858880345,
    "sha256": "6d08c1bd3481cfa64a353a4a9292d69416b527fba0ce29cae34fa0b8d0239d37",
    "werdykt": "🟡"
+  },
+  "u:3466cf2a97db": {
+   "gra": "Umineko When They Cry – Question Arcs (Gdy zapłaczą mewy – Rozdziały pytań) [PC]",
+   "autor": "Margus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4804",
+   "sprawdzono": "2026-12-04T16:46:40.393Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Gdy zapÅaczÄ mewy â RozdziaÅy pytaÅ.rar",
+   "rozmiar": 6270661664,
+   "sha256": "b7e51038d66a0c54861b8b57cf058a3c3303c2bbc3578859772d3b3f917f1c7f",
+   "werdykt": "🟡"
   }
  }
 }
