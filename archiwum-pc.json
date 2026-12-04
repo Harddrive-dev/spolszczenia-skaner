@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T15:40:12.954Z",
+ "zrobiono": "2026-12-04T16:02:01.177Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19153,6 +19153,23 @@
       {
        "nazwa": "Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
        "rozmiar": 64920442
+      }
+     ]
+    }
+   ]
+  },
+  "vet:f-i-s-t-forged-in-shadow-torch": {
+   "gra": "F.I.S.T.: Forged In Shadow Torch",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie_FIST_PL_v1.0_Vetix.zip",
+       "rozmiar": 1938926256
       }
      ]
     }
