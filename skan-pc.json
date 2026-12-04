@@ -27570,6 +27570,32 @@
    "rozmiar": 675447,
    "sha256": "90b3c504604e5c2bfadcb454c4a2120330de455fa72d23d092e3bc6578443a41",
    "werdykt": "🟢"
+  },
+  "u:80ac9027b143": {
+   "gra": "Yuppie Psycho (Korpowariat) [PC]",
+   "autor": "senmou",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4039",
+   "pobierz": "https://drive.google.com/drive/folders/1kd3C7V7ewDMWSzfsip21-sKQNst9qcvF?usp=drive_link",
+   "sprawdzono": "2026-12-04T12:31:42.553Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Yuppie Psycho PL 1.4.zip",
+   "rozmiar": 1011633277,
+   "sha256": "1da51f76bea2ebe4711c093013a061fe3e751f8e4db9a8814127d8cacb76e255",
+   "werdykt": "🟢"
   }
  }
 }
