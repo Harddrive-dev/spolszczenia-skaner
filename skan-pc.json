@@ -27629,6 +27629,45 @@
    "rozmiar": 1938926256,
    "sha256": "945d14474b5757b7e6b0d564fc41d4daee726e5f815e9330e85a911ccac8c9ef",
    "werdykt": "🟢"
+  },
+  "vet:gears-tactics": {
+   "gra": "Gears tactics",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/r6px3QRQ#a0PE8qCR0QupLh3bd273rg",
+   "sprawdzono": "2026-12-04T16:05:16.928Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie_Gears_Tactics_PL_v1.0_do_podmiany_STEAM.zip, Spolszczenie_Gears_Tactics_PL_v1.0_INSTALATOR.zip)",
+   "rozmiar": 3062494815,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie_Gears_Tactics_PL_v1.0_do_podmiany_STEAM.zip",
+     "rozmiar": 3052177273,
+     "sha256": "53d67369c6e7daf738380f628d3f5b056f2c150ba14a9ca1653ffdf585c0d10e"
+    },
+    {
+     "nazwa": "Spolszczenie_Gears_Tactics_PL_v1.0_INSTALATOR.zip",
+     "rozmiar": 10317542,
+     "sha256": "620a179557525c47d065b6bd9d2cf8e7cc0f2ee5db4c81848480ce403dd48838"
+    }
+   ],
+   "werdykt": "🟡"
   }
  }
 }
