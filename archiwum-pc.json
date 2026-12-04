@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:31:05.132Z",
+ "zrobiono": "2026-12-04T17:31:59.197Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19416,6 +19416,23 @@
       {
        "nazwa": "pl.zip",
        "rozmiar": 361978
+      }
+     ]
+    }
+   ]
+  },
+  "u:516e3d4543d8": {
+   "gra": "Banished [PC]",
+   "autor": "Devixon",
+   "wersje": [
+    {
+     "wersja": "2.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-92-2-0-1561770435.rar",
+       "rozmiar": 251577
       }
      ]
     }
