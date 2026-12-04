@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:30:01.595Z",
+ "zrobiono": "2026-12-04T12:30:20.427Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19005,6 +19005,35 @@
       {
        "nazwa": "1-KQ2 spolszczenie.zip",
        "rozmiar": 138872
+      }
+     ]
+    }
+   ]
+  },
+  "u:547bfb2df909": {
+   "gra": "Mario Kart DS [Nintendo NDS]",
+   "autor": "SdgJupiter",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-info.txt",
+       "rozmiar": 2886
+      },
+      {
+       "nazwa": "1-MKDS PL v1.2.xdelta",
+       "rozmiar": 13352181
+      },
+      {
+       "nazwa": "2-xdelta.exe",
+       "rozmiar": 227840
+      },
+      {
+       "nazwa": "3-xdeltaUI.exe",
+       "rozmiar": 80896
       }
      ]
     }
