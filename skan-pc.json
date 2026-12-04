@@ -27280,6 +27280,32 @@
    "rozmiar": 34031120,
    "sha256": "9bd516314efa2fac95e8229589d41ef921e15c5de2f2df3fef84b9b4a209695a",
    "werdykt": "🟢"
+  },
+  "u:db44e1928713": {
+   "gra": "Indiana Jones and the Fate of Atlantis [PC]",
+   "autor": "Woocash",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3930",
+   "pobierz": "https://drive.google.com/drive/folders/1ttsElBcaVU1lzEXgmHH5cTvZe_THOzC9",
+   "sprawdzono": "2026-12-04T12:29:36.319Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Indiana Jones Atlantyda Spolszczenie 1.4.exe",
+   "rozmiar": 7920877,
+   "sha256": "304f697bee35de0fd821cc5ebd333494d8b137931b98463e1b824149d26fd2fa",
+   "werdykt": "🟢"
   }
  }
 }
