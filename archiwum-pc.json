@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T18:10:47.231Z",
+ "zrobiono": "2026-12-04T18:11:06.180Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19586,6 +19586,23 @@
       {
        "nazwa": "Spolszczenie Do ChopChopInc 7 1 2026-09-17T16-52Z A3ropTWz8.7z",
        "rozmiar": 99096
+      }
+     ]
+    }
+   ]
+  },
+  "u:b74170809754": {
+   "gra": "Cat Quest II [PC]",
+   "autor": "szybki912",
+   "wersje": [
+    {
+     "wersja": "1.01",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "CatQuestII Polski Instalator 17 1.2 2026-10-28T21-27Z 8VD6TsM6f.zip",
+       "rozmiar": 2049779
       }
      ]
     }
