@@ -27668,6 +27668,32 @@
     }
    ],
    "werdykt": "🟡"
+  },
+  "vet:god-of-war-2005-ps2": {
+   "gra": "God of War (2005) PS2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
+   "sprawdzono": "2026-12-04T16:07:17.847Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "GoW_PL_V1.0_Vetix+Pavlik.zip",
+   "rozmiar": 3623735930,
+   "sha256": "df96265505f3a409722f29c5fb47782168b9aa53e01354ad4036cde0214d7b4c",
+   "werdykt": "🟡"
   }
  }
 }
