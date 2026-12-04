@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:25:06.418Z",
+ "zrobiono": "2026-12-04T12:26:44.114Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18878,6 +18878,23 @@
       {
        "nazwa": "2-pl.xml",
        "rozmiar": 147
+      }
+     ]
+    }
+   ]
+  },
+  "u:a51edcb385b3": {
+   "gra": "Corpse Party: Blood Covered... Repeated Fear [PC]",
+   "autor": "senmou",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Corpse Party PL 1.1.zip",
+       "rozmiar": 614402874
       }
      ]
     }
