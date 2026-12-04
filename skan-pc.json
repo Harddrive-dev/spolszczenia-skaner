@@ -27908,6 +27908,29 @@
    "rozmiar": 629998,
    "sha256": "bcd32c64c84f83890ab867466d00a6b7189a8f2f32b426c6b7bd8590e5aefb79",
    "werdykt": "🟢"
+  },
+  "u:c3eff749b03e": {
+   "gra": "Abyssus [PC]",
+   "autor": "Wolfnacht",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/abyssus/mods/8",
+   "sprawdzono": "2026-12-04T17:25:17.887Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Polish_P.pak 8 1 2026-07-24T22-59Z DwDmopH2H.zip",
+   "rozmiar": 132294,
+   "sha256": "6175f0532de61a5c2381bcf21580676fcb2d55d88cc6cc2c3412778dcca34938",
+   "werdykt": "🟢"
   }
  }
 }
