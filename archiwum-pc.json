@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:44:47.790Z",
+ "zrobiono": "2026-12-04T17:46:21.705Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19467,6 +19467,23 @@
       {
        "nazwa": "Blade and Sword spolszczenie bez pl znakow-1-1-0-1-1760006293.7z",
        "rozmiar": 83312
+      }
+     ]
+    }
+   ]
+  },
+  "u:2b636274e163": {
+   "gra": "Blasphemous [PC]",
+   "autor": "fallout3forum",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "data.unity3d-23-1-0-1703353974.rar",
+       "rozmiar": 97227251
       }
      ]
     }
