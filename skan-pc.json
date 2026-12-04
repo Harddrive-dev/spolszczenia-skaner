@@ -27931,6 +27931,29 @@
    "rozmiar": 132294,
    "sha256": "6175f0532de61a5c2381bcf21580676fcb2d55d88cc6cc2c3412778dcca34938",
    "werdykt": "🟢"
+  },
+  "u:e65b192e7d89": {
+   "gra": "Alisa [PC]",
+   "autor": "Nimbostratus",
+   "wersja": "1.0",
+   "url": "https://bazaspolszczen.pl/games/alisa/nimbostratus",
+   "sprawdzono": "2026-12-04T17:26:28.633Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie-alisa-nimbostratus-Wersja-1.0.zip",
+   "rozmiar": 1011591,
+   "sha256": "fdf0242cac69e33312b3750c0e676305b31d492a663b4c5c1af2aaf0d305b4b0",
+   "werdykt": "🟢"
   }
  }
 }
