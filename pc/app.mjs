@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.3 (4.12.2026)";
+const WERSJA = "1.2.4 (4.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -138,7 +138,7 @@ function stan(p) {
   const v = wersjaWKopii(p);
   if (v && !v.brakPlikow) return zmienionyUZrodla(p, v) && !ST.sesja.has(p.klucz) ? "czeka" : "kopia";
   const pr = ST.kopia.proby[p.klucz];
-  if (pr && pr.url === p.link && pr.wersja === p.wersja) {
+  if (pr && pr.url === p.link && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
     if (pr.recznie) return "reczne";
     if (BLAD_DUZE.test(pr.blad)) return "duze";
     if (BLAD_RECZNE.test(pr.blad)) return "reczne";
@@ -289,7 +289,13 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
         throw e;
       }
     }
-    for (const f of pliki) if (!fs.existsSync(f.sciezka)) { const zn = await defenderOstatnie(); const e = new Error("plik zniknął zaraz po pobraniu – zablokował go Windows Defender"); e.defender = zn || { wynik: "ZAGROŻENIE", nazwa: "zablokowany przy pobieraniu" }; throw e; }
+    // (1.2.4) Pliku nie ma na dysku: alarm TYLKO wtedy, gdy Defender naprawdę coś wykrył. Bez wykrycia to zwykły błąd zapisu
+    // (np. nazwa, której Windows nie przyjmuje) – 4.12 taki przypadek dostał fałszywe 🔴 (Corpse Party), choć historia Defendera była pusta.
+    for (const f of pliki) if (!fs.existsSync(f.sciezka)) {
+      const zn = await defenderOstatnie();
+      if (zn) { const e = new Error("plik zniknął zaraz po pobraniu – zablokował go Windows Defender"); e.defender = zn; throw e; }
+      throw new Error("plik nie zapisał się na dysku: " + String(f.nazwa || "").slice(0, 80) + " (Defender nic nie wykrył)");
+    }
     // --- sprawdzanie ---
     ST.praca.etap = "Sprawdzam: ClamAV…";
     const clamy = [];
@@ -339,7 +345,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   } catch (e) {
     w.blad = String(e.message || e).slice(0, 160);
     if (e.defender && e.defender.wynik === "ZAGROŻENIE") { delete w.blad; w.defender = e.defender; w.werdykt = werdyktPc(w) === "✗" ? (e.defender.lagodne ? "🟡" : "🔴") : werdyktPc(w); w.plik = w.plik || "(zablokowany przy pobieraniu)"; w.rozmiar = w.rozmiar || 0; }
-    ST.kopia.proby[p.klucz] = { url: p.link, wersja: p.wersja, blad: w.blad || "zablokowany przez Defendera", kiedy: teraz(), ...(e.strona ? { strona: e.strona.adres, captcha: e.strona.captcha, logowanie: e.strona.logowanie } : {}) };
+    ST.kopia.proby[p.klucz] = { url: p.link, wersja: p.wersja, ...(p.pobierz ? { pobierz: p.pobierz } : {}), blad: w.blad || "zablokowany przez Defendera", kiedy: teraz(), ...(e.strona ? { strona: e.strona.adres, captcha: e.strona.captcha, logowanie: e.strona.logowanie } : {}) };
     log(`✗ ${p.gra}: ${w.blad || "Defender: " + w.defender?.nazwa}`, "uw");
   } finally {
     clearInterval(licznik);
@@ -693,7 +699,7 @@ const serwer = http.createServer(async (q, r) => {
       }
       case "recznie": {                                  // „pobiorę sam” – przenieś na listę ręcznych
         const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
-        ST.kopia.proby[p.klucz] = { ...(ST.kopia.proby[p.klucz] || {}), url: p.link, wersja: p.wersja, blad: ST.kopia.proby[p.klucz]?.blad || "pobiorę sam", recznie: true, kiedy: teraz() }; zapiszKopie();
+        ST.kopia.proby[p.klucz] = { ...(ST.kopia.proby[p.klucz] || {}), url: p.link, wersja: p.wersja, ...(p.pobierz ? { pobierz: p.pobierz } : {}), blad: ST.kopia.proby[p.klucz]?.blad || "pobiorę sam", recznie: true, kiedy: teraz() }; zapiszKopie();
         return odp(r, 200, { ok: true });
       }
       case "pokaz": {
@@ -738,6 +744,10 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   wczytajKopie(); if (folderKopii()) sprawdzPliki();
   fs.rmSync(path.join(folderKopii() || os.tmpdir(), "_pobieranie"), { recursive: true, force: true });
   await wczytajWynikiZRepo();
+  // (1.2.4) fałszywe alarmy ze starszych wersji: „zablokowany przy pobieraniu” bez nazwy zagrożenia od Defendera – usuwamy wynik i próbę (pobierze się ponownie)
+  { let n = 0; for (const [k, v] of Object.entries(ST.pc.pliki || {})) if (v && v.defender && v.defender.nazwa === "zablokowany przy pobieraniu") { delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++; }
+    for (const [k, pr] of Object.entries(ST.kopia.proby || {})) if (pr && pr.blad === "zablokowany przez Defendera" && !(ST.pc.pliki[k] && ST.pc.pliki[k].defender)) { delete ST.kopia.proby[k]; n++; }
+    if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto ${n} fałszywy alarm („zablokowany przy pobieraniu” bez wykrycia Defendera) – plik zostanie pobrany ponownie.`, "uw"); } }
   await Promise.all([
     wczytajListe().catch(e => { ST.listaBlad = String(e.message || e); log("Nie udało się pobrać listy: " + ST.listaBlad, "zl"); }),
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
