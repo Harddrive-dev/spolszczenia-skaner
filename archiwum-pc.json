@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T18:08:21.580Z",
+ "zrobiono": "2026-12-04T18:08:43.199Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19552,6 +19552,23 @@
       {
        "nazwa": "CastleClashPL.apk",
        "rozmiar": 505429688
+      }
+     ]
+    }
+   ]
+  },
+  "u:9a3cbbbb80dc": {
+   "gra": "Castlevania Belmont's Curse [PC]",
+   "autor": "LivRT",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Castlevania Belmonts Curse PL 9 1 2026-11-22T01-51Z EAszX07QS.zip",
+       "rozmiar": 525009
       }
      ]
     }
