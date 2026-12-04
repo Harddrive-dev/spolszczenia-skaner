@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T10:32:17Z",
+ "zrobiono": "2026-12-04T10:37:44.910Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18836,6 +18836,23 @@
       {
        "nazwa": "FINALFANTASY VI PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
        "rozmiar": 55399750
+      }
+     ]
+    }
+   ]
+  },
+  "bz:hotel_dusk_room_215": {
+   "gra": "Hotel Dusk: Room 215",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-04 10:26:43",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Hotel-dusk.zip",
+       "rozmiar": 721099
       }
      ]
     }
