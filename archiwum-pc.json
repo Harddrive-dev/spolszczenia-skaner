@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:30:20.427Z",
+ "zrobiono": "2026-12-04T12:30:28.323Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19034,6 +19034,23 @@
       {
        "nazwa": "3-xdeltaUI.exe",
        "rozmiar": 80896
+      }
+     ]
+    }
+   ]
+  },
+  "u:7d6cfdde1c20": {
+   "gra": "Master of Defense [PC]",
+   "autor": "tomcionek15",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Master of Defense PL.exe",
+       "rozmiar": 2773136
       }
      ]
     }
