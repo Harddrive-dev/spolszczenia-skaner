@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T18:08:43.199Z",
+ "zrobiono": "2026-12-04T18:10:47.231Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19569,6 +19569,23 @@
       {
        "nazwa": "Castlevania Belmonts Curse PL 9 1 2026-11-22T01-51Z EAszX07QS.zip",
        "rozmiar": 525009
+      }
+     ]
+    }
+   ]
+  },
+  "u:9f619f22cc2e": {
+   "gra": "Chop Chop Inc. [PC]",
+   "autor": "Najc12",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie Do ChopChopInc 7 1 2026-09-17T16-52Z A3ropTWz8.7z",
+       "rozmiar": 99096
       }
      ]
     }
