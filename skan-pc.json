@@ -28025,6 +28025,31 @@
    "rozmiar": 251577,
    "sha256": "636cfe4e4e3a141fcc9bc56a93f660d3be9f21e75a4c912472a7ef212e40f181",
    "werdykt": "🟢"
+  },
+  "u:1a116416b8b5": {
+   "gra": "Battle Brothers [PC]",
+   "autor": "Daedalus",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/battlebrothers/mods/335",
+   "sprawdzono": "2026-12-04T17:37:50.376Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Battle Brothers - Spolszczenie 335 1.0 2026-10-11T21-22Z HZy9AnMgp.zip",
+   "rozmiar": 16973728,
+   "sha256": "cdb682433ea26c2c8d67401d3e28bffa8362721f020e35a8a728863debbef713",
+   "werdykt": "🟢"
   }
  }
 }
