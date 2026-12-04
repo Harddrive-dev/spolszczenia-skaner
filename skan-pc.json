@@ -28144,6 +28144,29 @@
    "rozmiar": 70148235,
    "sha256": "80ddadb156cd3000b9f17924b75bab0fa92ca99deef5902e8a286d6acf2e66e2",
    "werdykt": "🟢"
+  },
+  "u:ea9285eec08f": {
+   "gra": "Call of Duty (2003) [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
+   "sprawdzono": "2026-12-04T17:55:56.878Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "cod1spolv2.zip",
+   "rozmiar": 34867290,
+   "sha256": "8c4984588a38017aae3c2acf20af9f4f5128efa08827ab9f546e82b12a5a93cc",
+   "werdykt": "🟢"
   }
  }
 }
