@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:31:13.850Z",
+ "zrobiono": "2026-12-04T12:31:33.393Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19102,6 +19102,23 @@
       {
        "nazwa": "N-Gage SSX Out of Bounds (Spolszczenie).rar",
        "rozmiar": 407581
+      }
+     ]
+    }
+   ]
+  },
+  "u:6e69695e5412": {
+   "gra": "The Legend of Zelda: Oracle of Ages / Oracle of Seasons [Game Boy / GBC]",
+   "autor": "Kaxus211",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Oracle of Ages - Spolszczenie.zip",
+       "rozmiar": 675447
       }
      ]
     }
