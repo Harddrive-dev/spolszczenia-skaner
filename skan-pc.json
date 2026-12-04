@@ -28050,6 +28050,29 @@
    "rozmiar": 16973728,
    "sha256": "cdb682433ea26c2c8d67401d3e28bffa8362721f020e35a8a728863debbef713",
    "werdykt": "🟢"
+  },
+  "u:f3ffef720872": {
+   "gra": "Blade&Sword [PC]",
+   "autor": "MrD",
+   "wersja": "1.0.1",
+   "url": "https://www.nexusmods.com/bladeandsword/mods/1",
+   "sprawdzono": "2026-12-04T17:44:47.604Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Blade and Sword spolszczenie bez pl znakow-1-1-0-1-1760006293.7z",
+   "rozmiar": 83312,
+   "sha256": "f180430c4a34a57307d509e4297dab2b56421206fc210b7b014a461c2887e379",
+   "werdykt": "🟢"
   }
  }
 }
