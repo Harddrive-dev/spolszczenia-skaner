@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:46:21.705Z",
+ "zrobiono": "2026-12-04T17:47:28.753Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19484,6 +19484,23 @@
       {
        "nazwa": "data.unity3d-23-1-0-1703353974.rar",
        "rozmiar": 97227251
+      }
+     ]
+    }
+   ]
+  },
+  "u:6e7177a8c198": {
+   "gra": "Blasphemous 2 [PC]",
+   "autor": "RaizenOriginals",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Blasphemous 2 PL 26 1 2026-09-27T17-24Z Z7s2ai0Vf.rar",
+       "rozmiar": 49307027
       }
      ]
     }
