@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:25:18.046Z",
+ "zrobiono": "2026-12-04T17:26:30.484Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19365,6 +19365,23 @@
       {
        "nazwa": "Polish_P.pak 8 1 2026-07-24T22-59Z DwDmopH2H.zip",
        "rozmiar": 132294
+      }
+     ]
+    }
+   ]
+  },
+  "u:e65b192e7d89": {
+   "gra": "Alisa [PC]",
+   "autor": "Nimbostratus",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "spolszczenie-alisa-nimbostratus-Wersja-1.0.zip",
+       "rozmiar": 1011591
       }
      ]
     }
