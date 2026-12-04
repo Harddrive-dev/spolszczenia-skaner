@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:16:43.914Z",
+ "zrobiono": "2026-12-04T17:24:38.285Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19331,6 +19331,23 @@
       {
        "nazwa": "Instalator SteinsGate0 (spolszczenie 1.0 + SG0Patch-v2.2.0).rar",
        "rozmiar": 2299371140
+      }
+     ]
+    }
+   ]
+  },
+  "u:df8132f12c58": {
+   "gra": "Abiotic Factor [PC]",
+   "autor": "Xele",
+   "wersje": [
+    {
+     "wersja": "1.5",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "AbioticFactor_PL_1.5-71-1-5-1765118355.zip",
+       "rozmiar": 629998
       }
      ]
     }
