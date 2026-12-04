@@ -28073,6 +28073,29 @@
    "rozmiar": 83312,
    "sha256": "f180430c4a34a57307d509e4297dab2b56421206fc210b7b014a461c2887e379",
    "werdykt": "🟢"
+  },
+  "u:2b636274e163": {
+   "gra": "Blasphemous [PC]",
+   "autor": "fallout3forum",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/blasphemous/mods/23",
+   "sprawdzono": "2026-12-04T17:46:08.974Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "data.unity3d-23-1-0-1703353974.rar",
+   "rozmiar": 97227251,
+   "sha256": "c8ce2a1e01ed7295cc0ed92cd15ba0fa0426fc92e4308a3407ae88987517ba7c",
+   "werdykt": "🟢"
   }
  }
 }
