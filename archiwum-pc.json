@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:28:56.507Z",
+ "zrobiono": "2026-12-04T12:29:23.584Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18912,6 +18912,23 @@
       {
        "nazwa": "DRTHH Spolszczenie - 11.02.2026.zip",
        "rozmiar": 538151350
+      }
+     ]
+    }
+   ]
+  },
+  "u:56681c8ebc72": {
+   "gra": "FAITH: The Unholy Trinity [PC]",
+   "autor": "Yasiek",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FAITH_v1.666_PL_v4.zip",
+       "rozmiar": 34031120
       }
      ]
     }
