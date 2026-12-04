@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:24:38.285Z",
+ "zrobiono": "2026-12-04T17:25:18.046Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19348,6 +19348,23 @@
       {
        "nazwa": "AbioticFactor_PL_1.5-71-1-5-1765118355.zip",
        "rozmiar": 629998
+      }
+     ]
+    }
+   ]
+  },
+  "u:c3eff749b03e": {
+   "gra": "Abyssus [PC]",
+   "autor": "Wolfnacht",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Polish_P.pak 8 1 2026-07-24T22-59Z DwDmopH2H.zip",
+       "rozmiar": 132294
       }
      ]
     }
