@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:29:23.584Z",
+ "zrobiono": "2026-12-04T12:29:44.164Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18929,6 +18929,23 @@
       {
        "nazwa": "FAITH_v1.666_PL_v4.zip",
        "rozmiar": 34031120
+      }
+     ]
+    }
+   ]
+  },
+  "u:db44e1928713": {
+   "gra": "Indiana Jones and the Fate of Atlantis [PC]",
+   "autor": "Woocash",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Indiana Jones Atlantyda Spolszczenie 1.4.exe",
+       "rozmiar": 7920877
       }
      ]
     }
