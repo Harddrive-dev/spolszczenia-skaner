@@ -27330,6 +27330,42 @@
    "rozmiar": 40799,
    "sha256": "378a5309dc6ff09de60f743bd103de4a8f2defe3f8bebd6a1a27061dfb1bce10",
    "werdykt": "🟢"
+  },
+  "u:9a411e1e2fbf": {
+   "gra": "King's Quest I: Quest for the Crown [PC]",
+   "autor": "WIAFilms",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2890",
+   "pobierz": "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz",
+   "sprawdzono": "2026-12-04T12:29:50.313Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (KQ1 spolszczenie.zip, KQ2 spolszczenie.zip)",
+   "rozmiar": 290129,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KQ1 spolszczenie.zip",
+     "rozmiar": 151257,
+     "sha256": "d931ba975ba50cf4a2f4a55f7e883c73d5d59ff1297c1ec5d49f51e6d7c56e86"
+    },
+    {
+     "nazwa": "KQ2 spolszczenie.zip",
+     "rozmiar": 138872,
+     "sha256": "6afed6b2d4240543da6545f350a7994b72e3edd3261182f948a2dd42a3783cf1"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
