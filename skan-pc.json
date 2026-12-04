@@ -27546,6 +27546,30 @@
    "rozmiar": 407581,
    "sha256": "0cfbdbd08424e604ecf7db8f2273b60e87ff9c1d79eef85f2e233aec40d6a8e7",
    "werdykt": "🟢"
+  },
+  "u:6e69695e5412": {
+   "gra": "The Legend of Zelda: Oracle of Ages / Oracle of Seasons [Game Boy / GBC]",
+   "autor": "Kaxus211",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4780",
+   "pobierz": "https://github.com/Kaxus211/TLoZ_OoA-OoS_Spolszczenie/tree/main",
+   "sprawdzono": "2026-12-04T12:31:24.459Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Oracle of Ages - Spolszczenie.zip",
+   "rozmiar": 675447,
+   "sha256": "90b3c504604e5c2bfadcb454c4a2120330de455fa72d23d092e3bc6578443a41",
+   "werdykt": "🟢"
   }
  }
 }
