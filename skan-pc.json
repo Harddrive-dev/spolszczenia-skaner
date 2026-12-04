@@ -28190,6 +28190,31 @@
    "rozmiar": 505429688,
    "sha256": "eabd08fb609186e9ad3ba78e6f0e1dc7239788d3e093f98160b9076dfbaafc82",
    "werdykt": "🟢"
+  },
+  "u:9a3cbbbb80dc": {
+   "gra": "Castlevania Belmont's Curse [PC]",
+   "autor": "LivRT",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/castlevaniabelmontscurse/mods/9",
+   "sprawdzono": "2026-12-04T18:08:42.512Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Castlevania Belmonts Curse PL 9 1 2026-11-22T01-51Z EAszX07QS.zip",
+   "rozmiar": 525009,
+   "sha256": "bf8b448426ef3857030f5265857e2f9b2cf0b98f5648bf86f7a4af30ae99d5d9",
+   "werdykt": "🟢"
   }
  }
 }
