@@ -27954,6 +27954,31 @@
    "rozmiar": 1011591,
    "sha256": "fdf0242cac69e33312b3750c0e676305b31d492a663b4c5c1af2aaf0d305b4b0",
    "werdykt": "🟢"
+  },
+  "u:c9a0255d4437": {
+   "gra": "Baby Steps [PC]",
+   "autor": "Marcel Mazur i inni",
+   "wersja": "1.1",
+   "url": "https://www.nexusmods.com/babysteps/mods/13",
+   "sprawdzono": "2026-12-04T17:29:33.281Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "BabyStepsPoPolsku - Wersja 1.1.1 13 1.1.1 2026-07-16T00-44Z sq1Tcd9x9.zip",
+   "rozmiar": 250230232,
+   "sha256": "6be9a869acbebd8082bce54b0df81617a70702fcc1e7e8f510d60a108a92750b",
+   "werdykt": "🟢"
   }
  }
 }
