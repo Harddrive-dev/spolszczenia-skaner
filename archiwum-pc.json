@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T16:05:56.739Z",
+ "zrobiono": "2026-12-04T16:09:07.569Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19191,6 +19191,23 @@
       {
        "nazwa": "Spolszczenie_Gears_Tactics_PL_v1.0_INSTALATOR.zip",
        "rozmiar": 10317542
+      }
+     ]
+    }
+   ]
+  },
+  "vet:god-of-war-2005-ps2": {
+   "gra": "God of War (2005) PS2",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "GoW_PL_V1.0_Vetix+Pavlik.zip",
+       "rozmiar": 3623735930
       }
      ]
     }
