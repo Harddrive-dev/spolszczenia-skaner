@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:29:55.475Z",
+ "zrobiono": "2026-12-04T12:30:01.595Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18970,6 +18970,27 @@
   },
   "u:9a411e1e2fbf": {
    "gra": "King's Quest I: Quest for the Crown [PC]",
+   "autor": "WIAFilms",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-KQ1 spolszczenie.zip",
+       "rozmiar": 151257
+      },
+      {
+       "nazwa": "1-KQ2 spolszczenie.zip",
+       "rozmiar": 138872
+      }
+     ]
+    }
+   ]
+  },
+  "u:048e017a742e": {
+   "gra": "King's Quest II: Romancing the Throne [PC]",
    "autor": "WIAFilms",
    "wersje": [
     {
