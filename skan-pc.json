@@ -27809,6 +27809,29 @@
    "rozmiar": 6270661664,
    "sha256": "b7e51038d66a0c54861b8b57cf058a3c3303c2bbc3578859772d3b3f917f1c7f",
    "werdykt": "🟡"
+  },
+  "u:cc624dd16dd8": {
+   "gra": "Uncharted: Drake's Fortune [Sony PS3]",
+   "autor": "Much0morek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3931",
+   "sprawdzono": "2026-12-04T17:07:05.033Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PeÅne Spolszczenie Uncharted Drake's Fortune 2.1 Final.rar",
+   "rozmiar": 1197344434,
+   "sha256": "0f11e52a76dc1adf329aa96ee919e58c38f17739eaa37655cc7ba3379211c1e7",
+   "werdykt": "🟢"
   }
  }
 }
