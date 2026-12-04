@@ -27055,6 +27055,99 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:final-fantasy-ii": {
+   "gra": "FINAL FANTASY I-VI",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/fzQ20ZjA#u3TU1BIscsNE7WFQ6Dj-pQ",
+   "sprawdzono": "2026-12-04T10:03:19.210Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "13 plików (FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_kolekcja.zip, FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_osobna_gra.zip, FINALFANTASY IV PixelRemaster_V1.0_Vetix_PODMIANA.zip…)",
+   "rozmiar": 465076958,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_kolekcja.zip",
+     "rozmiar": 17981941,
+     "sha256": "acd6a5716c2551ddcc6dcccf9487bd3d7d2acc84292b9cda88fde582047d3ea7"
+    },
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_osobna_gra.zip",
+     "rozmiar": 17984465,
+     "sha256": "ac23fd7666139fab0959b11cacf6b2ad89941ed775d96c0f9139f15eb1f87420"
+    },
+    {
+     "nazwa": "FINALFANTASY IV PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 18770021,
+     "sha256": "c64712446b09f7f0737821fb467bda3f3ebabf491ce9f199e675e06bc7972f6c"
+    },
+    {
+     "nazwa": "FINALFANTASY III PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 18170403,
+     "sha256": "95c1155b4212f39a28fa3e680077091c1b2110b2d8df50fe08fe50ecba528c79"
+    },
+    {
+     "nazwa": "FINALFANTASY I PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 20290111,
+     "sha256": "3d5a0d622b3db31efeccb900a4743e23315d620a454cb13384089f1db8861111"
+    },
+    {
+     "nazwa": "FINALFANTASY V PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 19815221,
+     "sha256": "3d54fa79785a1817304c93fdb57cef736e7191806be6c6e38ccf0ef4dd89c625"
+    },
+    {
+     "nazwa": "FINALFANTASY VI PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 20444589,
+     "sha256": "03a985d85ed154be907a3f03b3815786a469ea4d037614dfc99cc085179cb982"
+    },
+    {
+     "nazwa": "FINALFANTASY I PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55175050,
+     "sha256": "3d710222b230d398e08c970560efe9ed296c13fea0c59d07a2a55f3f9b533268"
+    },
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55215353,
+     "sha256": "c2285126aea53d5da6356758978b12b14c1dbc6aa7b4eb1184f7dbc1964cee52"
+    },
+    {
+     "nazwa": "FINALFANTASY III PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55224724,
+     "sha256": "f74223d1e05932eae7b3fcf1f79d02335c6aabbd48f8041a947b6218ae27a36a"
+    },
+    {
+     "nazwa": "FINALFANTASY IV PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55280226,
+     "sha256": "cb9fa3ef038a4c10da98c888c9e6bb98e1acf91508d01eec6df9f69ad468290d"
+    },
+    {
+     "nazwa": "FINALFANTASY V PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55325104,
+     "sha256": "76e069af25e52dcbef2451b795711215328f0f9c33b04bf035c710828fd68834"
+    },
+    {
+     "nazwa": "FINALFANTASY VI PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55399750,
+     "sha256": "1760bf7ed614aae80065f9530a58ad456dfd60dd2245b919912135f2f51e91b3"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
