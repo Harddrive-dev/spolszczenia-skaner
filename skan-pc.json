@@ -27402,6 +27402,52 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:547bfb2df909": {
+   "gra": "Mario Kart DS [Nintendo NDS]",
+   "autor": "SdgJupiter",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4574",
+   "pobierz": "https://drive.google.com/drive/folders/1RNNEwUUavPG_xkvNNeCrzXJMSWbYAlBQ",
+   "sprawdzono": "2026-12-04T12:30:08.312Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "4 plików (info.txt, MKDS PL v1.2.xdelta, xdelta.exe…)",
+   "rozmiar": 13663803,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "info.txt",
+     "rozmiar": 2886,
+     "sha256": "491cdcef86cb42a23fea399e21685ffa0fce786c3f2aac37607abcf5a7c331b3"
+    },
+    {
+     "nazwa": "MKDS PL v1.2.xdelta",
+     "rozmiar": 13352181,
+     "sha256": "2eba5de1975452b4504edfe28306b03f4d47275f1978c689a92573387c9d8d0c"
+    },
+    {
+     "nazwa": "xdelta.exe",
+     "rozmiar": 227840,
+     "sha256": "847f811f51bbbf31f25962169e552a09cb0751678c62c198bd9da8db86474361"
+    },
+    {
+     "nazwa": "xdeltaUI.exe",
+     "rozmiar": 80896,
+     "sha256": "6632e97a3b9edb6374608706a32ec67ae02d4e491f4bc8e66220f52dddcfbe2e"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
