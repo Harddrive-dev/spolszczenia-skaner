@@ -27174,6 +27174,47 @@
    "rozmiar": 721099,
    "sha256": "6932b167c460d445ac10875524d2de9f93382653c36df64b095892211486c578",
    "werdykt": "🟢"
+  },
+  "u:b71694dab549": {
+   "gra": "Avorion [PC]",
+   "autor": "Agreaz",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3582",
+   "pobierz": "https://drive.google.com/drive/folders/1VypE06BpTXNH9gLOHav8CXJSotBEvrYJ?usp=sharing",
+   "sprawdzono": "2026-12-04T12:24:58.732Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "3 plików (Instrukcja.txt, pl.po, pl.xml)",
+   "rozmiar": 2832164,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Instrukcja.txt",
+     "rozmiar": 152,
+     "sha256": "788b8bac9442143205c94a57a36af37d7136ddd671628fb457d7513197e6aad1"
+    },
+    {
+     "nazwa": "pl.po",
+     "rozmiar": 2831865,
+     "sha256": "753d4e04e148e9dec922d52c63e6c848652f5a1bde08bee2c4c56dd27e02e2ee"
+    },
+    {
+     "nazwa": "pl.xml",
+     "rozmiar": 147,
+     "sha256": "c44c2f6ae441f2296a4fb0c942feecb23569ac42ae7f4fbc61e8c283dde09799"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
