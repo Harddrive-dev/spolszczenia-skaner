@@ -27148,6 +27148,32 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:hotel_dusk_room_215": {
+   "gra": "Hotel Dusk: Room 215",
+   "autor": "kofii12345",
+   "wersja": "2026-12-04 10:26:43",
+   "url": "https://www.mediafire.com/file/0zil8mtyykdcf19/Hotel-dusk.zip/file",
+   "sprawdzono": "2026-12-04T10:37:41.188Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Hotel-dusk.zip",
+   "rozmiar": 721099,
+   "sha256": "6932b167c460d445ac10875524d2de9f93382653c36df64b095892211486c578",
+   "werdykt": "🟢"
   }
  }
 }
