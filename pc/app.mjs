@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.4 (4.12.2026)";
+const WERSJA = "1.2.5 (4.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -378,6 +378,9 @@ function nastepny() {
 }
 async function praca() {
   if (ST.dziala) return; if (!folderKopii()) { log("Najpierw wybierz folder kopii.", "uw"); return; }
+  // (1.2.5) „Start” w trakcie pojedynczego pobierania („Ponów”, „Pobierz duży”, plik z Pobranych) uruchamiał ten sam plik drugi raz –
+  // drugie pobieranie nie znajdowało potem pliku w folderze roboczym (4.12, Corpse Party). Czekamy, aż pojedyncze pobieranie się skończy.
+  if (ST.praca) { log("Trwa pobieranie pojedynczego pliku – kliknij „Start” ponownie, gdy się skończy.", "uw"); return; }
   ST.dziala = true; ST.stop = false; log("Start: pobieram i sprawdzam po kolei.");
   try {
     for (;;) {
@@ -677,14 +680,14 @@ const serwer = http.createServer(async (q, r) => {
         const rr = ST.reczne; if (!rr) throw new Error("nic nie czeka");
         const p = znajdz(rr.klucz), nazwy = (B.pliki || []).filter(n => rr.pliki[n]);
         if (!p || !nazwy.length) throw new Error("zaznacz pliki");
-        if (ST.praca) throw new Error("poczekaj, aż skończy się bieżący plik");
+        if (ST.praca || ST.dziala) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");
         ST.reczne = null;
         zrobJeden(p, { recznePliki: nazwy.map(n => path.join(POBRANE, n)) }).then(() => wyslijWyniki());
         return odp(r, 200, { ok: true });
       }
       case "duzy": case "ponow": {
         const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
-        if (ST.praca) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");
+        if (ST.praca || ST.dziala) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");   // (1.2.5) także gdy działa kolejka – między plikami ST.praca jest na chwilę puste
         if (a === "ponow") { delete ST.kopia.proby[p.klucz]; ST.sesja.delete(p.klucz); zapiszKopie(); }
         zrobJeden(p, { duzy: a === "duzy" }).then(() => wyslijWyniki());
         return odp(r, 200, { ok: true });
