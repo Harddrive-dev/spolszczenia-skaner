@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-04T18:38:08.289Z",
- "program": "1.2.5 (4.12.2026)",
+ "zrobiono": "2026-12-04T19:50:59.063Z",
+ "program": "1.2.6 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -18092,6 +18092,17 @@
       {
        "nazwa": "Bloomtown_Spolszczenie_1.0.zip",
        "rozmiar": 6257910
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-04 19:27:29",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Bloomtown_PL_1.0.1.zip",
+       "rozmiar": 13241266
       }
      ]
     }
