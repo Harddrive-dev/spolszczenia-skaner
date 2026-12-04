@@ -28261,6 +28261,29 @@
    "rozmiar": 2049779,
    "sha256": "e0b439374180e1454232ccc27e774ea3e702ece1f2453f326645bfcd3ee7f930",
    "werdykt": "🟢"
+  },
+  "bz:clive_barker_s_hellraiser_revival": {
+   "gra": "Clive Barker's Hellraiser: Revival",
+   "autor": "kofii12345",
+   "wersja": "2026-11-23 20:55:57",
+   "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/23",
+   "sprawdzono": "2026-12-04T18:19:43.499Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "V3 23 3 2026-11-23T20-57Z kM58XNRvP.zip",
+   "rozmiar": 1603939,
+   "sha256": "cb1248d77794814ad69f89de87560cfc343fae90c6c3af3f36698afe012f77f2",
+   "werdykt": "🟢"
   }
  }
 }
