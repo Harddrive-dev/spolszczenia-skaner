@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:56:14.444Z",
+ "zrobiono": "2026-12-04T18:08:21.580Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19535,6 +19535,23 @@
       {
        "nazwa": "cod1spolv2.zip",
        "rozmiar": 34867290
+      }
+     ]
+    }
+   ]
+  },
+  "u:b46a21ee84ff": {
+   "gra": "Castle Clash [Android]",
+   "autor": "sb8gapi",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "CastleClashPL.apk",
+       "rozmiar": 505429688
       }
      ]
     }
