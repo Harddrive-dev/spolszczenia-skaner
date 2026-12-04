@@ -16483,9 +16483,9 @@
   "vet:grime-ii": {
    "gra": "GRIME II",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/zrgmxKqY#HHA6K2Q44f2ghTrbVP96Uw",
-   "sprawdzono": "2026-12-03T10:39:00.710Z",
+   "sprawdzono": "2026-12-04T10:06:38.255Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16500,19 +16500,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (GRIMEII_V1.1_Vetix_instalator.zip, GRIMEII_V1.1_Vetix_do_podmiany.zip)",
-   "rozmiar": 15117355,
+   "plik": "2 plików (GRIMEII_V1.2_Vetix_instalator.zip, GRIMEII_V1.2_Vetix_do_podmiany.zip)",
+   "rozmiar": 15117703,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "GRIMEII_V1.1_Vetix_instalator.zip",
-     "rozmiar": 562407,
-     "sha256": "c01bf142eb7755e0cb13f56c38f9468dccbbcefeaaf2132b9c1ef9fcfe4c6506"
+     "nazwa": "GRIMEII_V1.2_Vetix_instalator.zip",
+     "rozmiar": 562573,
+     "sha256": "39bbb8f7e19aa2df8dfe897c6e884586c48d802b36866f68f75194dd1b67825e"
     },
     {
-     "nazwa": "GRIMEII_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 14554948,
-     "sha256": "a5066a410164a4c93d37d4a74e78ed675dae2695d4e537ea01b6fb20e540a0ac"
+     "nazwa": "GRIMEII_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 14555130,
+     "sha256": "753d65950fbea29bca41910d51b5cd79ed89c1ad0ec4f59cae3c20ef88ba10a8"
     }
    ],
    "werdykt": "🟢"
