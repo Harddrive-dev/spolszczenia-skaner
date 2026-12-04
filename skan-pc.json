@@ -27448,6 +27448,32 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:7d6cfdde1c20": {
+   "gra": "Master of Defense [PC]",
+   "autor": "tomcionek15",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1559",
+   "pobierz": "http://www.mediafire.com/?v0hbg06lckj3sg2",
+   "sprawdzono": "2026-12-04T12:30:21.307Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "Master of Defense PL.exe",
+   "rozmiar": 2773136,
+   "sha256": "fdae1e9aa6a23ea859709e9428dc4eb5dbb1ff7bc7d3239b636910e73a212c57",
+   "werdykt": "🟢"
   }
  }
 }
