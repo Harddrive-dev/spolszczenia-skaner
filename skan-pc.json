@@ -27498,6 +27498,30 @@
    "rozmiar": 40072659,
    "sha256": "ec782cf924def139f097fd7045ce682a838feec6868a9318bd98e21b01995711",
    "werdykt": "🟢"
+  },
+  "u:652ce38792e6": {
+   "gra": "Port Royale 4 [PC]",
+   "autor": "kiepcio_pl",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3637",
+   "pobierz": "https://mega.nz/file/4KgW2K6T#OoqMj_DBJySSIrN3LQkaHe_ryjYMLOuK240RXFReT3s",
+   "sprawdzono": "2026-12-04T12:30:54.319Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "patch pl Port Royale 4 PL v1.0.zip",
+   "rozmiar": 18777606,
+   "sha256": "19bfae7c38fb5ffb5821a85505e3af47454282fdb7b417a6868762f2b1fd53e3",
+   "werdykt": "🟢"
   }
  }
 }
