@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:53:39.419Z",
+ "zrobiono": "2026-12-04T17:56:14.444Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19518,6 +19518,23 @@
       {
        "nazwa": "Spolszczenie-3-1-0-0-1720568441.7z",
        "rozmiar": 70148235
+      }
+     ]
+    }
+   ]
+  },
+  "u:ea9285eec08f": {
+   "gra": "Call of Duty (2003) [PC]",
+   "autor": "—",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "cod1spolv2.zip",
+       "rozmiar": 34867290
       }
      ]
     }
