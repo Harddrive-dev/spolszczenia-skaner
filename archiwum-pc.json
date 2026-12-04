@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:26:44.114Z",
+ "zrobiono": "2026-12-04T12:28:56.507Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18895,6 +18895,23 @@
       {
        "nazwa": "0-Corpse Party PL 1.1.zip",
        "rozmiar": 614402874
+      }
+     ]
+    }
+   ]
+  },
+  "u:8151c5100d49": {
+   "gra": "Danganronpa: Trigger Happy Havoc [PC]",
+   "autor": "tomek89",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DRTHH Spolszczenie - 11.02.2026.zip",
+       "rozmiar": 538151350
       }
      ]
     }
