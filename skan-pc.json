@@ -28238,6 +28238,29 @@
    "rozmiar": 99096,
    "sha256": "5acf208952ffe8f2509ef93fb3374dddec2cffd5ac2d7aee06c24fc603fc4222",
    "werdykt": "🟢"
+  },
+  "u:b74170809754": {
+   "gra": "Cat Quest II [PC]",
+   "autor": "szybki912",
+   "wersja": "1.01",
+   "url": "https://www.nexusmods.com/catquestii/mods/17",
+   "sprawdzono": "2026-12-04T18:11:04.791Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "CatQuestII Polski Instalator 17 1.2 2026-10-28T21-27Z 8VD6TsM6f.zip",
+   "rozmiar": 2049779,
+   "sha256": "e0b439374180e1454232ccc27e774ea3e702ece1f2453f326645bfcd3ee7f930",
+   "werdykt": "🟢"
   }
  }
 }
