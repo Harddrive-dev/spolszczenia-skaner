@@ -27694,6 +27694,29 @@
    "rozmiar": 3623735930,
    "sha256": "df96265505f3a409722f29c5fb47782168b9aa53e01354ad4036cde0214d7b4c",
    "werdykt": "🟡"
+  },
+  "vet:god-of-war-ii": {
+   "gra": "God of War II",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
+   "sprawdzono": "2026-12-04T16:15:08.338Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GoW2_PL_V1.0_Vetix&Pavlik.zip",
+   "rozmiar": 1911490321,
+   "sha256": "a7bdd5a1770d0576b620c2a6fcb7ee50d515c1bedb2506d3a5bec9e0b8039779",
+   "werdykt": "🟢"
   }
  }
 }
