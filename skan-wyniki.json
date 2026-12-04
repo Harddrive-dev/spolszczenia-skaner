@@ -3704,19 +3704,19 @@
   "bz:bloomtown_a_different_story": {
    "gra": "Bloomtown: A Different Story",
    "autor": "bearded1305",
-   "wersja": "2026-11-23 16:09:06",
-   "url": "https://mega.nz/file/QNBllTgR#7IJix2p1h5pnRfmqh-U2rDJVRdhFhiIY56eYaQ9XwsI",
-   "sprawdzono": "2026-11-29T19:28:52.678Z",
-   "skaner": 4,
+   "wersja": "2026-12-04 19:27:29",
+   "url": "https://mega.nz/file/RNJ1hRpZ#RBkn2fcDAFGt9Hhekw0AJ5uEMMTVRAz7w-6BEY1YvpM",
+   "sprawdzono": "2026-12-04T21:32:54.842Z",
+   "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "Bloomtown_Spolszczenie_1.0.zip",
-   "rozmiar": 6257910,
-   "sha256": "4b25b1ef55fcbbe2c0771fbe67aeb904687ad44b82d9e30273cbbb13d05b6e27",
+   "plik": "Bloomtown_PL_1.0.1.zip",
+   "rozmiar": 13241266,
+   "sha256": "ee57cc90289ba840b5eb72dc28a84ac1e960dac686a8de23cdba21f3f1f93c02",
    "pliki": [
     {
-     "nazwa": "Bloomtown_Spolszczenie_1.0.zip",
-     "rozmiar": 6257910,
-     "sha256": "4b25b1ef55fcbbe2c0771fbe67aeb904687ad44b82d9e30273cbbb13d05b6e27"
+     "nazwa": "Bloomtown_PL_1.0.1.zip",
+     "rozmiar": 13241266,
+     "sha256": "ee57cc90289ba840b5eb72dc28a84ac1e960dac686a8de23cdba21f3f1f93c02"
     }
    ],
    "clam": {
@@ -3725,7 +3725,8 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "szuka folderu gry w bibliotece Steam"
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (28) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
@@ -18387,25 +18388,20 @@
   "u:82b6ba13bedb": {
    "gra": "Tales of Zestiria [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.5",
+   "wersja": "1.6",
    "url": "https://talesofmaniac.pl/#projekt-zestiria",
-   "sprawdzono": "2026-11-30T18:42:51.815Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-04T21:37:18.685Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "Tales_of_Zestiria_PL_1_5_Instalator.rar",
-   "rozmiar": 19432843,
-   "sha256": "c3db52aec29d4fab7055e3e70fe1b5c6aa4169972a7cf2c29de58b7b308c3d5a",
+   "plik": "Tales_of_Zestiria_PL_1_6_Instalator.rar",
+   "rozmiar": 23658465,
+   "sha256": "4fcd5f49583c12d3d5f01d071cd570a2ce5a8d09c1434e38ebc7aa60f6c7b7b9",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -25958,10 +25954,23 @@
    "autor": "Na100procent",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4962",
-   "sprawdzono": "2026-12-03T03:33:09.252Z",
+   "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDHA2J8GrfyT63Mf-UCKgs_AcRlxylSuPp40YRO_utJ9As",
+   "sprawdzono": "2026-12-04T21:33:26.845Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "strona": {
+    "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21s7c6203c7b71a4ff2adcc7fe5022a0b3f&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21s7c6203c7b71a4ff2adcc7fe5022a0b3f&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRREhBMko4R3JmeVQ2M01mLVVDS2dzX0FjUmx4eWxTdVBwNDBZUk9fdXRKOUFz&reauth=1&ga=1",
+    "linki": [
+     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
   "u:ca4fe3b08b3f": {
@@ -26028,12 +26037,25 @@
   "u:9db1858e8677": {
    "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
    "autor": "Na100procent",
-   "wersja": "1.9",
+   "wersja": "1.94",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4931",
-   "sprawdzono": "2026-12-03T03:33:22.322Z",
+   "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQBaJfYWLml2Q710nHw1-eKwAS4F-Oj6dYcCjNtBiSJe1Es?e=cMImLx",
+   "sprawdzono": "2026-12-04T21:33:31.970Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "strona": {
+    "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21s16f6255a692e4376bd749c7c35f9e2b0&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21s16f6255a692e4376bd749c7c35f9e2b0&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&e=cMImLx&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRQmFKZllXTG1sMlE3MTBuSHcxLWVLd0FTNEYtT2o2ZFljQ2pOdEJpU0plMUVzP2U9Y01JbUx4&reauth=1&ga=1",
+    "linki": [
+     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
   "u:0b426a5c7157": {
@@ -26195,24 +26217,21 @@
    "autor": "SynSpawacza",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3568",
-   "sprawdzono": "2026-12-03T03:33:28.737Z",
+   "pobierz": "https://github.com/synspawacza/automata_pl/releases",
+   "sprawdzono": "2026-12-04T21:33:37.195Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3568",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=13786&amp;sid=15ecc47ecfb0260ff054b26cc8339368",
-     "./memberlist.php?mode=viewprofile&amp;u=13433&amp;sid=15ecc47ecfb0260ff054b26cc8339368",
-     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=15ecc47ecfb0260ff054b26cc8339368",
-     "./memberlist.php?mode=viewprofile&amp;u=12978&amp;sid=15ecc47ecfb0260ff054b26cc8339368",
-     "./memberlist.php?mode=viewprofile&amp;u=13530&amp;sid=15ecc47ecfb0260ff054b26cc8339368",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=15ecc47ecfb0260ff054b26cc8339368"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "GitHub (wydanie)",
+   "plik": "NieR.Automata.PL.Patch.Ver.1.01.7z",
+   "rozmiar": 40072659,
+   "sha256": "ec782cf924def139f097fd7045ce682a838feec6868a9318bd98e21b01995711",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:181eddc98501": {
    "gra": "NOX [PC]",
@@ -26255,44 +26274,66 @@
    "autor": "WIAFilms",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2890",
-   "sprawdzono": "2026-12-03T03:33:39.755Z",
+   "pobierz": "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz",
+   "sprawdzono": "2026-12-04T21:33:43.427Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2890",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=e653ab560eb110944935e4a6bfe69ab0",
-     "./memberlist.php?mode=viewprofile&amp;u=3472&amp;sid=e653ab560eb110944935e4a6bfe69ab0",
-     "./memberlist.php?mode=viewprofile&amp;u=14945&amp;sid=e653ab560eb110944935e4a6bfe69ab0",
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=e653ab560eb110944935e4a6bfe69ab0",
-     "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive (folder)",
+   "plik": "2 plików (KQ1 spolszczenie.zip, KQ2 spolszczenie.zip)",
+   "rozmiar": 290129,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KQ1 spolszczenie.zip",
+     "rozmiar": 151257,
+     "sha256": "d931ba975ba50cf4a2f4a55f7e883c73d5d59ff1297c1ec5d49f51e6d7c56e86"
+    },
+    {
+     "nazwa": "KQ2 spolszczenie.zip",
+     "rozmiar": 138872,
+     "sha256": "6afed6b2d4240543da6545f350a7994b72e3edd3261182f948a2dd42a3783cf1"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:048e017a742e": {
    "gra": "King's Quest II: Romancing the Throne [PC]",
    "autor": "WIAFilms",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3277",
-   "sprawdzono": "2026-12-03T03:33:44.289Z",
+   "pobierz": "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz",
+   "sprawdzono": "2026-12-04T21:33:52.335Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3277",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=3f3354ad3e2f59669c38987f971d4cee",
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=3f3354ad3e2f59669c38987f971d4cee",
-     "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive (folder)",
+   "plik": "2 plików (KQ1 spolszczenie.zip, KQ2 spolszczenie.zip)",
+   "rozmiar": 290129,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KQ1 spolszczenie.zip",
+     "rozmiar": 151257,
+     "sha256": "d931ba975ba50cf4a2f4a55f7e883c73d5d59ff1297c1ec5d49f51e6d7c56e86"
+    },
+    {
+     "nazwa": "KQ2 spolszczenie.zip",
+     "rozmiar": 138872,
+     "sha256": "6afed6b2d4240543da6545f350a7994b72e3edd3261182f948a2dd42a3783cf1"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:bc7468b088a1": {
    "gra": "King's Quest: Mask of Eternity [PC]",
@@ -26465,52 +26506,70 @@
    "autor": "wloczykijtom",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4671",
-   "sprawdzono": "2026-12-03T03:33:59.975Z",
+   "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Coteries-of-New-York-1.0.0.zip",
+   "sprawdzono": "2026-12-04T21:34:00.242Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4671",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=16674&amp;sid=883858e684fded3b10dc9a23ec7485fb",
-     "./memberlist.php?mode=viewprofile&amp;u=14676&amp;sid=883858e684fded3b10dc9a23ec7485fb"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "GitHub",
+   "plik": "Spolszczenie-Coteries-of-New-York-1.0.0.zip",
+   "rozmiar": 30859606,
+   "sha256": "eb3dd6184eb4d6c38839738cee5bc3f6a804a3e10bfebd2fd285c9e530b688ce",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:1c91435b2563": {
    "gra": "Vampire: The Masquerade – Shadows of New York [PC]",
    "autor": "wloczykijtom",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4682",
-   "sprawdzono": "2026-12-03T03:34:04.493Z",
+   "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Shadows-of-New-York-1.0.0.zip",
+   "sprawdzono": "2026-12-04T21:34:05.152Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4682",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=16674&amp;sid=1b02200b7e762ff7619681907ef5d277",
-     "./memberlist.php?mode=viewprofile&amp;u=14676&amp;sid=1b02200b7e762ff7619681907ef5d277",
-     "./memberlist.php?mode=viewprofile&amp;u=16778&amp;sid=1b02200b7e762ff7619681907ef5d277"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "GitHub",
+   "plik": "Spolszczenie-Shadows-of-New-York-1.0.0.zip",
+   "rozmiar": 30746609,
+   "sha256": "2c2ed2d94d240a517abad76c63921976a3601a71aa6436d3c1dd97e7e0acb2bb",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:c4865f23fce5": {
    "gra": "Vampire: The Masquerade – Reckoning of New York [PC]",
    "autor": "wloczykijtom",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4823",
-   "sprawdzono": "2026-12-03T03:34:09.269Z",
+   "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
+   "sprawdzono": "2026-12-04T21:34:09.648Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
-   "werdykt": "✗"
+   "zrodlo": "GitHub",
+   "plik": "Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
+   "rozmiar": 64920442,
+   "sha256": "c3905a0818b657abecd14ad8ab12af29e97b1de7b56646603f2d609847da5762",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:848040fd97af": {
    "gra": "Lords of the Realm [PC]",
@@ -26806,11 +26865,30 @@
    "autor": "senmou",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4665",
-   "sprawdzono": "2026-12-03T03:34:24.800Z",
+   "pobierz": "https://drive.google.com/drive/folders/1MXyerIsDoX5hfoV4ph95JHcRRHLgfe8s?usp=sharing",
+   "sprawdzono": "2026-12-04T21:34:14.932Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
-   "werdykt": "✗"
+   "zrodlo": "Google Drive (folder)",
+   "plik": "Corpse Party PL 1.1.zip",
+   "rozmiar": 614402874,
+   "sha256": "2703c73fa311420e61be8652dc6e58f59c85575ab6d1d1085214de723c51825e",
+   "pliki": [
+    {
+     "nazwa": "Corpse Party PL 1.1.zip",
+     "rozmiar": 614402874,
+     "sha256": "2703c73fa311420e61be8652dc6e58f59c85575ab6d1d1085214de723c51825e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:1ec3541b752b": {
    "gra": "The Room 3 [PC]",
@@ -27158,26 +27236,21 @@
    "autor": "Kaxus211",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4780",
-   "sprawdzono": "2026-12-03T03:34:57.596Z",
+   "pobierz": "https://github.com/Kaxus211/TLoZ_OoA-OoS_Spolszczenie/tree/main",
+   "sprawdzono": "2026-12-04T21:34:29.633Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4780",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=17025&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "https://drive.google.com/drive/folders/1iMv7ltuJNmdqn8LH0K44__tPNJn871uO?usp=share_link",
-     "./memberlist.php?mode=viewprofile&amp;u=14660&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "./memberlist.php?mode=viewprofile&amp;u=15805&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "./memberlist.php?mode=viewprofile&amp;u=17026&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "./memberlist.php?mode=viewprofile&amp;u=15982&amp;sid=4923bb3d5f28ae1cbde3446f953028ca",
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=4923bb3d5f28ae1cbde3446f953028ca"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "plik": "Oracle of Ages - Spolszczenie.zip",
+   "rozmiar": 675447,
+   "sha256": "90b3c504604e5c2bfadcb454c4a2120330de455fa72d23d092e3bc6578443a41",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:8d591a89e3f6": {
    "gra": "Mass Effect: Infiltrator [Android]",
@@ -27448,25 +27521,11 @@
    "autor": "Norek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2522",
-   "sprawdzono": "2026-12-03T03:35:32.538Z",
+   "pobierz": "https://grajpopolsku.pl/?gppdl=752",
+   "sprawdzono": "2026-12-04T21:34:41.704Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2522",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "http://grajpopolsku.pl/download/game-of-thrones-a-telltale-games-series/",
-     "./memberlist.php?mode=viewprofile&amp;u=8766&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "./memberlist.php?mode=viewprofile&amp;u=6987&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "./memberlist.php?mode=viewprofile&amp;u=7558&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "./memberlist.php?mode=viewprofile&amp;u=7251&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "./memberlist.php?mode=viewprofile&amp;u=7075&amp;sid=b939c4129c6a63981d204c9ed81df0fc",
-     "./memberlist.php?mode=viewprofile&amp;u=8905&amp;sid=b939c4129c6a63981d204c9ed81df0fc"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:90c06cf2d4fa": {
@@ -27524,11 +27583,43 @@
    "autor": "SdgJupiter",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4574",
-   "sprawdzono": "2026-12-03T03:35:41.877Z",
+   "pobierz": "https://drive.google.com/drive/folders/1RNNEwUUavPG_xkvNNeCrzXJMSWbYAlBQ",
+   "sprawdzono": "2026-12-04T21:34:47.533Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
-   "werdykt": "✗"
+   "zrodlo": "Google Drive (folder)",
+   "plik": "4 plików (info.txt, MKDS PL v1.2.xdelta, xdelta.exe…)",
+   "rozmiar": 13663803,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "info.txt",
+     "rozmiar": 2886,
+     "sha256": "491cdcef86cb42a23fea399e21685ffa0fce786c3f2aac37607abcf5a7c331b3"
+    },
+    {
+     "nazwa": "MKDS PL v1.2.xdelta",
+     "rozmiar": 13352181,
+     "sha256": "2eba5de1975452b4504edfe28306b03f4d47275f1978c689a92573387c9d8d0c"
+    },
+    {
+     "nazwa": "xdelta.exe",
+     "rozmiar": 227840,
+     "sha256": "847f811f51bbbf31f25962169e552a09cb0751678c62c198bd9da8db86474361"
+    },
+    {
+     "nazwa": "xdeltaUI.exe",
+     "rozmiar": 80896,
+     "sha256": "6632e97a3b9edb6374608706a32ec67ae02d4e491f4bc8e66220f52dddcfbe2e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:9295812f9f47": {
    "gra": "Winter Ember [PC]",
@@ -27706,11 +27797,28 @@
    "autor": "kiepcio_pl",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3637",
-   "sprawdzono": "2026-12-03T03:36:02.126Z",
+   "pobierz": "https://mega.nz/file/4KgW2K6T#OoqMj_DBJySSIrN3LQkaHe_ryjYMLOuK240RXFReT3s",
+   "sprawdzono": "2026-12-04T21:35:02.687Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
-   "werdykt": "✗"
+   "zrodlo": "Mega",
+   "plik": "patch pl Port Royale 4 PL v1.0.zip",
+   "rozmiar": 18777606,
+   "sha256": "19bfae7c38fb5ffb5821a85505e3af47454282fdb7b417a6868762f2b1fd53e3",
+   "pliki": [
+    {
+     "nazwa": "patch pl Port Royale 4 PL v1.0.zip",
+     "rozmiar": 18777606,
+     "sha256": "19bfae7c38fb5ffb5821a85505e3af47454282fdb7b417a6868762f2b1fd53e3"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:12901fb26f90": {
    "gra": "Sherlock Holmes: Nemesis Remastered [PC]",
@@ -27828,10 +27936,11 @@
    "autor": "Nimbostratus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4311",
-   "sprawdzono": "2026-12-03T03:36:19.406Z",
+   "pobierz": "https://drive.google.com/drive/folders/1tXXfbfNgkNYAjeEKfrW9Tu2jCqUdZV49?usp=drive_link",
+   "sprawdzono": "2026-12-04T21:35:22.426Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "zrodlo": "Google Drive (folder)",
+   "blad": "plik za duży (3927 MB)",
    "werdykt": "✗"
   },
   "u:84f051df5f5c": {
@@ -27839,10 +27948,11 @@
    "autor": "Steins:Gate Spolszczenie",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4178",
-   "sprawdzono": "2026-12-03T03:36:26.246Z",
+   "pobierz": "https://drive.google.com/drive/folders/12JY50Gfah_DAum7uSwczC0_MH1STYsHn?usp=sharing",
+   "sprawdzono": "2026-12-04T21:35:28.013Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "zrodlo": "Google Drive (folder)",
+   "blad": "plik za duży (2193 MB)",
    "werdykt": "✗"
   },
   "u:141ece870e4e": {
@@ -28115,20 +28225,21 @@
    "autor": "bossman",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4278",
-   "sprawdzono": "2026-12-03T03:36:38.854Z",
+   "pobierz": "https://drive.google.com/file/d/1Afne7hbPyJghOc8vGtRkeJ8fQmLPU6qt/view",
+   "sprawdzono": "2026-12-04T21:35:33.394Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4278",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=15763&amp;sid=04778b089127755ed727017016f25a53",
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=04778b089127755ed727017016f25a53"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive",
+   "plik": "Jotunnslayer Hordes of Hel Spolszczenie.7z",
+   "rozmiar": 40799,
+   "sha256": "378a5309dc6ff09de60f743bd103de4a8f2defe3f8bebd6a1a27061dfb1bce10",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:75c0f4cd7576": {
    "gra": "Dead Season [PC]",
@@ -28267,10 +28378,11 @@
    "autor": "Tegron",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4027",
-   "sprawdzono": "2026-12-03T03:37:01.526Z",
+   "pobierz": "https://drive.google.com/file/d/1l_5mirrmEC2UTO6aonaHOlAeiqlk-FY3/view",
+   "sprawdzono": "2026-12-04T21:35:38.650Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "zrodlo": "Google Drive",
+   "blad": "HTTP 404",
    "werdykt": "✗"
   },
   "u:deb9e4de850a": {
@@ -28584,20 +28696,30 @@
    "autor": "senmou",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4039",
-   "sprawdzono": "2026-12-03T03:37:24.990Z",
+   "pobierz": "https://drive.google.com/drive/folders/1kd3C7V7ewDMWSzfsip21-sKQNst9qcvF?usp=drive_link",
+   "sprawdzono": "2026-12-04T21:35:51.310Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4039",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=15035&amp;sid=b872fbc6c182b9e12e185a4a26c76b2b",
-     "https://steamcommunity.com/sharedfiles/filedetails/?id=3224124192&amp;preview=true"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive (folder)",
+   "plik": "Yuppie Psycho PL 1.4.zip",
+   "rozmiar": 1011633277,
+   "sha256": "1da51f76bea2ebe4711c093013a061fe3e751f8e4db9a8814127d8cacb76e255",
+   "pliki": [
+    {
+     "nazwa": "Yuppie Psycho PL 1.4.zip",
+     "rozmiar": 1011633277,
+     "sha256": "1da51f76bea2ebe4711c093013a061fe3e751f8e4db9a8814127d8cacb76e255"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:b822f76b0f28": {
    "gra": "Pokémon Black / White [Nintendo NDS]",
@@ -28642,45 +28764,68 @@
    "autor": "Agreaz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3582",
-   "sprawdzono": "2026-12-03T03:37:35.780Z",
+   "pobierz": "https://drive.google.com/drive/folders/1VypE06BpTXNH9gLOHav8CXJSotBEvrYJ?usp=sharing",
+   "sprawdzono": "2026-12-04T21:36:09.988Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3582",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=13728&amp;sid=fbed62243f2871dd4ebd67ef0b01f992",
-     "https://drive.google.com/drive/folders/1VypE06BpTXNH9gLOHav8CXJSotBEvrYJ?usp=sharing",
-     "./memberlist.php?mode=viewprofile&amp;u=11719&amp;sid=fbed62243f2871dd4ebd67ef0b01f992",
-     "./memberlist.php?mode=viewprofile&amp;u=14105&amp;sid=fbed62243f2871dd4ebd67ef0b01f992",
-     "./memberlist.php?mode=viewprofile&amp;u=12645&amp;sid=fbed62243f2871dd4ebd67ef0b01f992"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive (folder)",
+   "plik": "3 plików (Instrukcja.txt, pl.po, pl.xml)",
+   "rozmiar": 2832164,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Instrukcja.txt",
+     "rozmiar": 152,
+     "sha256": "788b8bac9442143205c94a57a36af37d7136ddd671628fb457d7513197e6aad1"
+    },
+    {
+     "nazwa": "pl.po",
+     "rozmiar": 2831865,
+     "sha256": "753d4e04e148e9dec922d52c63e6c848652f5a1bde08bee2c4c56dd27e02e2ee"
+    },
+    {
+     "nazwa": "pl.xml",
+     "rozmiar": 147,
+     "sha256": "c44c2f6ae441f2296a4fb0c942feecb23569ac42ae7f4fbc61e8c283dde09799"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:db44e1928713": {
    "gra": "Indiana Jones and the Fate of Atlantis [PC]",
    "autor": "Woocash",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3930",
-   "sprawdzono": "2026-12-03T03:37:40.374Z",
+   "pobierz": "https://drive.google.com/drive/folders/1ttsElBcaVU1lzEXgmHH5cTvZe_THOzC9",
+   "sprawdzono": "2026-12-04T21:36:20.741Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3930",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12544&amp;sid=2eaf6ae8be0c3f4cc98565e01b71ab8b",
-     "./memberlist.php?mode=viewprofile&amp;u=14660&amp;sid=2eaf6ae8be0c3f4cc98565e01b71ab8b",
-     "./memberlist.php?mode=viewprofile&amp;u=14908&amp;sid=2eaf6ae8be0c3f4cc98565e01b71ab8b",
-     "./memberlist.php?mode=viewprofile&amp;u=13741&amp;sid=2eaf6ae8be0c3f4cc98565e01b71ab8b"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive (folder)",
+   "plik": "Indiana Jones Atlantyda Spolszczenie 1.4.exe",
+   "rozmiar": 7920877,
+   "sha256": "304f697bee35de0fd821cc5ebd333494d8b137931b98463e1b824149d26fd2fa",
+   "pliki": [
+    {
+     "nazwa": "Indiana Jones Atlantyda Spolszczenie 1.4.exe",
+     "rozmiar": 7920877,
+     "sha256": "304f697bee35de0fd821cc5ebd333494d8b137931b98463e1b824149d26fd2fa"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "u:14ca839a251d": {
    "gra": "Mega Turrican [Sega Mega Drive]",
@@ -29374,23 +29519,21 @@
    "autor": "tomek89",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3526",
-   "sprawdzono": "2026-12-03T03:39:00.384Z",
+   "pobierz": "https://drive.google.com/file/d/1-VcO1Kkln7cSBnmc7jEULe2C316MuEyO/view?usp=sharing",
+   "sprawdzono": "2026-12-04T21:36:30.926Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3526",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=13663&amp;sid=11664a3fc458220586ecbdf56dd1dee4",
-     "https://steamcommunity.com/sharedfiles/filedetails/?id=2362953859",
-     "./memberlist.php?mode=viewprofile&amp;u=11856&amp;sid=11664a3fc458220586ecbdf56dd1dee4",
-     "./memberlist.php?mode=viewprofile&amp;u=14087&amp;sid=11664a3fc458220586ecbdf56dd1dee4",
-     "./memberlist.php?mode=viewprofile&amp;u=13562&amp;sid=11664a3fc458220586ecbdf56dd1dee4"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Google Drive",
+   "plik": "DRTHH Spolszczenie - 11.02.2026.zip",
+   "rozmiar": 538151350,
+   "sha256": "8834f3b2c34718981bf3aa1fa4cf80072c2437bbe1b400a6c9b5d4f9232e317a",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:d8bff4011641": {
    "gra": "Super Mario World [Nintendo SNES]",
@@ -29774,14 +29917,15 @@
    "autor": "mrdzarek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3085",
-   "sprawdzono": "2026-12-03T03:40:26.644Z",
+   "pobierz": "https://drive.google.com/open?id=0B-r-FcD21ZMMQnowbkZZUkpjbEE",
+   "sprawdzono": "2026-12-04T21:36:43.035Z",
    "skaner": 18,
-   "zrodlo": "strona",
+   "zrodlo": "Google Drive",
    "strona": {
-    "adres": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S138188085:1796269229066275",
+    "adres": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1509350837:1796420203232476",
     "linki": [
-     "/signin/usernamerecovery?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;dsh=S138188085:1796269229066275&amp;flowEntry=ServiceLogin&amp;flowName=WebLiteSignIn&amp;followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;service=wise",
-     "/lifecycle/flows/signup?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;dsh=S138188085:1796269229066275&amp;flowEntry=SignUp&amp;flowName=GlifWebSignIn&amp;followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;service=wise"
+     "/signin/usernamerecovery?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;dsh=S-1509350837:1796420203232476&amp;flowEntry=ServiceLogin&amp;flowName=WebLiteSignIn&amp;followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;service=wise",
+     "/lifecycle/flows/signup?continue=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;dsh=S-1509350837:1796420203232476&amp;flowEntry=SignUp&amp;flowName=GlifWebSignIn&amp;followup=https://drive.usercontent.google.com/download?id%3D0B-r-FcD21ZMMQnowbkZZUkpjbEE%26export%3Ddownload%26confirm%3Dt&amp;service=wise"
     ],
     "logowanie": false,
     "captcha": true
@@ -29994,20 +30138,21 @@
    "autor": "sb8gapi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2289",
-   "sprawdzono": "2026-12-03T03:41:06.841Z",
+   "pobierz": "https://www.dropbox.com/s/pzos521n09a2u8l/Deus_Ex_The_Fall_PL.zip?dl=0",
+   "sprawdzono": "2026-12-04T21:36:47.484Z",
    "skaner": 18,
-   "zrodlo": "strona",
+   "zrodlo": "Dropbox",
    "strona": {
     "adres": "https://www.dropbox.com/s/pzos521n09a2u8l/Deus_Ex_The_Fall_PL.zip?dl=1",
     "linki": [
      "https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
-     "https://cfl.dropboxstatic.com/static/metaserver/static/css/maestro_appshell_styles-vfl9ARmvD.css",
-     "https://cfl.dropboxstatic.com/static/metaserver/static/css/snackbar-vflmWReiD.css",
-     "https://cfl.dropboxstatic.com/static/metaserver/static/css/dig-components/index.web-vfl81sXdL.css",
      "https://cfl.dropboxstatic.com/static/metaserver/static/css/maestro-nav/maestro-portal-vflU3xTX4.css",
      "https://cfl.dropboxstatic.com/static/metaserver/static/css/account_menu_v2-vflZDaGsf.css",
      "https://cfl.dropboxstatic.com/static/metaserver/static/css/dig-fonts/index.metaserver-vflY4zGcq.css",
-     "https://cfl.dropboxstatic.com/static/metaserver/static/css/dig-illustrations/index.web-vflxx5QD5.css"
+     "https://cfl.dropboxstatic.com/static/metaserver/static/css/maestro_appshell_styles-vfl9ARmvD.css",
+     "https://cfl.dropboxstatic.com/static/metaserver/static/css/dig-illustrations/index.web-vflxx5QD5.css",
+     "https://cfl.dropboxstatic.com/static/metaserver/static/css/maestro_layout-vflQg4C_g.css",
+     "https://cfl.dropboxstatic.com/static/metaserver/static/css/snackbar-vflmWReiD.css"
     ],
     "logowanie": false,
     "captcha": true
@@ -30137,10 +30282,11 @@
    "autor": "sb8gapi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2073",
-   "sprawdzono": "2026-12-03T03:41:18.083Z",
+   "pobierz": "https://www.dropbox.com/s/2br2km8httiwesh/PuzzleKingdomsPL.exe?dl=0",
+   "sprawdzono": "2026-12-04T21:36:51.703Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "zrodlo": "Dropbox",
+   "blad": "HTTP 400",
    "werdykt": "✗"
   },
   "u:41330236e760": {
@@ -30720,20 +30866,11 @@
    "autor": "HoffmanPL",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2306",
-   "sprawdzono": "2026-12-03T03:42:47.758Z",
+   "pobierz": "http://1drv.ms/NL3810",
+   "sprawdzono": "2026-12-04T21:36:56.404Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2306",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8531&amp;sid=5ab5582159278eaf9b3f920e0617d988",
-     "./memberlist.php?mode=viewprofile&amp;u=7657&amp;sid=5ab5582159278eaf9b3f920e0617d988",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=5ab5582159278eaf9b3f920e0617d988"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "HTTP 404",
    "werdykt": "✗"
   },
   "u:9a4b8450dad6": {
@@ -30741,22 +30878,21 @@
    "autor": "mgos307",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2297",
-   "sprawdzono": "2026-12-03T03:42:56.839Z",
+   "pobierz": "https://docs.google.com/file/d/0B9aKTYfWFTrOa0RCRHVZdG80WXM/edit",
+   "sprawdzono": "2026-12-04T21:37:00.487Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2297",
+    "adres": "https://docs.google.com/file/d/0B9aKTYfWFTrOa0RCRHVZdG80WXM/edit",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8566&amp;sid=02cba1a4896e99d4b16f7ad17e0cdd0a",
-     "https://docs.google.com/file/d/0B9aKTYfWFTrOa0RCRHVZdG80WXM/edit",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=02cba1a4896e99d4b16f7ad17e0cdd0a",
-     "https://docs.google.com/file/d/0B9aKTYfWFTrOQnVXR0Q3NGh3WTg/edit",
-     "https://docs.google.com/file/d/0B9aKTYfWFTrOd19aOElJVUNpWWs/edit"
+     "https://ssl.gstatic.com/docs/doclist/images/drive_favicon_2026_32dp.png",
+     "https://www.gstatic.com/_/apps-fileview/_/ss/k=apps-fileview.v.T6LhNxMVCmk.L.X.O/am=AAkAAGA/d=0/rs=AO0039tRjMiXP0Wk4JRiN7YKsA_C9T7lpA",
+     "https://accounts.google.com/ServiceLogin?service=wise&amp;passive=1209600&amp;osid=1&amp;continue=https://docs.google.com/file/d/0B9aKTYfWFTrOa0RCRHVZdG80WXM/edit&amp;followup=https://docs.google.com/file/d/0B9aKTYfWFTrOa0RCRHVZdG80WXM/edit&amp;ec=GAZAGQ"
     ],
-    "logowanie": true,
+    "logowanie": false,
     "captcha": false
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
   "u:a976c4bb01fe": {
@@ -30866,10 +31002,11 @@
    "autor": "PPLTeam",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2139",
-   "sprawdzono": "2026-12-03T03:43:14.963Z",
+   "pobierz": "https://docs.google.com/file/d/0B4AdVlPLXHORVW5GOXFoZjM1bGs/edit?usp=drive_web",
+   "sprawdzono": "2026-12-04T21:37:04.827Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "blad": "HTTP 404",
    "werdykt": "✗"
   },
   "u:75b4e7c9a583": {
@@ -30933,19 +31070,21 @@
    "autor": "Seba7225",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1858",
-   "sprawdzono": "2026-12-03T03:43:37.262Z",
+   "pobierz": "https://www.dropbox.com/s/9nytwxir4p25cpt/N-Gage%20SSX%20Out%20of%20Bounds%20(Spolszczenie).rar?dl=0",
+   "sprawdzono": "2026-12-04T21:37:09.518Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1858",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7554&amp;sid=4bb2665b6c994da4391218f2b4a619c2"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Dropbox",
+   "plik": "N-Gage SSX Out of Bounds (Spolszczenie).rar",
+   "rozmiar": 407581,
+   "sha256": "0cfbdbd08424e604ecf7db8f2273b60e87ff9c1d79eef85f2e233aec40d6a8e7",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:30156058819b": {
    "gra": "Yoshi's Island [Nintendo SNES]",
@@ -31002,22 +31141,11 @@
    "autor": "tomcionek15",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1559",
-   "sprawdzono": "2026-12-03T03:43:41.878Z",
+   "pobierz": "http://www.mediafire.com/?v0hbg06lckj3sg2",
+   "sprawdzono": "2026-12-04T21:37:14.625Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1559",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=6938&amp;sid=cbb2bfff356233f6ee8bb742b9a71679",
-     "http://www.mediafire.com/?v0hbg06lckj3sg2",
-     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=cbb2bfff356233f6ee8bb742b9a71679",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=cbb2bfff356233f6ee8bb742b9a71679",
-     "./memberlist.php?mode=viewprofile&amp;u=7209&amp;sid=cbb2bfff356233f6ee8bb742b9a71679"
-    ],
-    "logowanie": true,
-    "captcha": false
-   },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
+   "zrodlo": "MediaFire",
+   "blad": "HTTP 403",
    "werdykt": "✗"
   },
   "u:ac3080173934": {
@@ -31525,12 +31653,25 @@
   "u:ed19d6ab2f61": {
    "gra": "GTA 2: Definitive Retro Edition [PC]",
    "autor": "Na100procent",
-   "wersja": "1.13",
+   "wersja": "1.23",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5014",
-   "sprawdzono": "2026-12-04T02:42:19.958Z",
+   "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDvClO7KqRkS68GxcWhYew_Actgc4hyhtPDEG864r-u5DE?e=0CByKW",
+   "sprawdzono": "2026-12-04T21:37:25.779Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "strona": {
+    "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21sbb530aefa42a4b64af06c5c5a161ec3f&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21sbb530aefa42a4b64af06c5c5a161ec3f&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&e=0CByKW&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRRHZDbE83S3FSa1M2OEd4Y1doWWV3X0FjdGdjNGh5aHRQREVHODY0ci11NURFP2U9MENCeUtX&reauth=1&ga=1",
+    "linki": [
+     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
   "u:d5c450930ad4": {
@@ -31656,10 +31797,23 @@
    "autor": "Na100procent",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=50025#p50025",
-   "sprawdzono": "2026-12-04T02:42:30.978Z",
+   "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQAEQdE5mQw-Ta3-96CldFvtAZRnvq4DdoBqvnBAIaTCJN4?e=nYJLwu",
+   "sprawdzono": "2026-12-04T21:37:31.378Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "strona": {
+    "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21s39d141040c994d3eadfef7a0a5745bed&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21s39d141040c994d3eadfef7a0a5745bed&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&e=nYJLwu&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRQUVRZEU1bVF3LVRhMy05NkNsZEZ2dEFaUm52cTREZG9CcXZuQkFJYVRDSk40P2U9bllKTHd1&reauth=1&ga=1",
+    "linki": [
+     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
    "werdykt": "✗"
   },
   "u:63d942ec3cc7": {
@@ -32149,20 +32303,28 @@
    "autor": "Yasiek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4217",
-   "sprawdzono": "2026-12-03T03:37:09.730Z",
+   "pobierz": "https://mega.nz/file/ZxIVAD6T#AVfM_k_beypcxFk5MSdsQ8_iyrUHK7irkVltPsx9oxg",
+   "sprawdzono": "2026-12-04T21:35:42.781Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4217",
-    "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=15643&amp;sid=fe4030cc763d1951e8475daef845132e",
-     "https://steamcommunity.com/sharedfiles/filedetails/?id=3357689512"
-    ],
-    "logowanie": true,
-    "captcha": false
+   "zrodlo": "Mega",
+   "plik": "FAITH_v1.666_PL_v4.zip",
+   "rozmiar": 34031120,
+   "sha256": "9bd516314efa2fac95e8229589d41ef921e15c5de2f2df3fef84b9b4a209695a",
+   "pliki": [
+    {
+     "nazwa": "FAITH_v1.666_PL_v4.zip",
+     "rozmiar": 34031120,
+     "sha256": "9bd516314efa2fac95e8229589d41ef921e15c5de2f2df3fef84b9b4a209695a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku (wymaga logowania?)",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:662d192a81c8": {
    "gra": "Dead Cells [PC]",
@@ -32888,6 +33050,102 @@
    "czujnik": {
     "znalezione": [],
     "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:thief-the-dark-project-remastered": {
+   "gra": "Thief The Dark Project Remastered",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/TvIyWZaA#E1ZX1VUoF-6tdAbnHpj3Ag",
+   "sprawdzono": "2026-12-04T21:32:30.047Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (2161 MB)",
+   "werdykt": "✗"
+  },
+  "bz:hotel_dusk_room_215": {
+   "gra": "Hotel Dusk: Room 215",
+   "autor": "kofii12345",
+   "wersja": "2026-12-04 10:26:43",
+   "url": "https://www.mediafire.com/file/0zil8mtyykdcf19/Hotel-dusk.zip/file",
+   "sprawdzono": "2026-12-04T21:33:19.666Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Hotel-dusk.zip",
+   "rozmiar": 721099,
+   "sha256": "6932b167c460d445ac10875524d2de9f93382653c36df64b095892211486c578",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:7e2b1563e0f7": {
+   "gra": "Chrono Trigger [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "0.9",
+   "url": "https://talesofmaniac.pl/#projekt-chrono-trigger",
+   "sprawdzono": "2026-12-04T21:37:36.509Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Chrono_Trigger_PL_Instalator_Steam.rar",
+   "rozmiar": 6551198,
+   "sha256": "968cdf4b4f782f860c1b48f858b6a576330a7a8e04462b6217df2cf097578048",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:8725c573ae0d": {
+   "gra": "Bully [Sony PS2]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5043",
+   "sprawdzono": "2026-12-04T21:37:42.950Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "BULLY PS2 PL.zip",
+   "rozmiar": 88058428,
+   "sha256": "8837665726df052de4cc6e54fab4f7a8a515af10551c7427482950fab62fba23",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:1d0b71e21ba2": {
+   "gra": "Bully [Android]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5044",
+   "sprawdzono": "2026-12-04T21:37:51.914Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Bully Spolszczenie Stary Android.zip",
+   "rozmiar": 37039118,
+   "sha256": "06a9ee50a18f992268b62beba79b1424b6da9c27a0fddf8d9190cbb3f6232304",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
    },
    "werdykt": "🟢"
   }
