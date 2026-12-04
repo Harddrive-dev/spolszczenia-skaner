@@ -27474,6 +27474,30 @@
    "rozmiar": 2773136,
    "sha256": "fdae1e9aa6a23ea859709e9428dc4eb5dbb1ff7bc7d3239b636910e73a212c57",
    "werdykt": "🟢"
+  },
+  "u:a0fc85a57700": {
+   "gra": "NieR: Automata [PC]",
+   "autor": "SynSpawacza",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3568",
+   "pobierz": "https://github.com/synspawacza/automata_pl/releases",
+   "sprawdzono": "2026-12-04T12:30:31.313Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub (wydanie)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "NieR.Automata.PL.Patch.Ver.1.01.7z",
+   "rozmiar": 40072659,
+   "sha256": "ec782cf924def139f097fd7045ce682a838feec6868a9318bd98e21b01995711",
+   "werdykt": "🟢"
   }
  }
 }
