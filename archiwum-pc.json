@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:09:45.372Z",
+ "zrobiono": "2026-12-04T17:13:52.000Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19297,6 +19297,23 @@
       {
        "nazwa": "PeÅne Spolszczenie Uncharted Drake's Fortune 2.1 Final.rar",
        "rozmiar": 1197344434
+      }
+     ]
+    }
+   ]
+  },
+  "u:3d8cd388445f": {
+   "gra": "Hitman: Blood Money [PC]",
+   "autor": "—",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Hitman Blood Money Spolszczenie.7z",
+       "rozmiar": 1074863567
       }
      ]
     }
