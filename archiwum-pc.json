@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:26:30.484Z",
+ "zrobiono": "2026-12-04T17:30:09.715Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19382,6 +19382,23 @@
       {
        "nazwa": "spolszczenie-alisa-nimbostratus-Wersja-1.0.zip",
        "rozmiar": 1011591
+      }
+     ]
+    }
+   ]
+  },
+  "u:c9a0255d4437": {
+   "gra": "Baby Steps [PC]",
+   "autor": "Marcel Mazur i inni",
+   "wersje": [
+    {
+     "wersja": "1.1",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "BabyStepsPoPolsku - Wersja 1.1.1 13 1.1.1 2026-07-16T00-44Z sq1Tcd9x9.zip",
+       "rozmiar": 250230232
       }
      ]
     }
