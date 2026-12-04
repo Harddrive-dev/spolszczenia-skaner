@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T16:16:49.681Z",
+ "zrobiono": "2026-12-04T16:42:06.150Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19225,6 +19225,27 @@
       {
        "nazwa": "GoW2_PL_V1.0_Vetix&Pavlik.zip",
        "rozmiar": 1911490321
+      }
+     ]
+    }
+   ]
+  },
+  "u:d74d159fad1f": {
+   "gra": "STEINS;GATE [PC]",
+   "autor": "Nimbostratus",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "0-Instalator SteinsGate _spolszczenie-v.1.1 _ SGPatch-v2.2.0_.zip",
+       "rozmiar": 4117625000
+      },
+      {
+       "nazwa": "1-SG - instrukcja instalacji spolszczenia.pdf",
+       "rozmiar": 9957333
       }
      ]
     }
