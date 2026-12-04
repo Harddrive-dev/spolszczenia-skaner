@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.2 (3.12.2026)";
+const WERSJA = "1.2.3 (4.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -480,8 +480,42 @@ async function sprawdzKlucz() {
   try { const d = await gh("GET", ""); ST.github = d.permissions && d.permissions.push === false ? { stan: "blad", opis: "klucz bez prawa zapisu (Contents: Read and write)" } : { stan: "ok", opis: "połączony" }; return ST.github.stan === "ok"; }
   catch (e) { ST.github = { stan: "blad", opis: e.status === 401 ? "klucz nieważny albo wygasł" : e.status === 404 ? "klucz nie ma dostępu do spolszczenia-skaner" : String(e.message).slice(0, 100) }; return false; }
 }
+// ---------- (1.2.3) lista archiwum na stronę: archiwum-pc.json ----------
+// Strona /archiwum/ pokazuje, co jest w kopii – także starsze wersje, które zostają na dysku po aktualizacji spolszczenia.
+// Wysyłamy tylko to, co potrzebne do listy: grę, autora, wersję, datę, wynik skanu, nazwy i rozmiary plików (bez ścieżek z dysku i bez adresów).
+function archiwumWpisy() {
+  const w = {};
+  for (const [k, x] of Object.entries(ST.kopia.wpisy || {})) {
+    const wersje = (x.wersje || []).filter(v => !v.brakPlikow && (v.pliki || []).length)
+      .map(v => ({ wersja: v.wersja || "", data: String(v.data || "").slice(0, 10), werdykt: v.werdykt || "", pliki: v.pliki.map(f => ({ nazwa: f.nazwa, rozmiar: f.rozmiar || 0 })) }));
+    if (wersje.length) w[k] = { gra: x.gra || "", autor: x.autor || "", wersje };
+  }
+  return w;
+}
+let archWyslane = "", archWysylam = false;
+async function wyslijArchiwum() {
+  if (!KLUCZ || archWysylam || ST.github.stan === "blad" || !folderKopii()) return;
+  const wpisy = JSON.stringify(archiwumWpisy());
+  if (wpisy === archWyslane || wpisy === "{}") return;
+  archWysylam = true;
+  try {
+    if (!archWyslane) {                                     // po starcie: porównaj z tym, co już jest w repozytorium – bez zmian nie wysyłamy
+      try { const r = await fetch(RAW + "/archiwum-pc.json?" + Date.now(), { signal: AbortSignal.timeout(60000) }); if (r.ok) { const d = await r.json(); if (JSON.stringify(d.wpisy || {}) === wpisy) { archWyslane = wpisy; return; } } } catch { /* wyślemy */ }
+    }
+    const tresc = JSON.stringify({ zrobiono: teraz(), program: WERSJA, wpisy: JSON.parse(wpisy) }, null, 1) + "\n";
+    for (let proba = 0; proba < 3; proba++) {
+      let sha; try { sha = (await gh("GET", "contents/archiwum-pc.json")).sha; } catch (e) { if (e.status !== 404) throw e; }
+      try {
+        await gh("PUT", "contents/archiwum-pc.json", { message: "Lista archiwum z komputera", content: Buffer.from(tresc).toString("base64"), ...(sha ? { sha } : {}) });
+        archWyslane = wpisy; log("Wysłano listę archiwum na stronę (strona /archiwum/ odświeży się po najbliższym przebiegu automatu).", "ok"); return;
+      } catch (e) { if (e.status !== 409 && e.status !== 422) throw e; await spij(2000); }
+    }
+  } catch (e) { log("Nie udało się wysłać listy archiwum: " + (e.message || e), "uw"); }
+  finally { archWysylam = false; }
+}
 let wysylam = false;
 async function wyslijWyniki() {
+  wyslijArchiwum().catch(() => {});                         // lista archiwum idzie przy każdej okazji wysyłania wyników (tylko gdy się zmieniła)
   if (!ST.doWyslania || !KLUCZ || wysylam || ST.github.stan === "blad") return;
   wysylam = true; const ile = ST.doWyslania;
   try {
@@ -710,6 +744,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
     przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
   ]);
   log("Program gotowy." + (folderKopii() ? " Kliknij „Start”, żeby pobierać." : " Wybierz folder kopii."), "ok");
+  wyslijArchiwum().catch(() => {});
 });
 serwer.on("error", e => {
   if (e.code === "EADDRINUSE") {                            // (2.12) program już działa – zamiast błędu otwórz jego okno
