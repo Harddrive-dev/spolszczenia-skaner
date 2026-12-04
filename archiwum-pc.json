@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T16:45:56.712Z",
+ "zrobiono": "2026-12-04T16:54:35.554Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19263,6 +19263,23 @@
       {
        "nazwa": "TheRoom_DawneGrzechy_v1.0.exe",
        "rozmiar": 2858880345
+      }
+     ]
+    }
+   ]
+  },
+  "u:3466cf2a97db": {
+   "gra": "Umineko When They Cry – Question Arcs (Gdy zapłaczą mewy – Rozdziały pytań) [PC]",
+   "autor": "Margus",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "Gdy zapÅaczÄ mewy â RozdziaÅy pytaÅ.rar",
+       "rozmiar": 6270661664
       }
      ]
     }
