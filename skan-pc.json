@@ -27606,6 +27606,29 @@
    "rozmiar": 64920442,
    "sha256": "c3905a0818b657abecd14ad8ab12af29e97b1de7b56646603f2d609847da5762",
    "werdykt": "🟢"
+  },
+  "vet:f-i-s-t-forged-in-shadow-torch": {
+   "gra": "F.I.S.T.: Forged In Shadow Torch",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/uvgkVJaK#vgqkjLFEnUGTWQuBVkZ1EA",
+   "sprawdzono": "2026-12-04T15:59:47.804Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_FIST_PL_v1.0_Vetix.zip",
+   "rozmiar": 1938926256,
+   "sha256": "945d14474b5757b7e6b0d564fc41d4daee726e5f815e9330e85a911ccac8c9ef",
+   "werdykt": "🟢"
   }
  }
 }
