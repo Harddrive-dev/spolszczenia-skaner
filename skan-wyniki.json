@@ -2,19 +2,25 @@
  "pliki": {
   "vet:across-the-obelisk": {
    "gra": "Across the Obelisk",
-   "wersja": "1.0",
+   "autor": "Vetix",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/rrZ2yIJa#DmhArJDwVQTrdivr_dS-kw",
-   "sprawdzono": "2026-11-29T14:05:32.586Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-04T02:38:31.320Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "AcrossTheObelisk_V1.0_Vetix.zip",
-   "rozmiar": 15021374,
-   "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f",
+   "plik": "2 plików (AcrossTheObelisk_V1.1_Vetix_do_podmiany.zip, AcrossTheObelisk_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 41121806,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "AcrossTheObelisk_V1.0_Vetix.zip",
-     "rozmiar": 15021374,
-     "sha256": "e211bb7f07db0ef604ce4cc23d27904f6b5c93c3220dc8d8851080952081156f"
+     "nazwa": "AcrossTheObelisk_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 20558133,
+     "sha256": "74124a41f37e486dc052da5095077d73919a41b45e9b9520e48f7e7db6b46dfa"
+    },
+    {
+     "nazwa": "AcrossTheObelisk_V1.1_Vetix_instalator.zip",
+     "rozmiar": 20563673,
+     "sha256": "620d85dcaa401bf7448a95b4f34cf87393e443014660714f5011e615250ffd23"
     }
    ],
    "clam": {
@@ -23,7 +29,8 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
    "werdykt": "🟢"
@@ -282,19 +289,20 @@
   },
   "vet:black-desert": {
    "gra": "Black Desert",
-   "wersja": "1.12",
+   "autor": "Vetix",
+   "wersja": "1.13",
    "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
-   "sprawdzono": "2026-11-29T14:15:02.358Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-04T02:39:05.058Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
-   "rozmiar": 36547290,
-   "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b",
+   "plik": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
+   "rozmiar": 36770535,
+   "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_BlackDesert_PL_V1.12_Vetix.zip",
-     "rozmiar": 36547290,
-     "sha256": "e9e3cbd846b7eb91697bfdb70daafc1b5442dc48e458e915ddc6bb49e20c4f3b"
+     "nazwa": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
+     "rozmiar": 36770535,
+     "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda"
     }
    ],
    "clam": {
@@ -1106,19 +1114,20 @@
   },
   "vet:eve-online": {
    "gra": "Eve Online",
-   "wersja": "1.4",
+   "autor": "Vetix",
+   "wersja": "1.5",
    "url": "https://mega.nz/folder/Gn4z2TRa#4VyaO92tthN9z6M4rSnNEw",
-   "sprawdzono": "2026-11-29T15:22:25.203Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-04T02:39:10.418Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "EVE-Spolszczenie-V1.4_Vetix.zip",
-   "rozmiar": 9481493,
-   "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db",
+   "plik": "EVE-Spolszczenie-V1.5_Vetix.zip",
+   "rozmiar": 9487977,
+   "sha256": "77d0de1098e838481ac84de06997db93d2f2ffad7c8b44ff7e13e156265a9f05",
    "pliki": [
     {
-     "nazwa": "EVE-Spolszczenie-V1.4_Vetix.zip",
-     "rozmiar": 9481493,
-     "sha256": "d89449443b6134bff6f42cc36101a8f49d8402053b3c4db41bde45c9f6b6b2db"
+     "nazwa": "EVE-Spolszczenie-V1.5_Vetix.zip",
+     "rozmiar": 9487977,
+     "sha256": "77d0de1098e838481ac84de06997db93d2f2ffad7c8b44ff7e13e156265a9f05"
     }
    ],
    "clam": {
@@ -1423,24 +1432,25 @@
   },
   "vet:grime-ii": {
    "gra": "GRIME II",
-   "wersja": "1.1",
+   "autor": "Vetix",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/zrgmxKqY#HHA6K2Q44f2ghTrbVP96Uw",
-   "sprawdzono": "2026-11-29T14:48:53.343Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-04T02:41:08.366Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (GRIMEII_V1.1_Vetix_do_podmiany.zip, GRIMEII_V1.1_Vetix_instalator.zip)",
-   "rozmiar": 15117355,
+   "plik": "2 plików (GRIMEII_V1.2_Vetix_do_podmiany.zip, GRIMEII_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 15117703,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "GRIMEII_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 14554948,
-     "sha256": "a5066a410164a4c93d37d4a74e78ed675dae2695d4e537ea01b6fb20e540a0ac"
+     "nazwa": "GRIMEII_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 14555130,
+     "sha256": "753d65950fbea29bca41910d51b5cd79ed89c1ad0ec4f59cae3c20ef88ba10a8"
     },
     {
-     "nazwa": "GRIMEII_V1.1_Vetix_instalator.zip",
-     "rozmiar": 562407,
-     "sha256": "c01bf142eb7755e0cb13f56c38f9468dccbbcefeaaf2132b9c1ef9fcfe4c6506"
+     "nazwa": "GRIMEII_V1.2_Vetix_instalator.zip",
+     "rozmiar": 562573,
+     "sha256": "39bbb8f7e19aa2df8dfe897c6e884586c48d802b36866f68f75194dd1b67825e"
     }
    ],
    "clam": {
@@ -12967,12 +12977,35 @@
    "gra": "Asgard’s Wrath 2",
    "autor": "kofii12345",
    "wersja": "2026-12-02 21:48:15",
-   "url": "https://mega.nz/folder/HBMCWDxZ#g9A39sGBSO8d4qapRyOssQ",
-   "sprawdzono": "2026-12-03T02:41:32.191Z",
+   "url": "https://www.mediafire.com/folder/n6ook2055zxah/Asgard's+Wrath+2",
+   "sprawdzono": "2026-12-04T02:41:52.791Z",
    "skaner": 18,
-   "zrodlo": "Mega (folder)",
-   "blad": "Mega: WARNING: chunk download failed (Server returned 509 (over quota)), re-trying after 256 seconds",
-   "werdykt": "✗"
+   "zrodlo": "MediaFire (folder)",
+   "plik": "2 plików (dubbing_v2.rar, napisy_v6.zip)",
+   "rozmiar": 467751574,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing_v2.rar",
+     "rozmiar": 466300187,
+     "sha256": "0318a5ff2ee40a6b6acd79ddc6a98f72c57a434d2df0ba0cd2ebfc888d5693a9"
+    },
+    {
+     "nazwa": "napisy_v6.zip",
+     "rozmiar": 1451387,
+     "sha256": "5c193737d2c1ee191b3787aa4b56630ee915d305c8f54fc5d08e9383dd0eba49"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "werdykt": "🟢"
   },
   "bz:ghost_town": {
    "gra": "Ghost Town",
@@ -18451,25 +18484,20 @@
   "u:78164e90a3bc": {
    "gra": "Tales of Eternia Remastered [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://talesofmaniac.pl/#projekt-eternia-remastered",
-   "sprawdzono": "2026-11-30T18:43:26.039Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-04T02:42:07.818Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "Eternia_Remastered_PL_1.0_PC_Steam_Standard_Deluxe.rar",
-   "rozmiar": 40610967,
-   "sha256": "3504606f4d2b59ebaa61a17ccb4f7e8e2935d152f3b587a7da426be51cef6341",
+   "plik": "Eternia_Remastered_PL_1.1_PC_Steam_Standard_Deluxe.rar",
+   "rozmiar": 40561568,
+   "sha256": "1a8f0f24ed134c635ca35d58eb1a141eb48bd21771cd2aa0f990cf773a230723",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -18503,8 +18531,8 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-d/grupa-karambola",
-   "sprawdzono": "2026-12-01T12:03:14.000Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-04T02:42:14.511Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://bazaspolszczen.pl/games/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-d/grupa-karambola",
@@ -31499,8 +31527,8 @@
    "autor": "Na100procent",
    "wersja": "1.13",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5014",
-   "sprawdzono": "2026-12-01T15:36:11.343Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-04T02:42:19.958Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
    "werdykt": "✗"
@@ -31628,8 +31656,8 @@
    "autor": "Na100procent",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=50025#p50025",
-   "sprawdzono": "2026-12-01T15:36:17.480Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-04T02:42:30.978Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
    "werdykt": "✗"
@@ -31639,21 +31667,42 @@
    "autor": "pleban23",
    "wersja": "2.0",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5039",
-   "sprawdzono": "2026-12-01T15:36:23.700Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-04T02:42:37.322Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "strona": {
-    "adres": "https://gofile.io/d/CyLCgUsM",
-    "linki": [
-     "https://gofile.io/d/CyLCgUsM",
-     "/myfiles",
-     "https://x.com/Gofile_io"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "plik": "4 plików (mdk-linux-arm64.tar.gz, mdk-linux-x64.tar.gz, mdk-osx-arm64.zip…)",
+   "rozmiar": 11779231,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "mdk-linux-arm64.tar.gz",
+     "rozmiar": 2912094,
+     "sha256": "12033aeef1f3106fd97fb818c9f337c2189fa3e3320df344eedfabcf3500fb12"
+    },
+    {
+     "nazwa": "mdk-linux-x64.tar.gz",
+     "rozmiar": 3136397,
+     "sha256": "45bb02cebb833de8f408d718a9c9d2f4c0d329f4be62f89cc613d6930ec1cc67"
+    },
+    {
+     "nazwa": "mdk-osx-arm64.zip",
+     "rozmiar": 2714968,
+     "sha256": "858a5db8d11b786485634656e2219300ac38eccc10ceb0980f7bf3cef959b59e"
+    },
+    {
+     "nazwa": "mdk-osx-x64.zip",
+     "rozmiar": 3015772,
+     "sha256": "fce79968063e0cd18a06c43870b33445a4691f456ad961569aa6006b916bd791"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:bbc37c4e210a": {
    "gra": "Deck of Ashes [PC]",
@@ -31735,24 +31784,24 @@
   "vet:melvor-idle-2-a-runescape-adventure": {
    "gra": "Melvor Idle 2: A RuneScape Adventure",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/GuBwiRTA#5mkac0pauZAsicAlFuHpMA",
-   "sprawdzono": "2026-12-02T08:18:53.673Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-04T02:41:26.770Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (MelvorIdle2_V1.0_Vetix_do_podmiany.zip, MelvorIdle2_V1.0_Vetix_instalator.zip)",
-   "rozmiar": 1103260,
+   "plik": "2 plików (MelvorIdle2_V1.1_Vetix_do_podmiany.zip, MelvorIdle2_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 1048406,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "MelvorIdle2_V1.0_Vetix_do_podmiany.zip",
-     "rozmiar": 549751,
-     "sha256": "24ae0f98cbe33e382c684f3fb4380ec7569aa342148993f387eb82889f339b7d"
+     "nazwa": "MelvorIdle2_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 522332,
+     "sha256": "d7d10b590c3b7b2a1d65c913a9590938216493a8b5fe98fa0ff2a84ae8689932"
     },
     {
-     "nazwa": "MelvorIdle2_V1.0_Vetix_instalator.zip",
-     "rozmiar": 553509,
-     "sha256": "65c18cd61e58445c73079f39b0a7dcc1aba4d5bacbd796b6b263497a4d30b58d"
+     "nazwa": "MelvorIdle2_V1.1_Vetix_instalator.zip",
+     "rozmiar": 526074,
+     "sha256": "ad6f8bd5048e78ba65203fad139c51e33d5ff34fc1c676cacf6d10a843b9d3e3"
     }
    ],
    "clam": {
@@ -32671,6 +32720,176 @@
    },
    "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
    "werdykt": "✗"
+  },
+  "vet:final-fantasy-ii": {
+   "gra": "FINAL FANTASY I-VI",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/fzQ20ZjA#u3TU1BIscsNE7WFQ6Dj-pQ",
+   "sprawdzono": "2026-12-04T02:39:22.776Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "13 plików (FINALFANTASY I PixelRemaster_V1.0_Vetix_INSTALATOR.zip, FINALFANTASY I PixelRemaster_V1.0_Vetix_PODMIANA.zip, FINALFANTASY II PixelRemaster_V1.0_Vetix_INSTALATOR.zip…)",
+   "rozmiar": 465076958,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "FINALFANTASY I PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55175050,
+     "sha256": "3d710222b230d398e08c970560efe9ed296c13fea0c59d07a2a55f3f9b533268"
+    },
+    {
+     "nazwa": "FINALFANTASY I PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 20290111,
+     "sha256": "3d5a0d622b3db31efeccb900a4743e23315d620a454cb13384089f1db8861111"
+    },
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55215353,
+     "sha256": "c2285126aea53d5da6356758978b12b14c1dbc6aa7b4eb1184f7dbc1964cee52"
+    },
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_kolekcja.zip",
+     "rozmiar": 17981941,
+     "sha256": "acd6a5716c2551ddcc6dcccf9487bd3d7d2acc84292b9cda88fde582047d3ea7"
+    },
+    {
+     "nazwa": "FINALFANTASY II PixelRemaster_V1.0_Vetix_PODMIANA_osobna_gra.zip",
+     "rozmiar": 17984465,
+     "sha256": "ac23fd7666139fab0959b11cacf6b2ad89941ed775d96c0f9139f15eb1f87420"
+    },
+    {
+     "nazwa": "FINALFANTASY III PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55224724,
+     "sha256": "f74223d1e05932eae7b3fcf1f79d02335c6aabbd48f8041a947b6218ae27a36a"
+    },
+    {
+     "nazwa": "FINALFANTASY III PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 18170403,
+     "sha256": "95c1155b4212f39a28fa3e680077091c1b2110b2d8df50fe08fe50ecba528c79"
+    },
+    {
+     "nazwa": "FINALFANTASY IV PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55280226,
+     "sha256": "cb9fa3ef038a4c10da98c888c9e6bb98e1acf91508d01eec6df9f69ad468290d"
+    },
+    {
+     "nazwa": "FINALFANTASY IV PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 18770021,
+     "sha256": "c64712446b09f7f0737821fb467bda3f3ebabf491ce9f199e675e06bc7972f6c"
+    },
+    {
+     "nazwa": "FINALFANTASY V PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55325104,
+     "sha256": "76e069af25e52dcbef2451b795711215328f0f9c33b04bf035c710828fd68834"
+    },
+    {
+     "nazwa": "FINALFANTASY V PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 19815221,
+     "sha256": "3d54fa79785a1817304c93fdb57cef736e7191806be6c6e38ccf0ef4dd89c625"
+    },
+    {
+     "nazwa": "FINALFANTASY VI PixelRemaster_V1.0_Vetix_INSTALATOR.zip",
+     "rozmiar": 55399750,
+     "sha256": "1760bf7ed614aae80065f9530a58ad456dfd60dd2245b919912135f2f51e91b3"
+    },
+    {
+     "nazwa": "FINALFANTASY VI PixelRemaster_V1.0_Vetix_PODMIANA.zip",
+     "rozmiar": 20444589,
+     "sha256": "03a985d85ed154be907a3f03b3815786a469ea4d037614dfc99cc085179cb982"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:demons_roots": {
+   "gra": "Demons Roots",
+   "autor": "kofii12345",
+   "wersja": "2026-12-03 17:45:57",
+   "url": "https://www.mediafire.com/folder/y0fj8cagcier4/Demons+Roots",
+   "sprawdzono": "2026-12-04T02:41:37.017Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "Spolszczenie-demons-roots.zip",
+   "rozmiar": 1760822,
+   "sha256": "55af689e3a6454e57430bda906a3005478b6fe58a5e3c36862bc9ada9dddb336",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-demons-roots.zip",
+     "rozmiar": 1760822,
+     "sha256": "55af689e3a6454e57430bda906a3005478b6fe58a5e3c36862bc9ada9dddb336"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:enigma_of_fear": {
+   "gra": "Enigma of Fear",
+   "autor": "bearded1305",
+   "wersja": "2026-12-03 09:58:55",
+   "url": "https://mega.nz/file/gAIm0b4R#vc1SWkoSTp_-4-rLzkFdY20uGgqJu6842R32lzE_ihk",
+   "sprawdzono": "2026-12-04T02:41:44.688Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "Enigma_of_Fear_PL_v1.0.0.zip",
+   "rozmiar": 178184063,
+   "sha256": "d1f171a4137fe961cd61e79be6ac6ebc5712a5d32d0e43d399d40eb7874a4b2e",
+   "pliki": [
+    {
+     "nazwa": "Enigma_of_Fear_PL_v1.0.0.zip",
+     "rozmiar": 178184063,
+     "sha256": "d1f171a4137fe961cd61e79be6ac6ebc5712a5d32d0e43d399d40eb7874a4b2e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:cabb4989f904": {
+   "gra": "Call of Duty 3 [PC]",
+   "autor": "GryPoPolsku",
+   "wersja": "1.1",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/call-of-duty-3/CoD3_Spolszczenie_v1.1.zip",
+   "sprawdzono": "2026-12-04T02:42:26.315Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "CoD3_Spolszczenie_v1.1.zip",
+   "rozmiar": 256533,
+   "sha256": "78352d9c8bc7e10a8489cdbc6632a9c4c8444d1309d50cc2ad50afd82de2ef32",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
