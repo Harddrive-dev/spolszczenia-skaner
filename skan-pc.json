@@ -27366,6 +27366,42 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:048e017a742e": {
+   "gra": "King's Quest II: Romancing the Throne [PC]",
+   "autor": "WIAFilms",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3277",
+   "pobierz": "https://drive.google.com/drive/folders/1g-z5BzzkgIeAAbHQRVTlRxjT9APbGpCz",
+   "sprawdzono": "2026-12-04T12:29:57.317Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (KQ1 spolszczenie.zip, KQ2 spolszczenie.zip)",
+   "rozmiar": 290129,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "KQ1 spolszczenie.zip",
+     "rozmiar": 151257,
+     "sha256": "d931ba975ba50cf4a2f4a55f7e883c73d5d59ff1297c1ec5d49f51e6d7c56e86"
+    },
+    {
+     "nazwa": "KQ2 spolszczenie.zip",
+     "rozmiar": 138872,
+     "sha256": "6afed6b2d4240543da6545f350a7994b72e3edd3261182f948a2dd42a3783cf1"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
