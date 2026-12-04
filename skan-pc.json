@@ -27885,6 +27885,29 @@
    "rozmiar": 2299371140,
    "sha256": "dfbabbb6462c5d07eeb588d8a88f8ac57e98bc2b7b9740a127c7e17b336ddda9",
    "werdykt": "🟡"
+  },
+  "u:df8132f12c58": {
+   "gra": "Abiotic Factor [PC]",
+   "autor": "Xele",
+   "wersja": "1.5",
+   "url": "https://www.nexusmods.com/abioticfactor/mods/71",
+   "sprawdzono": "2026-12-04T17:24:37.816Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "AbioticFactor_PL_1.5-71-1-5-1765118355.zip",
+   "rozmiar": 629998,
+   "sha256": "bcd32c64c84f83890ab867466d00a6b7189a8f2f32b426c6b7bd8590e5aefb79",
+   "werdykt": "🟢"
   }
  }
 }
