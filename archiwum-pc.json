@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:30:09.715Z",
+ "zrobiono": "2026-12-04T17:31:05.132Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19399,6 +19399,23 @@
       {
        "nazwa": "BabyStepsPoPolsku - Wersja 1.1.1 13 1.1.1 2026-07-16T00-44Z sq1Tcd9x9.zip",
        "rozmiar": 250230232
+      }
+     ]
+    }
+   ]
+  },
+  "u:de8de9dd271e": {
+   "gra": "Balrum [PC]",
+   "autor": "Chalinator",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "pl.zip",
+       "rozmiar": 361978
       }
      ]
     }
