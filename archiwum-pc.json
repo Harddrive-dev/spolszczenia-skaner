@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:47:28.753Z",
+ "zrobiono": "2026-12-04T17:53:39.419Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19501,6 +19501,23 @@
       {
        "nazwa": "Blasphemous 2 PL 26 1 2026-09-27T17-24Z Z7s2ai0Vf.rar",
        "rozmiar": 49307027
+      }
+     ]
+    }
+   ]
+  },
+  "u:4f974c1642e4": {
+   "gra": "Brothers in Arms: Hell's Highway [PC]",
+   "autor": "From Poland",
+   "wersje": [
+    {
+     "wersja": "1.0.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-3-1-0-0-1720568441.7z",
+       "rozmiar": 70148235
       }
      ]
     }
