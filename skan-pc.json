@@ -27832,6 +27832,32 @@
    "rozmiar": 1197344434,
    "sha256": "0f11e52a76dc1adf329aa96ee919e58c38f17739eaa37655cc7ba3379211c1e7",
    "werdykt": "🟢"
+  },
+  "u:3d8cd388445f": {
+   "gra": "Hitman: Blood Money [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://drive.google.com/file/d/1NLrriwqsieKU4ANmXuw8nzDcaGvu4jMq/view?usp=sharing",
+   "sprawdzono": "2026-12-04T17:11:05.628Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (68) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Hitman Blood Money Spolszczenie.7z",
+   "rozmiar": 1074863567,
+   "sha256": "de247974b81b6490da17e3512bc043a4cd767419b994542f5740d3a1d5e2ab54",
+   "werdykt": "🟢"
   }
  }
 }
