@@ -28284,6 +28284,29 @@
    "rozmiar": 1603939,
    "sha256": "cb1248d77794814ad69f89de87560cfc343fae90c6c3af3f36698afe012f77f2",
    "werdykt": "🟢"
+  },
+  "u:ce947ae0259b": {
+   "gra": "Clive Barker's Hellraiser: Revival [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.2",
+   "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/8",
+   "sprawdzono": "2026-12-04T18:20:07.323Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Hellraiser Revival 1.2 8 1.2 2026-11-09T01-36Z LbkAHDsSI.zip",
+   "rozmiar": 2146068,
+   "sha256": "6fab1b4f71619514ca706960be42a3bc94ffb6c4ebec523cbbb4873b2e8bcce9",
+   "werdykt": "🟢"
   }
  }
 }
