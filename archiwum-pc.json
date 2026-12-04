@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T16:42:06.150Z",
+ "zrobiono": "2026-12-04T16:45:56.712Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19246,6 +19246,23 @@
       {
        "nazwa": "1-SG - instrukcja instalacji spolszczenia.pdf",
        "rozmiar": 9957333
+      }
+     ]
+    }
+   ]
+  },
+  "u:85a2d5cf54b7": {
+   "gra": "The Room 4: Old Sins [PC]",
+   "autor": "DonVip",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "TheRoom_DawneGrzechy_v1.0.exe",
+       "rozmiar": 2858880345
       }
      ]
     }
