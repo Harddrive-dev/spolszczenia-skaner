@@ -28002,6 +28002,29 @@
    "rozmiar": 361978,
    "sha256": "d2ee7de83b532cc6bbd13648977d98b280d2412a2df74fc0ee7ec9585dc70f11",
    "werdykt": "🟢"
+  },
+  "u:516e3d4543d8": {
+   "gra": "Banished [PC]",
+   "autor": "Devixon",
+   "wersja": "2.0",
+   "url": "https://www.nexusmods.com/banished/mods/92",
+   "sprawdzono": "2026-12-04T17:31:59.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-92-2-0-1561770435.rar",
+   "rozmiar": 251577,
+   "sha256": "636cfe4e4e3a141fcc9bc56a93f660d3be9f21e75a4c912472a7ef212e40f181",
+   "werdykt": "🟢"
   }
  }
 }
