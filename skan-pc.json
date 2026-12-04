@@ -28215,6 +28215,29 @@
    "rozmiar": 525009,
    "sha256": "bf8b448426ef3857030f5265857e2f9b2cf0b98f5648bf86f7a4af30ae99d5d9",
    "werdykt": "🟢"
+  },
+  "u:9f619f22cc2e": {
+   "gra": "Chop Chop Inc. [PC]",
+   "autor": "Najc12",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/chopchopinc/mods/7",
+   "sprawdzono": "2026-12-04T18:10:47.090Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Do ChopChopInc 7 1 2026-09-17T16-52Z A3ropTWz8.7z",
+   "rozmiar": 99096,
+   "sha256": "5acf208952ffe8f2509ef93fb3374dddec2cffd5ac2d7aee06c24fc603fc4222",
+   "werdykt": "🟢"
   }
  }
 }
