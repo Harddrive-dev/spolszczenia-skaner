@@ -27522,6 +27522,30 @@
    "rozmiar": 18777606,
    "sha256": "19bfae7c38fb5ffb5821a85505e3af47454282fdb7b417a6868762f2b1fd53e3",
    "werdykt": "🟢"
+  },
+  "u:2eb7a2539b96": {
+   "gra": "SSX Out of Bounds [Nokia N-Gage]",
+   "autor": "Seba7225",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1858",
+   "pobierz": "https://www.dropbox.com/s/9nytwxir4p25cpt/N-Gage%20SSX%20Out%20of%20Bounds%20(Spolszczenie).rar?dl=0",
+   "sprawdzono": "2026-12-04T12:31:12.382Z",
+   "skaner": "pc-1",
+   "zrodlo": "Dropbox",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "N-Gage SSX Out of Bounds (Spolszczenie).rar",
+   "rozmiar": 407581,
+   "sha256": "0cfbdbd08424e604ecf7db8f2273b60e87ff9c1d79eef85f2e233aec40d6a8e7",
+   "werdykt": "🟢"
   }
  }
 }
