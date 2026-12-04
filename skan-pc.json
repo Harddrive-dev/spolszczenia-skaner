@@ -28096,6 +28096,29 @@
    "rozmiar": 97227251,
    "sha256": "c8ce2a1e01ed7295cc0ed92cd15ba0fa0426fc92e4308a3407ae88987517ba7c",
    "werdykt": "🟢"
+  },
+  "u:6e7177a8c198": {
+   "gra": "Blasphemous 2 [PC]",
+   "autor": "RaizenOriginals",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/blasphemous2/mods/26",
+   "sprawdzono": "2026-12-04T17:47:23.532Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Blasphemous 2 PL 26 1 2026-09-27T17-24Z Z7s2ai0Vf.rar",
+   "rozmiar": 49307027,
+   "sha256": "1521bfe2470dd82be2165003b07055c7a31d02d664bc5454af205c1a1875d597",
+   "werdykt": "🟢"
   }
  }
 }
