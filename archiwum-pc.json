@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:30:28.323Z",
+ "zrobiono": "2026-12-04T12:30:49.013Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19051,6 +19051,23 @@
       {
        "nazwa": "Master of Defense PL.exe",
        "rozmiar": 2773136
+      }
+     ]
+    }
+   ]
+  },
+  "u:a0fc85a57700": {
+   "gra": "NieR: Automata [PC]",
+   "autor": "SynSpawacza",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NieR.Automata.PL.Patch.Ver.1.01.7z",
+       "rozmiar": 40072659
       }
      ]
     }
