@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:38:13.232Z",
+ "zrobiono": "2026-12-04T17:44:47.790Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19450,6 +19450,23 @@
       {
        "nazwa": "Battle Brothers - Spolszczenie 335 1.0 2026-10-11T21-22Z HZy9AnMgp.zip",
        "rozmiar": 16973728
+      }
+     ]
+    }
+   ]
+  },
+  "u:f3ffef720872": {
+   "gra": "Blade&Sword [PC]",
+   "autor": "MrD",
+   "wersje": [
+    {
+     "wersja": "1.0.1",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Blade and Sword spolszczenie bez pl znakow-1-1-0-1-1760006293.7z",
+       "rozmiar": 83312
       }
      ]
     }
