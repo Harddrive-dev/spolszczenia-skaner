@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T10:37:44.910Z",
+ "zrobiono": "2026-12-04T12:25:06.418Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18853,6 +18853,31 @@
       {
        "nazwa": "Hotel-dusk.zip",
        "rozmiar": 721099
+      }
+     ]
+    }
+   ]
+  },
+  "u:b71694dab549": {
+   "gra": "Avorion [PC]",
+   "autor": "Agreaz",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Instrukcja.txt",
+       "rozmiar": 152
+      },
+      {
+       "nazwa": "1-pl.po",
+       "rozmiar": 2831865
+      },
+      {
+       "nazwa": "2-pl.xml",
+       "rozmiar": 147
       }
      ]
     }
