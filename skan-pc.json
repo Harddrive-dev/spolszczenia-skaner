@@ -27858,6 +27858,33 @@
    "rozmiar": 1074863567,
    "sha256": "de247974b81b6490da17e3512bc043a4cd767419b994542f5740d3a1d5e2ab54",
    "werdykt": "🟢"
+  },
+  "u:84f051df5f5c": {
+   "gra": "STEINS;GATE 0 [PC]",
+   "autor": "Steins:Gate Spolszczenie",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4178",
+   "pobierz": "https://drive.google.com/drive/folders/12JY50Gfah_DAum7uSwczC0_MH1STYsHn?usp=sharing",
+   "sprawdzono": "2026-12-04T17:16:08.963Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (40) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Instalator SteinsGate0 (spolszczenie 1.0 + SG0Patch-v2.2.0).rar",
+   "rozmiar": 2299371140,
+   "sha256": "dfbabbb6462c5d07eeb588d8a88f8ac57e98bc2b7b9740a127c7e17b336ddda9",
+   "werdykt": "🟡"
   }
  }
 }
