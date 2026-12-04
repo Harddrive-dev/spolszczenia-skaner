@@ -28330,6 +28330,29 @@
    "rozmiar": 235979,
    "sha256": "8a574897c7c7ea1769ba0eedfc1514e04231be8d1e67e6ff5db4647551b5a9df",
    "werdykt": "🟢"
+  },
+  "u:7355e3c6467b": {
+   "gra": "Call of Duty 2 [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
+   "sprawdzono": "2026-12-04T18:25:06.911Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "cod2spol12.zip",
+   "rozmiar": 236328,
+   "sha256": "95ddeb37c5d7fac88a50e4bb654128a5799d35e48a9c034c93f5bfcb9b2c0746",
+   "werdykt": "🟢"
   }
  }
 }
