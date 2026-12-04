@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T18:19:44.440Z",
+ "zrobiono": "2026-12-04T18:20:08.750Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19620,6 +19620,23 @@
       {
        "nazwa": "V3 23 3 2026-11-23T20-57Z kM58XNRvP.zip",
        "rozmiar": 1603939
+      }
+     ]
+    }
+   ]
+  },
+  "u:ce947ae0259b": {
+   "gra": "Clive Barker's Hellraiser: Revival [PC]",
+   "autor": "DykuGierkuje",
+   "wersje": [
+    {
+     "wersja": "1.2",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie Hellraiser Revival 1.2 8 1.2 2026-11-09T01-36Z LbkAHDsSI.zip",
+       "rozmiar": 2146068
       }
      ]
     }
