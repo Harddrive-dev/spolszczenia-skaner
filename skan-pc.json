@@ -27717,6 +27717,45 @@
    "rozmiar": 1911490321,
    "sha256": "a7bdd5a1770d0576b620c2a6fcb7ee50d515c1bedb2506d3a5bec9e0b8039779",
    "werdykt": "🟢"
+  },
+  "u:d74d159fad1f": {
+   "gra": "STEINS;GATE [PC]",
+   "autor": "Nimbostratus",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4311",
+   "pobierz": "https://drive.google.com/drive/folders/1tXXfbfNgkNYAjeEKfrW9Tu2jCqUdZV49?usp=drive_link",
+   "sprawdzono": "2026-12-04T16:36:48.819Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (40) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Instalator SteinsGate (spolszczenie-v.1.1 + SGPatch-v2.2.0).zip, SG - instrukcja instalacji spolszczenia.pdf)",
+   "rozmiar": 4127582333,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Instalator SteinsGate (spolszczenie-v.1.1 + SGPatch-v2.2.0).zip",
+     "rozmiar": 4117625000,
+     "sha256": "19412385a5d7953697ab18cbdaa6761571019c1153a5c68814122c9608f44d28"
+    },
+    {
+     "nazwa": "SG - instrukcja instalacji spolszczenia.pdf",
+     "rozmiar": 9957333,
+     "sha256": "56019aea842f38ca914aa2c2558cf2fa4eb1b42f558d49154c2f17017d48e787"
+    }
+   ],
+   "werdykt": "🟡"
   }
  }
 }
