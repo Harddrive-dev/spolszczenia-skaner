@@ -27756,6 +27756,32 @@
     }
    ],
    "werdykt": "🟡"
+  },
+  "u:85a2d5cf54b7": {
+   "gra": "The Room 4: Old Sins [PC]",
+   "autor": "DonVip",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4864",
+   "sprawdzono": "2026-12-04T16:42:45.535Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "TheRoom_DawneGrzechy_v1.0.exe",
+   "rozmiar": 2858880345,
+   "sha256": "6d08c1bd3481cfa64a353a4a9292d69416b527fba0ce29cae34fa0b8d0239d37",
+   "werdykt": "🟡"
   }
  }
 }
