@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T18:21:17.998Z",
+ "zrobiono": "2026-12-04T18:25:07.671Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19654,6 +19654,23 @@
       {
        "nazwa": "spolszczenie Democracy 3.zip",
        "rozmiar": 235979
+      }
+     ]
+    }
+   ]
+  },
+  "u:7355e3c6467b": {
+   "gra": "Call of Duty 2 [PC]",
+   "autor": "—",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "cod2spol12.zip",
+       "rozmiar": 236328
       }
      ]
     }
