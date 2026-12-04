@@ -27256,6 +27256,30 @@
    "rozmiar": 538151350,
    "sha256": "8834f3b2c34718981bf3aa1fa4cf80072c2437bbe1b400a6c9b5d4f9232e317a",
    "werdykt": "🟢"
+  },
+  "u:56681c8ebc72": {
+   "gra": "FAITH: The Unholy Trinity [PC]",
+   "autor": "Yasiek",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4217",
+   "pobierz": "https://mega.nz/file/ZxIVAD6T#AVfM_k_beypcxFk5MSdsQ8_iyrUHK7irkVltPsx9oxg",
+   "sprawdzono": "2026-12-04T12:29:08.358Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FAITH_v1.666_PL_v4.zip",
+   "rozmiar": 34031120,
+   "sha256": "9bd516314efa2fac95e8229589d41ef921e15c5de2f2df3fef84b9b4a209695a",
+   "werdykt": "🟢"
   }
  }
 }
