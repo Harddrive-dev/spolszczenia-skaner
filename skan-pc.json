@@ -26004,9 +26004,9 @@
   "bz:bloomtown_a_different_story": {
    "gra": "Bloomtown: A Different Story",
    "autor": "bearded1305",
-   "wersja": "2026-11-23 16:09:06",
-   "url": "https://mega.nz/file/QNBllTgR#7IJix2p1h5pnRfmqh-U2rDJVRdhFhiIY56eYaQ9XwsI",
-   "sprawdzono": "2026-12-03T16:25:16.600Z",
+   "wersja": "2026-12-04 19:27:29",
+   "url": "https://mega.nz/file/RNJ1hRpZ#RBkn2fcDAFGt9Hhekw0AJ5uEMMTVRAz7w-6BEY1YvpM",
+   "sprawdzono": "2026-12-04T19:50:41.990Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -26018,12 +26018,13 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "szuka folderu gry w bibliotece Steam"
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (28) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Bloomtown_Spolszczenie_1.0.zip",
-   "rozmiar": 6257910,
-   "sha256": "4b25b1ef55fcbbe2c0771fbe67aeb904687ad44b82d9e30273cbbb13d05b6e27",
+   "plik": "Bloomtown_PL_1.0.1.zip",
+   "rozmiar": 13241266,
+   "sha256": "ee57cc90289ba840b5eb72dc28a84ac1e960dac686a8de23cdba21f3f1f93c02",
    "werdykt": "🟢"
   },
   "bz:queen_s_domain": {
