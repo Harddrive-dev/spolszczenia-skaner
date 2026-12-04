@@ -27306,6 +27306,30 @@
    "rozmiar": 7920877,
    "sha256": "304f697bee35de0fd821cc5ebd333494d8b137931b98463e1b824149d26fd2fa",
    "werdykt": "🟢"
+  },
+  "u:114da82adce5": {
+   "gra": "Jotunnslayer: Hordes of Hel [PC]",
+   "autor": "bossman",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4278",
+   "pobierz": "https://drive.google.com/file/d/1Afne7hbPyJghOc8vGtRkeJ8fQmLPU6qt/view",
+   "sprawdzono": "2026-12-04T12:29:46.316Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Jotunnslayer Hordes of Hel Spolszczenie.7z",
+   "rozmiar": 40799,
+   "sha256": "378a5309dc6ff09de60f743bd103de4a8f2defe3f8bebd6a1a27061dfb1bce10",
+   "werdykt": "🟢"
   }
  }
 }
