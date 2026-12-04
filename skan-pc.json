@@ -27215,6 +27215,30 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:a51edcb385b3": {
+   "gra": "Corpse Party: Blood Covered... Repeated Fear [PC]",
+   "autor": "senmou",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4665",
+   "pobierz": "https://drive.google.com/drive/folders/1MXyerIsDoX5hfoV4ph95JHcRRHLgfe8s?usp=sharing",
+   "sprawdzono": "2026-12-04T12:25:07.773Z",
+   "skaner": "pc-1",
+   "zrodlo": "Google Drive (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Corpse Party PL 1.1.zip",
+   "rozmiar": 614402874,
+   "sha256": "2703c73fa311420e61be8652dc6e58f59c85575ab6d1d1085214de723c51825e",
+   "werdykt": "🟢"
   }
  }
 }
