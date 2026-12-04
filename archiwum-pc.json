@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T12:31:05.473Z",
+ "zrobiono": "2026-12-04T12:31:13.850Z",
  "program": "1.2.3 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19085,6 +19085,23 @@
       {
        "nazwa": "patch pl Port Royale 4 PL v1.0.zip",
        "rozmiar": 18777606
+      }
+     ]
+    }
+   ]
+  },
+  "u:2eb7a2539b96": {
+   "gra": "SSX Out of Bounds [Nokia N-Gage]",
+   "autor": "Seba7225",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "N-Gage SSX Out of Bounds (Spolszczenie).rar",
+       "rozmiar": 407581
       }
      ]
     }
