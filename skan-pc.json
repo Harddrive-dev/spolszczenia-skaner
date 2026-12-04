@@ -27579,6 +27579,33 @@
    "rozmiar": 1011633277,
    "sha256": "1da51f76bea2ebe4711c093013a061fe3e751f8e4db9a8814127d8cacb76e255",
    "werdykt": "🟢"
+  },
+  "u:c4865f23fce5": {
+   "gra": "Vampire: The Masquerade – Reckoning of New York [PC]",
+   "autor": "wloczykijtom",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4823",
+   "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
+   "sprawdzono": "2026-12-04T15:38:03.123Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
+   "rozmiar": 64920442,
+   "sha256": "c3905a0818b657abecd14ad8ab12af29e97b1de7b56646603f2d609847da5762",
+   "werdykt": "🟢"
   }
  }
 }
