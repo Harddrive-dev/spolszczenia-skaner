@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-04T12:33:48.619Z",
- "program": "1.2.3 (4.12.2026)",
+ "zrobiono": "2026-12-04T15:40:12.954Z",
+ "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -19136,6 +19136,23 @@
       {
        "nazwa": "0-Yuppie Psycho PL 1.4.zip",
        "rozmiar": 1011633277
+      }
+     ]
+    }
+   ]
+  },
+  "u:c4865f23fce5": {
+   "gra": "Vampire: The Masquerade – Reckoning of New York [PC]",
+   "autor": "wloczykijtom",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-Reckoning-of-New-York-1.0.0.zip",
+       "rozmiar": 64920442
       }
      ]
     }
