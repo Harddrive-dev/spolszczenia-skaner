@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-04T17:31:59.197Z",
+ "zrobiono": "2026-12-04T17:38:13.232Z",
  "program": "1.2.5 (4.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19433,6 +19433,23 @@
       {
        "nazwa": "Spolszczenie-92-2-0-1561770435.rar",
        "rozmiar": 251577
+      }
+     ]
+    }
+   ]
+  },
+  "u:1a116416b8b5": {
+   "gra": "Battle Brothers [PC]",
+   "autor": "Daedalus",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-04",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Battle Brothers - Spolszczenie 335 1.0 2026-10-11T21-22Z HZy9AnMgp.zip",
+       "rozmiar": 16973728
       }
      ]
     }
