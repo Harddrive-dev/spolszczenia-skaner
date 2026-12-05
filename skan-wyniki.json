@@ -2488,19 +2488,20 @@
   },
   "vet:oxygen-not-included": {
    "gra": "Oxygen Not Included",
-   "wersja": "1.0",
-   "url": "https://mega.nz/folder/PvRWmCqL#RYoRky8QTyc46kmuSHtSew",
-   "sprawdzono": "2026-11-29T15:52:38.209Z",
-   "skaner": 4,
+   "autor": "Vetix",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/3yR3jTaY#_Hn9Kz-cP0qV-H7v7XcVdQ",
+   "sprawdzono": "2026-12-05T21:22:58.459Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "ONI_Spolszczenie_V1.0_Vetix.zip",
-   "rozmiar": 4001360,
-   "sha256": "54e752b847f646057b6ce14cc3c3dd35f78686b2a3557b76c78b6ecffb92493c",
+   "plik": "OxygenNotIncluded_V1.1_Vetix.zip",
+   "rozmiar": 3799206,
+   "sha256": "f2db79a85d5249f68b079da41e6fdafd4f9ce9a8efd8b0a078c57bd71e3245de",
    "pliki": [
     {
-     "nazwa": "ONI_Spolszczenie_V1.0_Vetix.zip",
-     "rozmiar": 4001360,
-     "sha256": "54e752b847f646057b6ce14cc3c3dd35f78686b2a3557b76c78b6ecffb92493c"
+     "nazwa": "OxygenNotIncluded_V1.1_Vetix.zip",
+     "rozmiar": 3799206,
+     "sha256": "f2db79a85d5249f68b079da41e6fdafd4f9ce9a8efd8b0a078c57bd71e3245de"
     }
    ],
    "clam": {
@@ -3210,24 +3211,25 @@
   },
   "vet:the-guild-1-remake-europa-1410": {
    "gra": "The Guild 1 Remake: Europa 1410",
-   "wersja": "1.3",
+   "autor": "Vetix",
+   "wersja": "1.4",
    "url": "https://mega.nz/folder/PihlXZrK#peVJfyh4tuYp5Dx7vGYA0A",
-   "sprawdzono": "2026-11-29T16:03:23.204Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-05T21:23:06.806Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Europa1410_V1.3_Vetix_do_podmiany.zip, Europa1410_V1.3_Vetix_instalator.zip)",
-   "rozmiar": 2175204,
+   "plik": "2 plików (Europa1410_V1.4_Vetix_do_podmiany.zip, Europa1410_V1.4_Vetix_instalator.zip)",
+   "rozmiar": 21095001,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Europa1410_V1.3_Vetix_do_podmiany.zip",
-     "rozmiar": 1085713,
-     "sha256": "52a219297b381af106bfdda8d72b8fcb5791a1403a18a165e225e47ad66519f2"
+     "nazwa": "Europa1410_V1.4_Vetix_do_podmiany.zip",
+     "rozmiar": 10545568,
+     "sha256": "49bd87f7efeb3b75e3988742b57f4993e70d6ee722ad1249461db76d766dae8d"
     },
     {
-     "nazwa": "Europa1410_V1.3_Vetix_instalator.zip",
-     "rozmiar": 1089491,
-     "sha256": "f1816548727dc39402015e2e17d8dc702a61eab193bf246116b30e53b725fe3d"
+     "nazwa": "Europa1410_V1.4_Vetix_instalator.zip",
+     "rozmiar": 10549433,
+     "sha256": "ba0eeaca8969c52ee4299d2ca74dcf89bef56ab3d6f061d8a09094cac8e0730c"
     }
    ],
    "clam": {
@@ -33090,14 +33092,14 @@
   "u:7e2b1563e0f7": {
    "gra": "Chrono Trigger [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "0.9",
+   "wersja": "0.9 beta",
    "url": "https://talesofmaniac.pl/#projekt-chrono-trigger",
-   "sprawdzono": "2026-12-04T21:37:36.509Z",
+   "sprawdzono": "2026-12-05T21:23:32.886Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "Chrono_Trigger_PL_Instalator_Steam.rar",
-   "rozmiar": 6551198,
-   "sha256": "968cdf4b4f782f860c1b48f858b6a576330a7a8e04462b6217df2cf097578048",
+   "plik": "Chrono_Trigger_PL_1.0.rar",
+   "rozmiar": 7495255,
+   "sha256": "c9712c350c3e758e85117b80bb98f1802718e7c778f6b98a0703b46a628e3145",
    "clam": {
     "wynik": "czysty"
    },
@@ -33145,6 +33147,42 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:devil-may-cry-hd-collection": {
+   "gra": "Devil May Cry HD Collection",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CipWHCRI#EPgzG1BZi9PR83lZY8NOSg",
+   "sprawdzono": "2026-12-05T21:22:00.412Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (3640 MB)",
+   "werdykt": "✗"
+  },
+  "bz:thief_the_dark_project_remastered": {
+   "gra": "Thief: The Dark Project Remastered",
+   "autor": "kofii12345",
+   "wersja": "2026-12-05 20:00:52",
+   "url": "https://www.mediafire.com/file/fz8qlmw7dky9szo/Thief-Remastered.zip/file",
+   "sprawdzono": "2026-12-05T21:23:25.584Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Thief-Remastered.zip",
+   "rozmiar": 520515,
+   "sha256": "4e2a6e34926fd59db4ed89f528794181f7ccdb33001faeeb38ba207e4ec9c749",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
    "werdykt": "🟢"
