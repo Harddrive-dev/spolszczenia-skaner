@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.6 (4.12.2026)";
+const WERSJA = "1.2.7 (5.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -218,6 +218,38 @@ function clamSkanuj(plik) {
     });
   });
 }
+// (1.2.7, 5.12) Pliki większe niż 2 GB: ClamAV ich nie przyjmuje (limit 2 GB). Archiwum rozpakowujemy 7-Zipem do folderu
+// tymczasowego obok kopii i sprawdzamy ClamAV-em każdy plik ze środka (archiwum w archiwum też – do 3 poziomów). Nic nie jest uruchamiane;
+// folder tymczasowy jest kasowany zaraz po skanie. Najgorszy wynik wygrywa (zagrożenie > błąd > czysty).
+const ARCH = /\.(zip|rar|7z|tar|gz|tgz|bz2|xz|001)$/i, CLAM_MAX = +process.env.GP_CLAM_MAX || 1.95e9;
+const SZ = (() => { for (const k of ["7z", "7zz"]) { try { execFileSync(k, ["i"], { stdio: "ignore", windowsHide: true }); return k; } catch { /* brak */ } } return ""; })();
+function plikiW(dir) { const o = []; for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const x = path.join(dir, e.name); if (e.isDirectory()) o.push(...plikiW(x)); else if (e.isFile()) o.push(x); } return o; }
+async function clamSkanujGleboko(plik, poziom = 0) {
+  let rozm = 0; try { rozm = fs.statSync(plik).size; } catch { /* niżej */ }
+  if (rozm <= CLAM_MAX) return clamSkanuj(plik);
+  const zaDuzy = { wynik: "błąd", opis: "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender" };
+  if (!SZ || !ARCH.test(plik) || poziom >= 3) return zaDuzy;
+  const baza = folderKopii() || os.tmpdir();
+  let wolne = 0; try { const st = fs.statfsSync(baza); wolne = st.bavail * st.bsize; } catch { /* brak */ }
+  if (wolne && wolne < rozm * 2.5) return { wynik: "błąd", opis: "ClamAV: za mało miejsca na dysku, żeby rozpakować duże archiwum – sprawdza go tylko Defender" };
+  const tmp = path.join(baza, "_rozpakowane", crypto.randomBytes(4).toString("hex"));
+  fs.mkdirSync(tmp, { recursive: true });
+  if (ST.praca) ST.praca.etap = `ClamAV: rozpakowuję duże archiwum (${(rozm / 1e9).toFixed(1)} GB) i sprawdzam pliki ze środka…`;
+  try {
+    try { await execFileP(SZ, ["x", "-y", "-p-", "-bd", "-o" + tmp, plik], { timeout: 3 * 3600e3, windowsHide: true, maxBuffer: 64 << 20 }); }
+    catch (e) { const t = String(e.stdout || "") + String(e.stderr || ""); return { wynik: "błąd", opis: /password|hasł|Wrong password|encrypted/i.test(t) ? "ClamAV: archiwum na hasło – nie da się zajrzeć do środka" : "ClamAV: nie udało się rozpakować dużego archiwum (" + (t.trim().split("\n").pop() || e.message || "").slice(0, 80) + ")" }; }
+    const lista = plikiW(tmp);
+    if (!lista.length) return { wynik: "błąd", opis: "ClamAV: duże archiwum jest puste po rozpakowaniu" };
+    let blad = null, n = 0;
+    for (const f of lista) {
+      if (ST.stop) return { wynik: "błąd", opis: "ClamAV: przerwane" };
+      const r = await clamSkanujGleboko(f, poziom + 1); n++;
+      if (r.wynik === "ZAGROŻENIE") return { ...r, nazwa: r.nazwa + " (w środku: " + path.relative(tmp, f).slice(0, 80) + ")" };
+      if (r.wynik !== "czysty" && !blad) blad = { ...r, opis: (r.opis || "ClamAV: błąd") + " – plik w środku: " + path.relative(tmp, f).slice(0, 80) };
+    }
+    return blad || { wynik: "czysty", opis: `sprawdzone po rozpakowaniu (${n} plików ze środka)` };
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+}
 function wynikClam(out) {
   out = String(out).replace(/\0/g, "").trim();
   const m = out.match(/stream:\s*(.+?)\s+FOUND/); if (m) return { wynik: "ZAGROŻENIE", nazwa: m[1] };
@@ -299,7 +331,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
     // --- sprawdzanie ---
     ST.praca.etap = "Sprawdzam: ClamAV…";
     const clamy = [];
-    for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanuj(f.sciezka) : { wynik: "brak", opis: "ClamAV nie działa" });
+    for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanujGleboko(f.sciezka) : { wynik: "brak", opis: "ClamAV nie działa" });
     w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
     if (w.clam?.wynik === "brak") delete w.clam;
     ST.praca.etap = "Sprawdzam: Microsoft Defender…";
@@ -442,7 +474,7 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
       if (!pliki.every(f => fs.existsSync(f.sciezka))) { v.brakPlikow = true; ST.przeskan.brak++; ST.przeskan.zrobione++; log(`✗ ${w.gra}: brak plików w kopii – pobiorę jeszcze raz przy „Start”.`, "uw"); continue; }
       const n = { ...w, sprawdzono: teraz() };
       const clamy = [];
-      for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanuj(f.sciezka) : { wynik: "brak" });
+      for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanujGleboko(f.sciezka) : { wynik: "brak" });
       n.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
       if (n.clam?.wynik === "brak") delete n.clam;
       ST.praca.etap = `Skan kopii ${ST.przeskan.zrobione + 1} / ${ST.przeskan.razem}: Microsoft Defender…`;
@@ -576,7 +608,7 @@ async function kopiujNaDysk(cel) {
   if (cel.toLowerCase().startsWith(path.resolve(zrod).toLowerCase())) throw new Error("folder docelowy nie może być w środku kopii");
   fs.mkdirSync(cel, { recursive: true });
   const lista = [];
-  const przejdz = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) { if (x.name === "_pobieranie") continue; const p = path.join(d, x.name); if (x.isDirectory()) przejdz(p); else lista.push(p); } };
+  const przejdz = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) { if (x.name === "_pobieranie" || x.name === "_rozpakowane") continue; const p = path.join(d, x.name); if (x.isDirectory()) przejdz(p); else lista.push(p); } };
   przejdz(zrod);
   const razem = lista.reduce((a, p) => a + fs.statSync(p).size, 0);
   ST.kopiowanie = { cel, pliki: lista.length, zrobione: 0, bajty: 0, razem, pominiete: 0 };
@@ -754,6 +786,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   if (WIN && !process.env.GP_BEZ_OKNA) otworzAdres(adres);
   wczytajKopie(); if (folderKopii()) sprawdzPliki();
   fs.rmSync(path.join(folderKopii() || os.tmpdir(), "_pobieranie"), { recursive: true, force: true });
+  fs.rmSync(path.join(folderKopii() || os.tmpdir(), "_rozpakowane"), { recursive: true, force: true });   // (1.2.7) resztki po przerwanym skanie dużego archiwum
   await wczytajWynikiZRepo();
   // (1.2.4) fałszywe alarmy ze starszych wersji: „zablokowany przy pobieraniu” bez nazwy zagrożenia od Defendera – usuwamy wynik i próbę (pobierze się ponownie)
   { let n = 0; for (const [k, v] of Object.entries(ST.pc.pliki || {})) if (v && v.defender && v.defender.nazwa === "zablokowany przy pobieraniu") { delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++; }
