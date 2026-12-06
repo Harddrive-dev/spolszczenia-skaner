@@ -28533,6 +28533,32 @@
    "rozmiar": 520515,
    "sha256": "4e2a6e34926fd59db4ed89f528794181f7ccdb33001faeeb38ba207e4ec9c749",
    "werdykt": "🟢"
+  },
+  "vet:devil-may-cry-hd-collection": {
+   "gra": "Devil May Cry HD Collection",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/CipWHCRI#EPgzG1BZi9PR83lZY8NOSg",
+   "sprawdzono": "2026-12-06T16:14:43.368Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty",
+    "opis": "sprawdzone po rozpakowaniu (2 plików ze środka)"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Devil May Cry HD Collection.zip",
+   "rozmiar": 3816401488,
+   "sha256": "7a864f22d730b5d3ca6bdd119df2d72059f1aedb687b1dbe863476bc95f08c97",
+   "werdykt": "🟢"
   }
  }
 }
