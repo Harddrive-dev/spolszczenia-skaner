@@ -26039,19 +26039,19 @@
   "u:9db1858e8677": {
    "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
    "autor": "Na100procent",
-   "wersja": "1.94",
+   "wersja": "1.97",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4931",
    "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQBaJfYWLml2Q710nHw1-eKwAS4F-Oj6dYcCjNtBiSJe1Es?e=cMImLx",
-   "sprawdzono": "2026-12-04T21:33:31.970Z",
+   "sprawdzono": "2026-12-06T21:23:16.179Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21s16f6255a692e4376bd749c7c35f9e2b0&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21s16f6255a692e4376bd749c7c35f9e2b0&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&e=cMImLx&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRQmFKZllXTG1sMlE3MTBuSHcxLWVLd0FTNEYtT2o2ZFljQ2pOdEJpU0plMUVzP2U9Y01JbUx4&reauth=1&ga=1",
     "linki": [
      "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/en-us/odc-files.resx.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odc-prefetch.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odcfiles.js",
      "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
     ],
     "logowanie": false,
@@ -33092,9 +33092,9 @@
   "u:7e2b1563e0f7": {
    "gra": "Chrono Trigger [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "0.9 beta",
+   "wersja": "1.0",
    "url": "https://talesofmaniac.pl/#projekt-chrono-trigger",
-   "sprawdzono": "2026-12-05T21:23:32.886Z",
+   "sprawdzono": "2026-12-06T21:23:21.821Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Chrono_Trigger_PL_1.0.rar",
@@ -33183,6 +33183,35 @@
      "rozpakowuje archiwum",
      "szuka folderu gry w bibliotece Steam",
      "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_excavation_of_hob_s_barrow": {
+   "gra": "The Excavation of Hob's Barrow",
+   "autor": "bearded1305",
+   "wersja": "2026-12-06 15:30:44",
+   "url": "https://mega.nz/file/cNwBySxY#Tm0xYpILXBnRWvAXPkXf9GjY9iuvVZBI8GouU-LyxDU",
+   "sprawdzono": "2026-12-06T21:23:07.302Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "TheExcavationOfHobsBarrow_PL_1.0.0.zip",
+   "rozmiar": 1043539,
+   "sha256": "e71499e73e86bc777cca2acac7e93257829e5df279a0f0d60b6218727aa4362f",
+   "pliki": [
+    {
+     "nazwa": "TheExcavationOfHobsBarrow_PL_1.0.0.zip",
+     "rozmiar": 1043539,
+     "sha256": "e71499e73e86bc777cca2acac7e93257829e5df279a0f0d60b6218727aa4362f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
    "werdykt": "🟢"
