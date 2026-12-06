@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-05T18:40:03.546Z",
+ "zrobiono": "2026-12-06T15:54:12.359Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19699,6 +19699,23 @@
       {
        "nazwa": "Thief The Dark Project Remastered.zip",
        "rozmiar": 2266304907
+      }
+     ]
+    }
+   ]
+  },
+  "u:1e9bc73ad609": {
+   "gra": "Vampire: The Masquerade – Coteries of New York [PC]",
+   "autor": "wloczykijtom",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-Coteries-of-New-York-1.0.0.zip",
+       "rozmiar": 30859606
       }
      ]
     }
