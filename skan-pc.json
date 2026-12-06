@@ -28380,6 +28380,32 @@
    "rozmiar": 2266304907,
    "sha256": "a4e61b8d9196aeb69b1a67ff197503a51b9a4fe765e58172f43b52955d78510f",
    "werdykt": "🟢"
+  },
+  "u:1e9bc73ad609": {
+   "gra": "Vampire: The Masquerade – Coteries of New York [PC]",
+   "autor": "wloczykijtom",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4671",
+   "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Coteries-of-New-York-1.0.0.zip",
+   "sprawdzono": "2026-12-06T15:52:08.028Z",
+   "skaner": "pc-1",
+   "zrodlo": "GitHub",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Coteries-of-New-York-1.0.0.zip",
+   "rozmiar": 30859606,
+   "sha256": "eb3dd6184eb4d6c38839738cee5bc3f6a804a3e10bfebd2fd285c9e530b688ce",
+   "werdykt": "🟢"
   }
  }
 }
