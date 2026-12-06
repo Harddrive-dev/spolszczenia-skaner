@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-06T15:54:12.359Z",
+ "zrobiono": "2026-12-06T15:57:36.400Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12481,6 +12481,17 @@
        "rozmiar": 4001360
       }
      ]
+    },
+    {
+     "wersja": "1.1",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "OxygenNotIncluded_V1.1_Vetix.zip",
+       "rozmiar": 3799206
+      }
+     ]
     }
    ]
   },
@@ -12957,6 +12968,21 @@
       {
        "nazwa": "Europa1410_V1.3_Vetix_do_podmiany.zip",
        "rozmiar": 1085713
+      }
+     ]
+    },
+    {
+     "wersja": "1.4",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Europa1410_V1.4_Vetix_instalator.zip",
+       "rozmiar": 10549433
+      },
+      {
+       "nazwa": "Europa1410_V1.4_Vetix_do_podmiany.zip",
+       "rozmiar": 10545568
       }
      ]
     }
@@ -19716,6 +19742,91 @@
       {
        "nazwa": "Spolszczenie-Coteries-of-New-York-1.0.0.zip",
        "rozmiar": 30859606
+      }
+     ]
+    }
+   ]
+  },
+  "u:1c91435b2563": {
+   "gra": "Vampire: The Masquerade – Shadows of New York [PC]",
+   "autor": "wloczykijtom",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-Shadows-of-New-York-1.0.0.zip",
+       "rozmiar": 30746609
+      }
+     ]
+    }
+   ]
+  },
+  "u:8725c573ae0d": {
+   "gra": "Bully [Sony PS2]",
+   "autor": "Grupa SMG",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "BULLY PS2 PL.zip",
+       "rozmiar": 88058428
+      }
+     ]
+    }
+   ]
+  },
+  "u:1d0b71e21ba2": {
+   "gra": "Bully [Android]",
+   "autor": "Grupa SMG",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Bully Spolszczenie Stary Android.zip",
+       "rozmiar": 37039118
+      }
+     ]
+    }
+   ]
+  },
+  "bz:the_excavation_of_hob_s_barrow": {
+   "gra": "The Excavation of Hob's Barrow",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-06 15:30:44",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "TheExcavationOfHobsBarrow_PL_1.0.0.zip",
+       "rozmiar": 1043539
+      }
+     ]
+    }
+   ]
+  },
+  "bz:thief_the_dark_project_remastered": {
+   "gra": "Thief: The Dark Project Remastered",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-05 20:00:52",
+     "data": "2026-12-06",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Thief-Remastered.zip",
+       "rozmiar": 520515
       }
      ]
     }
