@@ -3393,19 +3393,20 @@
   },
   "vet:the-witch-s-bakery": {
    "gra": "The Witch's Bakery",
-   "wersja": "1.2",
+   "autor": "Misstgun",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/jvoHTAbY#7YeziStUweV4esBspXorog",
-   "sprawdzono": "2026-11-29T16:05:07.162Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-08T02:38:18.096Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "TheWitchsBakery_Spolszczenie 1.2.zip",
-   "rozmiar": 24387209,
-   "sha256": "4ba30b97ebec44789a123bdab4aab77e748193d31b810726f4383cf5a4d8dc5b",
+   "plik": "TheWitchsBakery_Spolszczenie 1.3.zip",
+   "rozmiar": 23425954,
+   "sha256": "f1e2ecbf0915477c40cec6c4f6ea5256114ab34f270817e3ef03715a860921a0",
    "pliki": [
     {
-     "nazwa": "TheWitchsBakery_Spolszczenie 1.2.zip",
-     "rozmiar": 24387209,
-     "sha256": "4ba30b97ebec44789a123bdab4aab77e748193d31b810726f4383cf5a4d8dc5b"
+     "nazwa": "TheWitchsBakery_Spolszczenie 1.3.zip",
+     "rozmiar": 23425954,
+     "sha256": "f1e2ecbf0915477c40cec6c4f6ea5256114ab34f270817e3ef03715a860921a0"
     }
    ],
    "clam": {
@@ -31655,19 +31656,19 @@
   "u:ed19d6ab2f61": {
    "gra": "GTA 2: Definitive Retro Edition [PC]",
    "autor": "Na100procent",
-   "wersja": "1.23",
+   "wersja": "1.25",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5014",
    "pobierz": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDvClO7KqRkS68GxcWhYew_Actgc4hyhtPDEG864r-u5DE?e=0CByKW",
-   "sprawdzono": "2026-12-04T21:37:25.779Z",
+   "sprawdzono": "2026-12-08T02:39:01.277Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://onedrive.live.com/?id=5E4D82F5B78C87A4%21sbb530aefa42a4b64af06c5c5a161ec3f&cid=5E4D82F5B78C87A4&spopath=5E4D82F5B78C87A4%21sbb530aefa42a4b64af06c5c5a161ec3f&listurl=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments&e=0CByKW&parent=%2Fpersonal%2F5e4d82f5b78c87a4%2FDocuments%2FNa%20100%25%2E%20Stare%20Gry%20%2D%20Nowa%20jako%25u015b%25u0107&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy81ZTRkODJmNWI3OGM4N2E0L0lRRHZDbE83S3FSa1M2OEd4Y1doWWV3X0FjdGdjNGh5aHRQREVHODY0ci11NURFP2U9MENCeUtX&reauth=1&ga=1",
     "linki": [
      "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/en-us/odc-files.resx.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odc-prefetch.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odcfiles.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/en-us/odc-files.resx.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odc-prefetch.js",
+     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-27.001/odbspartan/odcfiles.js",
      "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
     ],
     "logowanie": false,
@@ -33212,6 +33213,91 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:tales-of-maj-eyal": {
+   "gra": "Tales of Maj'Eyal",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/n3xlHYjZ#26SNyUwqdpDUdUIzYIQfcQ",
+   "sprawdzono": "2026-12-08T02:38:06.690Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (TalesOfMajEyal_V1.0_Vetix_do_podmiany.zip, TalesOfMajEyal_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 5608039,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "TalesOfMajEyal_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 2801882,
+     "sha256": "ddd15f2bb932aad1a30c37c93838934f365c0fa4993fda9893d4bfd1a6b1657c"
+    },
+    {
+     "nazwa": "TalesOfMajEyal_V1.0_Vetix_instalator.zip",
+     "rozmiar": 2806157,
+     "sha256": "2d67b08470dfa9ba80dffb909c1fedf437cea14694fc2fa67fac70cfe23536a8"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:romancing_saga_2_revenge_of_the_seven": {
+   "gra": "Romancing SaGa 2: Revenge of the Seven",
+   "autor": "bearded1305",
+   "wersja": "2026-12-07 12:01:10",
+   "url": "https://mega.nz/file/1QxDELQC#5AQM26bfvZBVVbjrqvlSHOlHjnz9woR7lkwrcaQRnIo",
+   "sprawdzono": "2026-12-08T02:38:43.348Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "RomancingSaGa2RotS_Spolszczenie_v1.0.zip",
+   "rozmiar": 13864396,
+   "sha256": "cf7aad58aec70eccfbfddd277b45d00de5c1f7c7cc362bd313ebe7e0d6e8a0e6",
+   "pliki": [
+    {
+     "nazwa": "RomancingSaGa2RotS_Spolszczenie_v1.0.zip",
+     "rozmiar": 13864396,
+     "sha256": "cf7aad58aec70eccfbfddd277b45d00de5c1f7c7cc362bd313ebe7e0d6e8a0e6"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:7f5e625a28bb": {
+   "gra": "Winx Club: The Magic is Back [PC]",
+   "autor": "WinxBlogger.pl",
+   "wersja": "1.2",
+   "url": "https://winxblogger.pl/gra-the-magic-is-back-juz-po-polsku/n2540",
+   "sprawdzono": "2026-12-08T02:39:07.199Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "WinX The Magic is Back [SPOLSZCZENIE].7z",
+   "rozmiar": 300723211,
+   "sha256": "2c63953ed6f034b9b2bcc2ccf3c9bb8f38d8b1d4ab3131216be06f84012ae3e2",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
