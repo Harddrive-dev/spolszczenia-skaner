@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-09T23:17:07.156Z",
+ "zrobiono": "2026-12-09T23:21:14.363Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -16398,6 +16398,17 @@
        "rozmiar": 32460117
       }
      ]
+    },
+    {
+     "wersja": "2026-12-09 16:41:18",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-v3.zip",
+       "rozmiar": 32469923
+      }
+     ]
     }
    ]
   },
@@ -16413,6 +16424,21 @@
       {
        "nazwa": "0-v1.zip",
        "rozmiar": 28105756
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-09 10:44:47",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-nds.zip",
+       "rozmiar": 681014
+      },
+      {
+       "nazwa": "1-pc.zip",
+       "rozmiar": 24646107
       }
      ]
     }
@@ -16532,6 +16558,17 @@
       {
        "nazwa": "0-v1.zip",
        "rozmiar": 173044
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-09 15:52:31",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-assemble-with-care.zip",
+       "rozmiar": 167351
       }
      ]
     }
@@ -17779,8 +17816,8 @@
    "autor": "kofii12345",
    "wersje": [
     {
-     "wersja": "2026-08-13 09:21:17",
-     "data": "2026-12-03",
+     "wersja": "2026-06-18 16:32:58",
+     "data": "2026-12-09",
      "werdykt": "🟢",
      "pliki": [
       {
@@ -17866,6 +17903,25 @@
       {
        "nazwa": "2-localisation-translations_assets_all.bundle",
        "rozmiar": 694350
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-08 17:28:46",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-napisy.zip",
+       "rozmiar": 102713326
+      },
+      {
+       "nazwa": "1-napisy_dubbing.zip",
+       "rozmiar": 138736487
+      },
+      {
+       "nazwa": "2-napisy.zip",
+       "rozmiar": 98753042
       }
      ]
     }
@@ -18138,6 +18194,17 @@
       {
        "nazwa": "DERELIKT_PL_0.83.zip",
        "rozmiar": 123550407
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-08 17:57:16",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DERELIKT_PL_0.85.zip",
+       "rozmiar": 185200889
       }
      ]
     }
@@ -19866,6 +19933,17 @@
        "rozmiar": 520515
       }
      ]
+    },
+    {
+     "wersja": "2026-12-08 07:02:36",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-v4.zip",
+       "rozmiar": 541958
+      }
+     ]
     }
    ]
   },
@@ -20025,6 +20103,40 @@
       {
        "nazwa": "Grimrock2_PL_1.0.0.zip",
        "rozmiar": 705458943
+      }
+     ]
+    }
+   ]
+  },
+  "bz:silent_hill_4_the_room": {
+   "gra": "Silent Hill 4: The Room",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-09 11:11:55",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Silent-Hill-4.zip",
+       "rozmiar": 135554
+      }
+     ]
+    }
+   ]
+  },
+  "bz:romancing_saga_2_revenge_of_the_seven": {
+   "gra": "Romancing SaGa 2: Revenge of the Seven",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-07 12:01:10",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "RomancingSaGa2RotS_Spolszczenie_v1.0.zip",
+       "rozmiar": 13864396
       }
      ]
     }
