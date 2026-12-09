@@ -17547,9 +17547,9 @@
   "vet:palia": {
    "gra": "Palia",
    "autor": "Vetix",
-   "wersja": "1.7",
+   "wersja": "1.8",
    "url": "https://mega.nz/folder/vuAkFRrb#oUUDfSl99TuwSI46I8q4wg",
-   "sprawdzono": "2026-12-03T10:59:58.675Z",
+   "sprawdzono": "2026-12-09T23:14:53.571Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17564,19 +17564,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (Palia_V1.7_Vetix_instalator.zip, Palia_V1.7_Vetix_do_podmiany.zip)",
-   "rozmiar": 20417196,
+   "plik": "2 plików (Palia_V1.8_Vetix_do_podmiany.zip, Palia_V1.8_Vetix_instalator.zip)",
+   "rozmiar": 21288510,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Palia_V1.7_Vetix_instalator.zip",
-     "rozmiar": 10210483,
-     "sha256": "35dddf08d7608f79dec744c923392138d5b4094b245a6ba80f8b4e63e11d1900"
+     "nazwa": "Palia_V1.8_Vetix_do_podmiany.zip",
+     "rozmiar": 10642361,
+     "sha256": "a88d4d25611f11ea37629d9b80248af549395d92d6bc6b0c77f5fc15c99d7a4f"
     },
     {
-     "nazwa": "Palia_V1.7_Vetix_do_podmiany.zip",
-     "rozmiar": 10206713,
-     "sha256": "ba48ecf482d0292281b9c57f2eb62511b937a54fb55534fdfc67aee65bf98747"
+     "nazwa": "Palia_V1.8_Vetix_instalator.zip",
+     "rozmiar": 10646149,
+     "sha256": "c4e91628631b36f9bd2574ca0996ad653498c63d3d6115dc8a3e1ff38db52d44"
     }
    ],
    "werdykt": "🟢"
@@ -18388,9 +18388,9 @@
   "vet:the-seven-deadly-sins-origin": {
    "gra": "The Seven Deadly Sins: Origin",
    "autor": "Misstgun",
-   "wersja": "1.8",
+   "wersja": "1.9",
    "url": "https://mega.nz/folder/P3Iy2QjK#EVrBlOPMtsi4O-gFt8zStw",
-   "sprawdzono": "2026-12-03T11:11:38.104Z",
+   "sprawdzono": "2026-12-09T23:15:17.590Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -18409,9 +18409,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.8_MisstGun.rar",
-   "rozmiar": 3788216,
-   "sha256": "4a22162098bd008b821bfab5b67e0ea618d95ff58d09e913d9e4cccb461ddc52",
+   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.rar",
+   "rozmiar": 5428429,
+   "sha256": "2800bf121f047deba3fb7c4cb22d3d10e32e91996e0f6c33bdea6f320052841d",
    "werdykt": "🟢"
   },
   "vet:the-thing-that-happened": {
@@ -18454,9 +18454,9 @@
   "vet:the-witch-s-bakery": {
    "gra": "The Witch's Bakery",
    "autor": "Misstgun",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/jvoHTAbY#7YeziStUweV4esBspXorog",
-   "sprawdzono": "2026-12-03T11:11:51.788Z",
+   "sprawdzono": "2026-12-09T23:15:24.933Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -18469,9 +18469,9 @@
     "znalezione": [],
     "opis": []
    },
-   "plik": "TheWitchsBakery_Spolszczenie 1.2.zip",
-   "rozmiar": 24387209,
-   "sha256": "4ba30b97ebec44789a123bdab4aab77e748193d31b810726f4383cf5a4d8dc5b",
+   "plik": "TheWitchsBakery_Spolszczenie 1.3.zip",
+   "rozmiar": 23425954,
+   "sha256": "f1e2ecbf0915477c40cec6c4f6ea5256114ab34f270817e3ef03715a860921a0",
    "werdykt": "🟢"
   },
   "vet:unknown-9-awakening": {
@@ -28583,6 +28583,198 @@
    "plik": "WinX The Magic is Back [SPOLSZCZENIE].7z",
    "rozmiar": 300723211,
    "sha256": "2c63953ed6f034b9b2bcc2ccf3c9bb8f38d8b1d4ab3131216be06f84012ae3e2",
+   "werdykt": "🟢"
+  },
+  "u:198d2070c9c1": {
+   "gra": "Prince of Persia: The Forgotten Sands [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://mega.nz/file/fY9iDB7Q#X0lJbKLZUQYdS9i0TZNRZrkRQc37J5DdMkiNGidVd-g",
+   "sprawdzono": "2026-12-09T23:12:14.282Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Prince of Persia The Forgotten Sands PL.rar",
+   "rozmiar": 61952225,
+   "sha256": "9010502e1f93ac941c4690b663c8520ec53b2fb2736698c6d5269698fb252c30",
+   "werdykt": "🟢"
+  },
+  "u:e36dc564bec2": {
+   "gra": "Prince of Persia: Warrior Within [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://mega.nz/file/nB9HgKCb#Lnh56Mgyk7O4kVirZe409NR0tN9yopJmNN5EWkgQT04",
+   "sprawdzono": "2026-12-09T23:12:26.535Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Prince of Persia The Warrior Within PL.rar",
+   "rozmiar": 687731667,
+   "sha256": "74204605eeb834c0e30ecdc29fac7caacb5a21d9eba2f6c39dddd9ba2d87ca46",
+   "werdykt": "🟢"
+  },
+  "u:8f566b54a6e6": {
+   "gra": "First Touch Soccer 15 [Android]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5050",
+   "sprawdzono": "2026-12-09T23:13:46.305Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "spolszczenie fts.zip",
+   "rozmiar": 29310722,
+   "sha256": "933efe21844a66baff7ff6738fcd79882caa15463b78311b04278ce75163b332",
+   "werdykt": "🟢"
+  },
+  "u:8f0352a02cdb": {
+   "gra": "Bless Unleased [PC]",
+   "autor": "Niebieski Kot",
+   "wersja": "1.0",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/bless-unleased/Bless%20Uleased%20Spolszczenie%20Niebieski%20Kot.rar",
+   "sprawdzono": "2026-12-09T23:14:35.075Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Bless Uleased Spolszczenie Niebieski Kot.rar",
+   "rozmiar": 10504421,
+   "sha256": "106b207d4f41cbc6da379420f76154a74785ea95bb5da5f53c8ab66c15922c52",
+   "werdykt": "🟢"
+  },
+  "vet:nine-parchments": {
+   "gra": "Nine Parchments",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/j2gG3KrA#vcRZnHCH_G-FUd_QJFps5w",
+   "sprawdzono": "2026-12-09T23:14:47.015Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (NineParchments_V1.0_Vetix+Lisa_instalator.zip, NineParchments_V1.0_Vetix+Lisa_do_podmiany.zip)",
+   "rozmiar": 3407494,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "NineParchments_V1.0_Vetix+Lisa_instalator.zip",
+     "rozmiar": 1705709,
+     "sha256": "1544578644d5602b3973e371b6a387d9713d41adbff436c48fdc6e9bb2c53c34"
+    },
+    {
+     "nazwa": "NineParchments_V1.0_Vetix+Lisa_do_podmiany.zip",
+     "rozmiar": 1701785,
+     "sha256": "d9a12be8d58f71474648e1bd3e1ebf9ee410a732072c8537e6e0b85c1f332a1c"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:tales-of-maj-eyal": {
+   "gra": "Tales of Maj'Eyal",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/n3xlHYjZ#26SNyUwqdpDUdUIzYIQfcQ",
+   "sprawdzono": "2026-12-09T23:15:08.245Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (TalesOfMajEyal_V1.0_Vetix_instalator.zip, TalesOfMajEyal_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 5608039,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "TalesOfMajEyal_V1.0_Vetix_instalator.zip",
+     "rozmiar": 2806157,
+     "sha256": "2d67b08470dfa9ba80dffb909c1fedf437cea14694fc2fa67fac70cfe23536a8"
+    },
+    {
+     "nazwa": "TalesOfMajEyal_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 2801882,
+     "sha256": "ddd15f2bb932aad1a30c37c93838934f365c0fa4993fda9893d4bfd1a6b1657c"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "bz:legend_of_grimrock_2": {
+   "gra": "Legend of Grimrock 2",
+   "autor": "bearded1305",
+   "wersja": "2026-12-09 20:42:14",
+   "url": "https://mega.nz/file/JBhSwQ5K#8xQtuyFuEWHmKYbeQhXzhCcDnbduNWZiK77F0pEKnFM",
+   "sprawdzono": "2026-12-09T23:15:45.153Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Grimrock2_PL_1.0.0.zip",
+   "rozmiar": 705458943,
+   "sha256": "986ab056dfcb5be89135ff553beb127e4a89cf5c063785aabb020945403e026b",
    "werdykt": "🟢"
   }
  }
