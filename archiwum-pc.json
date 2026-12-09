@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-06T16:24:07.459Z",
+ "zrobiono": "2026-12-09T23:12:05.081Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19844,6 +19844,23 @@
       {
        "nazwa": "Devil May Cry HD Collection.zip",
        "rozmiar": 3816401488
+      }
+     ]
+    }
+   ]
+  },
+  "u:7f5e625a28bb": {
+   "gra": "Winx Club: The Magic is Back [PC]",
+   "autor": "WinxBlogger.pl",
+   "wersje": [
+    {
+     "wersja": "1.2",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "WinX The Magic is Back [SPOLSZCZENIE].7z",
+       "rozmiar": 300723211
       }
      ]
     }
