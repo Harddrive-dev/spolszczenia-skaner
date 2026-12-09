@@ -28559,6 +28559,31 @@
    "rozmiar": 3816401488,
    "sha256": "7a864f22d730b5d3ca6bdd119df2d72059f1aedb687b1dbe863476bc95f08c97",
    "werdykt": "🟢"
+  },
+  "u:7f5e625a28bb": {
+   "gra": "Winx Club: The Magic is Back [PC]",
+   "autor": "WinxBlogger.pl",
+   "wersja": "1.2",
+   "url": "https://winxblogger.pl/gra-the-magic-is-back-juz-po-polsku/n2540",
+   "sprawdzono": "2026-12-09T23:11:42.041Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "WinX The Magic is Back [SPOLSZCZENIE].7z",
+   "rozmiar": 300723211,
+   "sha256": "2c63953ed6f034b9b2bcc2ccf3c9bb8f38d8b1d4ab3131216be06f84012ae3e2",
+   "werdykt": "🟢"
   }
  }
 }
