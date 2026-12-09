@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-09T23:12:05.081Z",
+ "zrobiono": "2026-12-09T23:17:07.156Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12513,6 +12513,21 @@
        "rozmiar": 10206713
       }
      ]
+    },
+    {
+     "wersja": "1.8",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Palia_V1.8_Vetix_do_podmiany.zip",
+       "rozmiar": 10642361
+      },
+      {
+       "nazwa": "Palia_V1.8_Vetix_instalator.zip",
+       "rozmiar": 10646149
+      }
+     ]
     }
    ]
   },
@@ -13070,6 +13085,17 @@
        "rozmiar": 3788216
       }
      ]
+    },
+    {
+     "wersja": "1.9",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.rar",
+       "rozmiar": 5428429
+      }
+     ]
     }
    ]
   },
@@ -13106,6 +13132,17 @@
       {
        "nazwa": "TheWitchsBakery_Spolszczenie 1.2.zip",
        "rozmiar": 24387209
+      }
+     ]
+    },
+    {
+     "wersja": "1.3",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "TheWitchsBakery_Spolszczenie 1.3.zip",
+       "rozmiar": 23425954
       }
      ]
     }
@@ -19861,6 +19898,133 @@
       {
        "nazwa": "WinX The Magic is Back [SPOLSZCZENIE].7z",
        "rozmiar": 300723211
+      }
+     ]
+    }
+   ]
+  },
+  "u:198d2070c9c1": {
+   "gra": "Prince of Persia: The Forgotten Sands [PC]",
+   "autor": "—",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Prince of Persia The Forgotten Sands PL.rar",
+       "rozmiar": 61952225
+      }
+     ]
+    }
+   ]
+  },
+  "u:e36dc564bec2": {
+   "gra": "Prince of Persia: Warrior Within [PC]",
+   "autor": "—",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Prince of Persia The Warrior Within PL.rar",
+       "rozmiar": 687731667
+      }
+     ]
+    }
+   ]
+  },
+  "u:8f566b54a6e6": {
+   "gra": "First Touch Soccer 15 [Android]",
+   "autor": "Grupa SMG",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "spolszczenie fts.zip",
+       "rozmiar": 29310722
+      }
+     ]
+    }
+   ]
+  },
+  "u:8f0352a02cdb": {
+   "gra": "Bless Unleased [PC]",
+   "autor": "Niebieski Kot",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Bless Uleased Spolszczenie Niebieski Kot.rar",
+       "rozmiar": 10504421
+      }
+     ]
+    }
+   ]
+  },
+  "vet:nine-parchments": {
+   "gra": "Nine Parchments",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NineParchments_V1.0_Vetix+Lisa_instalator.zip",
+       "rozmiar": 1705709
+      },
+      {
+       "nazwa": "NineParchments_V1.0_Vetix+Lisa_do_podmiany.zip",
+       "rozmiar": 1701785
+      }
+     ]
+    }
+   ]
+  },
+  "vet:tales-of-maj-eyal": {
+   "gra": "Tales of Maj'Eyal",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "TalesOfMajEyal_V1.0_Vetix_instalator.zip",
+       "rozmiar": 2806157
+      },
+      {
+       "nazwa": "TalesOfMajEyal_V1.0_Vetix_do_podmiany.zip",
+       "rozmiar": 2801882
+      }
+     ]
+    }
+   ]
+  },
+  "bz:legend_of_grimrock_2": {
+   "gra": "Legend of Grimrock 2",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-09 20:42:14",
+     "data": "2026-12-09",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Grimrock2_PL_1.0.0.zip",
+       "rozmiar": 705458943
       }
      ]
     }
