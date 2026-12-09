@@ -5776,19 +5776,19 @@
   "bz:derelikt": {
    "gra": "DERELIKT",
    "autor": ".niux",
-   "wersja": "2026-11-24 14:51:36",
-   "url": "https://mega.nz/file/V99lCIqK#mlz4v8yTOju7AMSrLWaXEjMEJFh9akkzmT7XbAuKIoY",
-   "sprawdzono": "2026-11-30T13:34:42.530Z",
-   "skaner": 7,
+   "wersja": "2026-12-08 17:57:16",
+   "url": "https://mega.nz/file/JoVF0BIJ#-aGH0DfCv1YF-cNzjk45jo9mHzJRlF6R5zWdj22ebkQ",
+   "sprawdzono": "2026-12-09T00:12:39.524Z",
+   "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "DERELIKT_PL_0.83.zip",
-   "rozmiar": 123550407,
-   "sha256": "a73a54b7a010d83b938b3b5472d2340f33131300fb11a8d67f2b7429e373bc17",
+   "plik": "DERELIKT_PL_0.85.zip",
+   "rozmiar": 185200889,
+   "sha256": "340fb49845ef80d4aa68ea80d9cbff44d7bfbcb691ce19fd1e888daffd28d074",
    "pliki": [
     {
-     "nazwa": "DERELIKT_PL_0.83.zip",
-     "rozmiar": 123550407,
-     "sha256": "a73a54b7a010d83b938b3b5472d2340f33131300fb11a8d67f2b7429e373bc17"
+     "nazwa": "DERELIKT_PL_0.85.zip",
+     "rozmiar": 185200889,
+     "sha256": "340fb49845ef80d4aa68ea80d9cbff44d7bfbcb691ce19fd1e888daffd28d074"
     }
    ],
    "clam": {
@@ -8353,9 +8353,9 @@
   "bz:batman_arkham_shadow": {
    "gra": "Batman: Arkham Shadow",
    "autor": "kofii12345",
-   "wersja": "2026-09-29 06:15:57",
+   "wersja": "2026-12-08 09:24:39",
    "url": "https://mega.nz/folder/Dd1xRQjB#EEYZ7WAUuVfFHuqIobJcgQ",
-   "sprawdzono": "2026-12-03T03:02:35.499Z",
+   "sprawdzono": "2026-12-09T00:13:46.240Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
    "blad": "Mega: WARNING: chunk download failed (Server returned 509 (over quota)), re-trying after 256 seconds",
@@ -13014,29 +13014,29 @@
   "bz:ghost_town": {
    "gra": "Ghost Town",
    "autor": "kofii12345",
-   "wersja": "2026-06-19 12:15:03",
+   "wersja": "2026-12-08 17:28:46",
    "url": "https://www.mediafire.com/folder/420c0wf74srow/Ghost+Town",
-   "sprawdzono": "2026-12-02T08:25:10.849Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-09T00:13:34.172Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "3 plików (dubbing.zip, localisation-translations_assets_all.bundle, localisation-translations_assets_all.bundle)",
-   "rozmiar": 51067154,
+   "plik": "3 plików (napisy.zip, napisy+dubbing.zip, napisy.zip)",
+   "rozmiar": 340202855,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "dubbing.zip",
-     "rozmiar": 48414260,
-     "sha256": "e81df2d6fa354db1d7f05ef02766b257e4d83eb2e38b3646cdf01bba45a4c9b5"
+     "nazwa": "napisy.zip",
+     "rozmiar": 102713326,
+     "sha256": "5deaea296bcde2799a4b3a38881ab5b33499e41c170280d784c68c0b61cf2e19"
     },
     {
-     "nazwa": "localisation-translations_assets_all.bundle",
-     "rozmiar": 1958544,
-     "sha256": "d3538a4d72cd7b19b33acdb5600c5f6ce3fb41e8a5c3dcff5e680f792ab00656"
+     "nazwa": "napisy+dubbing.zip",
+     "rozmiar": 138736487,
+     "sha256": "811dea92850fbb3a416b6f1bfdeb1a47da169c96243e669909630ae6abcbae68"
     },
     {
-     "nazwa": "localisation-translations_assets_all.bundle",
-     "rozmiar": 694350,
-     "sha256": "5641867cb62e786c49d62599708fb648e7eba0dc40fdaa302e1f92947a820244"
+     "nazwa": "napisy.zip",
+     "rozmiar": 98753042,
+     "sha256": "8fa01fc091124d1c32329736ebc2c9405e30b0bb8b425c2eace2edeecf1a325a"
     }
    ],
    "clam": {
@@ -13045,10 +13045,12 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "ściąga pliki z: github.com",
+     "ściąga pliki z: api.github.com",
      "rozpakowuje archiwum",
-     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)",
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "ściąga pliki z: github.com",
+     "program Java w paczce: uber-apk-signer-1.3.0.jar (sprawdza go ClamAV)"
     ]
    },
    "werdykt": "🟢"
@@ -33059,12 +33061,12 @@
   "vet:thief-the-dark-project-remastered": {
    "gra": "Thief The Dark Project Remastered",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/TvIyWZaA#E1ZX1VUoF-6tdAbnHpj3Ag",
-   "sprawdzono": "2026-12-04T21:32:30.047Z",
+   "sprawdzono": "2026-12-09T00:11:40.760Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "blad": "za dużo danych (2161 MB)",
+   "blad": "za dużo danych (3113 MB)",
    "werdykt": "✗"
   },
   "bz:hotel_dusk_room_215": {
@@ -33166,14 +33168,21 @@
   "bz:thief_the_dark_project_remastered": {
    "gra": "Thief: The Dark Project Remastered",
    "autor": "kofii12345",
-   "wersja": "2026-12-05 20:00:52",
-   "url": "https://www.mediafire.com/file/fz8qlmw7dky9szo/Thief-Remastered.zip/file",
-   "sprawdzono": "2026-12-05T21:23:25.584Z",
+   "wersja": "2026-12-08 07:02:36",
+   "url": "https://www.mediafire.com/folder/13aqmwnp3qclc/Thief+Remastered",
+   "sprawdzono": "2026-12-09T00:33:50.526Z",
    "skaner": 18,
-   "zrodlo": "MediaFire",
-   "plik": "Thief-Remastered.zip",
-   "rozmiar": 520515,
-   "sha256": "4e2a6e34926fd59db4ed89f528794181f7ccdb33001faeeb38ba207e4ec9c749",
+   "zrodlo": "MediaFire (folder)",
+   "plik": "v4.zip",
+   "rozmiar": 541958,
+   "sha256": "611f77a50667a6591ecf462673fd2cbf18899c34ac033d37a7c6aa39862ae104",
+   "pliki": [
+    {
+     "nazwa": "v4.zip",
+     "rozmiar": 541958,
+     "sha256": "611f77a50667a6591ecf462673fd2cbf18899c34ac033d37a7c6aa39862ae104"
+    }
+   ],
    "clam": {
     "wynik": "czysty"
    },
@@ -33299,6 +33308,122 @@
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:nine-parchments": {
+   "gra": "Nine Parchments",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/j2gG3KrA#vcRZnHCH_G-FUd_QJFps5w",
+   "sprawdzono": "2026-12-09T00:11:31.285Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (NineParchments_V1.0_Vetix+Lisa_do_podmiany.zip, NineParchments_V1.0_Vetix+Lisa_instalator.zip)",
+   "rozmiar": 3407494,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "NineParchments_V1.0_Vetix+Lisa_do_podmiany.zip",
+     "rozmiar": 1701785,
+     "sha256": "d9a12be8d58f71474648e1bd3e1ebf9ee410a732072c8537e6e0b85c1f332a1c"
+    },
+    {
+     "nazwa": "NineParchments_V1.0_Vetix+Lisa_instalator.zip",
+     "rozmiar": 1705709,
+     "sha256": "1544578644d5602b3973e371b6a387d9713d41adbff436c48fdc6e9bb2c53c34"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:8f7b36569216": {
+   "gra": "Captain Tsubasa II: Super Striker [NES]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-captain-tsubasa-2",
+   "sprawdzono": "2026-12-09T00:33:57.243Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Captain_Tsubasa_II_PL_1.0_Instalator.rar",
+   "rozmiar": 157436,
+   "sha256": "601c7df7929a6f1b02dc7208f87ac93b0d3d8a744c6867198e841513c3d63101",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:198d2070c9c1": {
+   "gra": "Prince of Persia: The Forgotten Sands [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://mega.nz/file/fY9iDB7Q#X0lJbKLZUQYdS9i0TZNRZrkRQc37J5DdMkiNGidVd-g",
+   "sprawdzono": "2026-12-09T00:34:03.276Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "blad": "Mega: WARNING: chunk download failed (Server returned 509 (over quota)), re-trying after 256 seconds",
+   "werdykt": "✗"
+  },
+  "u:e36dc564bec2": {
+   "gra": "Prince of Persia: Warrior Within [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://mega.nz/file/nB9HgKCb#Lnh56Mgyk7O4kVirZe409NR0tN9yopJmNN5EWkgQT04",
+   "sprawdzono": "2026-12-09T00:54:07.326Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "blad": "Mega: WARNING: chunk download failed (Server returned 509 (over quota)), re-trying after 256 seconds",
+   "werdykt": "✗"
+  },
+  "u:8f566b54a6e6": {
+   "gra": "First Touch Soccer 15 [Android]",
+   "autor": "Grupa SMG",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5050",
+   "sprawdzono": "2026-12-09T01:14:11.441Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "spolszczenie fts.zip",
+   "rozmiar": 29310722,
+   "sha256": "933efe21844a66baff7ff6738fcd79882caa15463b78311b04278ce75163b332",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:83ecc956d634": {
+   "gra": "The Flintstones: The Rescue of Dino & Hoppy [NES]",
+   "autor": "TalesOfManiac",
+   "wersja": "—",
+   "url": "https://talesofmaniac.pl/#projekt-flintstones",
+   "sprawdzono": "2026-12-09T01:14:22.627Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Flintstones_PL_1_0.rar",
+   "rozmiar": 37822,
+   "sha256": "cbe3b27eb0c19b1e56040ab4ef8b16b655a8dd150b38eb955242233504f8781e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
    },
    "werdykt": "🟢"
   }
