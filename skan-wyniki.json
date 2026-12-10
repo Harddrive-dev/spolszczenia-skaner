@@ -2517,24 +2517,25 @@
   },
   "vet:palia": {
    "gra": "Palia",
-   "wersja": "1.7",
+   "autor": "Vetix",
+   "wersja": "1.8",
    "url": "https://mega.nz/folder/vuAkFRrb#oUUDfSl99TuwSI46I8q4wg",
-   "sprawdzono": "2026-11-29T15:52:47.552Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-10T02:38:13.857Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Palia_V1.7_Vetix_do_podmiany.zip, Palia_V1.7_Vetix_instalator.zip)",
-   "rozmiar": 20417196,
+   "plik": "2 plików (Palia_V1.8_Vetix_do_podmiany.zip, Palia_V1.8_Vetix_instalator.zip)",
+   "rozmiar": 21288510,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Palia_V1.7_Vetix_do_podmiany.zip",
-     "rozmiar": 10206713,
-     "sha256": "ba48ecf482d0292281b9c57f2eb62511b937a54fb55534fdfc67aee65bf98747"
+     "nazwa": "Palia_V1.8_Vetix_do_podmiany.zip",
+     "rozmiar": 10642361,
+     "sha256": "a88d4d25611f11ea37629d9b80248af549395d92d6bc6b0c77f5fc15c99d7a4f"
     },
     {
-     "nazwa": "Palia_V1.7_Vetix_instalator.zip",
-     "rozmiar": 10210483,
-     "sha256": "35dddf08d7608f79dec744c923392138d5b4094b245a6ba80f8b4e63e11d1900"
+     "nazwa": "Palia_V1.8_Vetix_instalator.zip",
+     "rozmiar": 10646149,
+     "sha256": "c4e91628631b36f9bd2574ca0996ad653498c63d3d6115dc8a3e1ff38db52d44"
     }
    ],
    "clam": {
@@ -5933,9 +5934,9 @@
   "bz:clive_barker_s_hellraiser_revival": {
    "gra": "Clive Barker's Hellraiser: Revival",
    "autor": "kofii12345",
-   "wersja": "2026-11-23 20:55:57",
+   "wersja": "2026-12-09 16:40:41",
    "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/23",
-   "sprawdzono": "2026-12-03T03:02:19.928Z",
+   "sprawdzono": "2026-12-10T02:39:02.053Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -10182,19 +10183,19 @@
   "bz:resident_evil_hd": {
    "gra": "Resident Evil HD",
    "autor": "kofii12345",
-   "wersja": "2026-09-19 09:01:33",
+   "wersja": "2026-12-09 16:41:18",
    "url": "https://www.mediafire.com/folder/3qhng9y5eqxjj/Resident+Evil+HD",
-   "sprawdzono": "2026-11-30T15:37:49.463Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-10T02:38:55.928Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v2.zip",
-   "rozmiar": 32460117,
-   "sha256": "86284f4a53e95e88ccb4f48843b41c3d517293bbea9a37004b10869fd568f01c",
+   "plik": "v3.zip",
+   "rozmiar": 32469923,
+   "sha256": "70c2fc3cd1585949593d34326e40d9f43a6aca8dd630ed706276caba5d421c2a",
    "pliki": [
     {
-     "nazwa": "v2.zip",
-     "rozmiar": 32460117,
-     "sha256": "86284f4a53e95e88ccb4f48843b41c3d517293bbea9a37004b10869fd568f01c"
+     "nazwa": "v3.zip",
+     "rozmiar": 32469923,
+     "sha256": "70c2fc3cd1585949593d34326e40d9f43a6aca8dd630ed706276caba5d421c2a"
     }
    ],
    "clam": {
@@ -10213,19 +10214,24 @@
   "bz:ghost_trick": {
    "gra": "Ghost Trick",
    "autor": "kofii12345",
-   "wersja": "2026-08-15 16:52:34",
+   "wersja": "2026-12-09 10:44:47",
    "url": "https://www.mediafire.com/folder/ianqkscxy5n6o/Ghost+Trick",
-   "sprawdzono": "2026-11-30T15:37:54.170Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-10T02:39:18.331Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v1.zip",
-   "rozmiar": 28105756,
-   "sha256": "d188aaa7ff71aceff82117f974d087ee59f7af4c013b4fcd45499e8abc7e96b9",
+   "plik": "2 plików (nds.zip, pc.zip)",
+   "rozmiar": 25327121,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "v1.zip",
-     "rozmiar": 28105756,
-     "sha256": "d188aaa7ff71aceff82117f974d087ee59f7af4c013b4fcd45499e8abc7e96b9"
+     "nazwa": "nds.zip",
+     "rozmiar": 681014,
+     "sha256": "bccb46ae91c839f860133758d2e65dba6da05fbe00aba6372f45c1e56fc9c095"
+    },
+    {
+     "nazwa": "pc.zip",
+     "rozmiar": 24646107,
+     "sha256": "03d201f88c2ab9847fd4923c0c41f795ca171a47099a0d673fd69ac96ab4ba09"
     }
    ],
    "clam": {
@@ -10233,7 +10239,10 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10403,19 +10412,19 @@
   "bz:assemble_with_care": {
    "gra": "Assemble with Care",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:16",
+   "wersja": "2026-12-09 15:52:31",
    "url": "https://www.mediafire.com/folder/5nowpsy81taoj/Assemble+with+Care",
-   "sprawdzono": "2026-11-30T15:37:58.835Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-10T02:39:06.138Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v1.zip",
-   "rozmiar": 173044,
-   "sha256": "bf97dc87275cb99ac889378d4214b09d74beead679dd416cecf514643de416b3",
+   "plik": "Spolszczenie-assemble-with-care.zip",
+   "rozmiar": 167351,
+   "sha256": "7ea223a2af13f6627390655d45179e76db1fa5dfb8a6e891c3e0dd18968f88e9",
    "pliki": [
     {
-     "nazwa": "v1.zip",
-     "rozmiar": 173044,
-     "sha256": "bf97dc87275cb99ac889378d4214b09d74beead679dd416cecf514643de416b3"
+     "nazwa": "Spolszczenie-assemble-with-care.zip",
+     "rozmiar": 167351,
+     "sha256": "7ea223a2af13f6627390655d45179e76db1fa5dfb8a6e891c3e0dd18968f88e9"
     }
    ],
    "clam": {
@@ -12601,10 +12610,10 @@
   "bz:coral_island": {
    "gra": "Coral Island",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:17",
+   "wersja": "2026-06-18 16:32:58",
    "url": "https://www.mediafire.com/folder/0y7lartv5p40j/Coral+Island",
-   "sprawdzono": "2026-11-30T15:44:31.164Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-10T02:39:42.305Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (SigBypasser_v1.1-1416-1-1-0-1763833513.zip, SPOLSZCZENIE_2026-08-17-12-35_P.pak)",
    "rozmiar": 46931317,
@@ -33418,6 +33427,87 @@
    "plik": "Flintstones_PL_1_0.rar",
    "rozmiar": 37822,
    "sha256": "cbe3b27eb0c19b1e56040ab4ef8b16b655a8dd150b38eb955242233504f8781e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:legend_of_grimrock_2": {
+   "gra": "Legend of Grimrock 2",
+   "autor": "bearded1305",
+   "wersja": "2026-12-09 20:42:14",
+   "url": "https://mega.nz/file/JBhSwQ5K#8xQtuyFuEWHmKYbeQhXzhCcDnbduNWZiK77F0pEKnFM",
+   "sprawdzono": "2026-12-10T02:38:38.529Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "Grimrock2_PL_1.0.0.zip",
+   "rozmiar": 705458943,
+   "sha256": "986ab056dfcb5be89135ff553beb127e4a89cf5c063785aabb020945403e026b",
+   "pliki": [
+    {
+     "nazwa": "Grimrock2_PL_1.0.0.zip",
+     "rozmiar": 705458943,
+     "sha256": "986ab056dfcb5be89135ff553beb127e4a89cf5c063785aabb020945403e026b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:silent_hill_4_the_room": {
+   "gra": "Silent Hill 4: The Room",
+   "autor": "kofii12345",
+   "wersja": "2026-12-09 11:11:55",
+   "url": "https://www.mediafire.com/folder/yqzrgos0knwjs/Silent+Hill+4",
+   "sprawdzono": "2026-12-10T02:39:12.103Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "Silent-Hill-4.zip",
+   "rozmiar": 135554,
+   "sha256": "0bec3864342494f8bf83c9fcb410059579ea8b6f756d8ebac82841d8bc0d347b",
+   "pliki": [
+    {
+     "nazwa": "Silent-Hill-4.zip",
+     "rozmiar": 135554,
+     "sha256": "0bec3864342494f8bf83c9fcb410059579ea8b6f756d8ebac82841d8bc0d347b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "instaluje program po cichu (bez okienek)",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:8f0352a02cdb": {
+   "gra": "Bless Unleased [PC]",
+   "autor": "Niebieski Kot",
+   "wersja": "1.0",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/bless-unleased/Bless%20Uleased%20Spolszczenie%20Niebieski%20Kot.rar",
+   "sprawdzono": "2026-12-10T02:39:51.615Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Bless Uleased Spolszczenie Niebieski Kot.rar",
+   "rozmiar": 10504421,
+   "sha256": "106b207d4f41cbc6da379420f76154a74785ea95bb5da5f53c8ab66c15922c52",
    "clam": {
     "wynik": "czysty"
    },
