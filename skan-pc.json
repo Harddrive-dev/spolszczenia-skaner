@@ -28845,6 +28845,31 @@
    "rozmiar": 13864396,
    "sha256": "cf7aad58aec70eccfbfddd277b45d00de5c1f7c7cc362bd313ebe7e0d6e8a0e6",
    "werdykt": "🟢"
+  },
+  "u:9b2ef43ba61f": {
+   "gra": "Silver Pines [PC Steam]",
+   "autor": "Promptowy",
+   "wersja": "—",
+   "url": "https://promptowy.com/silver-pines/?v=3",
+   "sprawdzono": "2026-12-11T10:05:44.993Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "SilverPines-PL-v0.1.3-build26489514.zip",
+   "rozmiar": 108401,
+   "sha256": "7333560bea37d4100b40931a0a20af6bed603856fe1106e253f1b715d7f48297",
+   "werdykt": "🟢"
   }
  }
 }
