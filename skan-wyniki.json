@@ -1433,24 +1433,24 @@
   "vet:grime-ii": {
    "gra": "GRIME II",
    "autor": "Vetix",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/zrgmxKqY#HHA6K2Q44f2ghTrbVP96Uw",
-   "sprawdzono": "2026-12-04T02:41:08.366Z",
+   "sprawdzono": "2026-12-11T02:39:02.216Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (GRIMEII_V1.2_Vetix_do_podmiany.zip, GRIMEII_V1.2_Vetix_instalator.zip)",
-   "rozmiar": 15117703,
+   "plik": "2 plików (GRIMEII_V1.3_Vetix_do_podmiany.zip, GRIMEII_V1.3_Vetix_instalator.zip)",
+   "rozmiar": 15118175,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "GRIMEII_V1.2_Vetix_do_podmiany.zip",
-     "rozmiar": 14555130,
-     "sha256": "753d65950fbea29bca41910d51b5cd79ed89c1ad0ec4f59cae3c20ef88ba10a8"
+     "nazwa": "GRIMEII_V1.3_Vetix_do_podmiany.zip",
+     "rozmiar": 14555423,
+     "sha256": "4a5a87da55c5646d772aa64896fc9e8947156d4f39a6768c2aeb1e977f6174b1"
     },
     {
-     "nazwa": "GRIMEII_V1.2_Vetix_instalator.zip",
-     "rozmiar": 562573,
-     "sha256": "39bbb8f7e19aa2df8dfe897c6e884586c48d802b36866f68f75194dd1b67825e"
+     "nazwa": "GRIMEII_V1.3_Vetix_instalator.zip",
+     "rozmiar": 562752,
+     "sha256": "9a795563d3b21cab037269f52be49341ab33c1b742266917a1a30d855a2df4e6"
     }
    ],
    "clam": {
@@ -1831,24 +1831,24 @@
   "vet:kingdom-two-crowns": {
    "gra": "Kingdom Two Crowns",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/7mQXUIJB#jMR1pPO1zcaSt9HN64HsrA",
-   "sprawdzono": "2026-12-03T02:41:09.120Z",
+   "sprawdzono": "2026-12-11T02:39:22.352Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (KingdomTwoCrowns_V1.1_Vetix_do_podmiany.zip, KingdomTwoCrowns_V1.1_Vetix_instalator.zip)",
-   "rozmiar": 111594695,
+   "plik": "2 plików (KingdomTwoCrowns_V1.2_Vetix_do_podmiany.zip, KingdomTwoCrowns_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 112514381,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "KingdomTwoCrowns_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 26014557,
-     "sha256": "e6778d520b3c64f36033d0d76af4ce7981941cf8f7c0a12dac10a927e1d4394e"
+     "nazwa": "KingdomTwoCrowns_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 25581222,
+     "sha256": "1123ea5dfc816bb80b5863499597bdf63885e9465eb95e6028dabbf0d311abf1"
     },
     {
-     "nazwa": "KingdomTwoCrowns_V1.1_Vetix_instalator.zip",
-     "rozmiar": 85580138,
-     "sha256": "a29e374fe7c92d99b3b315159145ac009d2edebacc295f7997a24ef42e8410c6"
+     "nazwa": "KingdomTwoCrowns_V1.2_Vetix_instalator.zip",
+     "rozmiar": 86933159,
+     "sha256": "1940810e118f2d846b4ab34cc545ab04117094f900f41bcbc338733eff201d2c"
     }
    ],
    "clam": {
@@ -3328,19 +3328,20 @@
   },
   "vet:the-seven-deadly-sins-origin": {
    "gra": "The Seven Deadly Sins: Origin",
-   "wersja": "1.8",
+   "autor": "Misstgun",
+   "wersja": "1.9",
    "url": "https://mega.nz/folder/P3Iy2QjK#EVrBlOPMtsi4O-gFt8zStw",
-   "sprawdzono": "2026-11-29T16:04:46.671Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-11T02:39:51.295Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.8_MisstGun.rar",
-   "rozmiar": 3788216,
-   "sha256": "4a22162098bd008b821bfab5b67e0ea618d95ff58d09e913d9e4cccb461ddc52",
+   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.zip",
+   "rozmiar": 5118127,
+   "sha256": "bc94cf49fb34ce98ee31d94af9e67888c1f73e730fe0049f217fa068dbbb221d",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.8_MisstGun.rar",
-     "rozmiar": 3788216,
-     "sha256": "4a22162098bd008b821bfab5b67e0ea618d95ff58d09e913d9e4cccb461ddc52"
+     "nazwa": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.zip",
+     "rozmiar": 5118127,
+     "sha256": "bc94cf49fb34ce98ee31d94af9e67888c1f73e730fe0049f217fa068dbbb221d"
     }
    ],
    "clam": {
@@ -3350,10 +3351,7 @@
     "znalezione": [],
     "opis": [
      "ściąga pliki z: api.github.com, github.com",
-     "ściąga pliki z: shared.akamai.steamstatic.com",
-     "szuka folderu gry w bibliotece Steam",
-     "doinstalowuje biblioteki Pythona (pip)",
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
    "werdykt": "🟢"
@@ -7353,24 +7351,24 @@
   "bz:disney_dreamlight_valley": {
    "gra": "Disney Dreamlight Valley",
    "autor": "pogo_pierrot",
-   "wersja": "2026-10-11 15:53:02",
+   "wersja": "2026-12-10 07:02:01",
    "url": "https://drive.google.com/drive/folders/1z3ehB9My4ZT1T_7HRK7JbLllG_63N_Jq?usp=sharing",
-   "sprawdzono": "2026-12-02T08:21:16.165Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-11T02:40:21.299Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
-   "plik": "2 plików (ddv-update.json, disney_dreamlight_valley__pc-steam-x64__g-steam-public-b25620874__pl-PL-t1.0.0-r1.zip)",
-   "rozmiar": 61737394,
+   "plik": "2 plików (ddv-update.json, disney_dreamlight_valley__pc-steam-x64__g-steam-public-b26987840__pl-PL-t1.1.0-r1.zip)",
+   "rozmiar": 62421490,
    "sha256": "",
    "pliki": [
     {
      "nazwa": "ddv-update.json",
-     "rozmiar": 588,
-     "sha256": "08278be88142e95d9c6094aab096ae31ab257bc4fdd6355d3aaf9848db289d0f"
+     "rozmiar": 577,
+     "sha256": "e59af1e2593a08f50a50e9dbff4ecd8d8631dcb75ba9b8aa108d21729f95a093"
     },
     {
-     "nazwa": "disney_dreamlight_valley__pc-steam-x64__g-steam-public-b25620874__pl-PL-t1.0.0-r1.zip",
-     "rozmiar": 61736806,
-     "sha256": "c1d6fe0f1edb316f042e85a681dd9c03d272a9b7c7bdf85bd233f199c6c627f6"
+     "nazwa": "disney_dreamlight_valley__pc-steam-x64__g-steam-public-b26987840__pl-PL-t1.1.0-r1.zip",
+     "rozmiar": 62420913,
+     "sha256": "a2fbd23eec8b27257db8c743dcf47ed70e1364e86f02dff235dfc2618bf8574e"
     }
    ],
    "clam": {
@@ -8236,9 +8234,9 @@
   "bz:metal_gear_solid_v_the_phantom_pain": {
    "gra": "Metal Gear Solid V: The Phantom Pain",
    "autor": "kofii12345",
-   "wersja": "2026-09-30 18:28:58",
+   "wersja": "2026-12-10 12:41:21",
    "url": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2595",
-   "sprawdzono": "2026-12-03T03:02:31.399Z",
+   "sprawdzono": "2026-12-11T02:40:09.868Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -33177,19 +33175,19 @@
   "bz:thief_the_dark_project_remastered": {
    "gra": "Thief: The Dark Project Remastered",
    "autor": "kofii12345",
-   "wersja": "2026-12-08 07:02:36",
+   "wersja": "2026-12-10 12:16:11",
    "url": "https://www.mediafire.com/folder/13aqmwnp3qclc/Thief+Remastered",
-   "sprawdzono": "2026-12-09T00:33:50.526Z",
+   "sprawdzono": "2026-12-11T02:40:13.969Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v4.zip",
-   "rozmiar": 541958,
-   "sha256": "611f77a50667a6591ecf462673fd2cbf18899c34ac033d37a7c6aa39862ae104",
+   "plik": "v5.zip",
+   "rozmiar": 182242163,
+   "sha256": "321f147708ae630ab1a0f29e067b17357e768b294801cb1062b99df4085575b2",
    "pliki": [
     {
-     "nazwa": "v4.zip",
-     "rozmiar": 541958,
-     "sha256": "611f77a50667a6591ecf462673fd2cbf18899c34ac033d37a7c6aa39862ae104"
+     "nazwa": "v5.zip",
+     "rozmiar": 182242163,
+     "sha256": "321f147708ae630ab1a0f29e067b17357e768b294801cb1062b99df4085575b2"
     }
    ],
    "clam": {
@@ -33417,11 +33415,11 @@
    "werdykt": "🟢"
   },
   "u:83ecc956d634": {
-   "gra": "The Flintstones: The Rescue of Dino & Hoppy [NES]",
+   "gra": "The Flintstones: The Rescue of Dino & Hoppy [NES / Famicom]",
    "autor": "TalesOfManiac",
-   "wersja": "—",
+   "wersja": "1.0",
    "url": "https://talesofmaniac.pl/#projekt-flintstones",
-   "sprawdzono": "2026-12-09T01:14:22.627Z",
+   "sprawdzono": "2026-12-11T02:40:30.956Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Flintstones_PL_1_0.rar",
@@ -33469,15 +33467,20 @@
   "bz:silent_hill_4_the_room": {
    "gra": "Silent Hill 4: The Room",
    "autor": "kofii12345",
-   "wersja": "2026-12-09 11:11:55",
+   "wersja": "2026-12-10 16:57:52",
    "url": "https://www.mediafire.com/folder/yqzrgos0knwjs/Silent+Hill+4",
-   "sprawdzono": "2026-12-10T02:39:12.103Z",
+   "sprawdzono": "2026-12-11T02:40:02.180Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "Silent-Hill-4.zip",
-   "rozmiar": 135554,
-   "sha256": "0bec3864342494f8bf83c9fcb410059579ea8b6f756d8ebac82841d8bc0d347b",
+   "plik": "2 plików (ps2.zip, Silent-Hill-4.zip)",
+   "rozmiar": 273160,
+   "sha256": "",
    "pliki": [
+    {
+     "nazwa": "ps2.zip",
+     "rozmiar": 137606,
+     "sha256": "c705b695fbadbc9f49c1addcf3676d9749193ac729605d64f39a7e31f880f0e1"
+    },
     {
      "nazwa": "Silent-Hill-4.zip",
      "rozmiar": 135554,
@@ -33508,6 +33511,66 @@
    "plik": "Bless Uleased Spolszczenie Niebieski Kot.rar",
    "rozmiar": 10504421,
    "sha256": "106b207d4f41cbc6da379420f76154a74785ea95bb5da5f53c8ab66c15922c52",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:a89b8f35930d": {
+   "gra": "Captain Tsubasa I [NES / Famicom]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-captain-tsubasa-1",
+   "sprawdzono": "2026-12-11T02:40:37.005Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Captain Tsubasa 1.Spolszczenie.rar",
+   "rozmiar": 174855,
+   "sha256": "09b52fd3acc58c9e218c364de3e194bda2ac943b872c1f6594a236020b9275cd",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:a3a844072519": {
+   "gra": "The Flintstones: The Surprise at Dinosaur Peak [NES / Famicom]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-flintstones-dinosaur-peak",
+   "sprawdzono": "2026-12-11T02:40:43.031Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Flintstones_Dinosaur_Peak_PL.rar",
+   "rozmiar": 20703,
+   "sha256": "f6154f78c330dddc18fc758273974812689a9301197b860c818070844f4c18dd",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:e6f86c13070c": {
+   "gra": "The Sun Origin [Android]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5058",
+   "sprawdzono": "2026-12-11T02:40:48.951Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie_TheSun_instalator.zip",
+   "rozmiar": 641971784,
+   "sha256": "b53ce32cafaa21459a3ab04412b7e98e36898fc14c687b784c340c21ec2d5a64",
    "clam": {
     "wynik": "czysty"
    },
