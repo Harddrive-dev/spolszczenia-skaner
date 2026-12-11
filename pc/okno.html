@@ -25,7 +25,7 @@ header h1{font-size:21px;margin:0}
 header small{color:var(--mut)}
 header .sp{flex:1}
 .karta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
-.narz{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.narz{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px}
 .nz{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:10px;align-items:flex-start}
 .nz b{display:block;font-size:14px}
 .nz span{color:var(--mut);font-size:13px}
@@ -77,6 +77,8 @@ td.ak button{margin-left:6px}
 details summary{cursor:pointer;color:var(--acc)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:9}
 .modal .karta{max-width:640px;width:calc(100% - 40px)}
+.vtk{white-space:nowrap;font-weight:600}.vtk.zl{color:var(--zl)}.vtk.ok{color:var(--ok)}.vtk.mut{color:var(--mut);font-weight:400}
+td.vtc{width:120px}td.vtc a{font-size:12.5px;display:block;margin-top:2px}
 @media (max-width:860px){.narz{grid-template-columns:1fr 1fr}.ust{grid-template-columns:1fr}}
 </style>
 </head>
@@ -94,6 +96,7 @@ details summary{cursor:pointer;color:var(--acc)}
     <div class="nz"><i class="kr" id="kDef"></i><div><b>Microsoft Defender</b><span id="tDef">…</span></div></div>
     <div class="nz"><i class="kr" id="kGh"></i><div><b>Wyniki na stronę</b><span id="tGh">…</span></div></div>
     <div class="nz"><i class="kr" id="kKop"></i><div><b>Folder kopii</b><span id="tKop">…</span></div></div>
+    <div class="nz" title="Tylko dla Ciebie – wyniki VirusTotal nie idą na stronę"><i class="kr" id="kVt"></i><div><b>VirusTotal 🔒</b><span id="tVt">…</span></div></div>
   </div>
 
   <div class="karta">
@@ -104,6 +107,7 @@ details summary{cursor:pointer;color:var(--acc)}
         <div><b id="lReczne">–</b><span>do pobrania ręcznie</span></div>
         <div><b id="lGB">–</b><span>zajmuje kopia</span></div>
         <div><b id="lUw">–</b><span>🔴 / 🟡 do sprawdzenia</span></div>
+        <div><b id="lVt">–</b><span>🧪 podejrzane w VirusTotal</span></div>
       </div>
       <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button> <button id="bSkan" title="Sprawdza jeszcze raz pliki, które już są w kopii (świeże bazy wirusów) – bez pobierania. Wyniki idą na stronę.">🔄 Przeskanuj kopię</button></div>
     </div>
@@ -125,7 +129,7 @@ details summary{cursor:pointer;color:var(--acc)}
     <div class="tabs" id="tabs"></div>
     <div class="szuk"><input type="search" id="szukaj" placeholder="Szukaj gry albo autora…"><button id="bOdswiez" title="Pobierz listę jeszcze raz (nowe spolszczenia z katalogu)">↻ Odśwież listę</button></div>
     <div id="opisKat" style="color:var(--mut);font-size:13.5px;margin-bottom:8px"></div>
-    <table><thead><tr><th style="width:34px"></th><th>Gra</th><th>Autor · wersja</th><th>Stan</th><th></th></tr></thead><tbody id="lista"></tbody></table>
+    <table><thead><tr><th style="width:34px"></th><th>Gra</th><th>Autor · wersja</th><th>Stan</th><th>VirusTotal 🔒</th><th></th></tr></thead><tbody id="lista"></tbody></table>
     <div id="wiecej" style="color:var(--mut);font-size:13px;margin-top:8px"></div>
   </div>
 
@@ -160,6 +164,20 @@ details summary{cursor:pointer;color:var(--acc)}
       <div style="margin-top:8px"><button class="mal" id="bWyslij">Wyślij wyniki teraz</button> <small style="color:var(--mut)" id="tWyslij"></small></div>
     </div>
     <div>
+      <h3>🧪 VirusTotal (tylko dla Ciebie)</h3>
+      <p>Program sam, w tle, sprawdza w VirusTotal każdy plik z kopii (ok. 70 antywirusów). Najpierw pyta tylko o odcisk pliku – sam plik nie wychodzi z komputera.
+        Pliku, którego VirusTotal jeszcze nie zna, program wysyła do sprawdzenia (do 650 MB). Darmowy limit: 4 zapytania na minutę i 500 na dobę – program się w nim mieści sam.
+        <b>Wyniki zostają tylko na tym komputerze</b> (plik virustotal.json), nie trafiają na stronę. Pliki z wykryciem są w zakładce „🧪 Podejrzane (VirusTotal)”.</p>
+      <details><summary>Jak zdobyć klucz (2 minuty)</summary>
+        <ol style="color:var(--mut);font-size:13.5px;padding-left:18px">
+          <li>Załóż darmowe konto na <a href="https://www.virustotal.com/gui/join-us" target="_blank" rel="noopener">virustotal.com</a> i potwierdź e-mail.</li>
+          <li>Kliknij swój nick w prawym górnym rogu → <b>API key</b>.</li>
+          <li>Skopiuj klucz (64 znaki) i wklej poniżej.</li>
+        </ol></details>
+      <div class="rz" style="margin-top:8px"><input type="password" id="iVtKlucz" placeholder="klucz API VirusTotal" autocomplete="off"><button id="bVtKlucz">Zapisz klucz</button></div>
+      <div id="mVtKlucz"></div>
+    </div>
+    <div>
       <h3>🔒 Bezpieczeństwo</h3>
       <p>Program <b>nigdy nie uruchamia</b> pobranych plików – tylko je zapisuje i daje do sprawdzenia antywirusom (ClamAV, Microsoft Defender) i naszemu czujnikowi skryptów.
         Defender sprawdza bez usuwania (o zagrożeniu decydujesz Ty). Pliki 🔴 zostają w kopii, ale na stronie przycisk „Pobierz” jest wstrzymany do ręcznego sprawdzenia.
@@ -189,12 +207,13 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function rozm(b){b=+b||0;return b>=1073741824?(b/1073741824).toFixed(1).replace(".",",")+" GB":b>=1048576?Math.round(b/1048576)+" MB":Math.max(1,Math.round(b/1024))+" KB"}
 function api(a,body){return fetch("/api/"+a,{method:body?"POST":"GET",headers:{"x-gp":T,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.blad||("błąd "+r.status));return d})})}
 function msg(el,t,ok){$(el).innerHTML=t?'<div class="'+(ok?"ok-t":"blad")+'">'+esc(t)+'</div>':""}
-var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
+var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
 var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start”.",
  reczne:"Captcha, strona bez linku do pliku albo logowanie. Kliknij „Otwórz”, pobierz plik w przeglądarce – program sam go weźmie z folderu Pobrane.",
  duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
  nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
  uwagi:"Pliki, w których antywirus albo nasz czujnik coś znalazł. 🔴 = na stronie „Pobierz” jest wstrzymane.",
+ vt:"Pliki, w których choć jeden antywirus z VirusTotal coś znalazł – do sprawdzenia ręcznie (pojedyncze wykrycia przy łatkach gier to często fałszywe alarmy). Po sprawdzeniu kliknij „✔ Sprawdziłem”. Widzisz to tylko Ty – nic z tego nie idzie na stronę.",
  kopia:"Spolszczenia, które już są w kopii.",blad:"Inne błędy – program spróbuje jeszcze raz przy następnym uruchomieniu (albo kliknij „Spróbuj”). Pliki z Mega zatrzymane przez limit transferu są w „Czeka” – program próbuje co godzinę.","":"Wszystko z katalogu, VetSpolszczenia i Bazarowych."};
 function narz(k,t,o){$(k).className="kr "+(o.stan||"");$(t).textContent=o.opis||""}
 function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
@@ -202,7 +221,8 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   narz("kClam","tClam",s.clam);narz("kDef","tDef",s.defender);narz("kGh","tGh",s.github);
   narz("kKop","tKop",s.kopia?{stan:s.wolne<5*1073741824?"blad":"ok",opis:s.kopia+" · wolne "+rozm(s.wolne)}:{stan:"brak",opis:"nie wybrano"});
   $("lKopia").textContent=(ile.kopia||0)+" / "+p.razem;$("lCzeka").textContent=ile.czeka||0;$("lReczne").textContent=(ile.reczne||0)+(ile.duze?" + "+ile.duze+" duże":"");
-  $("lGB").textContent=rozm(p.wKopiiBajty);$("lUw").textContent=p.zagrozenia+" / "+p.uwagi;
+  $("lGB").textContent=rozm(p.wKopiiBajty);$("lUw").textContent=p.zagrozenia+" / "+p.uwagi;$("lVt").textContent=s.vtKlucz?p.vtPodejrzane:"–";
+  narz("kVt","tVt",{stan:s.vt.stan,opis:s.vt.opis+(s.vt.teraz?" · teraz: "+s.vt.teraz:"")});
   var sk=s.przeskan;
   $("pasek").style.width=(sk?Math.round(sk.zrobione/Math.max(1,sk.razem)*100):(p.razem?Math.round((ile.kopia||0)/p.razem*100):0))+"%";
   $("tPasek").textContent=sk?"Skan kopii: "+sk.zrobione+" / "+sk.razem+(sk.zmiany?" · zmiana wyniku: "+sk.zmiany:" · bez zmian w wynikach")+(sk.brak?" · brak plików: "+sk.brak:""):(s.lista.blad?"Uwaga: "+s.lista.blad:(s.lista.ile?"Lista: "+s.lista.ile+" spolszczeń":"Pobieram listę spolszczeń…"));
@@ -229,7 +249,7 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   if(s.kopia&&!$("iFolder").value)$("iFolder").value=s.kopia;
   rysujTaby()}
 function rysujTaby(){var ile=(STAN&&STAN.podsumowanie.ile)||{},p=STAN&&STAN.podsumowanie;
-  var h=KATS.map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");
+  var h=KATS.map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]==="vt"?(p?p.vtPodejrzane+(p.vtWykrycia>p.vtPodejrzane?" / "+p.vtWykrycia:""):0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");
   if($("tabs").innerHTML!==h)$("tabs").innerHTML=h;$("opisKat").textContent=OPISY[KAT]||""}
 var STANY={czeka:"czeka",praca:"⏳ pobieram…",kopia:"w kopii",reczne:"ręcznie",duze:"duży plik",nie_dziala:"link nie działa",blad:"błąd"};
 function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"&q="+encodeURIComponent($("szukaj").value)).then(function(d){if(t!==LISTA_T)return;
@@ -242,9 +262,17 @@ function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"
     if(w.stan==="czeka")ak.push('<button class="mal" data-a="recznie" data-k="'+esc(w.klucz)+'" title="Przenieś na listę „Do pobrania ręcznie”">Pobiorę sam</button>');
     if(w.stan==="kopia")ak.push('<button class="mal" data-a="skanuj1" data-k="'+esc(w.klucz)+'" title="Sprawdź ten plik jeszcze raz (ClamAV + Microsoft Defender, świeże bazy) – bez pobierania">🔄 Skanuj</button>');
     if(w.stan==="kopia")ak.push('<button class="mal" data-a="pokaz" data-k="'+esc(w.klucz)+'">📁 Pokaż</button>');
-    return '<tr><td class="wd">'+esc(w.werdykt||"")+'</td><td><b>'+esc(w.gra)+'</b><span class="d">'+esc(w.plik?w.plik+" · "+rozm(w.rozmiar):"")+'</span>'+(w.wykryto?'<span class="d" style="color:var(--uw)">'+esc(w.wykryto)+'</span>':'')+'</td>'+
-      '<td>'+esc(w.autor||"–")+'<span class="d">'+esc(w.wersja||"")+'</span></td><td>'+esc(STANY[w.stan]||w.stan)+(w.blad?'<span class="d">'+esc(w.blad)+'</span>':'')+'</td><td class="ak">'+ak.join("")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="pusto">Nic tu nie ma 🎉</td></tr>';
+    if(w.vt&&w.vt.wykrycia>0)ak.push(w.vt.przejrzane?'<button class="mal" data-a="vt-cofnij" data-k="'+esc(w.klucz)+'" title="Przywróć do licznika podejrzanych">↩ Cofnij „Sprawdziłem”</button>':'<button class="mal gl" data-a="vt-ok" data-k="'+esc(w.klucz)+'" title="Sprawdziłem ręcznie – schowaj z licznika (wróci, gdy autor podmieni plik)">✔ Sprawdziłem</button>');
+    return '<tr><td class="wd">'+esc(w.werdykt||"")+'</td><td><b>'+esc(w.gra)+'</b><span class="d">'+esc(w.plik?w.plik+" · "+rozm(w.rozmiar):"")+'</span>'+(w.wykryto?'<span class="d" style="color:var(--uw)">'+esc(w.wykryto)+'</span>':'')+(w.vt&&w.vt.wykrycia>0?'<span class="d" style="color:var(--uw)">🧪 VirusTotal: '+esc(w.vt.nazwy.slice(0,4).join("; "))+'</span>':'')+'</td>'+
+      '<td>'+esc(w.autor||"–")+'<span class="d">'+esc(w.wersja||"")+'</span></td><td>'+esc(STANY[w.stan]||w.stan)+(w.blad?'<span class="d">'+esc(w.blad)+'</span>':'')+'</td><td class="vtc">'+vtKom(w.vt)+'</td><td class="ak">'+ak.join("")+'</td></tr>'}).join(""):'<tr><td colspan="6" class="pusto">Nic tu nie ma 🎉</td></tr>';
   $("wiecej").textContent=d.ile>d.wpisy.length?"Pokazuję "+d.wpisy.length+" z "+d.ile+" – użyj wyszukiwania.":""}).catch(function(){})}
+function vtKom(v){if(!v)return "";var h,l=v.sha?'<a href="https://www.virustotal.com/gui/file/'+esc(v.sha)+'" target="_blank" rel="noopener">otwórz w VirusTotal ↗</a>':"";
+  if(v.wykrycia>0)h='<span class="vtk zl" title="'+esc(v.nazwy.join("\n"))+'">🧪 '+v.wykrycia+" / "+(v.silniki||"?")+'</span>'+(v.przejrzane?'<span class="d">✔ sprawdzone</span>':'');
+  else if(v.czeka===v.plikow)return '<span class="vtk mut">czeka…</span>';
+  else if(v.zaDuzy+v.blad===v.plikow)return '<span class="vtk mut" title="'+esc(v.opis||"")+'">'+(v.blad?"błąd – ponowi jutro":"za duży (ponad 650 MB)")+'</span>';
+  else h='<span class="vtk ok">✓ 0 / '+(v.silniki||"?")+'</span>';
+  var r=[];if(v.czeka)r.push(v.czeka+" czeka");if(v.zaDuzy)r.push(v.zaDuzy+" za duży");if(v.blad)r.push(v.blad+" błąd");
+  return h+(r.length?'<span class="d">pliki: '+r.join(", ")+'</span>':"")+(v.wykrycia>0?l:"")}
 function odswiez(){api("stan").then(rysujStan).catch(function(){$("tPasek").textContent="Program nie odpowiada – czy czarne okno jest otwarte?"})}
 setInterval(odswiez,1000);setInterval(function(){if(!document.hidden)rysujListe()},5000);odswiez();rysujListe();
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
@@ -260,6 +288,7 @@ $("bKoniec").onclick=function(){if(confirm("Zamknąć program? (pobieranie zatrz
 function zapiszFolder(i,m){api("folder",{sciezka:$(i).value}).then(function(){msg(m,"Zapisano.",true);$("mStart").hidden=true;odswiez();rysujListe()}).catch(function(x){msg(m,x.message)})}
 $("bFolder").onclick=function(){zapiszFolder("iFolder","mFolder")};$("bFolder2").onclick=function(){zapiszFolder("iFolder2","mFolder2")};
 $("bKopiuj").onclick=function(){api("kopiuj",{cel:$("iCel").value}).then(function(){msg("mKopiuj","Kopiowanie ruszyło – postęp u góry.",true)}).catch(function(x){msg("mKopiuj",x.message)})};
+$("bVtKlucz").onclick=function(){var b=this;b.disabled=true;msg("mVtKlucz","Sprawdzam klucz…",true);api("vtklucz",{klucz:$("iVtKlucz").value}).then(function(){$("iVtKlucz").value="";msg("mVtKlucz","Klucz działa i jest zapisany. Sprawdzanie ruszyło w tle.",true);odswiez()}).catch(function(x){msg("mVtKlucz",x.message)}).then(function(){b.disabled=false})};
 $("bKlucz").onclick=function(){var b=this;b.disabled=true;api("klucz",{klucz:$("iKlucz").value}).then(function(){$("iKlucz").value="";msg("mKlucz","Klucz działa i jest zapisany.",true);odswiez()}).catch(function(x){msg("mKlucz",x.message)}).then(function(){b.disabled=false})};
 $("bWyslij").onclick=function(){api("wyslij",{}).then(odswiez)};
 $("bOdswiez").onclick=function(){var b=this;b.disabled=true;api("odswiez",{}).then(function(){odswiez();rysujListe()}).catch(function(x){alertowo(x.message)}).then(function(){b.disabled=false})};

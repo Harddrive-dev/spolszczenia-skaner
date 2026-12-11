@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.2.7 (5.12.2026)";
+const WERSJA = "1.3.0 (11.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -507,6 +507,147 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
   }
 }
 
+// ---------- (1.3.0, 11.12) VirusTotal – TYLKO dla właściciela: wyniki zostają na tym komputerze (virustotal.json), NIE idą na stronę ----------
+// Darmowy klucz: 4 zapytania na minutę, 500 na dobę (doba od północy UTC = 1:00 w Polsce). Program sam, w tle, w tym limicie:
+//  1) pyta VirusTotal o odcisk (sha256) każdego pliku z kopii – sam plik przy tym nie wychodzi z komputera,
+//  2) plik, którego VirusTotal nie zna, wysyła do sprawdzenia (do 650 MB; większe pomija) i potem odbiera wynik,
+//  3) gdy wynik ma ponad 30 dni – prosi o ponowne sprawdzenie (nowe bazy antywirusów).
+// Plik, w którym choć jeden antywirus coś znalazł → zakładka „🧪 Podejrzane (VirusTotal)” do ręcznego sprawdzenia („✔ Sprawdziłem” chowa go z licznika).
+const PLIK_VT = path.join(KAT, "virustotal.json");
+const VT_API = process.env.GP_VT_API || "https://www.virustotal.com/api/v3";
+const VT_ODSTEP = +process.env.GP_VT_ODSTEP || 15500;          // 4 zapytania na minutę (z zapasem)
+const VT_DZIENNIE = +process.env.GP_VT_DZIENNIE || 490;          // 500 na dobę – 10 zostaje w zapasie (np. na sprawdzenie klucza)
+const VT_CZEKAJ = +process.env.GP_VT_CZEKAJ || 120000;         // odbiór wyniku po wysłaniu: pierwsza próba po 2 min, potem coraz rzadziej
+const VT_MALY = 32 * MB, VT_MAX = 650 * MB, VT_ODNOW = 30 * 864e5;
+const VT = czytajJson(PLIK_VT, { pliki: {}, przejrzane: {} }); VT.pliki ||= {}; VT.przejrzane ||= {};
+let VT_KLUCZ = ""; try { if (UST.vtKlucz) VT_KLUCZ = dpapi("odkryj", UST.vtKlucz); } catch { VT_KLUCZ = ""; }
+ST.vt = VT_KLUCZ ? { stan: "praca", opis: "uruchamiam…" } : { stan: "brak", opis: "brak klucza – wpisz go niżej (wyniki tylko dla Ciebie)" };
+const zapiszVT = () => zapiszJson(PLIK_VT, VT);
+const dzisUTC = () => new Date().toISOString().slice(0, 10);
+function vtLicznik() { if (!UST.vtDzien || UST.vtDzien.data !== dzisUTC()) UST.vtDzien = { data: dzisUTC(), ile: 0 }; return UST.vtDzien; }
+const vtOdnowa = () => { const d = new Date(); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + 1)).toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit" }); };
+async function vtZapytanie(metoda, adres, body, czas = 120000) {
+  const l = vtLicznik(); l.ile++; zapiszUst();
+  const r = await fetch(/^https?:/.test(adres) ? adres : VT_API + adres, { method: metoda, headers: { "x-apikey": VT_KLUCZ, accept: "application/json", "user-agent": UA }, body, signal: AbortSignal.timeout(czas) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(`VirusTotal ${r.status}${d.error?.code ? " " + d.error.code : ""}${d.error?.message ? ": " + d.error.message : ""}`); e.status = r.status; throw e; }
+  return d;
+}
+// wszystkie pliki najnowszych wersji w kopii
+function vtPliki() {
+  const l = []; if (!folderKopii()) return l;
+  for (const [k, wpis] of Object.entries(ST.kopia.wpisy)) {
+    const v = (wpis.wersje || []).filter(x => !x.brakPlikow).slice(-1)[0]; if (!v) continue;
+    for (const f of v.pliki || []) if (f.sha256) l.push({ sha: f.sha256, sciezka: path.join(folderKopii(), v.folder, f.nazwa), nazwa: path.basename(f.nazwa), rozmiar: f.rozmiar || 0, klucz: k, gra: wpis.gra });
+  }
+  return l;
+}
+const vtCzeka = x => !x || x.stan === "nieznany" || x.stan === "analiza";
+function vtNastepne() {
+  const t = Date.now(), pl = vtPliki(), X = f => VT.pliki[f.sha], dawno = (d, ms) => t - Date.parse(d || 0) > ms;
+  const kolejnosc = [   // najpierw odbiór czekających wyników, potem nowe pliki, wysyłka nieznanych, ponowienie błędów (po dobie), odświeżenie starych wyników (30 dni)
+    ["analiza", f => X(f)?.stan === "analiza" && t >= Date.parse(X(f).nastepna || 0)],
+    ["sprawdz", f => !X(f)],
+    ["wyslij", f => X(f).stan === "nieznany"],
+    ["sprawdz", f => X(f).stan === "blad" && dawno(X(f).kiedy, 864e5)],
+    ["odnow", f => X(f).stan === "gotowy" && dawno(X(f).sprawdzono, VT_ODNOW) && dawno(X(f).kiedy, 864e5)],
+  ];
+  for (const [co, war] of kolejnosc) { const f = pl.find(war); if (f) return { f, co }; }
+  return null;
+}
+function vtZapiszWynik(f, x, stats, wyniki, kiedy) {
+  const s = stats || {}, bylo = (x.wykrycia || 0) + (x.podejrz || 0);
+  const nazwy = Object.entries(wyniki || {}).filter(([, r]) => r && (r.category === "malicious" || r.category === "suspicious")).map(([sil, r]) => `${sil}: ${r.result || r.category}`);
+  Object.assign(x, { stan: "gotowy", wykrycia: s.malicious || 0, podejrz: s.suspicious || 0, silniki: (s.malicious || 0) + (s.suspicious || 0) + (s.undetected || 0) + (s.harmless || 0),
+    nazwy: nazwy.slice(0, 10), sprawdzono: kiedy || teraz(), kiedy: teraz() });
+  for (const p of ["analiza", "nastepna", "proby", "opis"]) delete x[p];
+  const n = x.wykrycia + x.podejrz;
+  if (n && n !== bylo) log(`🧪 VirusTotal: ${f.gra} (${f.nazwa}) – ${n}/${x.silniki} antywirusów coś wykryło${nazwy.length ? ": " + nazwy.slice(0, 3).join("; ") : ""}. Sprawdź w zakładce „🧪 Podejrzane (VirusTotal)”.`, "uw");
+}
+function vtRaport(f, x, a) {   // odpowiedź GET /files/{sha}
+  if (a && a.last_analysis_date) return vtZapiszWynik(f, x, a.last_analysis_stats, a.last_analysis_results, new Date(a.last_analysis_date * 1000).toISOString());
+  Object.assign(x, { stan: "analiza", analiza: "", proby: (x.proby || 0), nastepna: new Date(Date.now() + VT_CZEKAJ * 2.5).toISOString(), kiedy: teraz() });   // ktoś go właśnie wysłał – wynik jeszcze się liczy
+}
+async function vtKrok({ f, co }) {
+  const x = VT.pliki[f.sha] ||= {};
+  ST.vt.teraz = `${f.gra}: ${co === "wyslij" ? `wysyłam plik do sprawdzenia (${rozm(f.rozmiar)})` : co === "analiza" ? "odbieram wynik" : co === "odnow" ? "proszę o ponowne sprawdzenie" : "sprawdzam odcisk pliku"}`;
+  try {
+    if (co === "sprawdz") {
+      try { vtRaport(f, x, (await vtZapytanie("GET", "/files/" + f.sha)).data?.attributes); }
+      catch (e) { if (e.status !== 404) throw e; Object.assign(x, { stan: f.rozmiar > VT_MAX ? "za_duzy" : "nieznany", kiedy: teraz() }); delete x.opis; }
+    } else if (co === "wyslij") {
+      if (!fs.existsSync(f.sciezka)) { Object.assign(x, { stan: "blad", opis: "brak pliku w kopii", kiedy: teraz() }); return; }
+      let adres = "/files";
+      if (f.rozmiar > VT_MALY) { adres = (await vtZapytanie("GET", "/files/upload_url")).data; if (!/^https:\/\//.test(adres || "") && !process.env.GP_VT_API) throw new Error("VirusTotal nie dał adresu do wysłania"); await spij(VT_ODSTEP); }
+      const blob = fs.openAsBlob ? await fs.openAsBlob(f.sciezka) : new Blob([await fsp.readFile(f.sciezka)]);
+      const fd = new FormData(); fd.append("file", blob, f.nazwa);
+      const d = await vtZapytanie("POST", adres, fd, 3 * 3600e3);
+      Object.assign(x, { stan: "analiza", analiza: d.data?.id || "", proby: 0, nastepna: new Date(Date.now() + VT_CZEKAJ).toISOString(), wyslano: teraz(), kiedy: teraz() });
+      log(`🧪 VirusTotal: wysłano do sprawdzenia ${f.gra} (${f.nazwa}, ${rozm(f.rozmiar)}) – wynik za kilka minut.`);
+    } else if (co === "odnow") {
+      const d = await vtZapytanie("POST", `/files/${f.sha}/analyse`);
+      Object.assign(x, { stan: "analiza", analiza: d.data?.id || "", proby: 0, nastepna: new Date(Date.now() + VT_CZEKAJ).toISOString(), kiedy: teraz() });
+    } else if (co === "analiza") {
+      if (!x.analiza) { const d = await vtZapytanie("GET", "/files/" + f.sha).catch(e => { if (e.status === 404) return null; throw e; }); if (d) vtRaport(f, x, d.data?.attributes); else x.stan = "nieznany"; }
+      else {
+        const a = (await vtZapytanie("GET", "/analyses/" + encodeURIComponent(x.analiza))).data?.attributes || {};
+        if (a.status === "completed") vtZapiszWynik(f, x, a.stats, a.results, a.date ? new Date(a.date * 1000).toISOString() : teraz());
+        else x.nastepna = new Date(Date.now() + VT_CZEKAJ * Math.min((x.proby || 0) + 1, 5)).toISOString();
+      }
+      if (x.stan === "analiza" && ++x.proby >= 15) Object.assign(x, { stan: "blad", opis: "VirusTotal długo nie kończy sprawdzania – spróbuję jutro", kiedy: teraz() });
+    }
+  } catch (e) {
+    if (e.status === 401 || e.status === 403) { ST.vtZlyKlucz = true; log("🧪 VirusTotal: klucz nie działa (" + e.message + ") – wpisz go jeszcze raz w ustawieniach.", "uw"); return; }
+    if (e.status === 429) { const l = vtLicznik(); if (l.ile > VT_DZIENNIE * 0.8) l.ile = VT_DZIENNIE; ST.vtPauza = Date.now() + 5 * 60000; zapiszUst(); return; }   // limit VirusTotal – czekamy
+    if (!e.status) { ST.vtPauza = Date.now() + 5 * 60000; ST.vtBlad = String(e.message || e).slice(0, 120); return; }   // brak internetu itp. – plik bez zmian, próba za 5 min
+    Object.assign(x, { stan: "blad", opis: String(e.message || e).slice(0, 140), kiedy: teraz() });
+  } finally { ST.vt.teraz = ""; }
+}
+function vtOpis(l = vtLicznik()) {
+  const pl = vtPliki(), czeka = new Set(pl.filter(f => vtCzeka(VT.pliki[f.sha])).map(f => f.sha)).size;
+  return `dziś ${l.ile}/${VT_DZIENNIE + 10} zapytań · ${czeka ? "do sprawdzenia: " + czeka + " plików" : "wszystko sprawdzone"}`;
+}
+async function vtPetla() {
+  for (;;) {
+    try {
+      if (!VT_KLUCZ) { ST.vt = { stan: "brak", opis: "brak klucza – wpisz go niżej (wyniki tylko dla Ciebie)" }; await spij(3000); continue; }
+      if (ST.vtZlyKlucz) { ST.vt = { stan: "blad", opis: "klucz nie działa – wpisz go jeszcze raz" }; await spij(3000); continue; }
+      if (!folderKopii()) { ST.vt = { stan: "brak", opis: "najpierw wybierz folder kopii" }; await spij(5000); continue; }
+      const l = vtLicznik();
+      if (l.ile >= VT_DZIENNIE) { ST.vt = { stan: "ok", opis: `dzienny limit wykorzystany (${l.ile}) – dalej o ${vtOdnowa()}` + " · " + vtOpis(l).split(" · ")[1] }; await spij(30000); continue; }
+      if (Date.now() < (ST.vtPauza || 0)) { ST.vt = { stan: "praca", opis: (ST.vtBlad ? "brak połączenia z VirusTotal" : "VirusTotal poprosił o przerwę") + ` – ponowię o ${new Date(ST.vtPauza).toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit" })}` }; await spij(5000); continue; }
+      ST.vtBlad = "";
+      const z = vtNastepne();
+      if (!z) { ST.vt = { stan: "ok", opis: vtOpis(l) }; await spij(20000); continue; }
+      ST.vt = { stan: "praca", opis: vtOpis(l) };
+      await vtKrok(z); zapiszVT();
+      ST.vt.opis = vtOpis();
+      await spij(VT_ODSTEP);
+    } catch (e) { log("🧪 VirusTotal: " + (e.message || e), "uw"); await spij(60000); }
+  }
+}
+// podsumowanie dla jednego spolszczenia (wszystkie jego pliki): najgorszy wynik
+function vtDlaWpisu(k) {
+  if (!VT_KLUCZ && !Object.keys(VT.pliki).length) return null;
+  const v = (ST.kopia.wpisy[k]?.wersje || []).filter(x => !x.brakPlikow).slice(-1)[0];
+  const pl = (v?.pliki || []).filter(f => f.sha256); if (!pl.length) return null;
+  const o = { wykrycia: 0, silniki: 0, nazwy: [], czeka: 0, zaDuzy: 0, blad: 0, sha: pl[0].sha256, plikow: pl.length };
+  for (const f of pl) {
+    const x = VT.pliki[f.sha256];
+    if (vtCzeka(x)) { o.czeka++; continue; }
+    if (x.stan === "za_duzy") { o.zaDuzy++; continue; }
+    if (x.stan === "blad") { o.blad++; o.opis = x.opis; continue; }
+    const n = (x.wykrycia || 0) + (x.podejrz || 0);
+    if (n > o.wykrycia) { o.wykrycia = n; o.sha = f.sha256; }
+    o.silniki = Math.max(o.silniki, x.silniki || 0);
+    o.nazwy.push(...(x.nazwy || []).map(z => pl.length > 1 ? `${path.basename(f.nazwa)} – ${z}` : z));
+  }
+  o.nazwy = o.nazwy.slice(0, 8);
+  o.przejrzane = o.wykrycia > 0 && VT.przejrzane[k] === pl.map(f => f.sha256).sort().join(",");
+  return o;
+}
+function vtPodejrzane() { let n = 0; for (const k of new Set(ST.lista.map(p => p.klucz))) { const o = vtDlaWpisu(k); if (o && o.wykrycia && !o.przejrzane) n++; } return n; }   // tak samo jak lista w zakładce
+
 // ---------- wyniki na stronę: skan-pc.json w repozytorium spolszczenia-skaner ----------
 async function gh(metoda, sciezka, body) {
   const r = await fetch(`https://api.github.com/repos/${REPO}${sciezka ? "/" + sciezka : ""}`, {   // bez „/” na końcu – inaczej GitHub odpowiada 404
@@ -634,18 +775,19 @@ function wpisDoOkna(p) {
   return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
     blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
     werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
-    plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "" };
+    plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "",
+    vt: s === "kopia" || s === "czeka" ? vtDlaWpisu(p.klucz) : null };
 }
 function podsumowanie() {
   const ile = {}; let wKopii = 0, zagrozenia = 0, uwagi = 0;
   for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && w.url === p.link) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
   for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) wKopii += (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
-  return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi };
+  return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi, vtPodejrzane: vtPodejrzane(), vtWykrycia: new Set(ST.lista.filter(p => vtDlaWpisu(p.klucz)?.wykrycia > 0).map(p => p.klucz)).size };
 }
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
-    clam: ST.clam, defender: ST.defender, github: ST.github, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
+    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
@@ -678,9 +820,11 @@ const serwer = http.createServer(async (q, r) => {
         const kat = u.searchParams.get("kat") || "", fraza = (u.searchParams.get("q") || "").toLowerCase();
         let l = ST.lista.map(wpisDoOkna);
         if (kat === "uwagi") l = l.filter(x => x.werdykt === "🔴" || x.werdykt === "🟡");
+        else if (kat === "vt") l = l.filter(x => x.vt && x.vt.wykrycia > 0);
         else if (kat) l = l.filter(x => x.stan === kat);
         if (fraza) l = l.filter(x => (x.gra + " " + x.autor).toLowerCase().includes(fraza));
-        l.sort((x, y) => (x.werdykt === "🔴" ? -1 : 0) - (y.werdykt === "🔴" ? -1 : 0) || x.gra.localeCompare(y.gra, "pl"));
+        if (kat === "vt") l.sort((x, y) => (x.vt.przejrzane ? 1 : 0) - (y.vt.przejrzane ? 1 : 0) || y.vt.wykrycia - x.vt.wykrycia || x.gra.localeCompare(y.gra, "pl"));   // nieprzejrzane i najwięcej wykryć na górze
+        else l.sort((x, y) => (x.werdykt === "🔴" ? -1 : 0) - (y.werdykt === "🔴" ? -1 : 0) || x.gra.localeCompare(y.gra, "pl"));
         return odp(r, 200, { ile: l.length, wpisy: l.slice(0, 400) });
       }
       case "start": praca(); return odp(r, 200, { ok: true });
@@ -707,6 +851,21 @@ const serwer = http.createServer(async (q, r) => {
         KLUCZ = k; if (!(await sprawdzKlucz())) { const o = ST.github.opis; KLUCZ = ""; throw new Error(o); }
         UST.klucz = dpapi("chron", k); zapiszUst(); log("Klucz GitHub zapisany (zaszyfrowany kontem Windows).", "ok"); wyslijWyniki();
         return odp(r, 200, { ok: true });
+      }
+      case "vtklucz": {                                  // (1.3.0) klucz VirusTotal – sprawdzony jednym zapytaniem, zapisany zaszyfrowany kontem Windows
+        const k = String(B.klucz || "").trim();
+        if (!/^[a-f0-9]{64}$/i.test(k)) throw new Error("to nie wygląda na klucz VirusTotal (64 znaki: cyfry i litery a–f)");
+        const stary = VT_KLUCZ; VT_KLUCZ = k;
+        try { await vtZapytanie("GET", "/files/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"); }   // plik testowy EICAR – VirusTotal zawsze go zna
+        catch (e) { if (e.status !== 404) { VT_KLUCZ = stary; throw new Error(e.status === 401 || e.status === 403 ? "VirusTotal nie przyjął klucza – skopiuj go jeszcze raz" : e.message); } }
+        UST.vtKlucz = dpapi("chron", k); zapiszUst(); ST.vtZlyKlucz = false; ST.vtPauza = 0;
+        log("🧪 Klucz VirusTotal zapisany (zaszyfrowany kontem Windows). Sprawdzanie kopii rusza w tle – wyniki tylko na tym komputerze.", "ok");
+        return odp(r, 200, { ok: true });
+      }
+      case "vt-ok": case "vt-cofnij": {                  // „✔ Sprawdziłem” – plik z wykryciem przejrzany ręcznie (wraca, gdy autor podmieni plik)
+        const v = (ST.kopia.wpisy[B.klucz]?.wersje || []).filter(x => !x.brakPlikow).slice(-1)[0]; if (!v) throw new Error("brak w kopii");
+        if (a === "vt-ok") VT.przejrzane[B.klucz] = (v.pliki || []).map(f => f.sha256).filter(Boolean).sort().join(","); else delete VT.przejrzane[B.klucz];
+        zapiszVT(); return odp(r, 200, { ok: true });
       }
       case "otworz": {
         const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
@@ -798,6 +957,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
     przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
   ]);
   log("Program gotowy." + (folderKopii() ? " Kliknij „Start”, żeby pobierać." : " Wybierz folder kopii."), "ok");
+  vtPetla();                                                   // (1.3.0) VirusTotal w tle – tylko gdy jest klucz
   wyslijArchiwum().catch(() => {});
 });
 serwer.on("error", e => {
