@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.0 (11.12.2026)";
+const WERSJA = "1.3.1 (11.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -518,6 +518,7 @@ const VT_API = process.env.GP_VT_API || "https://www.virustotal.com/api/v3";
 const VT_ODSTEP = +process.env.GP_VT_ODSTEP || 15500;          // 4 zapytania na minutę (z zapasem)
 const VT_DZIENNIE = +process.env.GP_VT_DZIENNIE || 490;          // 500 na dobę – 10 zostaje w zapasie (np. na sprawdzenie klucza)
 const VT_CZEKAJ = +process.env.GP_VT_CZEKAJ || 120000;         // odbiór wyniku po wysłaniu: pierwsza próba po 2 min, potem coraz rzadziej
+const VT_PROG = +process.env.GP_VT_PROG || 3;               // (1.3.1) „Podejrzane” dopiero od 3 antywirusów – 1–2 wykrycia przy łatkach to prawie zawsze fałszywy alarm (decyzja właściciela 11.12)
 const VT_MALY = 32 * MB, VT_MAX = 650 * MB, VT_ODNOW = 30 * 864e5;
 const VT = czytajJson(PLIK_VT, { pliki: {}, przejrzane: {} }); VT.pliki ||= {}; VT.przejrzane ||= {};
 let VT_KLUCZ = ""; try { if (UST.vtKlucz) VT_KLUCZ = dpapi("odkryj", UST.vtKlucz); } catch { VT_KLUCZ = ""; }
@@ -562,7 +563,7 @@ function vtZapiszWynik(f, x, stats, wyniki, kiedy) {
     nazwy: nazwy.slice(0, 10), sprawdzono: kiedy || teraz(), kiedy: teraz() });
   for (const p of ["analiza", "nastepna", "proby", "opis"]) delete x[p];
   const n = x.wykrycia + x.podejrz;
-  if (n && n !== bylo) log(`🧪 VirusTotal: ${f.gra} (${f.nazwa}) – ${n}/${x.silniki} antywirusów coś wykryło${nazwy.length ? ": " + nazwy.slice(0, 3).join("; ") : ""}. Sprawdź w zakładce „🧪 Podejrzane (VirusTotal)”.`, "uw");
+  if (n >= VT_PROG && n !== bylo) log(`🧪 VirusTotal: ${f.gra} (${f.nazwa}) – ${n}/${x.silniki} antywirusów coś wykryło${nazwy.length ? ": " + nazwy.slice(0, 3).join("; ") : ""}. Sprawdź w zakładce „🧪 Podejrzane (VirusTotal)”.`, "uw");
 }
 function vtRaport(f, x, a) {   // odpowiedź GET /files/{sha}
   if (a && a.last_analysis_date) return vtZapiszWynik(f, x, a.last_analysis_stats, a.last_analysis_results, new Date(a.last_analysis_date * 1000).toISOString());
@@ -643,10 +644,11 @@ function vtDlaWpisu(k) {
     o.nazwy.push(...(x.nazwy || []).map(z => pl.length > 1 ? `${path.basename(f.nazwa)} – ${z}` : z));
   }
   o.nazwy = o.nazwy.slice(0, 8);
-  o.przejrzane = o.wykrycia > 0 && VT.przejrzane[k] === pl.map(f => f.sha256).sort().join(",");
+  o.podejrzany = o.wykrycia >= VT_PROG;
+  o.przejrzane = o.podejrzany && VT.przejrzane[k] === pl.map(f => f.sha256).sort().join(",");
   return o;
 }
-function vtPodejrzane() { let n = 0; for (const k of new Set(ST.lista.map(p => p.klucz))) { const o = vtDlaWpisu(k); if (o && o.wykrycia && !o.przejrzane) n++; } return n; }   // tak samo jak lista w zakładce
+function vtPodejrzane() { let n = 0; for (const k of new Set(ST.lista.map(p => p.klucz))) { const o = vtDlaWpisu(k); if (o && o.podejrzany && !o.przejrzane) n++; } return n; }   // tak samo jak lista w zakładce
 
 // ---------- wyniki na stronę: skan-pc.json w repozytorium spolszczenia-skaner ----------
 async function gh(metoda, sciezka, body) {
@@ -782,7 +784,7 @@ function podsumowanie() {
   const ile = {}; let wKopii = 0, zagrozenia = 0, uwagi = 0;
   for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && w.url === p.link) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
   for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) wKopii += (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
-  return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi, vtPodejrzane: vtPodejrzane(), vtWykrycia: new Set(ST.lista.filter(p => vtDlaWpisu(p.klucz)?.wykrycia > 0).map(p => p.klucz)).size };
+  return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi, vtPodejrzane: vtPodejrzane(), vtWykrycia: new Set(ST.lista.filter(p => vtDlaWpisu(p.klucz)?.podejrzany).map(p => p.klucz)).size };
 }
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
@@ -820,7 +822,7 @@ const serwer = http.createServer(async (q, r) => {
         const kat = u.searchParams.get("kat") || "", fraza = (u.searchParams.get("q") || "").toLowerCase();
         let l = ST.lista.map(wpisDoOkna);
         if (kat === "uwagi") l = l.filter(x => x.werdykt === "🔴" || x.werdykt === "🟡");
-        else if (kat === "vt") l = l.filter(x => x.vt && x.vt.wykrycia > 0);
+        else if (kat === "vt") l = l.filter(x => x.vt && x.vt.podejrzany);
         else if (kat) l = l.filter(x => x.stan === kat);
         if (fraza) l = l.filter(x => (x.gra + " " + x.autor).toLowerCase().includes(fraza));
         if (kat === "vt") l.sort((x, y) => (x.vt.przejrzane ? 1 : 0) - (y.vt.przejrzane ? 1 : 0) || y.vt.wykrycia - x.vt.wykrycia || x.gra.localeCompare(y.gra, "pl"));   // nieprzejrzane i najwięcej wykryć na górze

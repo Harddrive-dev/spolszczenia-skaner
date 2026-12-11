@@ -30,8 +30,9 @@ VIRUSTOTAL (TYLKO DLA CIEBIE, OD WERSJI 1.3.0)
 - Program sam, w tle, sprawdza każdy plik z kopii w VirusTotal (ok. 70 antywirusów):
   najpierw pyta tylko o odcisk pliku, a pliki, których VirusTotal nie zna, wysyła do sprawdzenia (do 650 MB).
 - Darmowy limit: 4 zapytania na minutę i 500 na dobę – program się w nim mieści sam (ok. 1100 plików = ok. 3 dni).
-- Pliki, w których choć jeden antywirus coś znalazł: zakładka „🧪 Podejrzane (VirusTotal)” → sprawdź ręcznie
-  („otwórz w VirusTotal”) → „✔ Sprawdziłem”.
+- Pliki, w których co najmniej 3 antywirusy coś znalazły: zakładka „🧪 Podejrzane (VirusTotal)” → sprawdź ręcznie
+  („otwórz w VirusTotal”) → „✔ Sprawdziłem”. 1–2 wykrycia (zwykle fałszywy alarm)
+  widać tylko szarą liczbą w kolumnie VirusTotal.
 - Wyniki VirusTotal zostają TYLKO na tym komputerze (plik virustotal.json) – nie idą na stronę.
 
 KOPIA NA DYSK ZEWNĘTRZNY (OFFLINE)
