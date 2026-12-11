@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-09T23:21:14.363Z",
+ "zrobiono": "2026-12-11T08:59:48.572Z",
  "program": "1.2.7 (5.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -13066,34 +13066,6 @@
       {
        "nazwa": "TheMortuaryAssistant_V1.0_Vetix.zip",
        "rozmiar": 87917778
-      }
-     ]
-    }
-   ]
-  },
-  "vet:the-seven-deadly-sins-origin": {
-   "gra": "The Seven Deadly Sins: Origin",
-   "autor": "Misstgun",
-   "wersje": [
-    {
-     "wersja": "1.8",
-     "data": "2026-12-03",
-     "werdykt": "🟢",
-     "pliki": [
-      {
-       "nazwa": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.8_MisstGun.rar",
-       "rozmiar": 3788216
-      }
-     ]
-    },
-    {
-     "wersja": "1.9",
-     "data": "2026-12-09",
-     "werdykt": "🟢",
-     "pliki": [
-      {
-       "nazwa": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.rar",
-       "rozmiar": 5428429
       }
      ]
     }
