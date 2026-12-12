@@ -28879,6 +28879,31 @@
    "rozmiar": 108401,
    "sha256": "7333560bea37d4100b40931a0a20af6bed603856fe1106e253f1b715d7f48297",
    "werdykt": "🟢"
+  },
+  "bz:exodus_demo": {
+   "gra": "Exodus - Demo",
+   "autor": "kofii12345",
+   "wersja": "2026-12-11 11:54:46",
+   "url": "https://www.mediafire.com/file/tq184jpblmzm3p9/EXODUS-Demo.zip/file",
+   "sprawdzono": "2026-12-12T01:10:45.974Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "EXODUS-Demo.zip",
+   "rozmiar": 2028558,
+   "sha256": "6b4e64f18a6d667dd1f5b8756f6e001aacefacdeabac77bad53e640545b05cfa",
+   "werdykt": "🟢"
   }
  }
 }
