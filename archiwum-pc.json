@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-12T01:10:50.694Z",
+ "zrobiono": "2026-12-12T01:20:00.219Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -20231,6 +20231,176 @@
       {
        "nazwa": "EXODUS-Demo.zip",
        "rozmiar": 2028558
+      }
+     ]
+    }
+   ]
+  },
+  "u:f3790099cb55": {
+   "gra": "Final Fantasy VIII [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "ff8plpc_www_balamb_pl.rar",
+       "rozmiar": 32451666
+      }
+     ]
+    }
+   ]
+  },
+  "u:80fcf1b0f5fe": {
+   "gra": "Final Fantasy IX [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFIXPL_Steam_v1.0_balamb.7z",
+       "rozmiar": 25986951
+      }
+     ]
+    }
+   ]
+  },
+  "u:dd16f0c91ae8": {
+   "gra": "Final Fantasy X [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0.5",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFXPL_Remaster_Steam_v1.0.5_balamb.7z",
+       "rozmiar": 19089696
+      }
+     ]
+    }
+   ]
+  },
+  "u:ca1bba6b6031": {
+   "gra": "Final Fantasy XIII [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0.3",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFXIIIPL_Steam_v1.0.3_balamb.7z",
+       "rozmiar": 31684454
+      }
+     ]
+    }
+   ]
+  },
+  "u:f2ab4483da54": {
+   "gra": "Final Fantasy XIII-2 [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0.1",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFXIII-2PL_Steam_v1.0.1_balamb.7z",
+       "rozmiar": 13088574
+      }
+     ]
+    }
+   ]
+  },
+  "u:3c75ea744403": {
+   "gra": "Final Fantasy XV [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.2.0",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFXVPL_Steam_v1.2.0_balamb.7z",
+       "rozmiar": 38512280
+      }
+     ]
+    }
+   ]
+  },
+  "u:671e5a8686de": {
+   "gra": "Crisis Core: Final Fantasy VII Reunion [PC]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.01",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "CrisisCoreFFVIIReunionPL_Steam_v1.01_balamb.7z",
+       "rozmiar": 154130180
+      }
+     ]
+    }
+   ]
+  },
+  "u:2ecd5749decc": {
+   "gra": "Final Fantasy VII Remake Intergrade [PC]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0.8",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFVIIRemakePL_Steam_EGS_v1.0.8_balamb.7z",
+       "rozmiar": 290837276
+      }
+     ]
+    }
+   ]
+  },
+  "u:e6f86c13070c": {
+   "gra": "The Sun Origin [Android]",
+   "autor": "Gawron0",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie_TheSun_instalator.zip",
+       "rozmiar": 641971784
+      }
+     ]
+    }
+   ]
+  },
+  "u:c1c80c5c218b": {
+   "gra": "Final Fantasy VIII Remastered [PC]",
+   "autor": "Ogród Balamb",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFVIIIRPL_Steam_v1.0_balamb.7z",
+       "rozmiar": 42158173
       }
      ]
     }
