@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-12T01:20:00.219Z",
+ "zrobiono": "2026-12-12T01:21:52.002Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12723,6 +12723,17 @@
        "rozmiar": 26097938
       }
      ]
+    },
+    {
+     "wersja": "1.9",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "RSDragonwilds_V1.9_Vetix.zip",
+       "rozmiar": 27814365
+      }
+     ]
     }
    ]
   },
@@ -20401,6 +20412,27 @@
       {
        "nazwa": "FFVIIIRPL_Steam_v1.0_balamb.7z",
        "rozmiar": 42158173
+      }
+     ]
+    }
+   ]
+  },
+  "bz:professor_layton_and_the_new_world_of_steam": {
+   "gra": "Professor Layton and the New World of Steam",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-11 13:02:27",
+     "data": "2026-12-12",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-Professor-Layton-NWoS-PC.zip",
+       "rozmiar": 274404917
+      },
+      {
+       "nazwa": "1-Spolszczenie-Professor-Layton-NWoS-Switch.zip",
+       "rozmiar": 146894502
       }
      ]
     }
