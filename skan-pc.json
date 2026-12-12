@@ -28904,6 +28904,263 @@
    "rozmiar": 2028558,
    "sha256": "6b4e64f18a6d667dd1f5b8756f6e001aacefacdeabac77bad53e640545b05cfa",
    "werdykt": "🟢"
+  },
+  "u:f3790099cb55": {
+   "gra": "Final Fantasy VIII [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0",
+   "url": "https://balamb.pl/projekty/final-fantasy-viii-pl/",
+   "pobierz": "https://balamb.pl/down/ff8plpc_www_balamb_pl.rar",
+   "sprawdzono": "2026-12-12T01:10:56.542Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "ff8plpc_www_balamb_pl.rar",
+   "rozmiar": 32451666,
+   "sha256": "e44597afeab5a733e630d96ffc11b90638c0f192cf4939207418b8ef3f93f697",
+   "werdykt": "🟢"
+  },
+  "u:80fcf1b0f5fe": {
+   "gra": "Final Fantasy IX [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0",
+   "url": "https://balamb.pl/projekty/final-fantasy-ix-pl/",
+   "pobierz": "https://balamb.pl/down/FFIXPL_Steam_v1.0_balamb.7z",
+   "sprawdzono": "2026-12-12T01:11:31.775Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFIXPL_Steam_v1.0_balamb.7z",
+   "rozmiar": 25986951,
+   "sha256": "2846671eb3f296f7d4808b763f288a7480ef1f0d4ff6acfbf52ae3c260b03eb9",
+   "werdykt": "🟢"
+  },
+  "u:dd16f0c91ae8": {
+   "gra": "Final Fantasy X [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0.5",
+   "url": "https://balamb.pl/projekty/final-fantasy-x-pl/",
+   "pobierz": "https://balamb.pl/down/FFXPL_Remaster_Steam_v1.0.5_balamb.7z",
+   "sprawdzono": "2026-12-12T01:12:06.918Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFXPL_Remaster_Steam_v1.0.5_balamb.7z",
+   "rozmiar": 19089696,
+   "sha256": "c483b13a1351e2b6fce7bfe5cf35eff2af669988cf3838000915ee704f88d987",
+   "werdykt": "🟢"
+  },
+  "u:ca1bba6b6031": {
+   "gra": "Final Fantasy XIII [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0.3",
+   "url": "https://balamb.pl/projekty/final-fantasy-xiii-pl/",
+   "pobierz": "https://balamb.pl/down/FFXIIIPL_Steam_v1.0.3_balamb.7z",
+   "sprawdzono": "2026-12-12T01:12:27.737Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFXIIIPL_Steam_v1.0.3_balamb.7z",
+   "rozmiar": 31684454,
+   "sha256": "1e4207e58662e8017c66a705bb8a0dd5a06719c47a7cffb42322eb84c4d88cb4",
+   "werdykt": "🟢"
+  },
+  "u:f2ab4483da54": {
+   "gra": "Final Fantasy XIII-2 [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0.1",
+   "url": "https://balamb.pl/projekty/final-fantasy-xiii-2-pl/",
+   "pobierz": "https://balamb.pl/down/FFXIII-2PL_Steam_v1.0.1_balamb.7z",
+   "sprawdzono": "2026-12-12T01:12:52.755Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFXIII-2PL_Steam_v1.0.1_balamb.7z",
+   "rozmiar": 13088574,
+   "sha256": "578a6c16f0f28d35c2ccebd2b37d5c778692e49872a94b99285ee0c3c36061ba",
+   "werdykt": "🟢"
+  },
+  "u:3c75ea744403": {
+   "gra": "Final Fantasy XV [PC Steam]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.2.0",
+   "url": "https://balamb.pl/projekty/final-fantasy-xv-pl/",
+   "pobierz": "https://balamb.pl/down/FFXVPL_Steam_v1.2.0_balamb.7z",
+   "sprawdzono": "2026-12-12T01:13:07.222Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFXVPL_Steam_v1.2.0_balamb.7z",
+   "rozmiar": 38512280,
+   "sha256": "00b5b60c7370e320bf3afd431848ee8fff816a1c849ab667ffdbfcd52007f173",
+   "werdykt": "🟢"
+  },
+  "u:671e5a8686de": {
+   "gra": "Crisis Core: Final Fantasy VII Reunion [PC]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.01",
+   "url": "https://balamb.pl/projekty/crisis-core-reunion-pl/",
+   "pobierz": "https://balamb.pl/down/CrisisCoreFFVIIReunionPL_Steam_v1.01_balamb.7z",
+   "sprawdzono": "2026-12-12T01:13:39.220Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "CrisisCoreFFVIIReunionPL_Steam_v1.01_balamb.7z",
+   "rozmiar": 154130180,
+   "sha256": "d08c1df47b9af2d8acf122bb758d81aa3770cad37ed089756282038213cf9fac",
+   "werdykt": "🟢"
+  },
+  "u:2ecd5749decc": {
+   "gra": "Final Fantasy VII Remake Intergrade [PC]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0.8",
+   "url": "https://balamb.pl/projekty/final-fantasy-vii-remake-pl/",
+   "pobierz": "https://balamb.pl/down/FFVIIRemakePL_Steam_EGS_v1.0.8_balamb.7z",
+   "sprawdzono": "2026-12-12T01:14:39.782Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFVIIRemakePL_Steam_EGS_v1.0.8_balamb.7z",
+   "rozmiar": 290837276,
+   "sha256": "b7bd8ec33bd640b0af93809883b848ba4e47d56ffe103fb049649a8e06ab208c",
+   "werdykt": "🟢"
+  },
+  "u:e6f86c13070c": {
+   "gra": "The Sun Origin [Android]",
+   "autor": "Gawron0",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5058",
+   "sprawdzono": "2026-12-12T01:16:42.567Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_TheSun_instalator.zip",
+   "rozmiar": 641971784,
+   "sha256": "b53ce32cafaa21459a3ab04412b7e98e36898fc14c687b784c340c21ec2d5a64",
+   "werdykt": "🟢"
+  },
+  "u:c1c80c5c218b": {
+   "gra": "Final Fantasy VIII Remastered [PC]",
+   "autor": "Ogród Balamb",
+   "wersja": "1.0",
+   "url": "https://balamb.pl/down/FFVIIIRPL_Steam_v1.0_balamb.7z",
+   "sprawdzono": "2026-12-12T01:19:18.678Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (8) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FFVIIIRPL_Steam_v1.0_balamb.7z",
+   "rozmiar": 42158173,
+   "sha256": "cc322d32ad0d0a92b3386ecfa745b6c7259c1a6183fdaaa71eb556c373480064",
+   "werdykt": "🟢"
   }
  }
 }
