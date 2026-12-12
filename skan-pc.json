@@ -17814,9 +17814,9 @@
   "vet:runescape-dragonwilds": {
    "gra": "RuneScape: Dragonwilds",
    "autor": "Vetix",
-   "wersja": "1.8",
+   "wersja": "1.9",
    "url": "https://mega.nz/folder/7vwGDbKY#rx27U7CPoNoxXWUC3nhMTg",
-   "sprawdzono": "2026-12-03T11:03:34.746Z",
+   "sprawdzono": "2026-12-12T01:20:16.716Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17831,9 +17831,9 @@
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
     ]
    },
-   "plik": "RSDragonwilds_V1.8_Vetix.zip",
-   "rozmiar": 26097938,
-   "sha256": "cdca3ba42ae6495ffe329be3043ea24ff37e3a190392b38ac1f77ef13a2536cb",
+   "plik": "RSDragonwilds_V1.9_Vetix.zip",
+   "rozmiar": 27814365,
+   "sha256": "c4eb30b62fdc8755952dd43e0ca1653c8d1cbf560b793815b67a0174f7999b4a",
    "werdykt": "🟢"
   },
   "vet:scarlet-nexus": {
@@ -29160,6 +29160,43 @@
    "plik": "FFVIIIRPL_Steam_v1.0_balamb.7z",
    "rozmiar": 42158173,
    "sha256": "cc322d32ad0d0a92b3386ecfa745b6c7259c1a6183fdaaa71eb556c373480064",
+   "werdykt": "🟢"
+  },
+  "bz:professor_layton_and_the_new_world_of_steam": {
+   "gra": "Professor Layton and the New World of Steam",
+   "autor": "kofii12345",
+   "wersja": "2026-12-11 13:02:27",
+   "url": "https://www.mediafire.com/folder/0dsukv6arlagr/Professor+Layton+and+the+New+World+of+Steam",
+   "sprawdzono": "2026-12-12T01:20:39.600Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie-Professor-Layton-NWoS-PC.zip, Spolszczenie-Professor-Layton-NWoS-Switch.zip)",
+   "rozmiar": 421299419,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-Professor-Layton-NWoS-PC.zip",
+     "rozmiar": 274404917,
+     "sha256": "60e36ee3f87c2a01eba8ca22dedc4a0617dd3eeb801d80a187a092ee3aa2c79c"
+    },
+    {
+     "nazwa": "Spolszczenie-Professor-Layton-NWoS-Switch.zip",
+     "rozmiar": 146894502,
+     "sha256": "96423cbc96cf4c3ce9a46eee37ecdd33b5316a1b800002fd9361865d04948f47"
+    }
+   ],
    "werdykt": "🟢"
   }
  }
