@@ -375,19 +375,20 @@
   },
   "vet:bloodstained-ritual-of-the-night": {
    "gra": "Bloodstained: Ritual of the Night",
-   "wersja": "1.0",
+   "autor": "Misstgun",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/i3wwWZLQ#s9OBZ8sJT4s2QJPsrZTnyg",
-   "sprawdzono": "2026-11-29T14:16:11.759Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-13T02:38:15.388Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Bloodstained Ritual of the Night spolszczenie V1.0.rar",
-   "rozmiar": 3105419,
-   "sha256": "596fd47fdf3435aff3035f4f211fac96513ca33c23cff9b1e69f3f2da68d8d42",
+   "plik": "Bloodstained_Ritual_of_the_Night_Spolszczenie_V1.1.zip",
+   "rozmiar": 3806125,
+   "sha256": "9c2117bbd7daa2e557738db98129d8b7832de5e94162cd7e08263f6d30b4fc85",
    "pliki": [
     {
-     "nazwa": "Bloodstained Ritual of the Night spolszczenie V1.0.rar",
-     "rozmiar": 3105419,
-     "sha256": "596fd47fdf3435aff3035f4f211fac96513ca33c23cff9b1e69f3f2da68d8d42"
+     "nazwa": "Bloodstained_Ritual_of_the_Night_Spolszczenie_V1.1.zip",
+     "rozmiar": 3806125,
+     "sha256": "9c2117bbd7daa2e557738db98129d8b7832de5e94162cd7e08263f6d30b4fc85"
     }
    ],
    "clam": {
@@ -2259,19 +2260,20 @@
   },
   "vet:momodora-reverie-under-the-moonlight": {
    "gra": "Momodora: Reverie Under The Moonlight",
-   "wersja": "1.0",
+   "autor": "Misstgun",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/jywyGbTT#0PqdfdCtp9cY-NAdJVXQ5w",
-   "sprawdzono": "2026-11-29T15:49:04.552Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-13T02:38:25.934Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie Momodora RUTM.rar",
-   "rozmiar": 11682946,
-   "sha256": "ed1df79e686aa0659e391225e5986f5f2ac9f1d574cc3a66d099034721e64b84",
+   "plik": "Momodora_RUtM_Spolszczenie_V1.1_Misstgun.zip",
+   "rozmiar": 16767982,
+   "sha256": "a1a1accf02247db7f5b6ac7323b3d2301aea178eb115da06e8cfe20bdccbec83",
    "pliki": [
     {
-     "nazwa": "Spolszczenie Momodora RUTM.rar",
-     "rozmiar": 11682946,
-     "sha256": "ed1df79e686aa0659e391225e5986f5f2ac9f1d574cc3a66d099034721e64b84"
+     "nazwa": "Momodora_RUtM_Spolszczenie_V1.1_Misstgun.zip",
+     "rozmiar": 16767982,
+     "sha256": "a1a1accf02247db7f5b6ac7323b3d2301aea178eb115da06e8cfe20bdccbec83"
     }
    ],
    "clam": {
@@ -33919,6 +33921,35 @@
    "czujnik": {
     "znalezione": [],
     "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_lamplighters_league": {
+   "gra": "The Lamplighters League",
+   "autor": "bearded1305",
+   "wersja": "2026-12-12 15:59:49",
+   "url": "https://mega.nz/file/VZIhkIZQ#4dka7lSouIVGMKDa-ivX2s3NUMInHCkplECjGF0X1i0",
+   "sprawdzono": "2026-12-13T02:38:48.432Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "LamplightersLeague_PL_1.0.0.zip",
+   "rozmiar": 220167016,
+   "sha256": "f9c83040e4147a7ceb80ad071bb5016fbe3a608d750e3a920a38b8f492422a13",
+   "pliki": [
+    {
+     "nazwa": "LamplightersLeague_PL_1.0.0.zip",
+     "rozmiar": 220167016,
+     "sha256": "f9c83040e4147a7ceb80ad071bb5016fbe3a608d750e3a920a38b8f492422a13"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
    },
    "werdykt": "🟢"
   }
