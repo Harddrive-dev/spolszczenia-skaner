@@ -29271,6 +29271,29 @@
    "rozmiar": 220167016,
    "sha256": "f9c83040e4147a7ceb80ad071bb5016fbe3a608d750e3a920a38b8f492422a13",
    "werdykt": "🟢"
+  },
+  "u:7e2b1563e0f7": {
+   "gra": "Chrono Trigger [PC]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.1",
+   "url": "https://talesofmaniac.pl/#projekt-chrono-trigger",
+   "sprawdzono": "2026-12-13T10:56:25.770Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Chrono_Trigger_PL_1.1.rar",
+   "rozmiar": 7666905,
+   "sha256": "ba08dfe464bdbb5868d0d226290f05280470a3215ad86b418f223c9a0e8eda71",
+   "werdykt": "🟢"
   }
  }
 }
