@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-12T01:21:52.002Z",
+ "zrobiono": "2026-12-13T10:09:57.735Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -20433,6 +20433,23 @@
       {
        "nazwa": "1-Spolszczenie-Professor-Layton-NWoS-Switch.zip",
        "rozmiar": 146894502
+      }
+     ]
+    }
+   ]
+  },
+  "u:ad31622eaf7a": {
+   "gra": "Dino Crisis [PC]",
+   "autor": "Cuba z RetroFajne",
+   "wersje": [
+    {
+     "wersja": "0.9",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Dino-Crisis-PL-0.9.0-beta1.zip",
+       "rozmiar": 52717363
       }
      ]
     }
