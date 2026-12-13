@@ -29198,6 +29198,29 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:ad31622eaf7a": {
+   "gra": "Dino Crisis [PC]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "0.9",
+   "url": "https://retrofajne.pl/2026/11/21/dino-crisis-ps1-spolszczenie-polska-wersja-beta/",
+   "sprawdzono": "2026-12-13T10:09:09.434Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Dino-Crisis-PL-0.9.0-beta1.zip",
+   "rozmiar": 52717363,
+   "sha256": "f4883de57b9b28e7f2fa9c2f3500636e57b17237125e420a8411f50a5b5ef0d3",
+   "werdykt": "🟢"
   }
  }
 }
