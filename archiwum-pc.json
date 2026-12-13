@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-13T10:58:04.421Z",
+ "zrobiono": "2026-12-13T11:02:04.236Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -20557,6 +20557,23 @@
       {
        "nazwa": "WoWPoPolsku-2.0.zip",
        "rozmiar": 39725391
+      }
+     ]
+    }
+   ]
+  },
+  "bz:batman_arkham_shadow": {
+   "gra": "Batman: Arkham Shadow",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-08 09:24:39",
+     "data": "2026-12-13",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "Batman Arkham Shadows.zip",
+       "rozmiar": 5019674669
       }
      ]
     }
