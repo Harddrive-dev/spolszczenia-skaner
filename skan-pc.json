@@ -29340,6 +29340,30 @@
    "rozmiar": 39725391,
    "sha256": "83a1f8d1b5844dc8f375adbbf7b9d39b3909aa05dc5c0ab85a3bbb209f27f53b",
    "werdykt": "🟢"
+  },
+  "bz:batman_arkham_shadow": {
+   "gra": "Batman: Arkham Shadow",
+   "autor": "kofii12345",
+   "wersja": "2026-12-08 09:24:39",
+   "url": "https://mega.nz/folder/Dd1xRQjB#EEYZ7WAUuVfFHuqIobJcgQ",
+   "sprawdzono": "2026-12-13T11:00:12.476Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "błąd",
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender – plik w środku: Batman Arkham Shadows\\duplicateassetisolation_assets_all.bundle"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Batman Arkham Shadows.zip",
+   "rozmiar": 5019674669,
+   "sha256": "386423643fb7add0a7a1223d1c362440f01cec96e583ec3aca32a6d3f39574df",
+   "werdykt": "🟡"
   }
  }
 }
