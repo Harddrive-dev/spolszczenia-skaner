@@ -29317,6 +29317,29 @@
    "rozmiar": 7593272,
    "sha256": "b7689d9a31841d3529351419795c97ee8fa3a810712d41be1fc3e7a54a40915a",
    "werdykt": "🟢"
+  },
+  "u:925b20918ddb": {
+   "gra": "World of Warcraft Retail [PC]",
+   "autor": "WoWPoPolsku",
+   "wersja": "2.0.7",
+   "url": "https://www.curseforge.com/wow/addons/wowpopolsku-2-0",
+   "sprawdzono": "2026-12-13T10:57:44.748Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "WoWPoPolsku-2.0.zip",
+   "rozmiar": 39725391,
+   "sha256": "83a1f8d1b5844dc8f375adbbf7b9d39b3909aa05dc5c0ab85a3bbb209f27f53b",
+   "werdykt": "🟢"
   }
  }
 }
