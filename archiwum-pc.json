@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-13T10:09:57.735Z",
+ "zrobiono": "2026-12-13T10:11:11.072Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -11139,6 +11139,17 @@
        "rozmiar": 3105419
       }
      ]
+    },
+    {
+     "wersja": "1.1",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Bloodstained_Ritual_of_the_Night_Spolszczenie_V1.1.zip",
+       "rozmiar": 3806125
+      }
+     ]
     }
    ]
   },
@@ -12365,6 +12376,17 @@
       {
        "nazwa": "Spolszczenie Momodora RUTM.rar",
        "rozmiar": 11682946
+      }
+     ]
+    },
+    {
+     "wersja": "1.1",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Momodora_RUtM_Spolszczenie_V1.1_Misstgun.zip",
+       "rozmiar": 16767982
       }
      ]
     }
@@ -20450,6 +20472,40 @@
       {
        "nazwa": "Dino-Crisis-PL-0.9.0-beta1.zip",
        "rozmiar": 52717363
+      }
+     ]
+    }
+   ]
+  },
+  "bz:windblown": {
+   "gra": "Windblown",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-13 08:14:23",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Windblown_PL_0.99.1.zip",
+       "rozmiar": 18555918
+      }
+     ]
+    }
+   ]
+  },
+  "bz:the_lamplighters_league": {
+   "gra": "The Lamplighters League",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-12 15:59:49",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "LamplightersLeague_PL_1.0.0.zip",
+       "rozmiar": 220167016
       }
      ]
     }
