@@ -29294,6 +29294,29 @@
    "rozmiar": 7666905,
    "sha256": "ba08dfe464bdbb5868d0d226290f05280470a3215ad86b418f223c9a0e8eda71",
    "werdykt": "🟢"
+  },
+  "u:f10a9b541002": {
+   "gra": "World of Warcraft: Forever [PC]",
+   "autor": "WoWPoPolsku",
+   "wersja": "0.8.0",
+   "url": "https://www.curseforge.com/wow/addons/forever-wowpopolsku-2-0",
+   "sprawdzono": "2026-12-13T10:57:23.933Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "WoWPoPolskuForever-0.9.6-plPL.zip",
+   "rozmiar": 7593272,
+   "sha256": "b7689d9a31841d3529351419795c97ee8fa3a810712d41be1fc3e7a54a40915a",
+   "werdykt": "🟢"
   }
  }
 }
