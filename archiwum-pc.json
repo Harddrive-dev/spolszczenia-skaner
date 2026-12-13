@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-13T20:06:08.001Z",
+ "zrobiono": "2026-12-13T20:11:21.941Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12076,6 +12076,21 @@
        "rozmiar": 86933159
       }
      ]
+    },
+    {
+     "wersja": "1.3",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "KingdomTwoCrowns_V1.3_Vetix_do_podmiany.zip",
+       "rozmiar": 25655297
+      },
+      {
+       "nazwa": "KingdomTwoCrowns_V1.3_Vetix_instalator.zip",
+       "rozmiar": 86932359
+      }
+     ]
     }
    ]
   },
@@ -12754,6 +12769,17 @@
       {
        "nazwa": "RSDragonwilds_V1.9_Vetix.zip",
        "rozmiar": 27814365
+      }
+     ]
+    },
+    {
+     "wersja": "1.9.1",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "RSDragonwilds_V1.9.1_Vetix.zip",
+       "rozmiar": 19452276
       }
      ]
     }
@@ -19046,6 +19072,65 @@
        "rozmiar": 55399750
       }
      ]
+    },
+    {
+     "wersja": "1.1",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FINALFANTASY II PixelRemaster_V1.1_Vetix_PODMIANA_kolekcja.zip",
+       "rozmiar": 17524346
+      },
+      {
+       "nazwa": "FINALFANTASY II PixelRemaster_V1.1_Vetix_PODMIANA_osobna_gra.zip",
+       "rozmiar": 17525255
+      },
+      {
+       "nazwa": "FINALFANTASY III PixelRemaster_V1.1_Vetix_PODMIANA.zip",
+       "rozmiar": 17712024
+      },
+      {
+       "nazwa": "FINALFANTASY IV PixelRemaster_V1.1_Vetix_PODMIANA.zip",
+       "rozmiar": 18313175
+      },
+      {
+       "nazwa": "FINALFANTASY V PixelRemaster_V1.1_Vetix_PODMIANA.zip",
+       "rozmiar": 19360296
+      },
+      {
+       "nazwa": "FINALFANTASY I PixelRemaster_V1.1_Vetix_PODMIANA.zip",
+       "rozmiar": 19827676
+      },
+      {
+       "nazwa": "FINALFANTASY VI PixelRemaster_V1.1_Vetix_PODMIANA.zip",
+       "rozmiar": 19991931
+      },
+      {
+       "nazwa": "FINALFANTASY I PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26027467
+      },
+      {
+       "nazwa": "FINALFANTASY II PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26067048
+      },
+      {
+       "nazwa": "FINALFANTASY III PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26076687
+      },
+      {
+       "nazwa": "FINALFANTASY IV PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26130265
+      },
+      {
+       "nazwa": "FINALFANTASY V PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26174633
+      },
+      {
+       "nazwa": "FINALFANTASY VI PixelRemaster_V1.1_Vetix_INSTALATOR.zip",
+       "rozmiar": 26249373
+      }
+     ]
     }
    ]
   },
@@ -20468,6 +20553,21 @@
        "rozmiar": 146894502
       }
      ]
+    },
+    {
+     "wersja": "2026-12-13 13:17:03",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-Professor-Layton-NWoS-PC.zip",
+       "rozmiar": 274392530
+      },
+      {
+       "nazwa": "1-Spolszczenie-Professor-Layton-NWoS-Switch.zip",
+       "rozmiar": 146899854
+      }
+     ]
     }
    ]
   },
@@ -20755,6 +20855,23 @@
       {
        "nazwa": "retrofajne_re2_n64_pl_1.3.2_beta.zip",
        "rozmiar": 1360353
+      }
+     ]
+    }
+   ]
+  },
+  "vet:digseum": {
+   "gra": "Digseum",
+   "autor": "Misstgun",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-13",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Digseum_Spolszczenie_V1.0_Misstgun.zip",
+       "rozmiar": 150452
       }
      ]
     }
