@@ -29775,6 +29775,29 @@
    "rozmiar": 76979181,
    "sha256": "683739c585ef79e6c2136b09c337b89589a967414e4444778d072080e526342c",
    "werdykt": "🟢"
+  },
+  "u:9df1cfe0f7a6": {
+   "gra": "Ashes of the Singularity: Escalation [PC]",
+   "autor": "marko22",
+   "wersja": "1.0.0",
+   "url": "https://marko22.pl/ashes-escalation",
+   "sprawdzono": "2026-12-14T18:07:29.718Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Ashes_Escalation_PL_Setup.exe",
+   "rozmiar": 10798592,
+   "sha256": "5e944e75f22f211d9979e7d0a4b8631093b2a1bd5c4ef592ba52bdfa7f0d6690",
+   "werdykt": "🟢"
   }
  }
 }
