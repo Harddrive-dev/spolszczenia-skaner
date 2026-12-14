@@ -29749,6 +29749,32 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:c2aaddc345a2": {
+   "gra": "Path Of Exile 2 [PC]",
+   "autor": "GrandeDios",
+   "wersja": "1.1.0",
+   "url": "https://www.nexusmods.com/pathofexile2/mods/50",
+   "sprawdzono": "2026-12-14T17:57:52.383Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "PoE2_Polish_Fan_Translation_1.1.0.zip",
+   "rozmiar": 76979181,
+   "sha256": "683739c585ef79e6c2136b09c337b89589a967414e4444778d072080e526342c",
+   "werdykt": "🟢"
   }
  }
 }
