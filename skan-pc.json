@@ -29798,6 +29798,33 @@
    "rozmiar": 10798592,
    "sha256": "5e944e75f22f211d9979e7d0a4b8631093b2a1bd5c4ef592ba52bdfa7f0d6690",
    "werdykt": "🟢"
+  },
+  "u:c9bf9e3ae2cf": {
+   "gra": "Tormented Souls [PC]",
+   "autor": "kofii12345",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4765&sid=21fbb134a57cd4275591012ed5818c7e",
+   "sprawdzono": "2026-12-14T19:30:48.166Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "v2.zip",
+   "rozmiar": 3959644,
+   "sha256": "c461a683b9e5551b8ccf572b4552ab2202f85f9c2a88ee4053888a5635c7c5a9",
+   "werdykt": "🟢"
   }
  }
 }
