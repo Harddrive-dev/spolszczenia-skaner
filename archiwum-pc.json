@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-14T17:51:48.690Z",
+ "zrobiono": "2026-12-14T17:55:06.537Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -10472,6 +10472,17 @@
        "rozmiar": 89602831
       }
      ]
+    },
+    {
+     "wersja": "1.4",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Tales_of_Phantasia_NX_Cross_Edition_PL_v1.4_60FPS.zip",
+       "rozmiar": 11904
+      }
+     ]
     }
    ]
   },
@@ -10752,8 +10763,8 @@
    "autor": "FeelTHEVoice",
    "wersje": [
     {
-     "wersja": "6.0",
-     "data": "2026-12-02",
+     "wersja": "1.5",
+     "data": "2026-12-14",
      "werdykt": "🟢",
      "pliki": [
       {
@@ -20883,6 +20894,95 @@
       {
        "nazwa": "Digseum_Spolszczenie_V1.0_Misstgun.zip",
        "rozmiar": 150452
+      }
+     ]
+    }
+   ]
+  },
+  "u:10ea65c5174c": {
+   "gra": "Conker's Bad Fur Day [Nintendo 64]",
+   "autor": "Cuba z RetroFajne",
+   "wersje": [
+    {
+     "wersja": "1.0.5",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Conker-USA-PL-1.0.5.zip",
+       "rozmiar": 1888593
+      }
+     ]
+    }
+   ]
+  },
+  "u:a0f7ebe8ed02": {
+   "gra": "The Pandora Directive [PC]",
+   "autor": "marko22",
+   "wersje": [
+    {
+     "wersja": "0.9.0",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "marko22-Instalator-Pandora-PL-0.9.0-Beta.exe",
+       "rozmiar": 13118464
+      }
+     ]
+    }
+   ]
+  },
+  "u:93d551fe3bac": {
+   "gra": "Sovereign Syndicate [PC]",
+   "autor": "marko22",
+   "wersje": [
+    {
+     "wersja": "1.0.0",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Sovereign_Syndicate_PL_v1.0.0_Setup.exe",
+       "rozmiar": 27527680
+      }
+     ]
+    }
+   ]
+  },
+  "vet:adventure-time-the-secret-of-the-nameless-kingdom": {
+   "gra": "Adventure Time: The Secret of the Nameless Kingdom",
+   "autor": "Misstgun",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Adventure_Time_Nameless_Kingdom_Spolszczenie.zip",
+       "rozmiar": 24731933
+      }
+     ]
+    }
+   ]
+  },
+  "vet:dumpster-gang": {
+   "gra": "Dumpster Gang",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DumpsterGang_V1.0_Vetix+Lisa+Magik4_instalator.zip",
+       "rozmiar": 3382686
+      },
+      {
+       "nazwa": "DumpsterGang_V1.0_Vetix+Lisa+Magik4_do_podmiany.zip",
+       "rozmiar": 3378972
       }
      ]
     }
