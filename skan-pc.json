@@ -28371,9 +28371,9 @@
   "vet:thief-the-dark-project-remastered": {
    "gra": "Thief The Dark Project Remastered",
    "autor": "Vetix",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/TvIyWZaA#E1ZX1VUoF-6tdAbnHpj3Ag",
-   "sprawdzono": "2026-12-13T11:24:21.992Z",
+   "sprawdzono": "2026-12-14T18:11:26.209Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28390,8 +28390,8 @@
     ]
    },
    "plik": "Thief The Dark Project Remastered.zip",
-   "rozmiar": 3263758967,
-   "sha256": "b61a268ddd7509c46c60e92a1663fed65a4f73386d425c5e92e2cc44413795c2",
+   "rozmiar": 3263766963,
+   "sha256": "81e14d796aa9ff72c0d6f413a7c382ec39d8ba8aac5cebf76dacdbafb366c552",
    "werdykt": "🟢"
   },
   "u:1e9bc73ad609": {
