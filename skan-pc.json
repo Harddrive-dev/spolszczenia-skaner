@@ -29371,7 +29371,7 @@
    "autor": "Cuba z RetroFajne",
    "wersja": "1.0",
    "url": "https://retrofajne.pl/spolszczenia/playstation-1/resident-evil-2/",
-   "sprawdzono": "2026-12-13T20:02:17.966Z",
+   "sprawdzono": "2026-12-14T17:51:38.993Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -29383,12 +29383,12 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV"
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
     ]
    },
-   "plik": "Resident Evil 2 PL ver. 1.0.7z",
-   "rozmiar": 5325655,
-   "sha256": "e4a5a341640d72a08a776553c721ef1fa951a5d8f6fb85e1a55bed2236984c22",
+   "plik": "Resident Evil 2 PL ver. 1.1.7z",
+   "rozmiar": 5359729,
+   "sha256": "46dc3d235f9391f36cb2dcbf3490ed63560162fc599850fe5fa419f52efecadb",
    "werdykt": "🟢"
   },
   "u:27c55c228214": {
