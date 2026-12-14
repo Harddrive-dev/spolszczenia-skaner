@@ -29873,6 +29873,33 @@
    "rozmiar": 454731234,
    "sha256": "1556fcf078c24e3deb0e78719dff126ac6d2c77a227d3e99bcc19e5ea1446ae3",
    "werdykt": "🟢"
+  },
+  "u:e9224096b45b": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.97",
+   "url": "https://megawrzuta.pl/us8su9d3",
+   "sprawdzono": "2026-12-14T19:55:50.197Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "ZAGROŻENIE",
+    "nazwa": "Trojan:Win32/Pomal!rfn",
+    "lagodne": false
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (31) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA1_DRE_1.98.rar",
+   "rozmiar": 205600459,
+   "sha256": "f570bc51467df36287a9d71619b46e3336f8324dd3632f9ed0940cf045ed190c",
+   "werdykt": "🔴"
   }
  }
 }
