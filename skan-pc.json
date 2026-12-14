@@ -14572,9 +14572,9 @@
   "u:f404cf7109d8": {
    "gra": "Tales of Phantasia: Narikiri Dungeon X [Sony PSP]",
    "autor": "TalesOfManiac",
-   "wersja": "1.3.6",
+   "wersja": "1.4",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4923",
-   "sprawdzono": "2026-12-03T09:56:53.222Z",
+   "sprawdzono": "2026-12-14T17:51:59.405Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -14585,13 +14585,11 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ]
+    "opis": []
    },
-   "plik": "Tales_of_Phantasia_NX_Cross_PL_v1.3.6.zip",
-   "rozmiar": 89602831,
-   "sha256": "f77f853aef611938eadc3a12d136d7abbbe2b560ce6b4216b936963df9f997d9",
+   "plik": "Tales_of_Phantasia_NX_Cross_Edition_PL_v1.4_60FPS.zip",
+   "rozmiar": 11904,
+   "sha256": "b8155c62a6ac456a6a93e14a227a8202e5cd62294b2dda8fd5ae29b0995bc8c1",
    "werdykt": "🟢"
   },
   "u:2235647db6c6": {
@@ -14977,9 +14975,9 @@
   "u:eac371becc95": {
    "gra": "WUTHERING WAVES [PC]",
    "autor": "FeelTHEVoice",
-   "wersja": "6.0",
+   "wersja": "1.5",
    "url": "https://github.com/feelthevoicepoland-spolszczenia/WUTHERING_WAVES_PL/releases/download/v1.0.0/WUTHERING.WAVES.-.Launcher.6.0.zip",
-   "sprawdzono": "2026-12-03T10:01:46.439Z",
+   "sprawdzono": "2026-12-14T17:52:10.433Z",
    "skaner": "pc-1",
    "zrodlo": "GitHub",
    "clam": {
@@ -29621,6 +29619,135 @@
    "plik": "Digseum_Spolszczenie_V1.0_Misstgun.zip",
    "rozmiar": 150452,
    "sha256": "09e2892824180a27921369797fff096bf4368f2e30ec7ccb27271fba7d55d168",
+   "werdykt": "🟢"
+  },
+  "u:10ea65c5174c": {
+   "gra": "Conker's Bad Fur Day [Nintendo 64]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0.5",
+   "url": "https://retrofajne.pl/spolszczenia/nintendo-64/conkers-bad-fur-day/",
+   "sprawdzono": "2026-12-14T17:53:43.600Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Conker-USA-PL-1.0.5.zip",
+   "rozmiar": 1888593,
+   "sha256": "bb83ec973231b7d9ab85916d18e2beb1ec305c84955bba5cc5dc9b69877ff372",
+   "werdykt": "🟢"
+  },
+  "u:a0f7ebe8ed02": {
+   "gra": "The Pandora Directive [PC]",
+   "autor": "marko22",
+   "wersja": "0.9.0",
+   "url": "https://marko22.pl/pandora",
+   "sprawdzono": "2026-12-14T17:53:51.300Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "marko22-Instalator-Pandora-PL-0.9.0-Beta.exe",
+   "rozmiar": 13118464,
+   "sha256": "f3eea2507a9a23255ae5d7e39c04b295f68a80020e452739c20d892d72cb3f24",
+   "werdykt": "🟢"
+  },
+  "u:93d551fe3bac": {
+   "gra": "Sovereign Syndicate [PC]",
+   "autor": "marko22",
+   "wersja": "1.0.0",
+   "url": "https://marko22.pl/sovereign-syndicate",
+   "sprawdzono": "2026-12-14T17:54:01.911Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Sovereign_Syndicate_PL_v1.0.0_Setup.exe",
+   "rozmiar": 27527680,
+   "sha256": "45a67ab9fbd51d509d781b968d51686bb0d89bfa75b8ed9352f6d12b1215123d",
+   "werdykt": "🟢"
+  },
+  "vet:adventure-time-the-secret-of-the-nameless-kingdom": {
+   "gra": "Adventure Time: The Secret of the Nameless Kingdom",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yvokFKhA#Wp3eSNUo1JoHPCTYzuKg2Q",
+   "sprawdzono": "2026-12-14T17:54:41.955Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Adventure_Time_Nameless_Kingdom_Spolszczenie.zip",
+   "rozmiar": 24731933,
+   "sha256": "d1e55780274cc73771036d3371cf2faec24ebee2b32977c77d3cc7b322ac9256",
+   "werdykt": "🟢"
+  },
+  "vet:dumpster-gang": {
+   "gra": "Dumpster Gang",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/f2R3XZ7I#6C7ee_M4yIXDNneEeii4JA",
+   "sprawdzono": "2026-12-14T17:54:57.635Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (DumpsterGang_V1.0_Vetix+Lisa+Magik4_instalator.zip, DumpsterGang_V1.0_Vetix+Lisa+Magik4_do_podmiany.zip)",
+   "rozmiar": 6761658,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DumpsterGang_V1.0_Vetix+Lisa+Magik4_instalator.zip",
+     "rozmiar": 3382686,
+     "sha256": "2a50eb7d78faab1affa0027a8e27484340be8ad44ebda84ad0d57a932288cfd5"
+    },
+    {
+     "nazwa": "DumpsterGang_V1.0_Vetix+Lisa+Magik4_do_podmiany.zip",
+     "rozmiar": 3378972,
+     "sha256": "adffe885fdf6a231b1e0d993f6ff10c4bb9e5a7f2e09bc2adcff95a8c70c92b3"
+    }
+   ],
    "werdykt": "🟢"
   }
  }
