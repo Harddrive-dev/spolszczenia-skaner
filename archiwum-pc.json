@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-14T17:55:06.537Z",
+ "zrobiono": "2026-12-14T17:59:53.919Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -20983,6 +20983,23 @@
       {
        "nazwa": "DumpsterGang_V1.0_Vetix+Lisa+Magik4_do_podmiany.zip",
        "rozmiar": 3378972
+      }
+     ]
+    }
+   ]
+  },
+  "u:c2aaddc345a2": {
+   "gra": "Path Of Exile 2 [PC]",
+   "autor": "GrandeDios",
+   "wersje": [
+    {
+     "wersja": "1.1.0",
+     "data": "2026-12-14",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "PoE2_Polish_Fan_Translation_1.1.0.zip",
+       "rozmiar": 76979181
       }
      ]
     }
