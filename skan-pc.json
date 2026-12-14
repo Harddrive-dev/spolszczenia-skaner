@@ -29825,6 +29825,29 @@
    "rozmiar": 3959644,
    "sha256": "c461a683b9e5551b8ccf572b4552ab2202f85f9c2a88ee4053888a5635c7c5a9",
    "werdykt": "🟢"
+  },
+  "u:da59d376c90b": {
+   "gra": "Hunger [PC]",
+   "autor": "ZmilfHunter",
+   "wersja": "0.9",
+   "url": "https://www.nexusmods.com/hunger/mods/15",
+   "sprawdzono": "2026-12-14T19:31:55.648Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Hunger Spolszenie PL 15 1 2026-12-05T16-15Z 5qP33W8Wx.zip",
+   "rozmiar": 37624306,
+   "sha256": "9c8d3d0bdefebb6e14759aa81b8d8a707745dfc4c4c03ffb72821dba658e9fd4",
+   "werdykt": "🟢"
   }
  }
 }
