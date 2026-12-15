@@ -1,5 +1,5 @@
 name: Skan plików (antywirus)
-run-name: ${{ (github.event_name == 'schedule' || inputs.nocny) && 'Codzienny skan' || 'Skan ręczny' }}
+run-name: ${{ (github.event_name == 'schedule' || inputs.nocny) && 'Codzienny skan' || inputs.plik && format('Skan wgranego pliku – {0}', inputs.gra) || 'Skan ręczny' }}
 # Próba 29.11.2026: pliki spolszczeń VetSpolszczenia – ClamAV + nasz czujnik skryptów (+ opcjonalnie MalwareBazaar). Pliki NIGDY nie są uruchamiane.
 on:
   schedule:
@@ -26,11 +26,18 @@ on:
       bez:
         description: "Pomiń linki zawierające ten tekst (np. grajpopolsku.pl)"
         default: ""
+      plik:
+        description: "(15.12) Jeden plik z cdn.grypopolsku.pl wgrany przez stronę – uruchamia funkcja „pliki-dev” zaraz po wgraniu"
+        default: ""
+      gra:
+        description: "Nazwa gry do pliku (tylko do opisu)"
+        default: ""
 permissions:
   contents: write               # zapis skan-wyniki.json
   actions: write                # anulowanie pominiętego przebiegu; sprawdzenie, czy dzisiejszy codzienny skan już był
 concurrency:
-  group: skan
+  # (15.12) skan pojedynczego wgranego pliku ma własną kolejkę – nie czeka na długi nocny przebieg i nie wypiera innych z kolejki (zapis wyników i tak łączy)
+  group: ${{ inputs.plik && format('skan-plik-{0}', github.run_id) || 'skan' }}
   cancel-in-progress: false
 jobs:
   straz:
@@ -102,6 +109,8 @@ jobs:
           AUTOR: ${{ inputs.autor }}
           LINK: ${{ inputs.link }}
           BEZ: ${{ inputs.bez }}
+          PLIK: ${{ inputs.plik }}
+          PLIK_GRA: ${{ inputs.gra }}
       - name: Zapisz wyniki
         if: always()
         run: |

@@ -619,12 +619,17 @@ async function main() {
   const zr = (process.env.ZRODLO || "vet").toLowerCase();
   const ZRODLO = zr.startsWith("baz") ? "bz" : zr.startsWith("kat") ? "kat" : "vet";
   const AUTOR = String(process.env.AUTOR || "").trim().toLowerCase();
-  const NAZWA_ZR = ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
+  const NAZWA_ZR = process.env.PLIK ? "Plik wgrany przez stronę" : ZRODLO === "bz" ? "Bazarowe Spolszczenia" : ZRODLO === "kat" ? "Katalog GryPoPolsku.pl" : "VetSpolszczenia";
   let TOM = null; try { TOM = JSON.parse(fs.readFileSync("tom-dane.json", "utf8")).gry || null; } catch { /* brak danych TalesOfManiac */ }
   // (2.12) pliki-zamiast.json: { "<link w katalogu, np. film na YouTube>": "<link do samego pliku>" } – gdy w katalogu musi zostać
   // strona/film, a plik leży gdzie indziej. Ściągamy plik spod drugiego linku, wynik zapisujemy pod linkiem z katalogu (plakietka na stronie).
   let ZAMIAST = {}; try { ZAMIAST = JSON.parse(fs.readFileSync("pliki-zamiast.json", "utf8")) || {}; } catch { /* brak pliku */ }
-  let lista = await zbierzListe(ZRODLO, { TOM, ZAMIAST });
+  // (15.12) PLIK = jeden plik wgrany przez stronę (funkcja „pliki-dev” uruchamia ten przebieg od razu po wgraniu) – bez katalogu;
+  // wersja pusta = tarcza na stronie przyjmuje wynik przy każdym numerze wersji (nocny skan katalogu dopisze potem wersję)
+  const PLIK = String(process.env.PLIK || "").trim();
+  let lista = /^https:\/\/cdn\.grypopolsku\.pl\/\S+$/i.test(PLIK)
+    ? [{ klucz: kluczLinku(PLIK), gra: String(process.env.PLIK_GRA || "").trim() || PLIK.split("/").slice(-2, -1)[0], autor: String(process.env.PLIK_AUTOR || "").trim(), wersja: "", link: PLIK, wymus: true }]
+    : await zbierzListe(ZRODLO, { TOM, ZAMIAST });
   if (AUTOR) lista = lista.filter(p => p.autor.toLowerCase().includes(AUTOR));
   const TYLKO = String(process.env.LINK || "").trim().toLowerCase();               // np. „grajpopolsku.pl” – tylko linki z tym tekstem
   if (TYLKO) lista = lista.filter(p => p.link.toLowerCase().includes(TYLKO));
@@ -634,6 +639,7 @@ async function main() {
   const teraz = Date.now();
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[p.klucz];
+    if (p.wymus) return true;                                                             // plik wgrany przez stronę – zawsze od razu
     if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
     if (p.zamiast && w.pobierz !== p.pobierz) return true;                                // zmieniony link do pliku w pliki-zamiast.json
     if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
