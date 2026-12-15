@@ -29925,6 +29925,32 @@
    "rozmiar": 208495203,
    "sha256": "00e7540324e2f900c1e416132d3af65f4aa4cd596ac47ad4e79a583e83c68936",
    "werdykt": "🟢"
+  },
+  "u:c27f9e9c96a1": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.26",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQC2cRmGlsGNR4R49a9aSzuxATEc5sQ2FoAh6MAKSsTiRMs?e=BhEVpR",
+   "sprawdzono": "2026-12-15T15:05:22.801Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_DRE_1.31_PL.rar",
+   "rozmiar": 454677251,
+   "sha256": "15cc600f82275d0dc854dfb447b9f642aaa16c9930e0837525664e26c62b34ec",
+   "werdykt": "🟢"
   }
  }
 }
