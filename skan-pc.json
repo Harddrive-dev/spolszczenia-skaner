@@ -29900,6 +29900,31 @@
    "rozmiar": 205600459,
    "sha256": "f570bc51467df36287a9d71619b46e3336f8324dd3632f9ed0940cf045ed190c",
    "werdykt": "🔴"
+  },
+  "u:81eab4b5b8cb": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.98",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQBAO1mifeaaTohALx32bBWSAf3rQcov5dpLEx5E5CGCmD0?e=m8pXBc",
+   "sprawdzono": "2026-12-15T15:02:13.839Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (29) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA1_DRE_2.0_PL.rar",
+   "rozmiar": 208495203,
+   "sha256": "00e7540324e2f900c1e416132d3af65f4aa4cd596ac47ad4e79a583e83c68936",
+   "werdykt": "🟢"
   }
  }
 }
