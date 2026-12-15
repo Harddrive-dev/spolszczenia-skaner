@@ -22686,9 +22686,9 @@
   "bz:runescape_dragonwilds": {
    "gra": "RuneScape: Dragonwilds",
    "autor": "kofii12345",
-   "wersja": "2026-09-15 14:38:57",
+   "wersja": "2026-12-15 13:51:48",
    "url": "https://www.mediafire.com/folder/hwsaec2tp0bro/RuneScape+Dragonwilds",
-   "sprawdzono": "2026-12-03T12:44:33.198Z",
+   "sprawdzono": "2026-12-15T15:01:27.690Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -22701,9 +22701,9 @@
     "znalezione": [],
     "opis": []
    },
-   "plik": "v1.zip",
-   "rozmiar": 3733861,
-   "sha256": "0567f082025bfcb6882416c8e80bdb45b58eaadd575639f8514a98b8c5e760b4",
+   "plik": "Paks.zip",
+   "rozmiar": 4046978,
+   "sha256": "d210f214ca96c4db305bfd763429de3c08dc825b5faab1e9467ee97d8261bc6a",
    "werdykt": "🟢"
   },
   "bz:out_and_about": {
