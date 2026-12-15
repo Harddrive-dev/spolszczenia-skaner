@@ -34396,6 +34396,29 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:1374064311b3": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.31",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/gta-2-definitive-retro-edition/GTA2_DRE_1.31_PL.rar",
+   "sprawdzono": "2026-12-15T18:32:57.041Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA2_DRE_1.31_PL.rar",
+   "rozmiar": 454677251,
+   "sha256": "15cc600f82275d0dc854dfb447b9f642aaa16c9930e0837525664e26c62b34ec",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
