@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-15T15:02:43.402Z",
+ "zrobiono": "2026-12-15T15:08:17.958Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21135,6 +21135,23 @@
       {
        "nazwa": "GTA1_DRE_2.0_PL.rar",
        "rozmiar": 208495203
+      }
+     ]
+    }
+   ]
+  },
+  "u:c27f9e9c96a1": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.26",
+     "data": "2026-12-15",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA2_DRE_1.31_PL.rar",
+       "rozmiar": 454677251
       }
      ]
     }
