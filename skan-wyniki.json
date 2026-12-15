@@ -5943,19 +5943,19 @@
   "bz:dressmaker": {
    "gra": "Dressmaker",
    "autor": "pogo_pierrot",
-   "wersja": "2026-11-23 20:04:39",
+   "wersja": "2026-12-15 18:11:45",
    "url": "https://drive.google.com/drive/folders/11S7VsYUfm1DRytySV-_34MI85Lei9JZM?usp=sharing",
-   "sprawdzono": "2026-11-30T15:07:12.999Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-15T22:03:47.705Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
-   "plik": "dressmaker__pc-steam-x64__g-steam-public-b26869276__pl-PL-t1.0.3-r1.zip",
-   "rozmiar": 13662585,
-   "sha256": "69f913b86f53b969acd6d9dea88557826c9cc53f58e1dcbaa9385ca1dd78e33c",
+   "plik": "dressmaker__pc-steam-x64__g-steam-public-b27200779__pl-PL-t1.0.4-r2.zip",
+   "rozmiar": 13586520,
+   "sha256": "4e3ffd18dc8c00907b1a280c44cb56e8d09172c13d0e7697d9e5ef91392fccfd",
    "pliki": [
     {
-     "nazwa": "dressmaker__pc-steam-x64__g-steam-public-b26869276__pl-PL-t1.0.3-r1.zip",
-     "rozmiar": 13662585,
-     "sha256": "69f913b86f53b969acd6d9dea88557826c9cc53f58e1dcbaa9385ca1dd78e33c"
+     "nazwa": "dressmaker__pc-steam-x64__g-steam-public-b27200779__pl-PL-t1.0.4-r2.zip",
+     "rozmiar": 13586520,
+     "sha256": "4e3ffd18dc8c00907b1a280c44cb56e8d09172c13d0e7697d9e5ef91392fccfd"
     }
    ],
    "clam": {
@@ -7179,19 +7179,19 @@
   "bz:fields_of_mistria": {
    "gra": "Fields of Mistria",
    "autor": ".niux",
-   "wersja": "2026-10-14 14:52:50",
-   "url": "https://mega.nz/file/l4lTWIDT#ZvSdsVu_uzLRrRBRdR5q4csN4mOSi5yn1t-ADQK1uqc",
-   "sprawdzono": "2026-11-30T13:41:57.274Z",
-   "skaner": 7,
+   "wersja": "2026-12-15 18:42:10",
+   "url": "https://mega.nz/file/UwVjGRTI#NWV1uRShWZBLJw64KxzdObBmE1v66G7fbed8TBwlQCY",
+   "sprawdzono": "2026-12-15T22:03:29.777Z",
+   "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "Spolszczenie-FieldsOfMistria-v2.76.zip",
-   "rozmiar": 12102356,
-   "sha256": "5260e76f7c0378ae1af7bd8e3955286696f5a90697d8a4703a8b5c770de0a616",
+   "plik": "Spolszczenie-FieldsOfMistria-v2.77.zip",
+   "rozmiar": 11956540,
+   "sha256": "f611f5ab72c53cc31c2cc4140bcdab2204e3938730c2c028ae6b8dbfb4c07b91",
    "pliki": [
     {
-     "nazwa": "Spolszczenie-FieldsOfMistria-v2.76.zip",
-     "rozmiar": 12102356,
-     "sha256": "5260e76f7c0378ae1af7bd8e3955286696f5a90697d8a4703a8b5c770de0a616"
+     "nazwa": "Spolszczenie-FieldsOfMistria-v2.77.zip",
+     "rozmiar": 11956540,
+     "sha256": "f611f5ab72c53cc31c2cc4140bcdab2204e3938730c2c028ae6b8dbfb4c07b91"
     }
    ],
    "clam": {
@@ -9355,19 +9355,19 @@
   "bz:runescape_dragonwilds": {
    "gra": "RuneScape: Dragonwilds",
    "autor": "kofii12345",
-   "wersja": "2026-09-15 14:38:57",
+   "wersja": "2026-12-15 13:51:48",
    "url": "https://www.mediafire.com/folder/hwsaec2tp0bro/RuneScape+Dragonwilds",
-   "sprawdzono": "2026-11-30T15:36:20.757Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-15T22:04:33.644Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v1.zip",
-   "rozmiar": 3733861,
-   "sha256": "0567f082025bfcb6882416c8e80bdb45b58eaadd575639f8514a98b8c5e760b4",
+   "plik": "Paks.zip",
+   "rozmiar": 4046978,
+   "sha256": "d210f214ca96c4db305bfd763429de3c08dc825b5faab1e9467ee97d8261bc6a",
    "pliki": [
     {
-     "nazwa": "v1.zip",
-     "rozmiar": 3733861,
-     "sha256": "0567f082025bfcb6882416c8e80bdb45b58eaadd575639f8514a98b8c5e760b4"
+     "nazwa": "Paks.zip",
+     "rozmiar": 4046978,
+     "sha256": "d210f214ca96c4db305bfd763429de3c08dc825b5faab1e9467ee97d8261bc6a"
     }
    ],
    "clam": {
@@ -34442,10 +34442,11 @@
    "werdykt": "🟢"
   },
   "u:1f98ffbd07d4": {
-   "gra": "gta-2-definitive-retro-edition",
-   "wersja": "",
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.31",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.31_PL.rar",
-   "sprawdzono": "2026-12-15T18:55:55.260Z",
+   "sprawdzono": "2026-12-15T22:05:06.155Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA2_DRE_1.31_PL.rar",
@@ -34464,10 +34465,11 @@
    "werdykt": "🟢"
   },
   "u:1dd42796f3b3": {
-   "gra": "gta-1-definitive-retro-edition-gta-1-london-69-london-61",
-   "wersja": "",
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.0",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.0_PL.rar",
-   "sprawdzono": "2026-12-15T18:55:59.752Z",
+   "sprawdzono": "2026-12-15T22:04:43.583Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA1_DRE_2.0_PL.rar",
@@ -34481,6 +34483,66 @@
     "opis": [
      "zawiera programy .exe/.dll (29) – sprawdza je ClamAV"
     ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:e4c0c8f41d63": {
+   "gra": "Anubis II [Sony PS2]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/ps2-anubis-ii-ps2-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-15T22:04:53.887Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Anubis-II-PS2-spolszczenie-v1.0.zip",
+   "rozmiar": 42425175,
+   "sha256": "576a43ba8b7dfc7f601685daeefdf422fe65979b5c97c6c232664116897f2bfb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:902236f3ff74": {
+   "gra": "Power to the People [PC]",
+   "autor": "marko22",
+   "wersja": "1",
+   "url": "https://marko22.pl/pobieranie",
+   "sprawdzono": "2026-12-15T22:08:46.771Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Pandora_PL_0.9.0-Beta.zip",
+   "rozmiar": 9664815,
+   "sha256": "a9b215db6ac145c379d8209acb4861f93d9c2387dbc90623bb110a4121ec4d73",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:3d704ed0b747": {
+   "gra": "Kronville: Stolen Dreams [PC]",
+   "autor": "$nake",
+   "wersja": "1.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=48740#p48740",
+   "sprawdzono": "2026-12-15T22:09:01.119Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "KRONVILLE SPOLSZCZENIE.zip",
+   "rozmiar": 60678,
+   "sha256": "2e2471fc2ebe2d4eab2bc15b00ff01b68399b74b4bf8e47ee400086ad625ffa2",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
    },
    "werdykt": "🟢"
   }
