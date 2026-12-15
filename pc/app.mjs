@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.1 (11.12.2026)";
+const WERSJA = "1.3.2 (15.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -918,17 +918,17 @@ const serwer = http.createServer(async (q, r) => {
         return odp(r, 200, { ok: true });
       }
       case "wyslij": await wyslijWyniki(); return odp(r, 200, { ok: true });
-      case "odswiez": await wczytajListe(); return odp(r, 200, { ok: true });
+      case "odswiez": await wczytajListe(); if (folderKopii()) { sprawdzPliki(); zapiszKopie(); } return odp(r, 200, { ok: true });   // (1.3.2) „Odśwież listę” widzi też pliki usunięte ręcznie z kopii
       case "koniec": odp(r, 200, { ok: true }); koniec(); return;
       default: return odp(r, 404, { blad: "nieznane polecenie" });
     }
   } catch (e) { odp(r, 400, { blad: String(e.message || e) }); }
 });
-function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po przeniesieniu na inny dysk)
+function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po przeniesieniu na inny dysk albo usunięciu ręcznie – 1.3.2: też przy „Odśwież listę”)
   let brak = 0;
-  for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) {
+  for (const [klucz, k] of Object.entries(ST.kopia.wpisy)) for (const v of k.wersje || []) {
     const jest = (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
-    if (!jest) { v.brakPlikow = true; brak++; } else delete v.brakPlikow;
+    if (!jest) { if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true; brak++; } else delete v.brakPlikow;
   }
   if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
 }
