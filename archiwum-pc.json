@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-15T15:01:33.295Z",
+ "zrobiono": "2026-12-15T15:01:47.860Z",
  "program": "1.3.1 (11.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18365,6 +18365,17 @@
       {
        "nazwa": "QueensDomain_PL_1.2.zip",
        "rozmiar": 220075
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-14 20:35:01",
+     "data": "2026-12-15",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "QueensDomain_PL_1.2.2.zip",
+       "rozmiar": 229809
       }
      ]
     }
