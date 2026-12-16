@@ -19110,9 +19110,9 @@
   "bz:dressmaker": {
    "gra": "Dressmaker",
    "autor": "pogo_pierrot",
-   "wersja": "2026-11-23 20:04:39",
+   "wersja": "2026-12-15 18:11:45",
    "url": "https://drive.google.com/drive/folders/11S7VsYUfm1DRytySV-_34MI85Lei9JZM?usp=sharing",
-   "sprawdzono": "2026-12-03T11:20:12.882Z",
+   "sprawdzono": "2026-12-16T17:46:27.126Z",
    "skaner": "pc-1",
    "zrodlo": "Google Drive (folder)",
    "clam": {
@@ -19129,9 +19129,9 @@
      "zawiera programy .exe/.dll (26) – sprawdza je ClamAV"
     ]
    },
-   "plik": "dressmaker__pc-steam-x64__g-steam-public-b26869276__pl-PL-t1.0.3-r1.zip",
-   "rozmiar": 13662585,
-   "sha256": "69f913b86f53b969acd6d9dea88557826c9cc53f58e1dcbaa9385ca1dd78e33c",
+   "plik": "dressmaker__pc-steam-x64__g-steam-public-b27200779__pl-PL-t1.0.4-r2.zip",
+   "rozmiar": 13586520,
+   "sha256": "4e3ffd18dc8c00907b1a280c44cb56e8d09172c13d0e7697d9e5ef91392fccfd",
    "werdykt": "🟢"
   },
   "bz:order_of_the_sinking_star": {
@@ -26409,9 +26409,9 @@
   "bz:fields_of_mistria": {
    "gra": "Fields of Mistria",
    "autor": ".niux",
-   "wersja": "2026-10-14 14:52:50",
-   "url": "https://mega.nz/file/l4lTWIDT#ZvSdsVu_uzLRrRBRdR5q4csN4mOSi5yn1t-ADQK1uqc",
-   "sprawdzono": "2026-12-03T16:34:12.442Z",
+   "wersja": "2026-12-15 18:42:10",
+   "url": "https://mega.nz/file/UwVjGRTI#NWV1uRShWZBLJw64KxzdObBmE1v66G7fbed8TBwlQCY",
+   "sprawdzono": "2026-12-16T17:46:00.714Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -26428,9 +26428,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-FieldsOfMistria-v2.76.zip",
-   "rozmiar": 12102356,
-   "sha256": "5260e76f7c0378ae1af7bd8e3955286696f5a90697d8a4703a8b5c770de0a616",
+   "plik": "Spolszczenie-FieldsOfMistria-v2.77.zip",
+   "rozmiar": 11956540,
+   "sha256": "f611f5ab72c53cc31c2cc4140bcdab2204e3938730c2c028ae6b8dbfb4c07b91",
    "werdykt": "🟢"
   },
   "bz:haunting_ground": {
@@ -29995,6 +29995,204 @@
    "plik": "Anubis-II-PS2-spolszczenie-v1.0.zip",
    "rozmiar": 42425175,
    "sha256": "576a43ba8b7dfc7f601685daeefdf422fe65979b5c97c6c232664116897f2bfb",
+   "werdykt": "🟢"
+  },
+  "u:82fcd869fb5d": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.32",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.32_PL_Full_r02_2026-12-16.zip",
+   "sprawdzono": "2026-12-16T17:40:39.244Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_DRE_1.32_PL_Full_r02_2026-12-16.zip",
+   "rozmiar": 491322527,
+   "sha256": "6adea116fdc8f1b07a79da22a823e0b61f43ed1edd4ccb5548553ca925a778d6",
+   "werdykt": "🟢"
+  },
+  "u:902236f3ff74": {
+   "gra": "Power to the People [PC]",
+   "autor": "marko22",
+   "wersja": "1",
+   "url": "https://marko22.pl/pobieranie",
+   "sprawdzono": "2026-12-16T17:43:34.963Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Pandora_PL_0.9.0-Beta.zip",
+   "rozmiar": 9664815,
+   "sha256": "a9b215db6ac145c379d8209acb4861f93d9c2387dbc90623bb110a4121ec4d73",
+   "werdykt": "🟢"
+  },
+  "u:3d704ed0b747": {
+   "gra": "Kronville: Stolen Dreams [PC]",
+   "autor": "$nake",
+   "wersja": "1.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=48740#p48740",
+   "sprawdzono": "2026-12-16T17:43:57.694Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "KRONVILLE SPOLSZCZENIE.zip",
+   "rozmiar": 60678,
+   "sha256": "2e2471fc2ebe2d4eab2bc15b00ff01b68399b74b4bf8e47ee400086ad625ffa2",
+   "werdykt": "🟢"
+  },
+  "u:a622bcb9983c": {
+   "gra": "Evoland Legendary Edition [PC]",
+   "autor": "Mario spolszenia",
+   "wersja": "0.99",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5071",
+   "sprawdzono": "2026-12-16T17:44:02.992Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "TlumaczenieBeta_Evoland_PL_v5_0.zip",
+   "rozmiar": 1494846,
+   "sha256": "d650001fce0a89d9bd106749a2971112c1d5b4076513cd47214574888d1e8ff5",
+   "werdykt": "🟢"
+  },
+  "u:215f2a1da7e8": {
+   "gra": "Parasite Eve [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/parasite-eve/",
+   "sprawdzono": "2026-12-16T17:44:15.047Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Parasite-Eve-PL-1.0 - PS1.zip",
+   "rozmiar": 19715100,
+   "sha256": "cf24e36a894bfabf85b19e45078970f71e8e5b3c163ef6d00b68858b89cb51e6",
+   "werdykt": "🟢"
+  },
+  "bz:sanitarium_enhanced": {
+   "gra": "Sanitarium Enhanced",
+   "autor": ".niux",
+   "wersja": "2026-12-16 17:10:00",
+   "url": "https://mega.nz/file/RwURXJaZ#tsGHExOE4hd7CjxloEqlD_QOKvXDuvDU1AzKpwB7-G8",
+   "sprawdzono": "2026-12-16T17:45:32.810Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.90.zip",
+   "rozmiar": 1748548,
+   "sha256": "3fb1e99c89f9d9fee4c00df55ba127d573afc09d35f80a080015a1e7532caa86",
+   "werdykt": "🟢"
+  },
+  "bz:sandcastle": {
+   "gra": "Sandcastle",
+   "autor": "kofii12345",
+   "wersja": "2026-12-16 16:36:42",
+   "url": "https://www.mediafire.com/file/8lkd9fytvhl6moz/Spolszczenie-sandcastle.zip/file",
+   "sprawdzono": "2026-12-16T17:45:43.695Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-sandcastle.zip",
+   "rozmiar": 51526,
+   "sha256": "1d1fee839b7506a1ce390ffa8221af7974b97fbef3a92595efa214355a71e905",
+   "werdykt": "🟢"
+  },
+  "bz:fable_anniversary": {
+   "gra": "Fable Anniversary",
+   "autor": "kofii12345",
+   "wersja": "2026-12-16 12:12:34",
+   "url": "https://www.mediafire.com/folder/hheyjfyf08fkm/Fable+Anniversary",
+   "sprawdzono": "2026-12-16T17:45:49.994Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-Fable-Anniversary.zip",
+   "rozmiar": 1697198,
+   "sha256": "5830e8c463270e9d4c3c0949aec45b23c6c9a40a2af27eea5095640b3edb3df2",
    "werdykt": "🟢"
   }
  }
