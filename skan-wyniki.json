@@ -34545,6 +34545,27 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:de6949f7ea15": {
+   "gra": "gta-1-definitive-retro-edition-gta-1-london-69-london-61",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.02_PL.rar",
+   "sprawdzono": "2026-12-16T16:10:25.680Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_DRE_2.02_PL.rar",
+   "rozmiar": 224353949,
+   "sha256": "5daf961925febeb1d05edd67ce4dae49dc142301fd6e1a437ff201108047ea5c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (30) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
