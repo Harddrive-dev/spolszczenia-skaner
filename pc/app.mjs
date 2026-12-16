@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.2 (15.12.2026)";
+const WERSJA = "1.3.3 (16.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -440,6 +440,16 @@ async function praca() {
   } catch (e) { log("Błąd: " + (e.message || e), "zl"); }
   finally { ST.dziala = false; await wyslijWyniki(); if (ST.stop) log("Zatrzymano – można wznowić przyciskiem Start (zrobione pliki zostają)."); }
 }
+// (1.3.3) praca całą dobę (mini PC): sam start po uruchomieniu programu i co 3 godziny nowa lista + pobieranie.
+// Nie rusza, gdy ktoś kliknął „⏸ Zatrzymaj” (do następnego „Start” albo ponownego uruchomienia), ani w trakcie skanu kopii / kopiowania / ręcznego pobierania.
+const AUTO_CO = 3 * 3600e3;
+async function autoPraca(nowaLista) {
+  if (UST.auto === false || ST.recznyStop || ST.dziala || ST.praca || ST.przeskan || ST.kopiowanie || ST.reczne || !folderKopii()) return;
+  if (nowaLista) { try { await wczytajListe(); sprawdzPliki(); zapiszKopie(); } catch (e) { log("Nie udało się pobrać listy: " + (e.message || e), "zl"); return; } }
+  if (!ST.lista.length) return;
+  praca();
+}
+setInterval(() => autoPraca(true), AUTO_CO);
 function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s.bavail * s.bsize; } catch { return 0; } }
 
 // ---------- (2.12) „Przeskanuj kopię”: pliki z dysku jeszcze raz (świeże bazy ClamAV i Defendera), bez pobierania ----------
@@ -789,7 +799,7 @@ function podsumowanie() {
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
-    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
+    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
@@ -829,8 +839,9 @@ const serwer = http.createServer(async (q, r) => {
         else l.sort((x, y) => (x.werdykt === "🔴" ? -1 : 0) - (y.werdykt === "🔴" ? -1 : 0) || x.gra.localeCompare(y.gra, "pl"));
         return odp(r, 200, { ile: l.length, wpisy: l.slice(0, 400) });
       }
-      case "start": praca(); return odp(r, 200, { ok: true });
-      case "stop": ST.stop = true; log("Zatrzymuję po bieżącym pliku…"); return odp(r, 200, { ok: true });
+      case "start": ST.recznyStop = false; praca(); return odp(r, 200, { ok: true });
+      case "stop": ST.stop = true; ST.recznyStop = true; log("Zatrzymuję po bieżącym pliku…"); return odp(r, 200, { ok: true });
+      case "auto": { UST.auto = !!B.wl; zapiszUst(); log(UST.auto ? "Praca całą dobę włączona – program sam rusza po uruchomieniu i co 3 godziny sprawdza nowe spolszczenia." : "Praca całą dobę wyłączona – pobieranie rusza tylko po kliknięciu „Start”.", "ok"); if (UST.auto) autoPraca(); return odp(r, 200, { ok: true }); }
       case "skanuj1": {   // (1.2.6) jeden plik z kopii jeszcze raz – te same antywirusy co „Przeskanuj kopię”, bez pobierania
         if (ST.dziala) throw new Error("program właśnie coś pobiera albo skanuje – poczekaj albo kliknij ⏸ Zatrzymaj");
         if (!folderKopii()) throw new Error("nie wybrano folderu kopii");
@@ -958,7 +969,8 @@ serwer.listen(PORT, "127.0.0.1", async () => {
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
     przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
   ]);
-  log("Program gotowy." + (folderKopii() ? " Kliknij „Start”, żeby pobierać." : " Wybierz folder kopii."), "ok");
+  log("Program gotowy." + (!folderKopii() ? " Wybierz folder kopii." : UST.auto !== false ? " Praca całą dobę – zaczynam pobieranie sam." : " Kliknij „Start”, żeby pobierać."), "ok");
+  if (UST.auto !== false) setTimeout(() => autoPraca(!ST.lista.length), ST.lista.length ? 5000 : 5 * 60000);   // po restarcie komputera sieć bywa jeszcze niegotowa – wtedy lista od nowa za 5 min
   vtPetla();                                                   // (1.3.0) VirusTotal w tle – tylko gdy jest klucz
   wyslijArchiwum().catch(() => {});
 });

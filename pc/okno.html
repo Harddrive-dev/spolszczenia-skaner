@@ -109,7 +109,7 @@ td.vtc{width:120px}td.vtc a{font-size:12.5px;display:block;margin-top:2px}
         <div><b id="lUw">–</b><span>🔴 / 🟡 do sprawdzenia</span></div>
         <div><b id="lVt">–</b><span>🧪 podejrzane w VirusTotal</span></div>
       </div>
-      <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button> <button id="bSkan" title="Sprawdza jeszcze raz pliki, które już są w kopii (świeże bazy wirusów) – bez pobierania. Wyniki idą na stronę.">🔄 Przeskanuj kopię</button></div>
+      <div><button class="gl" id="bStart">▶ Start</button> <button id="bStop">⏸ Zatrzymaj</button> <button id="bSkan" title="Sprawdza jeszcze raz pliki, które już są w kopii (świeże bazy wirusów) – bez pobierania. Wyniki idą na stronę.">🔄 Przeskanuj kopię</button> <label id="lAuto" title="Program sam zaczyna pobierać po uruchomieniu (np. po restarcie komputera) i co 3 godziny sprawdza nowe spolszczenia. „⏸ Zatrzymaj” wstrzymuje to do następnego „Start”." style="font-size:13.5px;white-space:nowrap;cursor:pointer"><input type="checkbox" id="cAuto"> 🌙 Pracuj sam całą dobę</label></div>
     </div>
     <div class="pasek"><i id="pasek" style="width:0"></i></div>
     <small style="color:var(--mut)" id="tPasek"></small>
@@ -233,7 +233,7 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   $("skanInfo").textContent=si;$("skanInfo").className="skinf"+(przyp?" przyp":"");
   $("bSkan").disabled=s.dziala||!s.doPrzeskanu;$("bSkan").textContent=sk?"🔄 Skanuję kopię…":"🔄 Przeskanuj kopię";
   $("bStart").disabled=s.dziala||!s.kopia||!s.lista.ile;$("bStop").disabled=!s.dziala||s.stop;
-  $("bStart").textContent=s.dziala&&!s.przeskan?"⏳ Pracuję…":"▶ Start";
+  $("bStart").textContent=s.dziala&&!s.przeskan?"⏳ Pracuję…":"▶ Start";if(document.activeElement!==$("cAuto"))$("cAuto").checked=!!s.auto;
   var pr=s.praca||(s.kopiowanie?{gra:"Kopiowanie na "+s.kopiowanie.cel,etap:s.kopiowanie.zrobione+" / "+s.kopiowanie.pliki+" plików · "+rozm(s.kopiowanie.bajty)+" z "+rozm(s.kopiowanie.razem)}:null);
   $("teraz").hidden=!pr;if(pr){$("tGra").textContent=pr.gra+(pr.autor?" · "+pr.autor:"");$("tEtap").textContent=pr.etap+(pr.bajty?" · "+rozm(pr.bajty):"")}
   var r=s.reczne;$("czek").hidden=!r;
@@ -283,6 +283,7 @@ function alertowo(t){var d=document.createElement("div");d.className="modal";d.i
 document.addEventListener("change",function(e){if(e.target.dataset.pl!==undefined){ZAZN[e.target.dataset.pl]=e.target.checked;if(STAN)rysujStan(STAN)}});
 $("bStart").onclick=function(){api("start",{}).then(odswiez)};
 $("bStop").onclick=function(){api("stop",{}).then(odswiez)};
+$("cAuto").onchange=function(){api("auto",{wl:this.checked}).then(odswiez)};
 $("bSkan").onclick=function(){var b=this;b.disabled=true;api("przeskanuj",{}).then(odswiez).catch(function(x){alertowo(x.message)})};
 $("bKoniec").onclick=function(){if(confirm("Zamknąć program? (pobieranie zatrzyma się, zrobione pliki zostają)"))api("koniec",{}).then(function(){document.body.innerHTML='<p style="padding:40px;font-size:18px">Program zamknięty. Możesz zamknąć tę kartę.</p>'})};
 function zapiszFolder(i,m){api("folder",{sciezka:$(i).value}).then(function(){msg(m,"Zapisano.",true);$("mStart").hidden=true;odswiez();rysujListe()}).catch(function(x){msg(m,x.message)})}
