@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-16T17:40:27.531Z",
+ "zrobiono": "2026-12-16T17:47:33.895Z",
  "program": "1.3.3 (16.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -13685,6 +13685,17 @@
        "rozmiar": 13662585
       }
      ]
+    },
+    {
+     "wersja": "2026-12-15 18:11:45",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-dressmaker__pc-steam-x64__g-steam-public-b27200779__pl-PL-t1.0.4-r2.zip",
+       "rozmiar": 13586520
+      }
+     ]
     }
    ]
   },
@@ -18593,6 +18604,17 @@
        "rozmiar": 12102356
       }
      ]
+    },
+    {
+     "wersja": "2026-12-15 18:42:10",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-FieldsOfMistria-v2.77.zip",
+       "rozmiar": 11956540
+      }
+     ]
     }
    ]
   },
@@ -21091,6 +21113,142 @@
       {
        "nazwa": "Anubis-II-PS2-spolszczenie-v1.0.zip",
        "rozmiar": 42425175
+      }
+     ]
+    }
+   ]
+  },
+  "u:82fcd869fb5d": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.32",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA2_DRE_1.32_PL_Full_r02_2026-12-16.zip",
+       "rozmiar": 491322527
+      }
+     ]
+    }
+   ]
+  },
+  "u:902236f3ff74": {
+   "gra": "Power to the People [PC]",
+   "autor": "marko22",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Pandora_PL_0.9.0-Beta.zip",
+       "rozmiar": 9664815
+      }
+     ]
+    }
+   ]
+  },
+  "u:3d704ed0b747": {
+   "gra": "Kronville: Stolen Dreams [PC]",
+   "autor": "$nake",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "KRONVILLE SPOLSZCZENIE.zip",
+       "rozmiar": 60678
+      }
+     ]
+    }
+   ]
+  },
+  "u:a622bcb9983c": {
+   "gra": "Evoland Legendary Edition [PC]",
+   "autor": "Mario spolszenia",
+   "wersje": [
+    {
+     "wersja": "0.99",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "TlumaczenieBeta_Evoland_PL_v5_0.zip",
+       "rozmiar": 1494846
+      }
+     ]
+    }
+   ]
+  },
+  "u:215f2a1da7e8": {
+   "gra": "Parasite Eve [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Parasite-Eve-PL-1.0 - PS1.zip",
+       "rozmiar": 19715100
+      }
+     ]
+    }
+   ]
+  },
+  "bz:sanitarium_enhanced": {
+   "gra": "Sanitarium Enhanced",
+   "autor": ".niux",
+   "wersje": [
+    {
+     "wersja": "2026-12-16 17:10:00",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.90.zip",
+       "rozmiar": 1748548
+      }
+     ]
+    }
+   ]
+  },
+  "bz:sandcastle": {
+   "gra": "Sandcastle",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-16 16:36:42",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-sandcastle.zip",
+       "rozmiar": 51526
+      }
+     ]
+    }
+   ]
+  },
+  "bz:fable_anniversary": {
+   "gra": "Fable Anniversary",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-16 12:12:34",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-Fable-Anniversary.zip",
+       "rozmiar": 1697198
       }
      ]
     }
