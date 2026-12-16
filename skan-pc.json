@@ -106,11 +106,12 @@
    "autor": "GameSub",
    "wersja": "1.3",
    "url": "https://gamesub.pl/spolszczenie-alice-madness-returns/",
-   "sprawdzono": "2026-12-16T19:11:15.510Z",
+   "sprawdzono": "2026-12-16T19:22:49.886Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
+    "wynik": "błąd",
+    "opis": "ClamAV: ECONNRESET"
    },
    "defender": {
     "wynik": "czysty"
@@ -122,14 +123,14 @@
    "plik": "Alice-Madness-Returns-PL-v1.3.zip",
    "rozmiar": 10731377,
    "sha256": "5536f1c2ead78e6eb7183f56c9a809b1a0a24c1e40fc95f7e474cfe5328def7f",
-   "werdykt": "🟢"
+   "werdykt": "🟡"
   },
   "u:ea02c3270329": {
    "gra": "Castlevania: Lords of Shadow [PC]",
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow/",
-   "sprawdzono": "2026-12-16T19:11:40.922Z",
+   "sprawdzono": "2026-12-16T19:26:28.995Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -152,7 +153,7 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-mirror-of-fate/",
-   "sprawdzono": "2026-12-16T19:11:45.375Z",
+   "sprawdzono": "2026-12-16T19:26:34.129Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -175,7 +176,7 @@
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-castlevania-lords-of-shadow-2/",
-   "sprawdzono": "2026-12-16T19:11:48.324Z",
+   "sprawdzono": "2026-12-16T19:26:37.083Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -198,7 +199,7 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-costume-quest/",
-   "sprawdzono": "2026-12-16T19:11:52.149Z",
+   "sprawdzono": "2026-12-16T19:26:40.939Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -221,7 +222,7 @@
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-enslaved-odyssey-to-the-west-premium-edition/",
-   "sprawdzono": "2026-12-16T19:12:01.156Z",
+   "sprawdzono": "2026-12-16T19:26:50.146Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -244,7 +245,7 @@
    "autor": "GameSub",
    "wersja": "1.2",
    "url": "https://gamesub.pl/spolszczenie-hammerwatch/",
-   "sprawdzono": "2026-12-16T19:12:23.185Z",
+   "sprawdzono": "2026-12-16T19:27:16.213Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -267,7 +268,7 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-shadow-complex/",
-   "sprawdzono": "2026-12-16T19:12:28.479Z",
+   "sprawdzono": "2026-12-16T19:27:24.034Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -290,7 +291,7 @@
    "autor": "GameSub",
    "wersja": "1.1",
    "url": "https://gamesub.pl/spolszczenie-spelunky/",
-   "sprawdzono": "2026-12-16T19:12:35.290Z",
+   "sprawdzono": "2026-12-16T19:27:34.625Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -313,7 +314,7 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-darkness-2/",
-   "sprawdzono": "2026-12-16T19:12:39.373Z",
+   "sprawdzono": "2026-12-16T19:27:40.922Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -336,7 +337,7 @@
    "autor": "GameSub",
    "wersja": "1.0",
    "url": "https://gamesub.pl/spolszczenie-x-men-origins-wolverine/",
-   "sprawdzono": "2026-12-16T19:12:42.449Z",
+   "sprawdzono": "2026-12-16T19:27:45.708Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -361,7 +362,7 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/12-is-better-than-6/",
-   "sprawdzono": "2026-12-16T19:13:16.419Z",
+   "sprawdzono": "2026-12-16T19:28:40.396Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -386,7 +387,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/720/",
-   "sprawdzono": "2026-12-16T19:13:19.167Z",
+   "sprawdzono": "2026-12-16T19:28:45.437Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -409,7 +410,7 @@
    "autor": "Bartłomiej Duda (Ikskoks)",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/adventure-time-explore-the-dungeon-because-i-dont-know-spolszczenie/",
-   "sprawdzono": "2026-12-16T19:13:19.264Z",
+   "sprawdzono": "2026-12-16T19:28:45.547Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -432,7 +433,7 @@
    "autor": "Kifer71",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/age-of-empires-definitive-edition/",
-   "sprawdzono": "2026-12-16T19:13:23.082Z",
+   "sprawdzono": "2026-12-16T19:28:50.960Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -455,7 +456,7 @@
    "autor": "wasiOo, Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/alice-in-wonderland/",
-   "sprawdzono": "2026-12-16T19:14:24.178Z",
+   "sprawdzono": "2026-12-16T19:30:23.985Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -478,7 +479,7 @@
    "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/pc-alien-shooter-td-spolszczenie-v1-0/",
-   "sprawdzono": "2026-12-16T18:52:04.074Z",
+   "sprawdzono": "2026-12-16T19:30:24.761Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -501,7 +502,7 @@
    "autor": "Manuel Czaszka, twig, Rael, domen16",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
-   "sprawdzono": "2026-12-16T18:52:21.208Z",
+   "sprawdzono": "2026-12-16T19:30:45.542Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -526,7 +527,7 @@
    "autor": "HydeFromT70s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/amnesia-rebirth/",
-   "sprawdzono": "2026-12-16T18:52:23.468Z",
+   "sprawdzono": "2026-12-16T19:30:48.289Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -549,7 +550,7 @@
    "autor": "HydeFromT70s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/amnesia-the-bunker/",
-   "sprawdzono": "2026-12-16T18:52:30.872Z",
+   "sprawdzono": "2026-12-16T19:30:57.458Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -572,7 +573,7 @@
    "autor": "Raf99, ADV Dream",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/ankh-3-battle-of-the-gods/",
-   "sprawdzono": "2026-12-16T18:52:38.015Z",
+   "sprawdzono": "2026-12-16T19:31:06.706Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -595,7 +596,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/argus/",
-   "sprawdzono": "2026-12-16T18:52:50.043Z",
+   "sprawdzono": "2026-12-16T19:31:20.442Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -618,7 +619,7 @@
    "autor": "—",
    "wersja": "1",
    "url": "https://grajpopolsku.pl/download/arx-fatalis/",
-   "sprawdzono": "2026-12-16T18:52:50.135Z",
+   "sprawdzono": "2026-12-16T19:31:20.531Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -643,7 +644,7 @@
    "autor": "kuzo89",
    "wersja": "—",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/asterix-obelix-xxl2-mission-wifix/%5BPSP%5DAsterix%26Obelix_PL.zip",
-   "sprawdzono": "2026-12-16T18:52:52.460Z",
+   "sprawdzono": "2026-12-16T19:31:22.864Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -668,7 +669,7 @@
    "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/psx-asterix-the-gallic-war-spolszczenie-v1-0/",
-   "sprawdzono": "2026-12-16T18:52:55.601Z",
+   "sprawdzono": "2026-12-16T19:31:25.834Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -691,7 +692,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/astro-fang-super-machine/",
-   "sprawdzono": "2026-12-16T18:53:45.345Z",
+   "sprawdzono": "2026-12-16T19:32:16.836Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -714,7 +715,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/atlantis-iv-evolution/",
-   "sprawdzono": "2026-12-16T18:53:45.457Z",
+   "sprawdzono": "2026-12-16T19:32:16.938Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -739,7 +740,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/back-to-the-future/",
-   "sprawdzono": "2026-12-16T18:53:54.371Z",
+   "sprawdzono": "2026-12-16T19:32:33.351Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -762,7 +763,7 @@
    "autor": "Michał „mziab” Ziąbkowski",
    "wersja": "1.01",
    "url": "https://grajpopolsku.pl/download/bttf/",
-   "sprawdzono": "2026-12-16T18:53:54.482Z",
+   "sprawdzono": "2026-12-16T19:32:33.465Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -787,7 +788,7 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bad-north-jotunn-edition/",
-   "sprawdzono": "2026-12-16T18:55:25.159Z",
+   "sprawdzono": "2026-12-16T19:34:02.170Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -812,7 +813,7 @@
    "autor": "aRPi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/batman-of-the-future-return-of-the-joker/",
-   "sprawdzono": "2026-12-16T18:55:51.520Z",
+   "sprawdzono": "2026-12-16T19:34:31.402Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -835,7 +836,7 @@
    "autor": "Machiner i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/beneath-a-steel-sky/",
-   "sprawdzono": "2026-12-16T18:55:51.764Z",
+   "sprawdzono": "2026-12-16T19:34:31.567Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -860,7 +861,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/big-nose-the-caveman/",
-   "sprawdzono": "2026-12-16T18:56:17.761Z",
+   "sprawdzono": "2026-12-16T19:34:57.817Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -883,7 +884,7 @@
    "autor": "dzaggiel",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-steam/",
-   "sprawdzono": "2026-12-16T18:56:17.868Z",
+   "sprawdzono": "2026-12-16T19:34:57.915Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -908,7 +909,7 @@
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/minervas_den/",
-   "sprawdzono": "2026-12-16T18:57:10.623Z",
+   "sprawdzono": "2026-12-16T19:35:50.858Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -933,7 +934,7 @@
    "autor": "dzaggiel, Kuczmir",
    "wersja": "1.1",
    "url": "https://grajpopolsku.pl/download/minervas_den_remastered/",
-   "sprawdzono": "2026-12-16T19:00:08.159Z",
+   "sprawdzono": "2026-12-16T19:38:48.140Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -958,7 +959,7 @@
    "autor": "dzaggiel i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bioshock-remastered/",
-   "sprawdzono": "2026-12-03T08:31:46.106Z",
+   "sprawdzono": "2026-12-16T19:41:21.721Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -983,7 +984,7 @@
    "autor": "bax001, raf001",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/blacksad-under-the-skin/",
-   "sprawdzono": "2026-12-03T08:32:41.270Z",
+   "sprawdzono": "2026-12-16T19:43:40.054Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1006,7 +1007,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne/",
-   "sprawdzono": "2026-12-03T08:32:51.509Z",
+   "sprawdzono": "2026-12-16T19:44:09.864Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1031,7 +1032,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-   "sprawdzono": "2026-12-03T08:33:01.962Z",
+   "sprawdzono": "2026-12-16T19:44:37.041Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1054,7 +1055,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-   "sprawdzono": "2026-12-03T08:33:05.249Z",
+   "sprawdzono": "2026-12-16T19:44:45.968Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1079,7 +1080,7 @@
    "autor": "Śledziks, Borsuczyca, Wilq i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-terminal-cut/",
-   "sprawdzono": "2026-12-03T08:34:22.545Z",
+   "sprawdzono": "2026-12-16T19:47:11.782Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1102,7 +1103,7 @@
    "autor": "Norek, Manuel Czaszka i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/borderlands-the-zombie-island-of-dr-ned/",
-   "sprawdzono": "2026-12-03T08:34:23.957Z",
+   "sprawdzono": "2026-12-16T19:47:17.924Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1127,7 +1128,7 @@
    "autor": "Śledziks, sb8gapi i in.",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-age/",
-   "sprawdzono": "2026-12-03T08:34:29.534Z",
+   "sprawdzono": "2026-12-16T19:47:37.998Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1152,7 +1153,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-sword-25/",
-   "sprawdzono": "2026-12-03T08:34:31.260Z",
+   "sprawdzono": "2026-12-16T19:47:44.877Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1177,7 +1178,7 @@
    "autor": "Manuel Czaszka, mendosa, goliat i in.",
    "wersja": "1.00",
    "url": "https://grajpopolsku.pl/download/broken-sword-directors-cut/",
-   "sprawdzono": "2026-12-03T08:34:40.235Z",
+   "sprawdzono": "2026-12-16T19:48:12.589Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1202,7 +1203,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/broken-sword-the-shadow-of-the-templars-pelna-wersja-z-filmami/",
-   "sprawdzono": "2026-12-03T08:35:08.422Z",
+   "sprawdzono": "2026-12-16T19:49:32.576Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1227,7 +1228,7 @@
    "autor": "Markiza",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/bucky-ohare/",
-   "sprawdzono": "2026-12-03T08:35:39.402Z",
+   "sprawdzono": "2026-12-16T19:51:05.481Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1250,7 +1251,7 @@
    "autor": "Bartłomiej Duda (Ikskoks)",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/psx-c-12-final-resistance-spolszczenie-1-0/",
-   "sprawdzono": "2026-12-03T08:35:39.472Z",
+   "sprawdzono": "2026-12-16T19:51:05.588Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1273,7 +1274,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cabelas-4x4/",
-   "sprawdzono": "2026-12-03T08:35:39.827Z",
+   "sprawdzono": "2026-12-16T19:51:06.448Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1296,7 +1297,7 @@
    "autor": "goliat, Van Brok",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/call-of-cthulhu-prisoner-of-ice/",
-   "sprawdzono": "2026-12-03T08:35:40.652Z",
+   "sprawdzono": "2026-12-16T19:51:10.043Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1319,7 +1320,7 @@
    "autor": "Bartłomiej Duda (Ikskoks)",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/castle-of-illusion-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:36:09.892Z",
+   "sprawdzono": "2026-12-16T19:52:35.311Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1342,7 +1343,7 @@
    "autor": "Gaido",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/castlevania/",
-   "sprawdzono": "2026-12-03T08:36:12.193Z",
+   "sprawdzono": "2026-12-16T19:52:41.149Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1365,7 +1366,7 @@
    "autor": "Gaido",
    "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/castlevania-aria-of-sorrow/",
-   "sprawdzono": "2026-12-03T08:36:12.279Z",
+   "sprawdzono": "2026-12-16T19:52:41.307Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1388,7 +1389,7 @@
    "autor": "GameSub",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/castlevania-lords-of-shadow-ultimate-edition/",
-   "sprawdzono": "2026-12-03T08:36:12.367Z",
+   "sprawdzono": "2026-12-16T19:52:41.488Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1411,7 +1412,7 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/celeste/",
-   "sprawdzono": "2026-12-03T08:36:12.591Z",
+   "sprawdzono": "2026-12-16T19:52:41.875Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1436,7 +1437,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/chaser/",
-   "sprawdzono": "2026-12-03T08:36:13.123Z",
+   "sprawdzono": "2026-12-16T19:52:43.879Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1461,7 +1462,7 @@
    "autor": "Tobi-Srobi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/chicken-run/",
-   "sprawdzono": "2026-12-03T08:36:16.918Z",
+   "sprawdzono": "2026-12-16T19:52:54.400Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1484,7 +1485,7 @@
    "autor": "goliat i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/child-of-light/",
-   "sprawdzono": "2026-12-03T08:36:16.986Z",
+   "sprawdzono": "2026-12-16T19:52:54.515Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1507,7 +1508,7 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/chrono-trigger/",
-   "sprawdzono": "2026-12-03T08:36:17.801Z",
+   "sprawdzono": "2026-12-16T19:52:56.559Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1530,7 +1531,7 @@
    "autor": "Czarnobrody i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/citadels/",
-   "sprawdzono": "2026-12-03T08:36:18.075Z",
+   "sprawdzono": "2026-12-16T19:52:57.235Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1555,7 +1556,7 @@
    "autor": "goliat i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/clive-bakers-undying/",
-   "sprawdzono": "2026-12-03T08:36:19.548Z",
+   "sprawdzono": "2026-12-16T19:53:02.013Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1578,7 +1579,7 @@
    "autor": "Annica88 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cognition_ep2_gog/",
-   "sprawdzono": "2026-12-03T08:36:19.748Z",
+   "sprawdzono": "2026-12-16T19:53:02.713Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1603,7 +1604,7 @@
    "autor": "Annica88 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cognition_ep2_steam/",
-   "sprawdzono": "2026-12-03T08:36:34.031Z",
+   "sprawdzono": "2026-12-16T19:53:44.362Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1628,7 +1629,7 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/conarium/",
-   "sprawdzono": "2026-12-03T08:36:48.904Z",
+   "sprawdzono": "2026-12-16T19:54:23.041Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1653,7 +1654,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/condemned-criminal-origins/",
-   "sprawdzono": "2026-12-03T08:37:17.338Z",
+   "sprawdzono": "2026-12-16T19:55:39.492Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1678,7 +1679,7 @@
    "autor": "BuTcHeR i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/constructor/",
-   "sprawdzono": "2026-12-03T08:37:18.059Z",
+   "sprawdzono": "2026-12-16T19:55:41.991Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1701,7 +1702,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/contra/",
-   "sprawdzono": "2026-12-03T08:37:21.177Z",
+   "sprawdzono": "2026-12-16T19:55:50.141Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1724,7 +1725,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/contra-force/",
-   "sprawdzono": "2026-12-03T08:37:21.242Z",
+   "sprawdzono": "2026-12-16T19:55:50.234Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1747,7 +1748,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/crash-bandicoot-fusion-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:37:21.307Z",
+   "sprawdzono": "2026-12-16T19:55:50.328Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1770,7 +1771,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/psx-crash-team-racing-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:37:21.379Z",
+   "sprawdzono": "2026-12-16T19:55:50.462Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1793,7 +1794,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cs-source/",
-   "sprawdzono": "2026-12-03T08:37:21.616Z",
+   "sprawdzono": "2026-12-16T19:55:50.997Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1818,7 +1819,7 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cyber-knight/",
-   "sprawdzono": "2026-12-03T08:37:23.610Z",
+   "sprawdzono": "2026-12-16T19:55:56.535Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1841,7 +1842,7 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/cyber-knight-ii/",
-   "sprawdzono": "2026-12-03T08:37:23.715Z",
+   "sprawdzono": "2026-12-16T19:55:56.738Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1864,7 +1865,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/darkwing-duck/",
-   "sprawdzono": "2026-12-03T08:37:23.940Z",
+   "sprawdzono": "2026-12-16T19:55:57.245Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1887,7 +1888,7 @@
    "autor": "sparks",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dave-mirra-2-freestyle-bmx/",
-   "sprawdzono": "2026-12-03T08:37:24.006Z",
+   "sprawdzono": "2026-12-16T19:55:57.354Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1910,7 +1911,7 @@
    "autor": "Machiner i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/day-of-the-tentacle/",
-   "sprawdzono": "2026-12-03T08:37:24.091Z",
+   "sprawdzono": "2026-12-16T19:55:57.520Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1935,7 +1936,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/dead-city-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:37:25.253Z",
+   "sprawdzono": "2026-12-16T19:56:00.123Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1958,7 +1959,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/psx-dead-or-alive-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:37:26.374Z",
+   "sprawdzono": "2026-12-16T19:56:03.319Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -1981,7 +1982,7 @@
    "autor": "Manuel Czaszka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dead-space-2/",
-   "sprawdzono": "2026-12-03T08:37:26.572Z",
+   "sprawdzono": "2026-12-16T19:56:03.784Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2004,7 +2005,7 @@
    "autor": "ffgriever i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dead-space-3/",
-   "sprawdzono": "2026-12-03T08:37:36.805Z",
+   "sprawdzono": "2026-12-16T19:56:30.651Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2029,7 +2030,7 @@
    "autor": "Manuel Czaszka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/deadlight/",
-   "sprawdzono": "2026-12-03T08:37:38.288Z",
+   "sprawdzono": "2026-12-16T19:56:34.128Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2054,7 +2055,7 @@
    "autor": "Manuel Czaszka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/deadlight_dc/",
-   "sprawdzono": "2026-12-03T08:37:38.681Z",
+   "sprawdzono": "2026-12-16T19:56:35.173Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2079,7 +2080,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/deadpool-spolszczenie-1-0/",
-   "sprawdzono": "2026-12-03T08:37:39.318Z",
+   "sprawdzono": "2026-12-16T19:56:37.605Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2102,7 +2103,7 @@
    "autor": "Cierpa",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dementium-2/",
-   "sprawdzono": "2026-12-03T08:37:44.359Z",
+   "sprawdzono": "2026-12-16T19:56:51.296Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2127,7 +2128,7 @@
    "autor": "Cierpa",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dementium-the-ward/",
-   "sprawdzono": "2026-12-03T08:37:45.066Z",
+   "sprawdzono": "2026-12-16T19:56:53.823Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2152,7 +2153,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/dexters-laboratory-mandarks-lab-spolszczenie/",
-   "sprawdzono": "2026-12-03T08:37:45.218Z",
+   "sprawdzono": "2026-12-16T19:56:54.330Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2175,7 +2176,7 @@
    "autor": "Noktis i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/diablo/",
-   "sprawdzono": "2026-12-03T08:37:49.097Z",
+   "sprawdzono": "2026-12-16T19:57:06.412Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2200,7 +2201,7 @@
    "autor": "Noktis i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/diablo-gog/",
-   "sprawdzono": "2026-12-03T08:38:15.386Z",
+   "sprawdzono": "2026-12-16T19:58:19.934Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2225,7 +2226,7 @@
    "autor": "ikskoks",
    "wersja": "1.1",
    "url": "https://ikskoks.pl/download/dink-smallwood-hd-spolszczenie-v1-1/",
-   "sprawdzono": "2026-12-03T08:38:18.395Z",
+   "sprawdzono": "2026-12-16T19:58:27.550Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2250,7 +2251,7 @@
    "autor": "ikskoks (GNU FreeDink)",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/pc-dink-smallwood-gnu-freedink-spolszczenie-v1-0/",
-   "sprawdzono": "2026-12-03T08:38:24.025Z",
+   "sprawdzono": "2026-12-16T19:58:45.008Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2273,7 +2274,7 @@
    "autor": "krzys837 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dino-crisis-2-psx/",
-   "sprawdzono": "2026-12-03T08:38:24.527Z",
+   "sprawdzono": "2026-12-16T19:58:46.361Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2296,7 +2297,7 @@
    "autor": "Johnny i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/discworld/",
-   "sprawdzono": "2026-12-03T08:38:52.909Z",
+   "sprawdzono": "2026-12-16T20:00:03.954Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2321,7 +2322,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dizzy-the-adventurer/",
-   "sprawdzono": "2026-12-03T08:38:55.422Z",
+   "sprawdzono": "2026-12-16T20:00:11.456Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2344,7 +2345,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dizzy-treasure-island/",
-   "sprawdzono": "2026-12-03T08:38:55.492Z",
+   "sprawdzono": "2026-12-16T20:00:11.548Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2367,7 +2368,7 @@
    "autor": "aRPI",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/donald-duck-goin-quackers/",
-   "sprawdzono": "2026-12-03T08:38:55.563Z",
+   "sprawdzono": "2026-12-16T20:00:11.679Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2390,7 +2391,7 @@
    "autor": "sparks",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/donkey-kong-3/",
-   "sprawdzono": "2026-12-03T08:38:55.669Z",
+   "sprawdzono": "2026-12-16T20:00:11.893Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2413,7 +2414,7 @@
    "autor": "Gnapek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/doom/",
-   "sprawdzono": "2026-12-03T08:38:55.746Z",
+   "sprawdzono": "2026-12-16T20:00:12.009Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2436,7 +2437,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/downtown-nekketsu-koushin-kyoku-soreyuke-daiundoukai/",
-   "sprawdzono": "2026-12-03T08:38:55.818Z",
+   "sprawdzono": "2026-12-16T20:00:12.118Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2459,7 +2460,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dragon-age-poczatek-piesn-leliany/",
-   "sprawdzono": "2026-12-03T08:38:55.882Z",
+   "sprawdzono": "2026-12-16T20:00:12.217Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -2482,7 +2483,7 @@
    "autor": "BezNazwy i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/dragon-ball-advanced-adventure/",
-   "sprawdzono": "2026-12-03T08:38:57.120Z",
+   "sprawdzono": "2026-12-16T20:00:14.836Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
