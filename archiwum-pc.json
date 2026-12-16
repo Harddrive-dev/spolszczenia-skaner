@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-16T17:37:58.419Z",
+ "zrobiono": "2026-12-16T17:38:18.794Z",
  "program": "1.3.3 (16.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21057,6 +21057,23 @@
       {
        "nazwa": "Hunger Spolszenie PL 15 1 2026-12-05T16-15Z 5qP33W8Wx.zip",
        "rozmiar": 37624306
+      }
+     ]
+    }
+   ]
+  },
+  "u:de6949f7ea15": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "2.02",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA1_DRE_2.02_PL.rar",
+       "rozmiar": 224353949
       }
      ]
     }
