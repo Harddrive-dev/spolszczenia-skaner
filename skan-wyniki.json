@@ -18354,25 +18354,20 @@
   "u:e36ce73563e8": {
    "gra": "Tales of Graces f Remastered [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.4",
+   "wersja": "1.5",
    "url": "https://talesofmaniac.pl/#projekt-graces",
-   "sprawdzono": "2026-11-30T18:42:45.142Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-16T18:00:56.347Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "TOGF_PL_Steam_1.4.rar",
-   "rozmiar": 62565674,
-   "sha256": "935f90c797c055a80ec9a1cc18cc19bef5e3861ebbdc7ecb951b287bb6fa871c",
+   "plik": "TOGF_PL_Steam_1.5.rar",
+   "rozmiar": 63363057,
+   "sha256": "43416b7563ba744fd7f2d6ea17767eb479aa08332c16a32acfb66b4011e5105a",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -34585,6 +34580,58 @@
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:d83f23e70e9c": {
+   "gra": "SILVER PALACE [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "—",
+   "url": "https://tinyurl.com/SILVER-PALACE-SPOLSZCZENIE",
+   "sprawdzono": "2026-12-16T18:01:03.044Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://drive.google.com/file/d/19wGyiypyvpi6wwIvgukgCfBGBo42et05/view?fbclid=IwY2xjawWPYHxleHRuA2FlbQIxMABwZG9mA2JyaWQRMUJZeHQ3UjZCc3NuU2hzZUFzcnRjBmFwcF9pZA81MTQ3NzE1NjkyMjgwNjEAAR94FSfU5yUGY-BJT0Q3mi0geelpwoqt2eosFP7uWcpdv6qHyirJO9HYl6a3bA_aem__KI4Rej55X6W-UZdaQIO4Q",
+    "linki": [
+     "https://ssl.gstatic.com/docs/doclist/images/drive_favicon_2026_32dp.png",
+     "https://www.gstatic.com/_/apps-fileview/_/ss/k=apps-fileview.v.VZt6-71tnVE.L.X.O/am=AAQAAIAB/d=0/rs=AO0039vqmIV0a2Apb4nhin4PGc6_IU-m-w",
+     "https://accounts.google.com/ServiceLogin?service=wise&amp;passive=1209600&amp;osid=1&amp;continue=https://drive.google.com/file/d/19wGyiypyvpi6wwIvgukgCfBGBo42et05/view?fbclid%3DIwY2xjawWPYHxleHRuA2FlbQIxMABwZG9mA2JyaWQRMUJZeHQ3UjZCc3NuU2hzZUFzcnRjBmFwcF9pZA81MTQ3NzE1NjkyMjgwNjEAAR94FSfU5yUGY-BJT0Q3mi0geelpwoqt2eosFP7uWcpdv6qHyirJO9HYl6a3bA_aem__KI4Rej55X6W-UZdaQIO4Q&amp;followup=https://drive.google.com/file/d/19wGyiypyvpi6wwIvgukgCfBGBo42et05/view?fbclid%3DIwY2xjawWPYHxleHRuA2FlbQIxMABwZG9mA2JyaWQRMUJZeHQ3UjZCc3NuU2hzZUFzcnRjBmFwcF9pZA81MTQ3NzE1NjkyMjgwNjEAAR94FSfU5yUGY-BJT0Q3mi0geelpwoqt2eosFP7uWcpdv6qHyirJO9HYl6a3bA_aem__KI4Rej55X6W-UZdaQIO4Q&amp;ec=GAZAGQ"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "bz:fable_anniversary": {
+   "gra": "Fable Anniversary",
+   "autor": "kofii12345",
+   "wersja": "2026-12-16 17:49:09",
+   "url": "https://www.mediafire.com/folder/hheyjfyf08fkm/Fable+Anniversary",
+   "sprawdzono": "2026-12-16T18:01:11.983Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "Spolszczenie-Fable-Anniversary.zip",
+   "rozmiar": 1696982,
+   "sha256": "d28dec3b6656d14c49280eeabbe968d47c0fc543e99c4ee843d315037ba88462",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-Fable-Anniversary.zip",
+     "rozmiar": 1696982,
+     "sha256": "d28dec3b6656d14c49280eeabbe968d47c0fc543e99c4ee843d315037ba88462"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
    "werdykt": "🟢"
