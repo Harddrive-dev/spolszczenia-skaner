@@ -444,9 +444,10 @@ async function praca() {
 // Nie rusza, gdy ktoś kliknął „⏸ Zatrzymaj” (do następnego „Start” albo ponownego uruchomienia), ani w trakcie skanu kopii / kopiowania / ręcznego pobierania.
 const AUTO_CO = 3 * 3600e3;
 async function autoPraca(nowaLista) {
-  if (UST.auto === false || ST.recznyStop || ST.dziala || ST.praca || ST.przeskan || ST.kopiowanie || ST.reczne || !folderKopii()) return;
-  if (nowaLista) { try { await wczytajListe(); sprawdzPliki(); zapiszKopie(); } catch (e) { log("Nie udało się pobrać listy: " + (e.message || e), "zl"); return; } }
-  if (!ST.lista.length) return;
+  if (UST.auto === false || ST.recznyStop || ST.przeskan || ST.kopiowanie || !folderKopii()) return;
+  // (1.3.4) nowa lista także w trakcie pobierania – kolejka bierze z ST.lista na bieżąco, więc nowe spolszczenie wskoczy bez czekania na następną rundę
+  if (nowaLista) { try { await wczytajListe(); if (!ST.dziala) { sprawdzPliki(); zapiszKopie(); } } catch (e) { log("Nie udało się pobrać listy: " + (e.message || e), "zl"); return; } }
+  if (!ST.lista.length || ST.dziala || ST.praca || ST.reczne) return;
   praca();
 }
 setInterval(() => autoPraca(true), AUTO_CO);
