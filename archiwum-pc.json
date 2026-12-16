@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-16T17:52:27.635Z",
- "program": "1.3.3 (16.12.2026)",
+ "zrobiono": "2026-12-16T17:57:54.375Z",
+ "program": "1.3.4 (16.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -21287,6 +21287,17 @@
       {
        "nazwa": "0-Spolszczenie-Fable-Anniversary.zip",
        "rozmiar": 1697198
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-16 17:49:09",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-Fable-Anniversary.zip",
+       "rozmiar": 1696982
       }
      ]
     }
