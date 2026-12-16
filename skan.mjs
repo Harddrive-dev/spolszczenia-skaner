@@ -574,7 +574,8 @@ async function skanuj(link, w, tmp) {
 export async function zbierzListe(ZRODLO, { TOM = null, ZAMIAST = {} } = {}) {
   let lista;
   if (ZRODLO === "kat") {
-    const r = await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
+    // (16.12) KATALOG_ADRES: program na PC podaje adres świeżego katalogu ze strony (raw z GitHuba bywa 5 min nieaktualny)
+    const r = await fetch(process.env.KATALOG_ADRES || KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`katalog HTTP ${r.status}`);
     const widziane = new Set();
     // (2.12) oprócz głównego linku także kolejne spolszczenia tej samej gry (pole „spolszczenia”, np. druga ekipa) – strona gry
@@ -637,6 +638,13 @@ async function main() {
   if (BEZ) lista = lista.filter(p => !p.link.toLowerCase().includes(BEZ));
 
   const teraz = Date.now();
+  // (16.12) NOWE=1 – „zapas” za program na PC (funkcja Supabase „skan-zapas”, gdy PC milczy albo nie zdążył w 30 min):
+  // tylko pliki, których nie sprawdził jeszcze nikt – ani chmura, ani PC (skan-pc.json) – pod tym linkiem i w tej wersji
+  if (process.env.NOWE === "1") {
+    let pc = {}; try { pc = JSON.parse(fs.readFileSync("skan-pc.json", "utf8")).pliki || {}; } catch { /* brak wyników z PC */ }
+    const znany = (w, p) => w && w.url === p.link && w.wersja === p.wersja;
+    lista = lista.filter(p => !znany(wyniki.pliki[p.klucz], p) && !znany(pc[p.klucz], p));
+  }
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[p.klucz];
     if (p.wymus) return true;                                                             // plik wgrany przez stronę – zawsze od razu

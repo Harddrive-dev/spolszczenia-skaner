@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.3 (16.12.2026)";
+const WERSJA = "1.3.4 (16.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -430,6 +430,7 @@ async function praca() {
         continue;
       }
       await zrobJeden(p);
+      if (ST.nowe.has(p.klucz)) { ST.nowe.delete(p.klucz); await wyslijWyniki(); nowosciGotowe(); }   // (1.3.4) nowość – wynik na stronę od razu
       if (BLAD_LIMIT.test(ST.kopia.proby[p.klucz]?.blad || "") && !(Date.now() < (ST.megaDo || 0))) {
         ST.megaDo = Date.now() + LIMIT_PRZERWA;
         log("Mega: wyczerpany darmowy limit transferu (błąd 509). Pliki z Mega odkładam na godzinę, reszta idzie dalej.", "uw");
@@ -451,6 +452,43 @@ async function autoPraca(nowaLista) {
   praca();
 }
 setInterval(() => autoPraca(true), AUTO_CO);
+
+// (1.3.4) nowe spolszczenie od razu: co 2 min zaglądamy do katalog-czas.json na stronie (zmienia się po każdym przebiegu automatu).
+// Zmiana = świeża lista; nowe i zmienione pliki idą na początek kolejki, wynik leci na stronę zaraz po skanie.
+// Co 5 min znak „działam” w Supabase (skaner_pc_zyje) z czasem katalogu, który PC już sprawdził (kat) – funkcja „skan-zapas”
+// uruchamia skan w chmurze, gdy PC milczy ponad 15 min albo po 30 min nie sprawdził nowości.
+const STRONA = process.env.GP_STRONA || "https://grypopolsku.pl";
+const SB_URL = "https://qbozpokxgtspwdxvbevv.supabase.co", SB_KLUCZ = "sb_publishable_0StDDiTyHHv_ZIW0nh590g_ij3wNMTV";   // klucz publiczny (ten sam co na stronie)
+ST.nowe = new Set(); ST.katT = ""; ST.katGotowe = ""; ST.katCzeka = "";
+async function zyje() {
+  if (process.env.GP_BEZ_ZYJE) return;
+  try { await fetch(SB_URL + "/rest/v1/rpc/skaner_pc_zyje", { method: "POST", headers: { apikey: SB_KLUCZ, Authorization: "Bearer " + SB_KLUCZ, "content-type": "application/json" },
+    body: JSON.stringify({ p_wersja: WERSJA, p_kat: ST.katGotowe || "" }), signal: AbortSignal.timeout(20000) }); } catch { /* bez sieci – chmura przejmie */ }
+}
+function nowosciGotowe() {                                     // katalog sprawdzony, gdy nic z nowości nie czeka już w kolejce
+  for (const k of ST.nowe) { const p = ST.lista.find(x => x.klucz === k); if (!p || stan(p) !== "czeka") ST.nowe.delete(k); }   // czekające na limit Mega zostają – wtedy pomoże chmura
+  if (ST.katCzeka && !ST.nowe.size && ST.katGotowe !== ST.katCzeka) { ST.katGotowe = ST.katCzeka; zyje(); }
+}
+async function sprawdzKatalog() {
+  if (UST.auto === false || ST.recznyStop || ST.przeskan || ST.kopiowanie || !folderKopii() || !ST.lista.length) return;
+  let t = ""; try { t = String((await (await fetch(`${STRONA}/katalog-czas.json?z=${Date.now()}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(20000) })).json()).t || ""); } catch { return; }
+  if (!t || t === ST.katT) return;
+  ST.katT = t;
+  process.env.KATALOG_ADRES = `${STRONA}/spolszczenia.json?z=${encodeURIComponent(t)}`;
+  const czekaly = new Set(ST.lista.filter(p => stan(p) === "czeka").map(p => p.klucz));
+  try { await wczytajListe(); if (!ST.dziala) { sprawdzPliki(); zapiszKopie(); } } catch (e) { log("Nie udało się pobrać listy: " + (e.message || e), "zl"); ST.katT = ""; return; }
+  const nowe = ST.lista.filter(p => stan(p) === "czeka" && !czekaly.has(p.klucz));
+  if (nowe.length) {
+    log(`Nowość w katalogu: ${nowe.slice(0, 3).map(p => p.gra).join(", ")}${nowe.length > 3 ? ` i ${nowe.length - 3} więcej` : ""} – sprawdzam od razu.`, "ok");
+    for (const p of nowe.reverse()) if (!ST.pilne.includes(p.klucz)) ST.pilne.unshift(p.klucz);
+  }
+  for (const p of nowe) ST.nowe.add(p.klucz);
+  ST.katCzeka = t; nowosciGotowe();
+  if (!ST.dziala && !ST.praca && !ST.reczne && ST.nowe.size) praca();
+}
+const KAT_CO = +process.env.GP_KAT_CO || 2 * 60000;
+setInterval(() => { sprawdzKatalog().catch(() => {}); }, KAT_CO);
+setInterval(zyje, 5 * 60000);
 function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s.bavail * s.bsize; } catch { return 0; } }
 
 // ---------- (2.12) „Przeskanuj kopię”: pliki z dysku jeszcze raz (świeże bazy ClamAV i Defendera), bez pobierania ----------
@@ -800,7 +838,7 @@ function podsumowanie() {
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
-    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
+    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, katalog: ST.katT, katalogSprawdzony: ST.katGotowe, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
@@ -973,6 +1011,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   log("Program gotowy." + (!folderKopii() ? " Wybierz folder kopii." : UST.auto !== false ? " Praca całą dobę – zaczynam pobieranie sam." : " Kliknij „Start”, żeby pobierać."), "ok");
   if (UST.auto !== false) setTimeout(() => autoPraca(!ST.lista.length), ST.lista.length ? 5000 : 5 * 60000);   // po restarcie komputera sieć bywa jeszcze niegotowa – wtedy lista od nowa za 5 min
   vtPetla();                                                   // (1.3.0) VirusTotal w tle – tylko gdy jest klucz
+  zyje(); setTimeout(() => sprawdzKatalog().catch(() => {}), Math.min(KAT_CO, 60000));   // (1.3.4) znak „działam” + pierwszy rzut oka na katalog
   wyslijArchiwum().catch(() => {});
 });
 serwer.on("error", e => {

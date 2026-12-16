@@ -1,5 +1,5 @@
 name: Skan plików (antywirus)
-run-name: ${{ (github.event_name == 'schedule' || inputs.nocny) && 'Codzienny skan' || inputs.plik && format('Skan wgranego pliku – {0}', inputs.gra) || 'Skan ręczny' }}
+run-name: ${{ (github.event_name == 'schedule' || inputs.nocny) && 'Codzienny skan' || inputs.plik && format('Skan wgranego pliku – {0}', inputs.gra) || inputs.nowe && 'Skan nowych spolszczeń (zapas za PC)' || 'Skan ręczny' }}
 # Próba 29.11.2026: pliki spolszczeń VetSpolszczenia – ClamAV + nasz czujnik skryptów (+ opcjonalnie MalwareBazaar). Pliki NIGDY nie są uruchamiane.
 on:
   schedule:
@@ -32,12 +32,16 @@ on:
       gra:
         description: "Nazwa gry do pliku (tylko do opisu)"
         default: ""
+      nowe:
+        description: "(16.12) Tylko nowe spolszczenia, których nie sprawdził ani PC, ani chmura – uruchamia funkcja „skan-zapas”, gdy program na PC milczy"
+        type: boolean
+        default: false
 permissions:
   contents: write               # zapis skan-wyniki.json
   actions: write                # anulowanie pominiętego przebiegu; sprawdzenie, czy dzisiejszy codzienny skan już był
 concurrency:
   # (15.12) skan pojedynczego wgranego pliku ma własną kolejkę – nie czeka na długi nocny przebieg i nie wypiera innych z kolejki (zapis wyników i tak łączy)
-  group: ${{ inputs.plik && format('skan-plik-{0}', github.run_id) || 'skan' }}
+  group: ${{ inputs.plik && format('skan-plik-{0}', github.run_id) || inputs.nowe && 'skan-nowe' || 'skan' }}
   cancel-in-progress: false
 jobs:
   straz:
@@ -88,7 +92,7 @@ jobs:
       - name: Sprawdź, czy antywirus jest gotowy (bez ClamAV nie skanujemy)
         run: command -v clamscan && command -v megadl && (command -v 7z || command -v 7zz)
       - name: TalesOfManiac – lista projektów z linkami (skrypty strony w odciętej piaskownicy, bez sekretów)
-        if: github.event_name == 'schedule' || inputs.nocny || inputs.zrodlo == 'katalog'
+        if: github.event_name == 'schedule' || inputs.nocny || inputs.nowe || inputs.zrodlo == 'katalog'
         continue-on-error: true
         run: node --experimental-permission --allow-fs-read="$PWD/tom.mjs" --allow-fs-write="$PWD/tom-dane.json" tom.mjs && node -e 'const d=require("./tom-dane.json");console.log("TOM:",d.blad||((d.gry||[]).length+" projektów"))'
       - name: Skanuj (codziennie – wszystkie źródła po kolei, z bezpiecznym limitem)
@@ -99,8 +103,17 @@ jobs:
           ZRODLO=vet LIMIT=100 node skan.mjs || true
           ZRODLO=bazarowe LIMIT=100 node skan.mjs || true
           ZRODLO=katalog LIMIT=200 node skan.mjs || true
+      - name: Skanuj nowe (zapas za program na PC)
+        if: inputs.nowe && !inputs.nocny
+        env:
+          MB_KLUCZ: ${{ secrets.MB_KLUCZ }}
+          NOWE: "1"
+        run: |
+          ZRODLO=katalog LIMIT=30 node skan.mjs || true
+          ZRODLO=vet LIMIT=15 node skan.mjs || true
+          ZRODLO=bazarowe LIMIT=15 node skan.mjs || true
       - name: Skanuj
-        if: github.event_name != 'schedule' && !inputs.nocny
+        if: github.event_name != 'schedule' && !inputs.nocny && !inputs.nowe
         run: node skan.mjs
         env:
           MB_KLUCZ: ${{ secrets.MB_KLUCZ }}   # opcjonalnie: MalwareBazaar (abuse.ch)
