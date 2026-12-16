@@ -29973,6 +29973,29 @@
    "rozmiar": 224353949,
    "sha256": "5daf961925febeb1d05edd67ce4dae49dc142301fd6e1a437ff201108047ea5c",
    "werdykt": "🟢"
+  },
+  "u:e4c0c8f41d63": {
+   "gra": "Anubis II [Sony PS2]",
+   "autor": "ikskoks",
+   "wersja": "1.0",
+   "url": "https://ikskoks.pl/download/ps2-anubis-ii-ps2-spolszczenie-v1-0/",
+   "sprawdzono": "2026-12-16T17:39:13.080Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Anubis-II-PS2-spolszczenie-v1.0.zip",
+   "rozmiar": 42425175,
+   "sha256": "576a43ba8b7dfc7f601685daeefdf422fe65979b5c97c6c232664116897f2bfb",
+   "werdykt": "🟢"
   }
  }
 }
