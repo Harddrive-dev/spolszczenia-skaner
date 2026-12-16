@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-16T17:57:54.375Z",
+ "zrobiono": "2026-12-16T18:29:38.052Z",
  "program": "1.3.4 (16.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21253,6 +21253,17 @@
       {
        "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.90.zip",
        "rozmiar": 1748548
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-16 18:20:11",
+     "data": "2026-12-16",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.91.zip",
+       "rozmiar": 1748700
       }
      ]
     }
