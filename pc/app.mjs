@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.5 (16.12.2026)";
+const WERSJA = "1.3.6 (16.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -364,7 +364,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
       const docel = path.join(baza, wzgl); fs.mkdirSync(docel, { recursive: true });
       const zapisane = [];
       for (const f of pliki) {
-        const rel = path.relative(tmp, f.sciezka) || f.nazwa;
+        const rel = (path.relative(tmp, f.sciezka) || f.nazwa).split(/[\\/]/).map(c => bezKropki(c) || "plik").join(path.sep);   // (1.3.6) bez kropki/spacji na końcu – Windows ich „nie widzi”
         const cel = path.join(docel, rel); fs.mkdirSync(path.dirname(cel), { recursive: true });
         await fsp.rename(f.sciezka, cel);
         zapisane.push({ nazwa: rel, rozmiar: f.rozmiar, sha256: f.sha256 });
@@ -980,16 +980,24 @@ function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po p
   let brak = 0, stare = 0, naprawione = 0;
   // (1.3.5) folder/plik zapisany w spisie z kropką lub spacją na końcu (Windows ją obciął) – szukamy też bez niej i poprawiamy spis
   const popraw = w => w.split(/[\\/]/).map(bezKropki).join(path.sep);
+  // (1.3.6) plik zapisany dosłownie z kropką na końcu (zwykła ścieżka Windowsa go nie widzi) – dostęp przez \\?\ i zmiana nazwy na bez kropki
+  const dlugi = x => WIN ? "\\\\?\\" + path.resolve(x) : x;
+  const przemianuj = (folder, nazwa) => {
+    const stara = path.join(folderKopii(), folder, nazwa), nowa = path.join(folderKopii(), popraw(folder), popraw(nazwa));
+    if (fs.existsSync(nowa)) return true;
+    if (!WIN || !fs.existsSync(dlugi(stara))) return false;
+    try { fs.mkdirSync(path.dirname(nowa), { recursive: true }); fs.renameSync(dlugi(stara), nowa); return true; } catch { return false; }
+  };
   for (const [klucz, k] of Object.entries(ST.kopia.wpisy)) (k.wersje || []).forEach((v, i, wsz) => {
     let jest = (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
-    if (!jest && v.folder && (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), popraw(v.folder), bezKropki(f.nazwa))))) {
-      v.folder = popraw(v.folder); for (const f of v.pliki || []) f.nazwa = bezKropki(f.nazwa); jest = true; naprawione++;
+    if (!jest && v.folder && (v.pliki || []).every(f => przemianuj(v.folder, f.nazwa))) {
+      v.folder = popraw(v.folder); for (const f of v.pliki || []) f.nazwa = popraw(f.nazwa); jest = true; naprawione++;
     }
     if (jest) { delete v.brakPlikow; return; }
     if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true;
     if (i === wsz.length - 1) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
   });
-  if (naprawione) { log(`Poprawiono w spisie kopii ${naprawione} ${naprawione === 1 ? "nazwę folderu" : "nazw folderów"} (kropka na końcu) – pliki są na miejscu.`, "ok"); zapiszKopie(); }
+  if (naprawione) { log(`Poprawiono ${naprawione} ${naprawione === 1 ? "nazwę" : "nazw"} w kopii (kropka na końcu nazwy pliku lub folderu) – pliki są na miejscu.`, "ok"); zapiszKopie(); }
   if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
   if (stare) log(`Starsze wersje bez plików w folderze kopii: ${stare} (archiwum – nie da się ich już pobrać, to nie błąd).`);
 }
