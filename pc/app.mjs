@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.6 (16.12.2026)";
+const WERSJA = "1.3.7 (16.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -514,6 +514,9 @@ function listaPrzeskanu() {
 }
 async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego spolszczenia (przycisk „🔄 Skanuj” przy wierszu) – nie liczy się jako skan całej kopii
   ST.dziala = true; ST.stop = false;
+  // (1.3.7) skan całej kopii przeżywa restart / zanik prądu: początek zapisany w ustawieniach, po starcie programu wznawiamy
+  // od miejsca przerwania (pliki sprawdzone po tej chwili są pomijane). Kończy go tylko koniec listy albo „⏸ Zatrzymaj”.
+  if (!jeden && !UST.przeskanTrwa) { UST.przeskanTrwa = teraz(); zapiszUst(); }
   ST.przeskan = { razem: lista.length, zrobione: 0, zmiany: 0, brak: 0, start: Date.now() };
   log(`Skan kopii: ${lista.length} spolszczeń z dysku – ClamAV${ST.defender.stan === "ok" ? " + Microsoft Defender" : ""} + skrypty (świeże bazy wirusów).`);
   let calosc = false;
@@ -551,7 +554,8 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
   } finally {
     ST.praca = null; zapiszJson(PLIK_PC, ST.pc); zapiszKopie();
     const p = ST.przeskan;
-    if (calosc && !jeden) { UST.przeskan = teraz(); zapiszUst(); }
+    if (calosc && !jeden) UST.przeskan = teraz();
+    if (!jeden && (calosc || ST.recznyStop)) { delete UST.przeskanTrwa; zapiszUst(); }
     log(`${jeden ? "Skan pliku" : calosc ? "Skan kopii gotowy" : "Skan kopii zatrzymany"}: sprawdzono ${p.zrobione} z ${p.razem}` + (p.zmiany ? `, zmiana wyniku: ${p.zmiany}` : ", bez zmian w wynikach") + (p.brak ? `, brak plików: ${p.brak}` : "") + ".", calosc ? "ok" : "");
     ST.przeskan = null; ST.dziala = false;
     await wyslijWyniki();
@@ -891,7 +895,7 @@ const serwer = http.createServer(async (q, r) => {
         if (!l.length) throw new Error("ten plik nie ma jeszcze pierwszego wyniku albo nie ma go w kopii – użyj „Pobierz teraz”");
         przeskanujKopie(l, true).catch(e => log("Skan pliku: " + (e.message || e), "zl")); return odp(r, 200, { ok: true });
       }
-      case "przeskanuj": { const l = listaPrzeskanu(); przeskanujKopie(l).catch(e => log("Skan kopii: " + (e.message || e), "zl")); return odp(r, 200, { ok: true, ile: l.length }); }
+      case "przeskanuj": { const l = listaPrzeskanu(); ST.recznyStop = false; delete UST.przeskanTrwa; przeskanujKopie(l).catch(e => log("Skan kopii: " + (e.message || e), "zl")); return odp(r, 200, { ok: true, ile: l.length }); }
       case "folder": {
         const f = path.resolve(String(B.sciezka || "").trim()); if (!B.sciezka) throw new Error("podaj folder");
         if (ST.dziala) throw new Error("najpierw zatrzymaj pobieranie");
@@ -1028,6 +1032,13 @@ serwer.listen(PORT, "127.0.0.1", async () => {
     przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
   ]);
   log("Program gotowy." + (!folderKopii() ? " Wybierz folder kopii." : UST.auto !== false ? " Praca całą dobę – zaczynam pobieranie sam." : " Kliknij „Start”, żeby pobierać."), "ok");
+  if (UST.przeskanTrwa && folderKopii()) {                    // (1.3.7) wznowienie przerwanego skanu kopii
+    const od = Date.parse(UST.przeskanTrwa), l = doPrzeskanu().filter(x => !(Date.parse(x.w.sprawdzono || 0) >= od));
+    if (l.length && (ST.clam.stan === "ok" || ST.defender.stan === "ok")) {
+      log(`Wznawiam przerwany skan kopii (zaczęty ${new Date(od).toLocaleString("pl-PL")}) – zostało ${l.length} spolszczeń.`, "ok");
+      przeskanujKopie(l).catch(e => log("Skan kopii: " + (e.message || e), "zl"));
+    } else if (!l.length) { delete UST.przeskanTrwa; UST.przeskan = teraz(); zapiszUst(); }
+  }
   if (UST.auto !== false) setTimeout(() => autoPraca(!ST.lista.length), ST.lista.length ? 5000 : 5 * 60000);   // po restarcie komputera sieć bywa jeszcze niegotowa – wtedy lista od nowa za 5 min
   vtPetla();                                                   // (1.3.0) VirusTotal w tle – tylko gdy jest klucz
   zyje(); setTimeout(() => sprawdzKatalog().catch(() => {}), Math.min(KAT_CO, 60000));   // (1.3.4) znak „działam” + pierwszy rzut oka na katalog
