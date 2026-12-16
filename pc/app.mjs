@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.4 (16.12.2026)";
+const WERSJA = "1.3.5 (16.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -37,7 +37,9 @@ const teraz = () => new Date().toISOString();
 const czytajJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return d; } };
 const zapiszJson = (p, o) => { const t = p + ".tmp"; fs.writeFileSync(t, JSON.stringify(o, null, 1) + "\n"); fs.renameSync(t, p); };
 // nazwa folderu bez znaków, których Windows nie pozwala użyć
-const bezpieczna = (t, d = "bez nazwy") => String(t || "").replace(/[<>:"/\\|?*\x00-\x1f]+/g, " ").replace(/\s+/g, " ").trim().replace(/[. ]+$/, "").slice(0, 80) || d;
+// (1.3.5) kropki i spacje z końca usuwamy PO skróceniu do 80 znaków – Windows je obcina, a program szukał potem folderu z kropką (Unicorn Overlord pobierany w kółko)
+const bezKropki = t => String(t || "").replace(/[. ]+$/, "");
+const bezpieczna = (t, d = "bez nazwy") => bezKropki(String(t || "").replace(/[<>:"/\\|?*\x00-\x1f]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 80)) || d;
 const rozm = b => b >= GB ? (b / GB).toFixed(1).replace(".", ",") + " GB" : b >= MB ? Math.round(b / MB) + " MB" : Math.max(1, Math.round((b || 0) / 1024)) + " KB";
 
 // ---------- stan programu ----------
@@ -975,12 +977,21 @@ const serwer = http.createServer(async (q, r) => {
   } catch (e) { odp(r, 400, { blad: String(e.message || e) }); }
 });
 function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po przeniesieniu na inny dysk albo usunięciu ręcznie – 1.3.2: też przy „Odśwież listę”)
-  let brak = 0;
-  for (const [klucz, k] of Object.entries(ST.kopia.wpisy)) for (const v of k.wersje || []) {
-    const jest = (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
-    if (!jest) { if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true; brak++; } else delete v.brakPlikow;
-  }
+  let brak = 0, stare = 0, naprawione = 0;
+  // (1.3.5) folder/plik zapisany w spisie z kropką lub spacją na końcu (Windows ją obciął) – szukamy też bez niej i poprawiamy spis
+  const popraw = w => w.split(/[\\/]/).map(bezKropki).join(path.sep);
+  for (const [klucz, k] of Object.entries(ST.kopia.wpisy)) (k.wersje || []).forEach((v, i, wsz) => {
+    let jest = (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
+    if (!jest && v.folder && (v.pliki || []).every(f => fs.existsSync(path.join(folderKopii(), popraw(v.folder), bezKropki(f.nazwa))))) {
+      v.folder = popraw(v.folder); for (const f of v.pliki || []) f.nazwa = bezKropki(f.nazwa); jest = true; naprawione++;
+    }
+    if (jest) { delete v.brakPlikow; return; }
+    if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true;
+    if (i === wsz.length - 1) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
+  });
+  if (naprawione) { log(`Poprawiono w spisie kopii ${naprawione} ${naprawione === 1 ? "nazwę folderu" : "nazw folderów"} (kropka na końcu) – pliki są na miejscu.`, "ok"); zapiszKopie(); }
   if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
+  if (stare) log(`Starsze wersje bez plików w folderze kopii: ${stare} (archiwum – nie da się ich już pobrać, to nie błąd).`);
 }
 async function koniec() {
   ST.stop = true; log("Zamykam program…");
