@@ -34542,10 +34542,11 @@
    "werdykt": "🟢"
   },
   "u:de6949f7ea15": {
-   "gra": "gta-1-definitive-retro-edition-gta-1-london-69-london-61",
-   "wersja": "",
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.02",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.02_PL.rar",
-   "sprawdzono": "2026-12-16T16:10:25.680Z",
+   "sprawdzono": "2026-12-16T21:51:31.042Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA1_DRE_2.02_PL.rar",
@@ -34563,10 +34564,11 @@
    "werdykt": "🟢"
   },
   "u:82fcd869fb5d": {
-   "gra": "gta-2-definitive-retro-edition",
-   "wersja": "",
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.32",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.32_PL_Full_r02_2026-12-16.zip",
-   "sprawdzono": "2026-12-16T16:41:11.434Z",
+   "sprawdzono": "2026-12-16T21:51:40.303Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA2_DRE_1.32_PL_Full_r02_2026-12-16.zip",
@@ -34633,6 +34635,100 @@
      "szuka folderu gry w bibliotece Steam",
      "doinstalowuje biblioteki Pythona (pip)"
     ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:sanitarium_enhanced": {
+   "gra": "Sanitarium Enhanced",
+   "autor": ".niux",
+   "wersja": "2026-12-16 18:20:11",
+   "url": "https://mega.nz/file/11EiiL5R#2h8RbSFXCNXzhZtcDvyFVS6sa8nVs6t8GH4p_W1tuoQ",
+   "sprawdzono": "2026-12-16T21:51:15.135Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
+   "rozmiar": 1748773,
+   "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1",
+   "pliki": [
+    {
+     "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
+     "rozmiar": 1748773,
+     "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:sandcastle": {
+   "gra": "Sandcastle",
+   "autor": "kofii12345",
+   "wersja": "2026-12-16 16:36:42",
+   "url": "https://www.mediafire.com/file/8lkd9fytvhl6moz/Spolszczenie-sandcastle.zip/file",
+   "sprawdzono": "2026-12-16T21:51:24.400Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Spolszczenie-sandcastle.zip",
+   "rozmiar": 51526,
+   "sha256": "1d1fee839b7506a1ce390ffa8221af7974b97fbef3a92595efa214355a71e905",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:a622bcb9983c": {
+   "gra": "Evoland Legendary Edition [PC]",
+   "autor": "Mario spolszenia",
+   "wersja": "0.99",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5071",
+   "sprawdzono": "2026-12-16T21:51:46.884Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Tlumaczenie_Evoland_PL_v6_0_FINAL.zip",
+   "rozmiar": 1491557,
+   "sha256": "b6c1f23a6a3fc30674491b13b0fbb09879c94ca3216a00452f2b42198a21b825",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:215f2a1da7e8": {
+   "gra": "Parasite Eve [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/parasite-eve/",
+   "sprawdzono": "2026-12-16T21:51:57.064Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Parasite-Eve-PL-1.0 - PS1.zip",
+   "rozmiar": 19715100,
+   "sha256": "cf24e36a894bfabf85b19e45078970f71e8e5b3c163ef6d00b68858b89cb51e6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
    },
    "werdykt": "🟢"
   }
