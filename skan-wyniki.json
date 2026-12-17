@@ -34888,6 +34888,25 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:ae7121bc73b6": {
+   "gra": "kult-heretic-kingdoms",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/kult-heretic-kingdoms/Kult_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-17T12:14:06.487Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Kult_PL_1.0_GOG.rar",
+   "rozmiar": 90004039,
+   "sha256": "daabcb8c7df6b5765b2b41b4e5138be118868d89323934c7694b32089e81ccd6",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
