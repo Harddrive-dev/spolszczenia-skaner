@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T14:55:03.697Z",
+ "zrobiono": "2026-12-17T14:55:36.712Z",
  "program": "1.3.10 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21554,6 +21554,23 @@
       {
        "nazwa": "ClearedHot_V1.0_Misstgun.zip",
        "rozmiar": 4023573
+      }
+     ]
+    }
+   ]
+  },
+  "bz:final_fantasy_iii_3d_remake": {
+   "gra": "Final Fantasy III (3D REMAKE)",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-17 14:43:59",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FinalFantasyIII_3D_PL_1.1.1.zip",
+       "rozmiar": 1916024
       }
      ]
     }
