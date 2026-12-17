@@ -6284,19 +6284,19 @@
   "bz:silver_pines": {
    "gra": "Silver Pines",
    "autor": ".niux",
-   "wersja": "2026-11-10 09:36:25",
-   "url": "https://mega.nz/file/4plXwR5a#4gFKUqoCqehbdkRmZfaA-7JTVljHe0mRH3D7HPc_n0Y",
-   "sprawdzono": "2026-11-30T13:36:05.756Z",
-   "skaner": 7,
+   "wersja": "2026-12-17 13:44:20",
+   "url": "https://mega.nz/file/N9cxCRRT#Aje5Oo0ZiQFkmLTqVXeRvA8aDAYZPv4nT-0kCJiUOvM",
+   "sprawdzono": "2026-12-17T18:32:53.264Z",
+   "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "SilverPines_PL_v0.96.zip",
-   "rozmiar": 307648325,
-   "sha256": "79ee14a7cb8915a006f0fd58770bc546c95d0d521b454eee4bbb9f37e965e7a1",
+   "plik": "SilverPines_PL_v0.97.zip",
+   "rozmiar": 307665260,
+   "sha256": "9a4b46d5cffaf1d11907511c9c569459325b53c721cd05d57a8fe6f152c41edb",
    "pliki": [
     {
-     "nazwa": "SilverPines_PL_v0.96.zip",
-     "rozmiar": 307648325,
-     "sha256": "79ee14a7cb8915a006f0fd58770bc546c95d0d521b454eee4bbb9f37e965e7a1"
+     "nazwa": "SilverPines_PL_v0.97.zip",
+     "rozmiar": 307665260,
+     "sha256": "9a4b46d5cffaf1d11907511c9c569459325b53c721cd05d57a8fe6f152c41edb"
     }
    ],
    "clam": {
@@ -16964,14 +16964,14 @@
   "u:18dcabad39c3": {
    "gra": "Incursion Red River [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.7",
+   "wersja": "1.8",
    "url": "https://dykugierkuje.pl/spolszczenie/incursion-red-river",
-   "sprawdzono": "2026-12-03T03:31:44.319Z",
+   "sprawdzono": "2026-12-17T18:33:12.779Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Incursion-Red-River-v1.7.zip",
-   "rozmiar": 8067115,
-   "sha256": "565e3414f55526430f91c4db0cc63eb51e416989a56e8ac8c17a99a6cb8528cc",
+   "plik": "Spolszczenie-Incursion-Red-River-v1.8.zip",
+   "rozmiar": 8109929,
+   "sha256": "5b18a2b3d9c3678bead01e3ae6b0cd845bc610975abbe2d3865b8f7053783fbb",
    "clam": {
     "wynik": "czysty"
    },
@@ -34733,10 +34733,11 @@
    "werdykt": "🟢"
   },
   "u:c2db79e20105": {
-   "gra": "gta-2-definitive-retro-edition",
-   "wersja": "",
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.32",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.32_PL.rar",
-   "sprawdzono": "2026-12-17T05:58:08.916Z",
+   "sprawdzono": "2026-12-17T18:34:03.670Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA2_DRE_1.32_PL.rar",
@@ -34755,10 +34756,11 @@
    "werdykt": "🟢"
   },
   "u:856b417bd2a2": {
-   "gra": "gta-1-definitive-retro-edition-gta-1-london-69-london-61",
-   "wersja": "",
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.02",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.02_PL-2.rar",
-   "sprawdzono": "2026-12-17T05:57:47.633Z",
+   "sprawdzono": "2026-12-17T18:33:50.528Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "GTA1_DRE_2.02_PL-2.rar",
@@ -34776,10 +34778,11 @@
    "werdykt": "🟢"
   },
   "u:9ed1c375323f": {
-   "gra": "indiana-jones-and-the-infernal-machine",
-   "wersja": "",
+   "gra": "Indiana Jones and the Infernal Machine [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.4.6 (GOG)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/indiana-jones-and-the-infernal-machine/Indiana_Jones_PL_1.4.6_GOG.rar",
-   "sprawdzono": "2026-12-17T06:33:15.436Z",
+   "sprawdzono": "2026-12-17T18:33:05.729Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "Indiana_Jones_PL_1.4.6_GOG.rar",
@@ -34795,10 +34798,11 @@
    "werdykt": "🟢"
   },
   "u:ec0596a88f7e": {
-   "gra": "system-shock-2-25th-anniversary-remaster",
-   "wersja": "",
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (Steam)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_Steam.rar",
-   "sprawdzono": "2026-12-17T06:35:08.820Z",
+   "sprawdzono": "2026-12-17T18:33:28.494Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "SS2_PL_1.0_Steam.rar",
@@ -34814,10 +34818,11 @@
    "werdykt": "🟢"
   },
   "u:4ff2621e9b2f": {
-   "gra": "system-shock-2-25th-anniversary-remaster",
-   "wersja": "",
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (GOG)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_GOG.rar",
-   "sprawdzono": "2026-12-17T06:36:24.389Z",
+   "sprawdzono": "2026-12-17T18:33:36.933Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "SS2_PL_1.0_GOG.rar",
@@ -34833,10 +34838,11 @@
    "werdykt": "🟢"
   },
   "u:9f941c742a89": {
-   "gra": "system-shock-2-25th-anniversary-remaster",
-   "wersja": "",
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (Epic Games Store)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_Epic.rar",
-   "sprawdzono": "2026-12-17T06:37:31.538Z",
+   "sprawdzono": "2026-12-17T18:33:43.873Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "SS2_PL_1.0_Epic.rar",
@@ -34852,10 +34858,11 @@
    "werdykt": "🟢"
   },
   "u:7351810e87fc": {
-   "gra": "thief-gold",
-   "wersja": "",
+   "gra": "Thief Gold [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (GOG, napisy dialogowe)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-gold/Thief_Gold_Napisy_PL_1.0_GOG.rar",
-   "sprawdzono": "2026-12-17T08:24:05.765Z",
+   "sprawdzono": "2026-12-17T18:33:58.801Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "Thief_Gold_Napisy_PL_1.0_GOG.rar",
@@ -34871,10 +34878,11 @@
    "werdykt": "🟢"
   },
   "u:6a299a7988f9": {
-   "gra": "carmageddon-ii-carpocalypse-now",
-   "wersja": "",
+   "gra": "Carmageddon II: Carpocalypse Now [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (GOG, tylko menu)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/carmageddon-ii-carpocalypse-now/Carmageddon_II_Menu_PL_1.0_GOG.rar",
-   "sprawdzono": "2026-12-17T08:26:51.352Z",
+   "sprawdzono": "2026-12-17T18:37:19.568Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "Carmageddon_II_Menu_PL_1.0_GOG.rar",
@@ -34890,10 +34898,11 @@
    "werdykt": "🟢"
   },
   "u:ae7121bc73b6": {
-   "gra": "kult-heretic-kingdoms",
-   "wersja": "",
+   "gra": "Kult: Heretic Kingdoms [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 RC4 (GOG 1.5)",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/kult-heretic-kingdoms/Kult_PL_1.0_GOG.rar",
-   "sprawdzono": "2026-12-17T12:14:06.487Z",
+   "sprawdzono": "2026-12-17T18:37:24.406Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "Kult_PL_1.0_GOG.rar",
@@ -34905,6 +34914,140 @@
    "czujnik": {
     "znalezione": [],
     "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:bless-unleashed": {
+   "gra": "Bless Unleashed",
+   "autor": "NiebieskiKot",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/7jQDnCSK#tQF5ixUHlS4-u6R5qsjB7w",
+   "sprawdzono": "2026-12-17T18:31:20.887Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_do_podmiany.zip, Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_instalator.zip)",
+   "rozmiar": 56455643,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_do_podmiany.zip",
+     "rozmiar": 28225966,
+     "sha256": "20b23396594c6c78e8cd786331a644ecefd25c45bdba69bd13477aa217ab248e"
+    },
+    {
+     "nazwa": "Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_instalator.zip",
+     "rozmiar": 28229677,
+     "sha256": "434373566b8e8b87f3553a86b94320c0ae3546995d4e60e810f808bd1747c403"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:cleared-hot": {
+   "gra": "Cleared Hot",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
+   "sprawdzono": "2026-12-17T18:31:30.461Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "ClearedHot_V1.0_Misstgun.zip",
+   "rozmiar": 4023573,
+   "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f",
+   "pliki": [
+    {
+     "nazwa": "ClearedHot_V1.0_Misstgun.zip",
+     "rozmiar": 4023573,
+     "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "vet:prototype": {
+   "gra": "Prototype",
+   "autor": "Druped",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/9Ut1yYxA#myOA-DKKB_W0QYff2HSHFQ",
+   "sprawdzono": "2026-12-17T18:31:39.428Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "blad": "za dużo danych (3361 MB)",
+   "werdykt": "✗"
+  },
+  "vet:watchmen-the-end-is-nigh-part-1": {
+   "gra": "Watchmen The End Is Nigh Part 1",
+   "autor": "Druped",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/dV9XkDjJ#E3sMUpEdzBfBjgQKuesytg",
+   "sprawdzono": "2026-12-17T18:32:31.184Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Instalacja Spolszczenia.txt, WatchMen.block_h_z)",
+   "rozmiar": 17213033,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Instalacja Spolszczenia.txt",
+     "rozmiar": 64,
+     "sha256": "bd5d260eac292c37f994db9db6173d94ef9eb1fd1eb01459f19ddf84a86fb565"
+    },
+    {
+     "nazwa": "WatchMen.block_h_z",
+     "rozmiar": 17212969,
+     "sha256": "348f7cddc94219692304e009b00a4977a0ce7db0834c31beb38c7288920a72f9"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:final_fantasy_iii_3d_remake": {
+   "gra": "Final Fantasy III (3D REMAKE)",
+   "autor": "bearded1305",
+   "wersja": "2026-12-17 15:01:23",
+   "url": "https://mega.nz/file/4JZnDLBY#6JOOXyEcUMLPFOOt9pqrc0ok0Py_8stSSvC_4E2df1Y",
+   "sprawdzono": "2026-12-17T18:32:41.535Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "FinalFantasyIII_3D_PL_1.1.1.zip",
+   "rozmiar": 1916024,
+   "sha256": "c4ac7492e13920fdee8072875d0732682316114612b83bf8bd2b85b9b71d243a",
+   "pliki": [
+    {
+     "nazwa": "FinalFantasyIII_3D_PL_1.1.1.zip",
+     "rozmiar": 1916024,
+     "sha256": "c4ac7492e13920fdee8072875d0732682316114612b83bf8bd2b85b9b71d243a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   }
