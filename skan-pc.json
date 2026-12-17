@@ -30445,6 +30445,43 @@
    "rozmiar": 90004039,
    "sha256": "daabcb8c7df6b5765b2b41b4e5138be118868d89323934c7694b32089e81ccd6",
    "werdykt": "🟢"
+  },
+  "vet:bless-unleashed": {
+   "gra": "Bless Unleashed",
+   "autor": "NiebieskiKot",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/7jQDnCSK#tQF5ixUHlS4-u6R5qsjB7w",
+   "sprawdzono": "2026-12-17T12:54:55.237Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_do_podmiany.zip, Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_instalator.zip)",
+   "rozmiar": 56455643,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_do_podmiany.zip",
+     "rozmiar": 28225966,
+     "sha256": "20b23396594c6c78e8cd786331a644ecefd25c45bdba69bd13477aa217ab248e"
+    },
+    {
+     "nazwa": "Spolszczenie Bless Unleashed_V1.0_NiebieskiKot&Vetix_instalator.zip",
+     "rozmiar": 28229677,
+     "sha256": "434373566b8e8b87f3553a86b94320c0ae3546995d4e60e810f808bd1747c403"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
