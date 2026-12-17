@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.11 (17.12.2026)";
+const WERSJA = "1.3.12 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -98,13 +98,16 @@ async function wczytajListe() {
   // Nexus Mods / CurseForge: w chmurze pomijane (logowanie) – tu na liście „ręcznie”
   try {
     const kat = await (await fetch(KATALOG, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) })).json();
-    const juz = new Set(lista.map(p => p.klucz));
+    const juz = new Set(lista.map(p => p.klucz)), lnd = new Set();
     for (const g of kat) for (const s of [g, ...(Array.isArray(g.spolszczenia) ? g.spolszczenia : [])]) {
       const link = String(s && s.link || "").trim(); let h = ""; try { h = new URL(link).hostname; } catch { continue; }
+      if (s.lnd && String(s.lnd).trim() === link) lnd.add(link);   // (1.3.12) admin zaznaczył „Link nie działa” – nie pobieramy, nie sprawdzamy, nie zgłaszamy
       const k = S.kluczLinku(link);
       if (RECZNE_HOSTY.test(h) && !juz.has(k)) { juz.add(k); lista.push({ klucz: k, gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(s.author || "").trim(), wersja: String(s.ver || s.upd || "").trim().slice(0, 40), link, zr: "kat", tylkoRecznie: true }); }
     }
-  } catch { /* bez Nexusa */ }
+    ST.lnd = lnd;
+  } catch { /* bez Nexusa (i bez nowej listy „Link nie działa” – zostaje poprzednia) */ }
+  await okLaduj(true);
   if (!lista.length) throw new Error(bledy.join("; ") || "pusta lista");
   ST.lista = lista; ST.listaBlad = bledy.join("; "); ST.listaKiedy = Date.now();
   try { const r = await fetch(RAW + "/skan-wyniki.json", { signal: AbortSignal.timeout(60000) }); if (r.ok) ST.chmura = (await r.json()).pliki || {}; } catch { /* bez podpowiedzi z chmury */ }
@@ -124,6 +127,31 @@ const LIMIT_PRZERWA = 60 * 60000;
 const zMega = p => /^https?:\/\/(www\.)?mega(\.co)?\.nz\//i.test(p.link || "");
 const wstrzymany = p => Date.now() < (ST.megaDo || 0) && (zMega(p) || BLAD_LIMIT.test(ST.kopia.proby[p.klucz]?.blad || ""));
 const BLAD_MARTWY = /HTTP 404|HTTP 410|pusty folder|brak dostępu|ERROR: Download failed for|plik usunięty|File not found|ENOTFOUND|zły adres/i;   // (2.12) „chunk download failed” (megatools, certyfikat) to nie martwy link
+// (1.3.12) decyzje admina z Pulpitu → Linki. ST.lnd = linki z ptaszkiem „Link nie działa” w katalogu (pole lnd),
+// ST.ok = tabela Supabase linki_ok { link: kiedy kliknięto „✓ Działa – odrzuć” }. Odrzucony link nie wraca na stronę przez 14 dni;
+// jeśli po tym czasie dalej nie działa – wraca z dopiskiem „nadal nie działa” (nadal: true).
+ST.lnd = new Set(); ST.ok = {}; let okKiedy = 0;
+const NADAL = 14 * 864e5;
+async function okLaduj(teraz_) {
+  if (!teraz_ && Date.now() - okKiedy < 10 * 60000) return;
+  try {
+    const r = await fetch(SB_URL + "/rest/v1/linki_ok?select=u,t&limit=5000", { headers: { apikey: SB_KLUCZ, Authorization: "Bearer " + SB_KLUCZ }, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) return;
+    const m = {}; for (const x of await r.json()) if (x && x.u) m[x.u] = Date.parse(x.t) || 0;
+    ST.ok = m; okKiedy = Date.now();
+  } catch { /* zostaje poprzednia lista */ }
+}
+const okT = link => ST.ok[link] || 0;
+function ponowPoOk(p, pr) {
+  const o = okT(p.link); if (!o) return false;
+  const k = Date.parse(pr.kiedy) || 0;
+  return k < o || Date.now() - k > NADAL;
+}
+// czy błąd z chwili t pokazać na stronie: null = nie (odrzucony, 14 dni spokoju), {} = tak, { nadal: true } = tak, mimo odrzucenia
+function okFiltr(link, t) {
+  const o = okT(link); if (!o) return {};
+  return (Date.parse(t) || 0) > o + NADAL ? { nadal: true } : null;
+}
 function wersjaWKopii(p) {
   const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
   return (k.wersje || []).slice().reverse().find(v => v.url === p.link && v.wersja === p.wersja) || null;   // najnowsza (po podmianie pliku jest ich kilka)
@@ -143,11 +171,13 @@ function stan(p) {
   if (ST.praca && ST.praca.klucz === p.klucz) return "praca";
   const v = wersjaWKopii(p);
   if (v && !v.brakPlikow) return zmienionyUZrodla(p, v) && !ST.sesja.has(p.klucz) ? "czeka" : "kopia";
+  if (ST.lnd.has(p.link)) return "nie_dziala";                  // (1.3.12) oznaczony na stronie „Link nie działa” – czekamy na nowy link
   const pr = ST.kopia.proby[p.klucz];
   if (pr && pr.url === p.link && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
     if (pr.recznie) return "reczne";
     if (BLAD_DUZE.test(pr.blad)) return "duze";
     if (BLAD_RECZNE.test(pr.blad)) return "reczne";
+    if (ponowPoOk(p, pr)) return "czeka";   // (1.3.12) admin: „✓ Działa – odrzuć” → próbujemy jeszcze raz (potem co 14 dni)
     if (BLAD_MARTWY.test(pr.blad)) return "nie_dziala";
     if (BLAD_LIMIT.test(pr.blad)) return "czeka";               // (1.2.1) limit transferu Mega – próbujemy znowu co godzinę (patrz wstrzymany())
     return ST.sesja.has(p.klucz) ? "blad" : "czeka";            // inny błąd – jedna próba na uruchomienie programu
@@ -458,13 +488,21 @@ async function autoPraca(nowaLista) {
   praca();
 }
 setInterval(() => autoPraca(true), AUTO_CO);
+// (1.3.12) co 2 min decyzje z Pulpitu → Linki: świeże „✓ Działa – odrzuć” = ponowne pobranie od razu (na początek kolejki), bez czekania na rundę
+setInterval(async () => {
+  const przed = { ...ST.ok }; await okLaduj(true);
+  const nowe = (ST.lista || []).filter(p => ST.ok[p.link] && ST.ok[p.link] !== przed[p.link] && stan(p) === "czeka" && !ST.pilne.includes(p.klucz));
+  if (!nowe.length) return;
+  for (const p of nowe) { ST.pilne.push(p.klucz); log(`🔗 „${p.gra}” – na stronie zaznaczono „Działa”, pobieram jeszcze raz.`); }
+  autoPraca(false);
+}, +process.env.GP_OK_CO || 2 * 60000);
 
 // (1.3.4) nowe spolszczenie od razu: co 2 min zaglądamy do katalog-czas.json na stronie (zmienia się po każdym przebiegu automatu).
 // Zmiana = świeża lista; nowe i zmienione pliki idą na początek kolejki, wynik leci na stronę zaraz po skanie.
 // Co 5 min znak „działam” w Supabase (skaner_pc_zyje) z czasem katalogu, który PC już sprawdził (kat) – funkcja „skan-zapas”
 // uruchamia skan w chmurze, gdy PC milczy ponad 15 min albo po 30 min nie sprawdził nowości.
 const STRONA = process.env.GP_STRONA || "https://grypopolsku.pl";
-const SB_URL = "https://qbozpokxgtspwdxvbevv.supabase.co", SB_KLUCZ = "sb_publishable_0StDDiTyHHv_ZIW0nh590g_ij3wNMTV";   // klucz publiczny (ten sam co na stronie)
+const SB_URL = process.env.GP_SB || "https://qbozpokxgtspwdxvbevv.supabase.co", SB_KLUCZ = "sb_publishable_0StDDiTyHHv_ZIW0nh590g_ij3wNMTV";   // klucz publiczny (ten sam co na stronie)
 ST.nowe = new Set(); ST.katT = ""; ST.katGotowe = ""; ST.katCzeka = "";
 async function zyje() {
   if (process.env.GP_BEZ_ZYJE) return;
@@ -776,14 +814,16 @@ function linkiWpisy() {
     const pr = ST.kopia.proby[p.klucz];
     if (!pr || pr.recznie || pr.url !== p.link || pr.wersja !== p.wersja || (pr.pobierz || "") !== (p.pobierz || "") || wersjaWKopii(p)) continue;
     const b = String(pr.blad || "");
-    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b)) continue;
-    o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod" };
+    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
+    const f = okFiltr(p.link, pr.kiedy); if (!f) continue;
+    o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod", ...f };
   }
   // (1.3.11) cotygodniowe sprawdzanie linków: spolszczenia z kopii, których link 2 razy z rzędu (co najmniej 12 h odstępu) nie dał pliku
   for (const p of ST.lista || []) {
     const z = (ST.kopia.sonda || {})[p.klucz];
-    if (o[p.klucz] || !z || z.url !== p.link || (z.n || 0) < 2) continue;
-    o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: String(z.blad || "").replace(/\s+/g, " ").slice(0, 120) + " (sprawdzanie linków)", t: z.t || "", poz: SONDA_MARTWY.test(z.blad || "") ? "nie" : "pod" };
+    if (o[p.klucz] || !z || z.url !== p.link || (z.n || 0) < 2 || ST.lnd.has(p.link)) continue;
+    const f = okFiltr(p.link, z.t); if (!f) continue;
+    o[p.klucz] = { ...f, u: p.link, gra: p.gra || "", autor: p.autor || "", b: String(z.blad || "").replace(/\s+/g, " ").slice(0, 120) + " (sprawdzanie linków)", t: z.t || "", poz: SONDA_MARTWY.test(z.blad || "") ? "nie" : "pod" };
   }
   return o;
 }
@@ -798,7 +838,7 @@ ST.sonda = null;
 function sondaLista(powtorka) {
   const sd = ST.kopia.sonda || {}, od = UST.sondaTrwa ? Date.parse(UST.sondaTrwa) || 0 : 0;   // uwaga: Date.parse(0) = rok 2000
   return (ST.lista || []).filter(p => {
-    if (p.tylkoRecznie || stan(p) !== "kopia") return false;
+    if (p.tylkoRecznie || stan(p) !== "kopia" || ST.lnd.has(p.link)) return false;
     const z = sd[p.klucz];
     if (powtorka) return z && z.url === p.link && z.n === 1 && Date.now() - (Date.parse(z.t) || 0) > SONDA_PONOW;
     return !(od && z && z.url === p.link && Date.parse(z.t) >= od);                   // wznowienie przerwanego przebiegu – pomijamy już sprawdzone
@@ -862,21 +902,31 @@ function sondaPlanuj() {
 }
 setInterval(sondaPlanuj, +process.env.GP_SONDA_CO || 10 * 60000);
 let linkiWyslane = "", linkiWysylam = false;
+// (1.3.12) linki, przy których chmura ma błąd, a mini PC ma plik w kopii (np. pobrany ręcznie) – strona chowa wtedy wiersz „chmura”
+function linkiDzialaja() {
+  const o = {};
+  for (const p of ST.lista || []) {
+    const c = ST.chmura[p.klucz]; if (!c || !c.blad || c.url !== p.link || stan(p) !== "kopia") continue;
+    const v = wersjaWKopii(p); if (v) o[p.link] = v.data || teraz();
+  }
+  return o;
+}
 async function wyslijLinki() {
   if (!KLUCZ || linkiWysylam || ST.github.stan === "blad" || !(ST.lista || []).length) return;
-  const wpisy = JSON.stringify(linkiWpisy());
+  await okLaduj();
+  const lw = linkiWpisy(), dz = linkiDzialaja(), wpisy = JSON.stringify({ wpisy: lw, dziala: dz });
   if (wpisy === linkiWyslane) return;
   linkiWysylam = true;
   try {
     if (!linkiWyslane) {
-      try { const r = await fetch(RAW + "/linki-pc.json?" + Date.now(), { signal: AbortSignal.timeout(60000) }); if (r.ok) { const d = await r.json(); if (JSON.stringify(d.wpisy || {}) === wpisy) { linkiWyslane = wpisy; return; } } } catch { /* wyślemy */ }
+      try { const r = await fetch(RAW + "/linki-pc.json?" + Date.now(), { signal: AbortSignal.timeout(60000) }); if (r.ok) { const d = await r.json(); if (JSON.stringify({ wpisy: d.wpisy || {}, dziala: d.dziala || {} }) === wpisy) { linkiWyslane = wpisy; return; } } } catch { /* wyślemy */ }
     }
-    const tresc = JSON.stringify({ zrobiono: teraz(), program: WERSJA, wpisy: JSON.parse(wpisy) }, null, 1) + "\n";
+    const tresc = JSON.stringify({ zrobiono: teraz(), program: WERSJA, wpisy: lw, dziala: dz }, null, 1) + "\n";
     for (let proba = 0; proba < 3; proba++) {
       let sha; try { sha = (await gh("GET", "contents/linki-pc.json")).sha; } catch (e) { if (e.status !== 404) throw e; }
       try {
         await gh("PUT", "contents/linki-pc.json", { message: "Niedziałające linki z komputera", content: Buffer.from(tresc).toString("base64"), ...(sha ? { sha } : {}) });
-        const n = Object.keys(JSON.parse(wpisy)).length;
+        const n = Object.keys(lw).length;
         linkiWyslane = wpisy; log(`Wysłano listę niedziałających linków na stronę (${n}) – Pulpit → Linki.`, "ok"); return;
       } catch (e) { if (e.status !== 409 && e.status !== 422) throw e; await spij(2000); }
     }
@@ -962,7 +1012,7 @@ function wpisDoOkna(p) {
   const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
   const wynik = w && w.url === p.link && w.wersja === p.wersja ? w : null;
   return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
-    blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
+    blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || (s === "nie_dziala" && ST.lnd.has(p.link) ? "oznaczony na stronie „Link nie działa” – czekam na nowy link" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
     werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
     plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "",
     vt: s === "kopia" || s === "czeka" ? vtDlaWpisu(p.klucz) : null };
