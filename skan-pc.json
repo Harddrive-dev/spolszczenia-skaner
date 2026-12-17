@@ -26223,9 +26223,9 @@
   "bz:silver_pines": {
    "gra": "Silver Pines",
    "autor": ".niux",
-   "wersja": "2026-11-10 09:36:25",
-   "url": "https://mega.nz/file/4plXwR5a#4gFKUqoCqehbdkRmZfaA-7JTVljHe0mRH3D7HPc_n0Y",
-   "sprawdzono": "2026-12-17T04:52:18.282Z",
+   "wersja": "2026-12-17 13:44:20",
+   "url": "https://mega.nz/file/N9cxCRRT#Aje5Oo0ZiQFkmLTqVXeRvA8aDAYZPv4nT-0kCJiUOvM",
+   "sprawdzono": "2026-12-17T14:18:55.714Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -26242,9 +26242,9 @@
      "zawiera programy .exe/.dll (219) – sprawdza je ClamAV"
     ]
    },
-   "plik": "SilverPines_PL_v0.96.zip",
-   "rozmiar": 307648325,
-   "sha256": "79ee14a7cb8915a006f0fd58770bc546c95d0d521b454eee4bbb9f37e965e7a1",
+   "plik": "SilverPines_PL_v0.97.zip",
+   "rozmiar": 307665260,
+   "sha256": "9a4b46d5cffaf1d11907511c9c569459325b53c721cd05d57a8fe6f152c41edb",
    "werdykt": "🟢"
   },
   "bz:shovel_knight_treasure_trove": {
