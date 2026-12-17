@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.8 (17.12.2026)";
+const WERSJA = "1.3.9 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -1009,9 +1009,10 @@ function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po p
     }
     if (jest) { delete v.brakPlikow; return; }
     if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true;
-    if (i === wsz.length - 1 && (!ST.lista.length || naLiscie.has(klucz))) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
+    if (i === wsz.length - 1 && naLiscie.has(klucz)) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
   });
   if (naprawione) { log(`Poprawiono ${naprawione} ${naprawione === 1 ? "nazwę" : "nazw"} w kopii (kropka na końcu nazwy pliku lub folderu) – pliki są na miejscu.`, "ok"); zapiszKopie(); }
+  if (!ST.lista.length) return;                         // (1.3.9) przy starcie programu lista jeszcze się wczytuje – liczymy dopiero z listą (inaczej stare wpisy spoza katalogu = „brak”)
   if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
   if (stare) log(`Starsze wersje bez plików w folderze kopii: ${stare} (archiwum – nie da się ich już pobrać, to nie błąd).`);
 }
@@ -1041,6 +1042,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
     przygotujClam().catch(e => { ST.clam = { stan: "blad", opis: String(e.message || e).slice(0, 120) }; }),
   ]);
+  if (folderKopii() && ST.lista.length) sprawdzPliki();       // (1.3.9) policz braki dopiero z listą katalogu
   log("Program gotowy." + (!folderKopii() ? " Wybierz folder kopii." : UST.auto !== false ? " Praca całą dobę – zaczynam pobieranie sam." : " Kliknij „Start”, żeby pobierać."), "ok");
   if (UST.przeskanTrwa && folderKopii()) {                    // (1.3.7) wznowienie przerwanego skanu kopii
     const od = Date.parse(UST.przeskanTrwa), l = doPrzeskanu().filter(x => !(Date.parse(x.w.sprawdzono || 0) >= od));
