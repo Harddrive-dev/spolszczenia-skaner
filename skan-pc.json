@@ -30387,6 +30387,41 @@
    "rozmiar": 458591514,
    "sha256": "33675639e4dc845e9ac1676e1f96d19fd281410b08fd9087bd3601a7e1793c1b",
    "werdykt": "🟢"
+  },
+  "vet:watchmen-the-end-is-nigh-part-1": {
+   "gra": "Watchmen The End Is Nigh Part 1",
+   "autor": "Druped",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/dV9XkDjJ#E3sMUpEdzBfBjgQKuesytg",
+   "sprawdzono": "2026-12-17T12:15:26.497Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (WatchMen.block_h_z, Instalacja Spolszczenia.txt)",
+   "rozmiar": 17213033,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "WatchMen.block_h_z",
+     "rozmiar": 17212969,
+     "sha256": "348f7cddc94219692304e009b00a4977a0ce7db0834c31beb38c7288920a72f9"
+    },
+    {
+     "nazwa": "Instalacja Spolszczenia.txt",
+     "rozmiar": 64,
+     "sha256": "bd5d260eac292c37f994db9db6173d94ef9eb1fd1eb01459f19ddf84a86fb565"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
