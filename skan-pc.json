@@ -30505,6 +30505,32 @@
    "rozmiar": 4023573,
    "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f",
    "werdykt": "🟢"
+  },
+  "bz:final_fantasy_iii_3d_remake": {
+   "gra": "Final Fantasy III (3D REMAKE)",
+   "autor": "bearded1305",
+   "wersja": "2026-12-17 14:43:59",
+   "url": "https://mega.nz/file/4JZnDLBY#6JOOXyEcUMLPFOOt9pqrc0ok0Py_8stSSvC_4E2df1Y",
+   "sprawdzono": "2026-12-17T14:55:14.807Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FinalFantasyIII_3D_PL_1.1.1.zip",
+   "rozmiar": 1916024,
+   "sha256": "c4ac7492e13920fdee8072875d0732682316114612b83bf8bd2b85b9b71d243a",
+   "werdykt": "🟢"
   }
  }
 }
