@@ -30267,6 +30267,75 @@
    "rozmiar": 6825923,
    "sha256": "1463aa64caa1ba24e68840b6fa92ec7dd4c3c4014f5d1be40a91964fcf67f06d",
    "werdykt": "🟢"
+  },
+  "u:ec0596a88f7e": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (Steam)",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_Steam.rar",
+   "sprawdzono": "2026-12-17T09:18:29.306Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.0_Steam.rar",
+   "rozmiar": 114536351,
+   "sha256": "5760943328f335a6045a9b21a0439bf518f115721b44e72e9d3a9af38d97cf48",
+   "werdykt": "🟢"
+  },
+  "u:4ff2621e9b2f": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (GOG)",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-17T09:19:50.141Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.0_GOG.rar",
+   "rozmiar": 114535256,
+   "sha256": "bb614814c262ca37afd8cc1b453cdd61deb6f02d84e4d48cc466366fad11ec87",
+   "werdykt": "🟢"
+  },
+  "u:9f941c742a89": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (Epic Games Store)",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_Epic.rar",
+   "sprawdzono": "2026-12-17T09:21:12.087Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.0_Epic.rar",
+   "rozmiar": 114517963,
+   "sha256": "0b3f4335c90ba8689a09f3ab403407b828e0daf93f900239778d27e53da8ea1a",
+   "werdykt": "🟢"
   }
  }
 }
