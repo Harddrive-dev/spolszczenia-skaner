@@ -16203,9 +16203,9 @@
   "vet:eve-online": {
    "gra": "Eve Online",
    "autor": "Vetix",
-   "wersja": "1.5",
+   "wersja": "1.6",
    "url": "https://mega.nz/folder/Gn4z2TRa#4VyaO92tthN9z6M4rSnNEw",
-   "sprawdzono": "2026-12-16T23:52:14.970Z",
+   "sprawdzono": "2026-12-17T22:28:27.832Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16222,9 +16222,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "EVE-Spolszczenie-V1.5_Vetix.zip",
-   "rozmiar": 9487977,
-   "sha256": "77d0de1098e838481ac84de06997db93d2f2ffad7c8b44ff7e13e156265a9f05",
+   "plik": "EVE-Spolszczenie-V1.6_Vetix.zip",
+   "rozmiar": 9515793,
+   "sha256": "be7a8ed68e0c14fd3cc52aa5eab1605c0d77dce3389c14dc4cd785c625db0edc",
    "werdykt": "🟢"
   },
   "vet:evil-genius-2-world-domination-2": {
