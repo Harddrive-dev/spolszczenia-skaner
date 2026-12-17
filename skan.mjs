@@ -108,7 +108,10 @@ function naTejStronie(linki, baza) {
 }
 // strona (np. MediaFire, GPP, strona autora) → lista linków, które mogą prowadzić do pliku, od najbardziej pewnego
 export function linkiZeStrony(html, baza) {
-  html = String(html);
+  html = String(html)
+    // (17.12) bez komentarzy pod wpisem WordPress – tam ludzie wklejają stare / cudze linki (Papers, Please na gamesub.pl: Mega z komentarza zamiast przycisku „Pobierz”)
+    .replace(/<article\b[^>]*\bid=["'](?:div-)?comment-\d+["'][\s\S]*?<\/article>/gi, "")
+    .replace(/<div\b[^>]*\bclass=["'][^"']*\bcomment-(?:content|text)\b[^"']*["'][^>]*>[\s\S]*?<\/div>/gi, "");
   const mf = html.match(/href="(https:\/\/download\d*\.mediafire\.com\/[^"]+)"/i);
   if (mf) return [mf[1]];
   // Google Drive: strona „nie można przeskanować pliku” – formularz z ukrytymi polami (id, confirm, uuid) prowadzi do pliku
@@ -517,7 +520,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
     for (const k of kandydaci.slice(0, 3)) {                       // gdy pierwszy link okaże się obrazkiem albo stroną – spróbuj następnego
       await spij(1500);
       try { return await pobierzPliki(k, folder, krok + 1, s.koniec, info); }
-      catch (e) { blad = e; if (!/obrazek|strona bez linku|zamiast pliku|HTTP 4/.test(String(e.message || e))) throw e; }
+      catch (e) { blad = e; if (!/obrazek|strona bez linku|zamiast pliku|HTTP 4|plik usunięty|nie istnieje|pusty folder|Download failed|ENOENT/i.test(String(e.message || e))) throw e; }   // (17.12) martwy pierwszy link (np. stary Mega) – też następny
     }
     throw blad;
   }
