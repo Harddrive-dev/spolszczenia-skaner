@@ -34850,6 +34850,25 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:7351810e87fc": {
+   "gra": "thief-gold",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-gold/Thief_Gold_Napisy_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-17T08:24:05.765Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Gold_Napisy_PL_1.0_GOG.rar",
+   "rozmiar": 9253460,
+   "sha256": "863af6b00ea71c36b7baf49ba4800819d0d8f78a1474d7a767cea5323ab4789e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
