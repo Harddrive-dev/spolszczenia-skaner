@@ -34732,6 +34732,28 @@
    },
    "werdykt": "🟢"
   },
+  "u:c2db79e20105": {
+   "gra": "gta-2-definitive-retro-edition",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.32_PL.rar",
+   "sprawdzono": "2026-12-17T05:58:08.916Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA2_DRE_1.32_PL.rar",
+   "rozmiar": 458591514,
+   "sha256": "33675639e4dc845e9ac1676e1f96d19fd281410b08fd9087bd3601a7e1793c1b",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
   "u:856b417bd2a2": {
    "gra": "gta-1-definitive-retro-edition-gta-1-london-69-london-61",
    "wersja": "",
