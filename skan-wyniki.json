@@ -34812,6 +34812,25 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:4ff2621e9b2f": {
+   "gra": "system-shock-2-25th-anniversary-remaster",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-17T06:36:24.389Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "SS2_PL_1.0_GOG.rar",
+   "rozmiar": 114535256,
+   "sha256": "bb614814c262ca37afd8cc1b453cdd61deb6f02d84e4d48cc466366fad11ec87",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
