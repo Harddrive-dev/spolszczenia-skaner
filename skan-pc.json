@@ -17461,9 +17461,9 @@
   "vet:nioh-3": {
    "gra": "Nioh 3",
    "autor": "Vetix",
-   "wersja": "1.4",
+   "wersja": "1.5",
    "url": "https://mega.nz/folder/qqRlzIBB#lDeZuOMWmetdVbYe1lpWIQ",
-   "sprawdzono": "2026-12-17T00:38:10.634Z",
+   "sprawdzono": "2026-12-17T22:30:24.842Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17478,19 +17478,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (Spolszczenie_Nioh_3_PL_Vetix_v1.4_INSTALATOR.zip, Spolszczenie_Nioh_3_PL_Vetix_v1.4_do_podmiany.zip)",
-   "rozmiar": 250982651,
+   "plik": "2 plików (Nioh3_V1.5_Vetix_instalator.zip, Nioh3_V1.5_Vetix_do_podmiany.zip)",
+   "rozmiar": 272950648,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_Nioh_3_PL_Vetix_v1.4_INSTALATOR.zip",
-     "rozmiar": 17585519,
-     "sha256": "c2d41507569148b5d98ddb1ac7f293b1b4de65f7e70239790e75dc28d33d3a1e"
+     "nazwa": "Nioh3_V1.5_Vetix_instalator.zip",
+     "rozmiar": 18783089,
+     "sha256": "c288e24eeb5796974d1dfa0e4324148fb1146ce4b853033a48c446c09a1ede03"
     },
     {
-     "nazwa": "Spolszczenie_Nioh_3_PL_Vetix_v1.4_do_podmiany.zip",
-     "rozmiar": 233397132,
-     "sha256": "1fec09c2297ba142710a8294b4f15f588f281b7793beb06d20f3de4dc1350cf9"
+     "nazwa": "Nioh3_V1.5_Vetix_do_podmiany.zip",
+     "rozmiar": 254167559,
+     "sha256": "a36f283818dc5a62ac873ea37986cc703a382586ecae10fc4569998fe4585249"
     }
    ],
    "werdykt": "🟢"
@@ -30553,6 +30553,44 @@
    "plik": "Papers-Please-PL-v1.2.rar",
    "rozmiar": 290439,
    "sha256": "e2bd4fc82c62dc00773f497523bde11eb96306f7091360556cae76b04ca3082a",
+   "werdykt": "🟢"
+  },
+  "vet:my-time-at-sandrock": {
+   "gra": "My Time at Sandrock",
+   "autor": "Vetix",
+   "wersja": "",
+   "url": "https://mega.nz/folder/erok3YrC#7JRs19oRmWl9uhWjJT7o_A",
+   "sprawdzono": "2026-12-17T22:28:55.251Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (MyTimeAtSandrock_V1.0_Vetix_instalator.zip, MyTimeAtSandrock_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 45381494,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MyTimeAtSandrock_V1.0_Vetix_instalator.zip",
+     "rozmiar": 22694650,
+     "sha256": "0f8b11d567bc326157a3e9b853f1447eed67ff7a3fc27b9152f43b47e118d67b"
+    },
+    {
+     "nazwa": "MyTimeAtSandrock_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 22686844,
+     "sha256": "864a59384a1ef744188c86acf4ff79e361976fb4ccc06aa2ab9bf928136def3f"
+    }
+   ],
    "werdykt": "🟢"
   }
  }
