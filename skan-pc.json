@@ -10752,9 +10752,9 @@
   "u:18dcabad39c3": {
    "gra": "Incursion Red River [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.7",
+   "wersja": "1.8",
    "url": "https://dykugierkuje.pl/spolszczenie/incursion-red-river",
-   "sprawdzono": "2026-12-16T21:59:11.006Z",
+   "sprawdzono": "2026-12-17T12:14:54.628Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -10769,9 +10769,9 @@
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-Incursion-Red-River-v1.7.zip",
-   "rozmiar": 8067115,
-   "sha256": "565e3414f55526430f91c4db0cc63eb51e416989a56e8ac8c17a99a6cb8528cc",
+   "plik": "Spolszczenie-Incursion-Red-River-v1.8.zip",
+   "rozmiar": 8109929,
+   "sha256": "5b18a2b3d9c3678bead01e3ae6b0cd845bc610975abbe2d3865b8f7053783fbb",
    "werdykt": "🟢"
   },
   "u:619a13d0e830": {
