@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.7 (16.12.2026)";
+const WERSJA = "1.3.8 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -472,7 +472,8 @@ function nowosciGotowe() {                                     // katalog sprawd
   if (ST.katCzeka && !ST.nowe.size && ST.katGotowe !== ST.katCzeka) { ST.katGotowe = ST.katCzeka; zyje(); }
 }
 async function sprawdzKatalog() {
-  if (UST.auto === false || ST.recznyStop || ST.przeskan || ST.kopiowanie || !folderKopii() || !ST.lista.length) return;
+  // (1.3.8) także w trakcie skanu kopii – nowość wchodzi między pliki skanu (przeskanujKopie), zamiast czekać godzinami na koniec
+  if (UST.auto === false || ST.recznyStop || ST.kopiowanie || !folderKopii() || !ST.lista.length) return;
   let t = ""; try { t = String((await (await fetch(`${STRONA}/katalog-czas.json?z=${Date.now()}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(20000) })).json()).t || ""); } catch { return; }
   if (!t || t === ST.katT) return;
   ST.katT = t;
@@ -522,6 +523,14 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
   let calosc = false;
   try {
     for (const { k, w, v } of lista) {
+      // (1.3.8) nowość z katalogu (albo „Pobierz teraz”) w trakcie skanu kopii – skan czeka na chwilę, nowość idzie od razu (pobranie + ClamAV + Defender)
+      while (!jeden && !ST.stop && ST.pilne.length) {
+        const p = nastepny(); if (!p) break;
+        log(`Skan kopii czeka chwilę – najpierw nowość: ${p.gra}.`);
+        ST.praca = null;
+        try { await zrobJeden(p); } catch (e) { log(`Nowość ${p.gra}: ${e.message || e}`, "zl"); }
+        if (ST.nowe.has(p.klucz)) { ST.nowe.delete(p.klucz); await wyslijWyniki(); nowosciGotowe(); }
+      }
       if (ST.stop) break;
       const dir = path.join(folderKopii(), v.folder), pliki = v.pliki.map(f => ({ ...f, sciezka: path.join(dir, f.nazwa) }));
       ST.praca = { klucz: k, gra: w.gra, autor: w.autor, etap: `Skan kopii ${ST.przeskan.zrobione + 1} / ${ST.przeskan.razem}: ClamAV…`, bajty: 0, start: Date.now() };
@@ -982,6 +991,7 @@ const serwer = http.createServer(async (q, r) => {
 });
 function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po przeniesieniu na inny dysk albo usunięciu ręcznie – 1.3.2: też przy „Odśwież listę”)
   let brak = 0, stare = 0, naprawione = 0;
+  const naLiscie = new Set(ST.lista.map(p => p.klucz));   // (1.3.8) spolszczenia, których nie ma już w katalogu (np. stare GTA DRE), to archiwum, nie „brak”
   // (1.3.5) folder/plik zapisany w spisie z kropką lub spacją na końcu (Windows ją obciął) – szukamy też bez niej i poprawiamy spis
   const popraw = w => w.split(/[\\/]/).map(bezKropki).join(path.sep);
   // (1.3.6) plik zapisany dosłownie z kropką na końcu (zwykła ścieżka Windowsa go nie widzi) – dostęp przez \\?\ i zmiana nazwy na bez kropki
@@ -999,7 +1009,7 @@ function sprawdzPliki() {          // czy pliki z kopii są na miejscu (np. po p
     }
     if (jest) { delete v.brakPlikow; return; }
     if (!v.brakPlikow) ST.sesja.delete(klucz); v.brakPlikow = true;
-    if (i === wsz.length - 1) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
+    if (i === wsz.length - 1 && (!ST.lista.length || naLiscie.has(klucz))) brak++; else stare++;     // (1.3.5) starsze wersje (archiwum) bez plików nie wracają do pobrania – nie straszymy nimi
   });
   if (naprawione) { log(`Poprawiono ${naprawione} ${naprawione === 1 ? "nazwę" : "nazw"} w kopii (kropka na końcu nazwy pliku lub folderu) – pliki są na miejscu.`, "ok"); zapiszKopie(); }
   if (brak) log(`W folderze kopii brakuje plików ${brak} spolszczeń – zostaną pobrane jeszcze raz.`, "uw");
