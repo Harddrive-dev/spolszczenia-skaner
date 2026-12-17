@@ -30123,8 +30123,8 @@
    "gra": "Sanitarium Enhanced",
    "autor": ".niux",
    "wersja": "2026-12-16 18:20:11",
-   "url": "https://mega.nz/file/9ltB1bIY#C3bk5NfVjQ1o8Cud1NBB6lheW9w_qNa0GMW5ZFb8-LU",
-   "sprawdzono": "2026-12-17T08:34:43.898Z",
+   "url": "https://mega.nz/file/11EiiL5R#2h8RbSFXCNXzhZtcDvyFVS6sa8nVs6t8GH4p_W1tuoQ",
+   "sprawdzono": "2026-12-17T09:35:03.299Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -30140,9 +30140,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.91.zip",
-   "rozmiar": 1748700,
-   "sha256": "77e805972905ec9dd9f33d0d5a128c1aa8c82b3bd934508e839cd8259ff25ff3",
+   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
+   "rozmiar": 1748773,
+   "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1",
    "werdykt": "🟢"
   },
   "bz:sandcastle": {
@@ -30360,6 +30360,32 @@
    "plik": "GTA1_DRE_2.02_PL-2.rar",
    "rozmiar": 208513617,
    "sha256": "8eaa1677bc64eec0e8ab65de6c97ec6ca3e49e16d49b56f5cf9076e43e947c93",
+   "werdykt": "🟢"
+  },
+  "u:c2db79e20105": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.32",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.32_PL.rar",
+   "sprawdzono": "2026-12-17T09:26:45.681Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_DRE_1.32_PL.rar",
+   "rozmiar": 458591514,
+   "sha256": "33675639e4dc845e9ac1676e1f96d19fd281410b08fd9087bd3601a7e1793c1b",
    "werdykt": "🟢"
   }
  }
