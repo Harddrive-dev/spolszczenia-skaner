@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.13 (17.12.2026)";
+const WERSJA = "1.3.14 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -816,6 +816,7 @@ function linkiWpisy() {
     const b = String(pr.blad || "");
     if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
     const f = okFiltr(p.link, pr.kiedy); if (!f) continue;
+    if (f.nadal && okT(p.link) && BLAD_RECZNE.test(b)) continue;   // (1.3.14) admin: „działa”, a skaner nie umie pobrać sam (np. przycisk w skrypcie) – nie wracamy co 14 dni
     o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod", ...f };
   }
   // (1.3.11) cotygodniowe sprawdzanie linków: spolszczenia z kopii, których link 2 razy z rzędu (co najmniej 12 h odstępu) nie dał pliku
