@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.9 (17.12.2026)";
+const WERSJA = "1.3.10 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -568,6 +568,8 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
     log(`${jeden ? "Skan pliku" : calosc ? "Skan kopii gotowy" : "Skan kopii zatrzymany"}: sprawdzono ${p.zrobione} z ${p.razem}` + (p.zmiany ? `, zmiana wyniku: ${p.zmiany}` : ", bez zmian w wynikach") + (p.brak ? `, brak plików: ${p.brak}` : "") + ".", calosc ? "ok" : "");
     ST.przeskan = null; ST.dziala = false;
     await wyslijWyniki();
+    // (1.3.10) po skanie kopii od razu kolejka „Czeka” (wcześniej czekała do następnej rundy co 3 h – 17.12 System Shock 2 Na100procent)
+    if (!jeden && calosc) setTimeout(() => autoPraca(false), 3000);
   }
 }
 
