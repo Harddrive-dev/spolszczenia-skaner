@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-17T19:21:16.975Z",
- "program": "1.3.13 (17.12.2026)",
+ "zrobiono": "2026-12-17T22:28:44.208Z",
+ "program": "1.3.14 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -11645,6 +11645,17 @@
       {
        "nazwa": "EVE-Spolszczenie-V1.5_Vetix.zip",
        "rozmiar": 9487977
+      }
+     ]
+    },
+    {
+     "wersja": "1.6",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "EVE-Spolszczenie-V1.6_Vetix.zip",
+       "rozmiar": 9515793
       }
      ]
     }
