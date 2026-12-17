@@ -34869,6 +34869,25 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:6a299a7988f9": {
+   "gra": "carmageddon-ii-carpocalypse-now",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/carmageddon-ii-carpocalypse-now/Carmageddon_II_Menu_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-17T08:26:51.352Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Carmageddon_II_Menu_PL_1.0_GOG.rar",
+   "rozmiar": 8745046,
+   "sha256": "e8777d72ad6f3b518d4038b973b6da2f663778fff128e4a1cb8dfb9fa304ad54",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
