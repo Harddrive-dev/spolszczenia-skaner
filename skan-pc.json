@@ -30336,6 +30336,31 @@
    "rozmiar": 114517963,
    "sha256": "0b3f4335c90ba8689a09f3ab403407b828e0daf93f900239778d27e53da8ea1a",
    "werdykt": "🟢"
+  },
+  "u:856b417bd2a2": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.02",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.02_PL-2.rar",
+   "sprawdzono": "2026-12-17T09:24:09.001Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (30) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA1_DRE_2.02_PL-2.rar",
+   "rozmiar": 208513617,
+   "sha256": "8eaa1677bc64eec0e8ab65de6c97ec6ca3e49e16d49b56f5cf9076e43e947c93",
+   "werdykt": "🟢"
   }
  }
 }
