@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T08:30:38.623Z",
+ "zrobiono": "2026-12-17T08:30:52.900Z",
  "program": "1.3.9 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21326,6 +21326,23 @@
       {
        "nazwa": "Thief_Gold_Napisy_PL_1.0_GOG.rar",
        "rozmiar": 9253460
+      }
+     ]
+    }
+   ]
+  },
+  "u:6a299a7988f9": {
+   "gra": "Carmageddon II: Carpocalypse Now [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 (GOG, tylko menu)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Carmageddon_II_Menu_PL_1.0_GOG.rar",
+       "rozmiar": 8745046
       }
      ]
     }
