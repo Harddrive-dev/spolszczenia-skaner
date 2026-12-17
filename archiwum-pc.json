@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T12:15:31.620Z",
+ "zrobiono": "2026-12-17T12:22:10.177Z",
  "program": "1.3.10 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21488,6 +21488,23 @@
       {
        "nazwa": "Instalacja Spolszczenia.txt",
        "rozmiar": 64
+      }
+     ]
+    }
+   ]
+  },
+  "u:ae7121bc73b6": {
+   "gra": "Kult: Heretic Kingdoms [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 RC4 (GOG 1.5)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Kult_PL_1.0_GOG.rar",
+       "rozmiar": 90004039
       }
      ]
     }
