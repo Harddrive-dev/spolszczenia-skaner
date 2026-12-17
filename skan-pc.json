@@ -30531,6 +30531,29 @@
    "rozmiar": 1916024,
    "sha256": "c4ac7492e13920fdee8072875d0732682316114612b83bf8bd2b85b9b71d243a",
    "werdykt": "🟢"
+  },
+  "u:4c9dd6087778": {
+   "gra": "Papers, Please [PC]",
+   "autor": "GameSub",
+   "wersja": "1.2",
+   "url": "https://gamesub.pl/spolszczenie-papers-please/",
+   "sprawdzono": "2026-12-17T19:21:07.536Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Papers-Please-PL-v1.2.rar",
+   "rozmiar": 290439,
+   "sha256": "e2bd4fc82c62dc00773f497523bde11eb96306f7091360556cae76b04ca3082a",
+   "werdykt": "🟢"
   }
  }
 }
