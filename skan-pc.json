@@ -30482,6 +30482,29 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:cleared-hot": {
+   "gra": "Cleared Hot",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
+   "sprawdzono": "2026-12-17T14:54:55.955Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "ClearedHot_V1.0_Misstgun.zip",
+   "rozmiar": 4023573,
+   "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f",
+   "werdykt": "🟢"
   }
  }
 }
