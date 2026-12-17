@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-17T07:39:27.863Z",
- "program": "1.3.7 (16.12.2026)",
+ "zrobiono": "2026-12-17T08:30:38.623Z",
+ "program": "1.3.9 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -21309,6 +21309,23 @@
       {
        "nazwa": "0-Spolszczenie-Fable-Anniversary.zip",
        "rozmiar": 1696982
+      }
+     ]
+    }
+   ]
+  },
+  "u:7351810e87fc": {
+   "gra": "Thief Gold [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 (GOG, napisy dialogowe)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Thief_Gold_Napisy_PL_1.0_GOG.rar",
+       "rozmiar": 9253460
       }
      ]
     }
