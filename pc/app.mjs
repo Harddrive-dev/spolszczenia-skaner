@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.10 (17.12.2026)";
+const WERSJA = "1.3.11 (17.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -89,7 +89,11 @@ async function wczytajListe() {
   const lista = [], bledy = [];
   for (const zr of ["kat", "vet", "bz"]) {
     try { lista.push(...(await S.zbierzListe(zr, { ZAMIAST })).map(p => ({ ...p, zr }))); }
-    catch (e) { bledy.push(`${zr === "kat" ? "katalog" : zr === "vet" ? "VetSpolszczenia" : "Bazarowe"}: ${e.message || e}`); }
+    catch (e) {
+      // (1.3.11) źródło chwilowo nie działa (17.12: Bazarowe „fetch failed”) – zostaje jego poprzednia lista, zamiast „gubić” setki pozycji
+      const stare = (ST.lista || []).filter(p => p.zr === zr && !p.tylkoRecznie); lista.push(...stare);
+      bledy.push(`${zr === "kat" ? "katalog" : zr === "vet" ? "VetSpolszczenia" : "Bazarowe"}: ${e.message || e}${stare.length ? ` (zostaje poprzednia lista: ${stare.length})` : ""}`);
+    }
   }
   // Nexus Mods / CurseForge: w chmurze pomijane (logowanie) – tu na liście „ręcznie”
   try {
@@ -313,7 +317,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
       }
       w.zrodlo = "pobrane ręcznie";
     } else {
-      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3, megaNode: true } : { maks: GB, czas: 45 * 60000, megaNode: true });   // (2.12) Mega własnym kodem – megatools na Windows stawał na 0 bajtach
+      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3, megaNode: true, sonda: false } : { maks: GB, czas: 45 * 60000, megaNode: true, sonda: false });   // (2.12) Mega własnym kodem – megatools na Windows stawał na 0 bajtach
       const info = {};
       try { const r = await S.pobierzPliki(p.pobierz || p.link, tmp, 0, undefined, info); pliki = r.pliki; w.zrodlo = r.zrodlo; }
       catch (e) {
@@ -763,9 +767,126 @@ async function wyslijArchiwum() {
   } catch (e) { log("Nie udało się wysłać listy archiwum: " + (e.message || e), "uw"); }
   finally { archWysylam = false; }
 }
+// (1.3.11) niedziałające linki → linki-pc.json w repo; strona: Pulpit → zakładka „Linki” (sekcja skanera).
+// „nie” = pewny błąd (404, 410, plik usunięty, domena nie istnieje); „pod” = podejrzenie (inny błąd pobierania: czas, 5xx, strona bez pliku, obrazek zamiast pliku).
+// Captcha / logowanie / 403 / duże pliki / limit Mega / „pobiorę sam” to nie błąd linku – pomijane. Naprawiony albo zmieniony link znika sam z listy.
+function linkiWpisy() {
+  const o = {};
+  for (const p of ST.lista || []) {
+    const pr = ST.kopia.proby[p.klucz];
+    if (!pr || pr.recznie || pr.url !== p.link || pr.wersja !== p.wersja || (pr.pobierz || "") !== (p.pobierz || "") || wersjaWKopii(p)) continue;
+    const b = String(pr.blad || "");
+    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b)) continue;
+    o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod" };
+  }
+  // (1.3.11) cotygodniowe sprawdzanie linków: spolszczenia z kopii, których link 2 razy z rzędu (co najmniej 12 h odstępu) nie dał pliku
+  for (const p of ST.lista || []) {
+    const z = (ST.kopia.sonda || {})[p.klucz];
+    if (o[p.klucz] || !z || z.url !== p.link || (z.n || 0) < 2) continue;
+    o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: String(z.blad || "").replace(/\s+/g, " ").slice(0, 120) + " (sprawdzanie linków)", t: z.t || "", poz: SONDA_MARTWY.test(z.blad || "") ? "nie" : "pod" };
+  }
+  return o;
+}
+// ---------- (1.3.11) sprawdzanie linków: raz w tygodniu w nocy każdy link spolszczenia z kopii – bez pobierania pliku ----------
+// (skan.mjs w trybie SONDA: strona → link → hosting jak przy pobieraniu, ale kończy na nagłówkach / liście plików). Błąd liczy się dopiero
+// przy 2. próbie (powtórka po ≥12 h, poza tygodniowym rytmem) – chwilowa awaria serwera nie robi alarmu. Wynik: kopia.json → sonda[klucz] = { url, t, n, blad }.
+// Captcha / logowanie / 403 / limity to „nie wiadomo” – nie liczą się. Nowości z katalogu w trakcie wchodzą między linki (jak przy skanie kopii).
+const SONDA_CO = 7 * 24 * 3600e3, SONDA_PONOW = 12 * 3600e3, SONDA_ODSTEP = +process.env.GP_SONDA_ODSTEP || 4000;
+const SONDA_MARTWY = new RegExp(BLAD_MARTWY.source + "|konto autora zablokowane", "i");
+const SONDA_NIEWIEM = /captcha|logowania|HTTP 403|HTTP 429|HTTP 5\d\d|limit|over ?quota|chwilowo|serwer zajęty|spróbuj później|za duży|za dużo/i;
+ST.sonda = null;
+function sondaLista(powtorka) {
+  const sd = ST.kopia.sonda || {}, od = UST.sondaTrwa ? Date.parse(UST.sondaTrwa) || 0 : 0;   // uwaga: Date.parse(0) = rok 2000
+  return (ST.lista || []).filter(p => {
+    if (p.tylkoRecznie || stan(p) !== "kopia") return false;
+    const z = sd[p.klucz];
+    if (powtorka) return z && z.url === p.link && z.n === 1 && Date.now() - (Date.parse(z.t) || 0) > SONDA_PONOW;
+    return !(od && z && z.url === p.link && Date.parse(z.t) >= od);                   // wznowienie przerwanego przebiegu – pomijamy już sprawdzone
+  });
+}
+async function sondaPrzebieg(lista, pelny) {
+  ST.dziala = true; ST.stop = false; ST.kopia.sonda ||= {};
+  if (pelny && !UST.sondaTrwa) { UST.sondaTrwa = teraz(); zapiszUst(); }
+  ST.sonda = { razem: lista.length, zrobione: 0, bledy: 0, nowe: 0, start: Date.now(), pelny };
+  log(pelny ? `🔗 Sprawdzam linki: ${lista.length} spolszczeń z kopii (bez pobierania, ok. ${Math.max(1, Math.round(lista.length * (SONDA_ODSTEP + 1500) / 60000))} min).` : `🔗 Sprawdzam ponownie ${lista.length} ${lista.length === 1 ? "link, który" : "linki, które"} wcześniej nie ${lista.length === 1 ? "działał" : "działały"}.`);
+  const tmp = path.join(folderKopii(), "_pobieranie", "_sonda"), wlacz = () => S.ustaw({ maks: GB, czas: 90000, megaNode: true, sonda: true });
+  let calosc = false; wlacz();
+  try {
+    for (const p of lista) {
+      while (!ST.stop && ST.pilne.length) {                    // nowość z katalogu – najpierw ona (z pobraniem i skanem)
+        const q = nastepny(); if (!q) break;
+        log(`Sprawdzanie linków czeka chwilę – najpierw nowość: ${q.gra}.`); ST.praca = null;
+        try { await zrobJeden(q); } catch (e) { log(`Nowość ${q.gra}: ${e.message || e}`, "zl"); }
+        if (ST.nowe.has(q.klucz)) { ST.nowe.delete(q.klucz); await wyslijWyniki(); nowosciGotowe(); }
+        wlacz();
+      }
+      if (ST.stop) break;
+      if (stan(p) !== "kopia") { ST.sonda.zrobione++; continue; }
+      ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: `Sprawdzam link ${ST.sonda.zrobione + 1} / ${ST.sonda.razem} (bez pobierania)…`, bajty: 0, start: Date.now() };
+      let blad = "";
+      try { await S.pobierzPliki(p.pobierz || p.link, tmp); } catch (e) { blad = String(e.message || e).replace(/\s+/g, " ").slice(0, 160); }
+      const z = ST.kopia.sonda[p.klucz], bylo = z && z.url === p.link ? z.n || 0 : 0;
+      if (!blad) ST.kopia.sonda[p.klucz] = { url: p.link, t: teraz(), n: 0 };
+      else if (SONDA_NIEWIEM.test(blad)) ST.kopia.sonda[p.klucz] = { ...(z && z.url === p.link ? z : { n: 0 }), url: p.link, t: teraz() };
+      else {
+        ST.kopia.sonda[p.klucz] = { url: p.link, t: teraz(), n: bylo + 1, blad }; ST.sonda.bledy++;
+        if (bylo + 1 === 2) { ST.sonda.nowe++; log(`🔗 Link nie działa (sprawdzone 2 razy): ${p.gra} – ${blad}`, "uw"); }
+      }
+      ST.sonda.zrobione++;
+      if (ST.sonda.zrobione % 25 === 0) zapiszKopie();
+      await spij(SONDA_ODSTEP);
+    }
+    calosc = !ST.stop;
+  } finally {
+    S.ustaw({ sonda: false }); ST.praca = null; fs.rmSync(tmp, { recursive: true, force: true }); zapiszKopie();
+    if (pelny && (calosc || ST.recznyStop)) { delete UST.sondaTrwa; if (calosc) UST.sondaKiedy = teraz(); zapiszUst(); }
+    const q = ST.sonda;
+    log(`🔗 Sprawdzanie linków ${calosc ? "gotowe" : "zatrzymane"}: ${q.zrobione} z ${q.razem}` + (q.bledy ? `, nie odpowiada: ${q.bledy} (zgłoszę te, które nie zadziałają też przy 2. próbie za ≥12 h)` : ", wszystkie działają") + (q.nowe ? `, nowe niedziałające: ${q.nowe} → Pulpit → Linki` : "") + ".", q.nowe ? "uw" : "ok");
+    ST.sonda = null; ST.dziala = false;
+    await wyslijWyniki();
+    if (UST.auto !== false && !ST.recznyStop) setTimeout(() => autoPraca(false), 3000);
+  }
+}
+// co 10 min: pełny przebieg raz w tygodniu w nocy (1:00–6:00), powtórki błędnych linków po 12 h o każdej porze; tylko gdy program nic innego nie robi
+function sondaPlanuj() {
+  if (UST.auto === false || ST.recznyStop || ST.dziala || ST.praca || ST.przeskan || ST.kopiowanie || ST.reczne || !folderKopii() || !(ST.lista || []).length) return;
+  if (!S.ustaw || ST.listaBlad) return;                          // niepełna lista (źródło nie działa) – nie teraz
+  const h = new Date().getHours();
+  if (UST.sondaTrwa || (Date.now() - (UST.sondaKiedy ? Date.parse(UST.sondaKiedy) || 0 : 0) > SONDA_CO && h >= 1 && h < 6)) {
+    const l = sondaLista(false);
+    if (l.length) return void sondaPrzebieg(l, true).catch(e => log("Sprawdzanie linków: " + (e.message || e), "zl"));
+    delete UST.sondaTrwa; UST.sondaKiedy = teraz(); zapiszUst(); return;
+  }
+  const pw = sondaLista(true);
+  if (pw.length) sondaPrzebieg(pw, false).catch(e => log("Sprawdzanie linków: " + (e.message || e), "zl"));
+}
+setInterval(sondaPlanuj, +process.env.GP_SONDA_CO || 10 * 60000);
+let linkiWyslane = "", linkiWysylam = false;
+async function wyslijLinki() {
+  if (!KLUCZ || linkiWysylam || ST.github.stan === "blad" || !(ST.lista || []).length) return;
+  const wpisy = JSON.stringify(linkiWpisy());
+  if (wpisy === linkiWyslane) return;
+  linkiWysylam = true;
+  try {
+    if (!linkiWyslane) {
+      try { const r = await fetch(RAW + "/linki-pc.json?" + Date.now(), { signal: AbortSignal.timeout(60000) }); if (r.ok) { const d = await r.json(); if (JSON.stringify(d.wpisy || {}) === wpisy) { linkiWyslane = wpisy; return; } } } catch { /* wyślemy */ }
+    }
+    const tresc = JSON.stringify({ zrobiono: teraz(), program: WERSJA, wpisy: JSON.parse(wpisy) }, null, 1) + "\n";
+    for (let proba = 0; proba < 3; proba++) {
+      let sha; try { sha = (await gh("GET", "contents/linki-pc.json")).sha; } catch (e) { if (e.status !== 404) throw e; }
+      try {
+        await gh("PUT", "contents/linki-pc.json", { message: "Niedziałające linki z komputera", content: Buffer.from(tresc).toString("base64"), ...(sha ? { sha } : {}) });
+        const n = Object.keys(JSON.parse(wpisy)).length;
+        linkiWyslane = wpisy; log(`Wysłano listę niedziałających linków na stronę (${n}) – Pulpit → Linki.`, "ok"); return;
+      } catch (e) { if (e.status !== 409 && e.status !== 422) throw e; await spij(2000); }
+    }
+  } catch (e) { log("Nie udało się wysłać listy linków: " + (e.message || e), "uw"); }
+  finally { linkiWysylam = false; }
+}
 let wysylam = false;
 async function wyslijWyniki() {
-  wyslijArchiwum().catch(() => {});                         // lista archiwum idzie przy każdej okazji wysyłania wyników (tylko gdy się zmieniła)
+  wyslijArchiwum().catch(() => {});                         // lista archiwum i (1.3.11) niedziałające linki idą przy każdej okazji wysyłania wyników (tylko gdy się zmieniły)
+  wyslijLinki().catch(() => {});
   if (!ST.doWyslania || !KLUCZ || wysylam || ST.github.stan === "blad") return;
   wysylam = true; const ile = ST.doWyslania;
   try {
@@ -855,7 +976,7 @@ function podsumowanie() {
 function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
-    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, katalog: ST.katT, katalogSprawdzony: ST.katGotowe, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
+    clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, katalog: ST.katT, katalogSprawdzony: ST.katGotowe, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", sonda: ST.sonda || null, ostatniaSonda: UST.sondaKiedy || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
     lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
@@ -905,6 +1026,12 @@ const serwer = http.createServer(async (q, r) => {
         const l = doPrzeskanu().filter(x => x.k === B.klucz);
         if (!l.length) throw new Error("ten plik nie ma jeszcze pierwszego wyniku albo nie ma go w kopii – użyj „Pobierz teraz”");
         przeskanujKopie(l, true).catch(e => log("Skan pliku: " + (e.message || e), "zl")); return odp(r, 200, { ok: true });
+      }
+      case "sprawdz-linki": {                            // (1.3.11) sprawdzenie linków od razu (bez czekania na noc)
+        if (ST.dziala || ST.praca || ST.przeskan) throw new Error("poczekaj, aż skończy się bieżąca praca (albo ją zatrzymaj)");
+        const l = sondaLista(false); if (!l.length) throw new Error("brak spolszczeń w kopii do sprawdzenia");
+        ST.recznyStop = false; delete UST.sondaTrwa; sondaPrzebieg(l, true).catch(e => log("Sprawdzanie linków: " + (e.message || e), "zl"));
+        return odp(r, 200, { ok: true, ile: l.length });
       }
       case "przeskanuj": { const l = listaPrzeskanu(); ST.recznyStop = false; delete UST.przeskanTrwa; przeskanujKopie(l).catch(e => log("Skan kopii: " + (e.message || e), "zl")); return odp(r, 200, { ok: true, ile: l.length }); }
       case "folder": {
@@ -1056,7 +1183,7 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   if (UST.auto !== false) setTimeout(() => autoPraca(!ST.lista.length), ST.lista.length ? 5000 : 5 * 60000);   // po restarcie komputera sieć bywa jeszcze niegotowa – wtedy lista od nowa za 5 min
   vtPetla();                                                   // (1.3.0) VirusTotal w tle – tylko gdy jest klucz
   zyje(); setTimeout(() => sprawdzKatalog().catch(() => {}), Math.min(KAT_CO, 60000));   // (1.3.4) znak „działam” + pierwszy rzut oka na katalog
-  wyslijArchiwum().catch(() => {});
+  wyslijArchiwum().catch(() => {}); wyslijLinki().catch(() => {});
 });
 serwer.on("error", e => {
   if (e.code === "EADDRINUSE") {                            // (2.12) program już działa – zamiast błędu otwórz jego okno

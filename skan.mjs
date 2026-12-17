@@ -33,8 +33,11 @@ const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 let MAKS_ROZMIAR = 1024 * 1024 * 1024;              // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 let CZAS_POBIERANIA = 15 * 60000;
 // (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
-let MEGA_NODE = false;                                // (2.12) Mega bez megatools (na Windows megatools potrafi stanąć na 0 bajtach)
-export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; if (o.megaNode !== undefined) MEGA_NODE = !!o.megaNode; }
+let MEGA_NODE = false;
+// (17.12) SONDA = tylko sprawdzenie, czy plik pod linkiem nadal istnieje (program na PC, cotygodniowe sprawdzanie linków):
+// cała droga jak przy pobieraniu (strona → link → hosting), ale bez ściągania pliku – zwracamy nazwę i rozmiar
+let SONDA = false;                                // (2.12) Mega bez megatools (na Windows megatools potrafi stanąć na 0 bajtach)
+export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; if (o.megaNode !== undefined) MEGA_NODE = !!o.megaNode; if (o.sonda !== undefined) SONDA = !!o.sonda; }
 const spij = ms => new Promise(r => setTimeout(r, ms));
 const WERSJA_SKANERA = 18;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
@@ -153,10 +156,11 @@ export async function sciagnij(adres, cel, skad) {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const typ = r.headers.get("content-type") || "";
   const dlugosc = +r.headers.get("content-length") || 0;
-  if (dlugosc > MAKS_ROZMIAR) { r.body?.cancel(); throw new Error(`plik za duży (${Math.round(dlugosc / 1048576)} MB)`); }
+  if (dlugosc > MAKS_ROZMIAR && !SONDA) { r.body?.cancel(); throw new Error(`plik za duży (${Math.round(dlugosc / 1048576)} MB)`); }
   if (/text\/html/i.test(typ)) return { html: await r.text(), koniec: r.url };
   if (/^(image|font)\/|text\/(css|javascript)/i.test(typ) || /favicon/i.test(new URL(r.url).pathname)) { r.body?.cancel(); throw new Error("zamiast spolszczenia przyszedł obrazek albo plik strony"); }
   const nazwa = decodeURIComponent(((r.headers.get("content-disposition") || "").match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i) || [])[1] || new URL(r.url).pathname.split("/").pop() || "plik");
+  if (SONDA) { r.body?.cancel(); return { nazwa, rozmiar: dlugosc, sonda: true }; }
   const skrot = crypto.createHash("sha256");
   let ile = 0;
   const fd = fs.openSync(cel, "w");
@@ -242,6 +246,7 @@ export async function sciagnijMegaNode(adres, folder) {
     const k8 = a32(b64u(m[2])); if (k8.length < 8) throw new Error("Mega: zły klucz w linku");
     const k = megaKluczPliku(k8);
     const g = await megaApi({ a: "g", g: 1, ssl: 1, p: m[1] });
+    if (SONDA) return [{ nazwa: megaAttr(g.at, k.aes).n || "plik", rozmiar: g.s || 0 }];
     if (g.s > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(g.s / 1048576)} MB)`);
     const nazwa = megaAttr(g.at, k.aes).n || "plik", cel = path.join(folder, bezpiecznaNazwa(nazwa));
     const w = await megaPobierzDane(g.g, cel, k, g.s);
@@ -267,6 +272,7 @@ export async function sciagnijMegaNode(adres, folder) {
   const sciezka = n => { const cz = []; let x = n, g = 0; while (x && g++ < 20) { cz.unshift(bezpiecznaNazwa(x.nazwa)); x = wezly[x.p]; } cz.shift(); return cz; };   // bez nazwy głównego folderu
   const doPobrania = Object.values(wezly).filter(n => n.t === 0);
   if (!doPobrania.length) throw new Error("Mega: pusty folder");
+  if (SONDA) return doPobrania.map(n => ({ nazwa: n.nazwa, rozmiar: n.s || 0 }));
   if (doPobrania.length > 200) throw new Error(`Mega (folder): za dużo plików (${doPobrania.length})`);
   const razem = doPobrania.reduce((a, n) => a + (n.s || 0), 0);
   if (razem > MAKS_ROZMIAR) throw new Error(`za dużo danych (${Math.round(razem / 1048576)} MB)`);
@@ -305,6 +311,7 @@ export async function sciagnijFolder(roz, folder) {
   fs.rmSync(folder, { recursive: true, force: true }); fs.mkdirSync(folder, { recursive: true });
   const lista = await listaFolderu(roz);
   if (!lista.length) throw new Error(`${roz.rodzaj}: pusty folder albo brak dostępu`);
+  if (SONDA) return lista.map(f => ({ nazwa: f.nazwa, rozmiar: f.rozmiar || 0 }));
   if (lista.length > 40) throw new Error(`${roz.rodzaj}: za dużo plików (${lista.length})`);
   if (lista.reduce((a, f) => a + (f.rozmiar || 0), 0) > MAKS_ROZMIAR) throw new Error(`za dużo danych w folderze (${Math.round(lista.reduce((a, f) => a + (f.rozmiar || 0), 0) / 1048576)} MB)`);
   const pliki = []; let razem = 0;
@@ -485,7 +492,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
   if (!info.zrodlo) info.zrodlo = roz.rodzaj;
   fs.mkdirSync(folder, { recursive: true });
   if (roz.mega || roz.folder) {                          // Mega / folder Drive / folder MediaFire: każdy plik osobno
-    const pliki = roz.mega ? await (MEGA_NODE ? sciagnijMegaNode(roz.adres, folder) : sciagnijMega(roz.adres, folder)) : await sciagnijFolder(roz, folder);
+    const pliki = roz.mega ? await (MEGA_NODE || SONDA ? sciagnijMegaNode(roz.adres, folder) : sciagnijMega(roz.adres, folder)) : await sciagnijFolder(roz, folder);
     return { zrodlo: info.zrodlo, pliki };
   }
   if (roz.pcloud) {
@@ -514,6 +521,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
     }
     throw blad;
   }
+  if (s.sonda) return { zrodlo: info.zrodlo, pliki: [{ nazwa: s.nazwa, rozmiar: s.rozmiar }] };
   // nazwa z serwera (bez znaków niedozwolonych w Windows) – w chmurze plik i tak jest od razu usuwany
   const nazwa = String(s.nazwa || "plik").replace(/[<>:"/\\|?*\x00-\x1f]+/g, "_").replace(/[. ]+$/, "").slice(0, 120) || "plik";
   const docel = path.join(folder, nazwa);
@@ -532,6 +540,7 @@ async function sciagnijGithub(roz, folder) {
   if (!pliki.length) throw new Error("GitHub: strona bez linku do pliku (projekt bez wydań z plikami)");
   const pl = pliki.filter(a => /(^|[^a-z])(pl|pol|polish|polski)([^a-z]|$)|spolszcz/i.test(a.name));
   pliki = (pl.length ? pl : pliki).slice(0, 4);
+  if (SONDA) return pliki.map(a => ({ nazwa: a.name, rozmiar: a.size || 0 }));
   const out = [];
   for (const [i, a] of pliki.entries()) {
     if (a.size > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(a.size / 1048576)} MB)`);
