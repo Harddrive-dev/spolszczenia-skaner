@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T09:26:39.235Z",
+ "zrobiono": "2026-12-17T09:35:14.518Z",
  "program": "1.3.10 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21266,6 +21266,17 @@
        "rozmiar": 1748700
       }
      ]
+    },
+    {
+     "wersja": "2026-12-16 18:20:11",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
+       "rozmiar": 1748773
+      }
+     ]
     }
    ]
   },
@@ -21428,6 +21439,23 @@
       {
        "nazwa": "GTA1_DRE_2.02_PL-2.rar",
        "rozmiar": 208513617
+      }
+     ]
+    }
+   ]
+  },
+  "u:c2db79e20105": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.32",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA2_DRE_1.32_PL.rar",
+       "rozmiar": 458591514
       }
      ]
     }
