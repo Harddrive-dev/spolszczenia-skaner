@@ -27689,12 +27689,12 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/vjZ0kDRA#KOX65KjSeClo8X2S7kW8Xg",
-   "sprawdzono": "2026-12-04T16:07:17.847Z",
+   "sprawdzono": "2026-12-17T05:29:40.681Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
     "wynik": "błąd",
-    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender – plik w środku: GoW_PL_V1.0_Vetix+Pavlik\\GoW_PL.gowpl"
    },
    "defender": {
     "wynik": "czysty"
@@ -27715,7 +27715,7 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/CvQTSISK#0A4Od1l73p_cXlLUM2CY_w",
-   "sprawdzono": "2026-12-04T16:15:08.338Z",
+   "sprawdzono": "2026-12-17T05:32:47.455Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -27739,12 +27739,12 @@
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4311",
    "pobierz": "https://drive.google.com/drive/folders/1tXXfbfNgkNYAjeEKfrW9Tu2jCqUdZV49?usp=drive_link",
-   "sprawdzono": "2026-12-04T16:36:48.819Z",
+   "sprawdzono": "2026-12-17T05:34:57.432Z",
    "skaner": "pc-1",
    "zrodlo": "Google Drive (folder)",
    "clam": {
-    "wynik": "błąd",
-    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+    "wynik": "czysty",
+    "opis": "sprawdzone po rozpakowaniu (122 plików ze środka)"
    },
    "defender": {
     "wynik": "czysty"
@@ -27770,14 +27770,14 @@
      "sha256": "56019aea842f38ca914aa2c2558cf2fa4eb1b42f558d49154c2f17017d48e787"
     }
    ],
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "u:85a2d5cf54b7": {
    "gra": "The Room 4: Old Sins [PC]",
    "autor": "DonVip",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4864",
-   "sprawdzono": "2026-12-04T16:42:45.535Z",
+   "sprawdzono": "2026-12-17T05:49:02.089Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -27803,12 +27803,12 @@
    "autor": "Margus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4804",
-   "sprawdzono": "2026-12-04T16:46:40.393Z",
+   "sprawdzono": "2026-12-17T05:49:31.983Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "błąd",
-    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+    "wynik": "czysty",
+    "opis": "sprawdzone po rozpakowaniu (6800 plików ze środka)"
    },
    "defender": {
     "wynik": "czysty"
@@ -27823,14 +27823,14 @@
    "plik": "Gdy zapÅaczÄ mewy â RozdziaÅy pytaÅ.rar",
    "rozmiar": 6270661664,
    "sha256": "b7e51038d66a0c54861b8b57cf058a3c3303c2bbc3578859772d3b3f917f1c7f",
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "u:cc624dd16dd8": {
    "gra": "Uncharted: Drake's Fortune [Sony PS3]",
    "autor": "Much0morek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3931",
-   "sprawdzono": "2026-12-04T17:07:05.033Z",
+   "sprawdzono": "2026-12-17T06:28:25.254Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -27853,7 +27853,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://drive.google.com/file/d/1NLrriwqsieKU4ANmXuw8nzDcaGvu4jMq/view?usp=sharing",
-   "sprawdzono": "2026-12-04T17:11:05.628Z",
+   "sprawdzono": "2026-12-17T06:30:32.024Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -27880,12 +27880,12 @@
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4178",
    "pobierz": "https://drive.google.com/drive/folders/12JY50Gfah_DAum7uSwczC0_MH1STYsHn?usp=sharing",
-   "sprawdzono": "2026-12-04T17:16:08.963Z",
+   "sprawdzono": "2026-12-17T06:33:58.648Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
-    "wynik": "błąd",
-    "opis": "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender"
+    "wynik": "czysty",
+    "opis": "sprawdzone po rozpakowaniu (128 plików ze środka)"
    },
    "defender": {
     "wynik": "czysty"
@@ -27899,14 +27899,14 @@
    "plik": "Instalator SteinsGate0 (spolszczenie 1.0 + SG0Patch-v2.2.0).rar",
    "rozmiar": 2299371140,
    "sha256": "dfbabbb6462c5d07eeb588d8a88f8ac57e98bc2b7b9740a127c7e17b336ddda9",
-   "werdykt": "🟡"
+   "werdykt": "🟢"
   },
   "u:df8132f12c58": {
    "gra": "Abiotic Factor [PC]",
    "autor": "Xele",
    "wersja": "1.5",
    "url": "https://www.nexusmods.com/abioticfactor/mods/71",
-   "sprawdzono": "2026-12-04T17:24:37.816Z",
+   "sprawdzono": "2026-12-17T06:43:20.268Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -27929,7 +27929,7 @@
    "autor": "Wolfnacht",
    "wersja": "1",
    "url": "https://www.nexusmods.com/abyssus/mods/8",
-   "sprawdzono": "2026-12-04T17:25:17.887Z",
+   "sprawdzono": "2026-12-17T06:43:21.545Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -27952,7 +27952,7 @@
    "autor": "Nimbostratus",
    "wersja": "1.0",
    "url": "https://bazaspolszczen.pl/games/alisa/nimbostratus",
-   "sprawdzono": "2026-12-04T17:26:28.633Z",
+   "sprawdzono": "2026-12-17T06:43:21.927Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -27975,7 +27975,7 @@
    "autor": "Marcel Mazur i inni",
    "wersja": "1.1",
    "url": "https://www.nexusmods.com/babysteps/mods/13",
-   "sprawdzono": "2026-12-04T17:29:33.281Z",
+   "sprawdzono": "2026-12-17T06:43:27.765Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28000,7 +28000,7 @@
    "autor": "Chalinator",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3503",
-   "sprawdzono": "2026-12-04T17:31:02.401Z",
+   "sprawdzono": "2026-12-17T06:45:11.452Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28023,7 +28023,7 @@
    "autor": "Devixon",
    "wersja": "2.0",
    "url": "https://www.nexusmods.com/banished/mods/92",
-   "sprawdzono": "2026-12-04T17:31:59.066Z",
+   "sprawdzono": "2026-12-17T06:45:20.464Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28046,7 +28046,7 @@
    "autor": "Daedalus",
    "wersja": "1.0",
    "url": "https://www.nexusmods.com/battlebrothers/mods/335",
-   "sprawdzono": "2026-12-04T17:37:50.376Z",
+   "sprawdzono": "2026-12-17T06:45:20.742Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28071,7 +28071,7 @@
    "autor": "MrD",
    "wersja": "1.0.1",
    "url": "https://www.nexusmods.com/bladeandsword/mods/1",
-   "sprawdzono": "2026-12-04T17:44:47.604Z",
+   "sprawdzono": "2026-12-17T06:46:37.837Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28094,7 +28094,7 @@
    "autor": "fallout3forum",
    "wersja": "1.0",
    "url": "https://www.nexusmods.com/blasphemous/mods/23",
-   "sprawdzono": "2026-12-04T17:46:08.974Z",
+   "sprawdzono": "2026-12-17T06:46:38.200Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28117,7 +28117,7 @@
    "autor": "RaizenOriginals",
    "wersja": "1",
    "url": "https://www.nexusmods.com/blasphemous2/mods/26",
-   "sprawdzono": "2026-12-04T17:47:23.532Z",
+   "sprawdzono": "2026-12-17T06:47:15.729Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28140,7 +28140,7 @@
    "autor": "From Poland",
    "wersja": "1.0.0",
    "url": "https://www.nexusmods.com/brothersinarmshellshighway/mods/3",
-   "sprawdzono": "2026-12-04T17:53:16.374Z",
+   "sprawdzono": "2026-12-17T06:47:31.644Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28165,7 +28165,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
-   "sprawdzono": "2026-12-04T17:55:56.878Z",
+   "sprawdzono": "2026-12-17T06:48:49.419Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28188,7 +28188,7 @@
    "autor": "sb8gapi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2587",
-   "sprawdzono": "2026-12-04T18:05:00.322Z",
+   "sprawdzono": "2026-12-17T06:49:49.398Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28211,7 +28211,7 @@
    "autor": "LivRT",
    "wersja": "1",
    "url": "https://www.nexusmods.com/castlevaniabelmontscurse/mods/9",
-   "sprawdzono": "2026-12-04T18:08:42.512Z",
+   "sprawdzono": "2026-12-17T06:55:04.201Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28236,7 +28236,7 @@
    "autor": "Najc12",
    "wersja": "1.0",
    "url": "https://www.nexusmods.com/chopchopinc/mods/7",
-   "sprawdzono": "2026-12-04T18:10:47.090Z",
+   "sprawdzono": "2026-12-17T06:55:05.390Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28259,7 +28259,7 @@
    "autor": "szybki912",
    "wersja": "1.01",
    "url": "https://www.nexusmods.com/catquestii/mods/17",
-   "sprawdzono": "2026-12-04T18:11:04.791Z",
+   "sprawdzono": "2026-12-17T06:55:05.644Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28282,7 +28282,7 @@
    "autor": "kofii12345",
    "wersja": "2026-11-23 20:55:57",
    "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/23",
-   "sprawdzono": "2026-12-04T18:19:43.499Z",
+   "sprawdzono": "2026-12-17T06:55:09.983Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28305,7 +28305,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.2",
    "url": "https://www.nexusmods.com/clivebarkershellraiserrevival/mods/8",
-   "sprawdzono": "2026-12-04T18:20:07.323Z",
+   "sprawdzono": "2026-12-17T06:55:12.912Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28328,7 +28328,7 @@
    "autor": "Treno00",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2804",
-   "sprawdzono": "2026-12-04T18:21:16.257Z",
+   "sprawdzono": "2026-12-17T06:55:17.307Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28351,7 +28351,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
-   "sprawdzono": "2026-12-04T18:25:06.911Z",
+   "sprawdzono": "2026-12-17T06:55:23.291Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28374,7 +28374,7 @@
    "autor": "Vetix",
    "wersja": "1.3",
    "url": "https://mega.nz/folder/TvIyWZaA#E1ZX1VUoF-6tdAbnHpj3Ag",
-   "sprawdzono": "2026-12-14T18:11:26.209Z",
+   "sprawdzono": "2026-12-17T06:55:25.397Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28401,7 +28401,7 @@
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4671",
    "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Coteries-of-New-York-1.0.0.zip",
-   "sprawdzono": "2026-12-06T15:52:08.028Z",
+   "sprawdzono": "2026-12-17T07:04:36.593Z",
    "skaner": "pc-1",
    "zrodlo": "GitHub",
    "clam": {
@@ -28427,7 +28427,7 @@
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4682",
    "pobierz": "https://github.com/TomasWarchol/vtm-spolszczenia/releases/download/v1.0.0/Spolszczenie-Shadows-of-New-York-1.0.0.zip",
-   "sprawdzono": "2026-12-06T15:54:22.989Z",
+   "sprawdzono": "2026-12-17T07:05:17.838Z",
    "skaner": "pc-1",
    "zrodlo": "GitHub",
    "clam": {
@@ -28452,7 +28452,7 @@
    "autor": "Grupa SMG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5043",
-   "sprawdzono": "2026-12-06T15:55:02.849Z",
+   "sprawdzono": "2026-12-17T07:05:58.902Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -28475,7 +28475,7 @@
    "autor": "Grupa SMG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5044",
-   "sprawdzono": "2026-12-06T15:55:46.746Z",
+   "sprawdzono": "2026-12-17T07:08:00.173Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -28500,7 +28500,7 @@
    "autor": "bearded1305",
    "wersja": "2026-12-06 15:30:44",
    "url": "https://mega.nz/file/cNwBySxY#Tm0xYpILXBnRWvAXPkXf9GjY9iuvVZBI8GouU-LyxDU",
-   "sprawdzono": "2026-12-06T15:57:24.796Z",
+   "sprawdzono": "2026-12-17T07:10:11.567Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -28525,7 +28525,7 @@
    "autor": "kofii12345",
    "wersja": "2026-12-10 12:16:11",
    "url": "https://www.mediafire.com/folder/13aqmwnp3qclc/Thief+Remastered",
-   "sprawdzono": "2026-12-11T10:10:06.441Z",
+   "sprawdzono": "2026-12-17T07:10:14.700Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -28553,7 +28553,7 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/CipWHCRI#EPgzG1BZi9PR83lZY8NOSg",
-   "sprawdzono": "2026-12-06T16:14:43.368Z",
+   "sprawdzono": "2026-12-17T07:11:02.206Z",
    "skaner": "pc-1",
    "zrodlo": "pobrane ręcznie",
    "clam": {
@@ -28579,7 +28579,7 @@
    "autor": "WinxBlogger.pl",
    "wersja": "1.2",
    "url": "https://winxblogger.pl/gra-the-magic-is-back-juz-po-polsku/n2540",
-   "sprawdzono": "2026-12-09T23:11:42.041Z",
+   "sprawdzono": "2026-12-17T07:24:03.859Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -28604,7 +28604,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://mega.nz/file/fY9iDB7Q#X0lJbKLZUQYdS9i0TZNRZrkRQc37J5DdMkiNGidVd-g",
-   "sprawdzono": "2026-12-09T23:12:14.282Z",
+   "sprawdzono": "2026-12-17T07:25:03.321Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -28627,7 +28627,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://mega.nz/file/nB9HgKCb#Lnh56Mgyk7O4kVirZe409NR0tN9yopJmNN5EWkgQT04",
-   "sprawdzono": "2026-12-09T23:12:26.535Z",
+   "sprawdzono": "2026-12-17T07:25:23.818Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -28650,7 +28650,7 @@
    "autor": "Grupa SMG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5050",
-   "sprawdzono": "2026-12-09T23:13:46.305Z",
+   "sprawdzono": "2026-12-17T07:27:39.426Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -28673,7 +28673,7 @@
    "autor": "Niebieski Kot",
    "wersja": "1.0",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/pc/bless-unleased/Bless%20Uleased%20Spolszczenie%20Niebieski%20Kot.rar",
-   "sprawdzono": "2026-12-09T23:14:35.075Z",
+   "sprawdzono": "2026-12-17T07:29:47.256Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -28696,7 +28696,7 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/j2gG3KrA#vcRZnHCH_G-FUd_QJFps5w",
-   "sprawdzono": "2026-12-09T23:14:47.015Z",
+   "sprawdzono": "2026-12-17T07:30:14.890Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -28733,7 +28733,7 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/n3xlHYjZ#26SNyUwqdpDUdUIzYIQfcQ",
-   "sprawdzono": "2026-12-09T23:15:08.245Z",
+   "sprawdzono": "2026-12-17T07:30:20.152Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -28770,7 +28770,7 @@
    "autor": "bearded1305",
    "wersja": "2026-12-09 20:42:14",
    "url": "https://mega.nz/file/JBhSwQ5K#8xQtuyFuEWHmKYbeQhXzhCcDnbduNWZiK77F0pEKnFM",
-   "sprawdzono": "2026-12-09T23:15:45.153Z",
+   "sprawdzono": "2026-12-17T07:30:30.215Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -28796,7 +28796,7 @@
    "autor": "kofii12345",
    "wersja": "2026-12-10 16:57:52",
    "url": "https://www.mediafire.com/folder/yqzrgos0knwjs/Silent+Hill+4",
-   "sprawdzono": "2026-12-11T10:09:55.097Z",
+   "sprawdzono": "2026-12-17T07:32:42.980Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -28835,7 +28835,7 @@
    "autor": "bearded1305",
    "wersja": "2026-12-07 12:01:10",
    "url": "https://mega.nz/file/1QxDELQC#5AQM26bfvZBVVbjrqvlSHOlHjnz9woR7lkwrcaQRnIo",
-   "sprawdzono": "2026-12-09T23:20:48.399Z",
+   "sprawdzono": "2026-12-17T07:32:44.421Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -28860,7 +28860,7 @@
    "autor": "Promptowy",
    "wersja": "—",
    "url": "https://promptowy.com/silver-pines/?v=3",
-   "sprawdzono": "2026-12-11T10:05:44.993Z",
+   "sprawdzono": "2026-12-17T07:33:14.409Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -28885,7 +28885,7 @@
    "autor": "kofii12345",
    "wersja": "2026-12-11 11:54:46",
    "url": "https://www.mediafire.com/file/tq184jpblmzm3p9/EXODUS-Demo.zip/file",
-   "sprawdzono": "2026-12-12T01:10:45.974Z",
+   "sprawdzono": "2026-12-17T07:33:14.964Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire",
    "clam": {
@@ -28911,7 +28911,7 @@
    "wersja": "1.0",
    "url": "https://balamb.pl/projekty/final-fantasy-viii-pl/",
    "pobierz": "https://balamb.pl/down/ff8plpc_www_balamb_pl.rar",
-   "sprawdzono": "2026-12-12T01:10:56.542Z",
+   "sprawdzono": "2026-12-17T07:33:18.874Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -28938,7 +28938,7 @@
    "wersja": "1.0",
    "url": "https://balamb.pl/projekty/final-fantasy-ix-pl/",
    "pobierz": "https://balamb.pl/down/FFIXPL_Steam_v1.0_balamb.7z",
-   "sprawdzono": "2026-12-12T01:11:31.775Z",
+   "sprawdzono": "2026-12-17T07:34:56.851Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -28964,7 +28964,7 @@
    "wersja": "1.0.5",
    "url": "https://balamb.pl/projekty/final-fantasy-x-pl/",
    "pobierz": "https://balamb.pl/down/FFXPL_Remaster_Steam_v1.0.5_balamb.7z",
-   "sprawdzono": "2026-12-12T01:12:06.918Z",
+   "sprawdzono": "2026-12-17T07:36:30.350Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -28990,7 +28990,7 @@
    "wersja": "1.0.3",
    "url": "https://balamb.pl/projekty/final-fantasy-xiii-pl/",
    "pobierz": "https://balamb.pl/down/FFXIIIPL_Steam_v1.0.3_balamb.7z",
-   "sprawdzono": "2026-12-12T01:12:27.737Z",
+   "sprawdzono": "2026-12-17T07:37:07.081Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -29016,7 +29016,7 @@
    "wersja": "1.0.1",
    "url": "https://balamb.pl/projekty/final-fantasy-xiii-2-pl/",
    "pobierz": "https://balamb.pl/down/FFXIII-2PL_Steam_v1.0.1_balamb.7z",
-   "sprawdzono": "2026-12-12T01:12:52.755Z",
+   "sprawdzono": "2026-12-17T07:37:53.109Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -29042,7 +29042,7 @@
    "wersja": "1.2.0",
    "url": "https://balamb.pl/projekty/final-fantasy-xv-pl/",
    "pobierz": "https://balamb.pl/down/FFXVPL_Steam_v1.2.0_balamb.7z",
-   "sprawdzono": "2026-12-12T01:13:07.222Z",
+   "sprawdzono": "2026-12-17T07:38:19.203Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
