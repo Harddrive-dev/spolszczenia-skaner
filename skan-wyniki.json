@@ -34774,6 +34774,25 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:9ed1c375323f": {
+   "gra": "indiana-jones-and-the-infernal-machine",
+   "wersja": "",
+   "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/indiana-jones-and-the-infernal-machine/Indiana_Jones_PL_1.4.6_GOG.rar",
+   "sprawdzono": "2026-12-17T06:33:15.436Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Indiana_Jones_PL_1.4.6_GOG.rar",
+   "rozmiar": 6825923,
+   "sha256": "1463aa64caa1ba24e68840b6fa92ec7dd4c3c4014f5d1be40a91964fcf67f06d",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
