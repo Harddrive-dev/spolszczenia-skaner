@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-17T09:18:18.592Z",
- "program": "1.3.9 (17.12.2026)",
+ "zrobiono": "2026-12-17T09:24:04.322Z",
+ "program": "1.3.10 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -21360,6 +21360,57 @@
       {
        "nazwa": "Indiana_Jones_PL_1.4.6_GOG.rar",
        "rozmiar": 6825923
+      }
+     ]
+    }
+   ]
+  },
+  "u:ec0596a88f7e": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 (Steam)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SS2_PL_1.0_Steam.rar",
+       "rozmiar": 114536351
+      }
+     ]
+    }
+   ]
+  },
+  "u:4ff2621e9b2f": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 (GOG)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SS2_PL_1.0_GOG.rar",
+       "rozmiar": 114535256
+      }
+     ]
+    }
+   ]
+  },
+  "u:9f941c742a89": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.0 (Epic Games Store)",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SS2_PL_1.0_Epic.rar",
+       "rozmiar": 114517963
       }
      ]
     }
