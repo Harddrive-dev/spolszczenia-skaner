@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T09:24:04.322Z",
+ "zrobiono": "2026-12-17T09:26:39.235Z",
  "program": "1.3.10 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21411,6 +21411,23 @@
       {
        "nazwa": "SS2_PL_1.0_Epic.rar",
        "rozmiar": 114517963
+      }
+     ]
+    }
+   ]
+  },
+  "u:856b417bd2a2": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "2.02",
+     "data": "2026-12-17",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA1_DRE_2.02_PL-2.rar",
+       "rozmiar": 208513617
       }
      ]
     }
