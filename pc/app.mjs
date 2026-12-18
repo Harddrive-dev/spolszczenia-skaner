@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.14 (17.12.2026)";
+const WERSJA = "1.3.15 (18.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -231,6 +231,11 @@ async function przygotujClam() {
   for (let i = 0; i < 120; i++) { await spij(2000); if (await clamPing()) { ST.clam = { stan: "ok", opis: "działa" }; log("ClamAV gotowy."); return; } if (!CLAMD) return; }
   ST.clam = { stan: "blad", opis: "ClamAV nie odpowiada" };
 }
+// (1.3.15) skan ClamAV PRZERWANY (zerwane połączenie, ClamAV zamknięty, wyłączenie komputera) ≠ wynik. Taki „błąd” nie daje żółtej tarczy:
+// zostaje poprzedni wynik (albo sam Defender), a plik jest sprawdzany jeszcze raz, gdy ClamAV znów działa (dokonczClam, co 10 min).
+// Prawdziwe powody żółtej zostają: plik > 2 GB, archiwum na hasło, coś podejrzanego w środku.
+const CLAM_PRZERW = /ECONNRESET|ECONNREFUSED|ECONNABORTED|EPIPE|ETIMEDOUT|brak odpowiedzi|za długo|nie działa|przerwane/i;
+const clamNiepelny = c => !!c && (c.wynik === "brak" || (c.wynik === "błąd" && CLAM_PRZERW.test(c.opis || "")));
 // INSTREAM: plik wysyłany kawałkami do clamd (bez ścieżek – działa też z polskimi znakami w nazwach)
 function clamSkanuj(plik) {
   return new Promise(res => {
@@ -262,7 +267,17 @@ const SZ = (() => { for (const k of ["7z", "7zz"]) { try { execFileSync(k, ["i"]
 function plikiW(dir) { const o = []; for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const x = path.join(dir, e.name); if (e.isDirectory()) o.push(...plikiW(x)); else if (e.isFile()) o.push(x); } return o; }
 async function clamSkanujGleboko(plik, poziom = 0) {
   let rozm = 0; try { rozm = fs.statSync(plik).size; } catch { /* niżej */ }
-  if (rozm <= CLAM_MAX) return clamSkanuj(plik);
+  if (rozm <= CLAM_MAX) {
+    // (1.3.15) chwilowe zerwanie połączenia z ClamAV (18.12: Alice: Madness Returns – „ECONNRESET” = żółta tarcza) – próbujemy jeszcze 2 razy;
+    // gdy ClamAV się zamknął – uruchamiamy go od nowa (ok. 1 minuty)
+    let r = await clamSkanuj(plik);
+    for (let i = 0; i < 2 && clamNiepelny(r) && !ST.stop; i++) {
+      await spij(10000);
+      if (!(await clamPing())) { if (!CLAMD) { log("ClamAV przestał odpowiadać – uruchamiam go ponownie."); await przygotujClam(); } else await spij(30000); }
+      r = await clamSkanuj(plik);
+    }
+    return r;
+  }
   const zaDuzy = { wynik: "błąd", opis: "ClamAV: plik większy niż 2 GB – sprawdza go tylko Defender" };
   if (!SZ || !ARCH.test(plik) || poziom >= 3) return zaDuzy;
   const baza = folderKopii() || os.tmpdir();
@@ -336,6 +351,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: recznePliki ? "Biorę pliki z folderu Pobrane…" : "Pobieram…", bajty: 0, start: Date.now() };
   const licznik = setInterval(() => { if (ST.praca) ST.praca.bajty = rozmiarFolderu(tmp); }, 1000);
   ST.sesja.add(p.klucz);
+  let niepelny = false;
   const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, ...(p.pobierz ? { pobierz: p.pobierz } : {}), sprawdzono: teraz(), skaner: "pc-1" };
   let pliki = [];
   try {
@@ -369,7 +385,8 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
     const clamy = [];
     for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanujGleboko(f.sciezka) : { wynik: "brak", opis: "ClamAV nie działa" });
     w.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
-    if (w.clam?.wynik === "brak") delete w.clam;
+    niepelny = clamy.some(clamNiepelny) && w.clam?.wynik !== "ZAGROŻENIE";   // (1.3.15) przerwany ClamAV – nie żółta tarcza, tylko ponowny skan
+    if (w.clam?.wynik === "brak" || niepelny) delete w.clam;
     ST.praca.etap = "Sprawdzam: Microsoft Defender…";
     const d = await defender(tmp); if (d.wynik !== "brak") w.defender = d;
     ST.praca.etap = "Sprawdzam: skrypty w paczce…";
@@ -407,6 +424,8 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
       if (ost && ost.url === p.link && ost.wersja === p.wersja) log(`🔄 ${p.gra}: autor podmienił plik pod tym samym linkiem – nowy w kopii, poprzedni zostaje w archiwum (${ost.folder}).`, "uw");
     }
     delete ST.kopia.proby[p.klucz];
+    { const vk = wersjaWKopii(p); if (vk) { if (niepelny) vk.doSkanu = 1; else delete vk.doSkanu; } }
+    if (niepelny) log(`⏳ ${p.gra}: ClamAV nie dokończył sprawdzania – na razie wynik z Defendera, ClamAV sprawdzi plik ponownie za kilka minut.`, "uw");
     if (recznePliki) for (const src of recznePliki) { try { fs.rmSync(src, { force: true }); } catch { /* zostaje w Pobranych */ } }   // przeniesione do kopii
     const zn = [w.clam?.nazwa, w.defender?.nazwa].filter(Boolean).join(", ");
     log(`${w.werdykt} ${p.gra}: ${w.plik} (${rozm(w.rozmiar)})${zn ? " – wykryto: " + zn : ""}${w.blad ? " – " + w.blad : ""}`, w.werdykt === "🔴" ? "zl" : w.werdykt === "🟡" ? "uw" : "ok");
@@ -591,6 +610,20 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
       }
       cz.opis = [...new Set(cz.opis)]; n.czujnik = cz;
       delete n.blad; n.werdykt = werdyktPc(n);
+      // (1.3.15) ClamAV przerwany: zostaje poprzedni wynik, plik wraca do ponownego skanu (dokonczClam). Po 3 nieudanych razach –
+      // poprzedni wynik ClamAV dla tych samych plików + świeży Defender (żeby plik, przy którym ClamAV pada, nie kręcił się w kółko).
+      if (clamy.some(clamNiepelny) && n.clam?.wynik !== "ZAGROŻENIE" && n.werdykt !== "🔴") {
+        v.doSkanu = (+v.doSkanu || 0) + 1;
+        if (v.doSkanu <= 3) {
+          ST.przeskan.zrobione++;
+          log(`⏳ ${w.gra}: ClamAV nie dokończył sprawdzania – zostaje poprzedni wynik${w.werdykt && w.werdykt !== "✗" ? " (" + w.werdykt + ")" : ""}, sprawdzę ponownie za kilka minut.`, "uw");
+          continue;
+        }
+        delete v.doSkanu;
+        if (w.clam && !clamNiepelny(w.clam) && w.clam.wynik !== "błąd") n.clam = w.clam; else delete n.clam;
+        n.werdykt = werdyktPc(n);
+        log(`${w.gra}: ClamAV 3 razy nie dokończył – zostaje jego poprzedni wynik, Defender sprawdził od nowa.`, "uw");
+      } else delete v.doSkanu;
       if (n.werdykt === "✗") { ST.przeskan.zrobione++; log(`✗ ${w.gra}: antywirusy nie zadziałały – zostaje poprzedni wynik.`, "uw"); continue; }
       if (n.werdykt !== w.werdykt) {
         ST.przeskan.zmiany++;
@@ -614,6 +647,28 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
     if (!jeden && calosc) setTimeout(() => autoPraca(false), 3000);
   }
 }
+
+// (1.3.15) co 10 min: pliki, których ClamAV nie dokończył (zerwane połączenie, wyłączenie komputera, ClamAV się zamknął), sprawdzamy jeszcze raz.
+// Zamknięty ClamAV uruchamiamy ponownie – wcześniej czekał do restartu programu, a w tym czasie wszystko dostawało wynik tylko z Defendera.
+async function dokonczClam() {
+  if (UST.auto === false || ST.recznyStop || ST.dziala || ST.praca || ST.przeskan || ST.kopiowanie || ST.reczne || !folderKopii()) return;
+  if (ST.clam.stan === "blad" && !CLAMD) { log("ClamAV nie działa – uruchamiam go ponownie."); await przygotujClam(); }
+  if (ST.clam.stan !== "ok" || ST.dziala || ST.praca) return;
+  const l = [];
+  for (const [k, wp] of Object.entries(ST.kopia.wpisy)) {
+    const v = (wp.wersje || [])[(wp.wersje || []).length - 1];
+    if (!v || !v.doSkanu || v.brakPlikow || !(v.pliki || []).length) continue;
+    let w = ST.pc.pliki[k];
+    if (!w || w.url !== v.url || w.wersja !== v.wersja) w = { gra: wp.gra, autor: wp.autor || undefined, wersja: v.wersja, url: v.url, skaner: "pc-1",
+      plik: v.pliki.length === 1 ? v.pliki[0].nazwa : `${v.pliki.length} plików`, rozmiar: v.pliki.reduce((a, f) => a + (f.rozmiar || 0), 0), sha256: v.pliki.length === 1 ? v.pliki[0].sha256 : "" };
+    l.push({ k, w, v });
+    if (l.length >= 20) break;
+  }
+  if (!l.length) return;
+  log(`ClamAV: sprawdzam ponownie ${l.length} ${l.length === 1 ? "plik, którego" : "pliki, których"} wcześniej nie dokończył.`);
+  await przeskanujKopie(l, true);
+}
+setInterval(() => { dokonczClam().catch(e => log("ClamAV – ponowny skan: " + (e.message || e), "zl")); }, +process.env.GP_DOKONCZ_CO || 10 * 60000);
 
 // ---------- (1.3.0, 11.12) VirusTotal – TYLKO dla właściciela: wyniki zostają na tym komputerze (virustotal.json), NIE idą na stronę ----------
 // Darmowy klucz: 4 zapytania na minutę, 500 na dobę (doba od północy UTC = 1:00 w Polsce). Program sam, w tle, w tym limicie:
