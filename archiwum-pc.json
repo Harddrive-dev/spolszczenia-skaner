@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-18T18:59:56.378Z",
- "program": "1.3.14 (17.12.2026)",
+ "zrobiono": "2026-12-18T20:15:37.599Z",
+ "program": "1.3.15 (18.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -12012,6 +12012,17 @@
       {
        "nazwa": "IcyTower_V1.1_Vetix+Rogal.zip",
        "rozmiar": 27743232
+      }
+     ]
+    },
+    {
+     "wersja": "1.2",
+     "data": "2026-12-18",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "IcyTower_V1.2_Vetix+Rogal_instalator.zip",
+       "rozmiar": 12351420
       }
      ]
     }
