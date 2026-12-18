@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-17T22:32:15.465Z",
+ "zrobiono": "2026-12-18T17:51:26.854Z",
  "program": "1.3.14 (17.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21635,6 +21635,23 @@
       {
        "nazwa": "MyTimeAtSandrock_V1.0_Vetix_do_podmiany.zip",
        "rozmiar": 22686844
+      }
+     ]
+    }
+   ]
+  },
+  "vet:starfox": {
+   "gra": "StarFox",
+   "autor": "Misstgun",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-18",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "StarFox_Spolszczenie_V1.0_Misstgun.zip",
+       "rozmiar": 2095177
       }
      ]
     }
