@@ -16700,9 +16700,9 @@
   "vet:icy-tower": {
    "gra": "Icy Tower",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/m2YmQZjA#louHF7ehw005BbX2ffysLw",
-   "sprawdzono": "2026-12-17T00:10:42.620Z",
+   "sprawdzono": "2026-12-18T20:14:22.390Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16714,12 +16714,15 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
     ]
    },
-   "plik": "IcyTower_V1.1_Vetix+Rogal.zip",
-   "rozmiar": 27743232,
-   "sha256": "e66f419a7d390a223002ec6a262bdfe7b133c279b4f3480b2a0b27f78c109903",
+   "plik": "IcyTower_V1.2_Vetix+Rogal_instalator.zip",
+   "rozmiar": 12351420,
+   "sha256": "69796c8871c784027210e8734bbe101f3b4cd9d0797d42c75ad4e4e6bf31111d",
    "werdykt": "🟢"
   },
   "vet:in-sound-mind": {
