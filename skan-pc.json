@@ -25474,9 +25474,9 @@
   "bz:deadly_premonition": {
    "gra": "Deadly Premonition",
    "autor": "wolf_packwp",
-   "wersja": "2026-08-13 09:21:24",
+   "wersja": "2026-12-17 23:55:22",
    "url": "https://bazarowespolszczenia.pl/files/1479801007419555854-6fb60e09-dp_A.zip",
-   "sprawdzono": "2026-12-17T04:32:23.457Z",
+   "sprawdzono": "2026-12-18T17:54:58.507Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
@@ -30616,6 +30616,43 @@
    "plik": "StarFox_Spolszczenie_V1.0_Misstgun.zip",
    "rozmiar": 2095177,
    "sha256": "8649c1c244945e5ddd0ee5ba48b84403a6af7b9c1258fe1d08a147373d96f85b",
+   "werdykt": "🟢"
+  },
+  "vet:teeto": {
+   "gra": "Teeto",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/qmI20ZqB#Sr9Vyw_uS5D73ag7pvCGCA",
+   "sprawdzono": "2026-12-18T17:51:37.473Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "2 plików (Teeto_V1.0_Vetix&Lisa&Misstgun_podmiany.zip, Teeto_V1.0_Vetix&Lisa&Misstgun_instalator.zip)",
+   "rozmiar": 485832106,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Teeto_V1.0_Vetix&Lisa&Misstgun_podmiany.zip",
+     "rozmiar": 242913619,
+     "sha256": "6e03cf8cb7684828068dc1e771c089b1582e0c486f518031e2409aacf35dacde"
+    },
+    {
+     "nazwa": "Teeto_V1.0_Vetix&Lisa&Misstgun_instalator.zip",
+     "rozmiar": 242918487,
+     "sha256": "2f12418a39b2fd03d4f87c80b1c9e55cb0e3d20fd07fb22df886688a8b7d9ab7"
+    }
+   ],
    "werdykt": "🟢"
   }
  }
