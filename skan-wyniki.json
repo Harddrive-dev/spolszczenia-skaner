@@ -35115,6 +35115,52 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:a9850309de16": {
+   "gra": "IMSCARED [PC]",
+   "autor": "Nimbostratus",
+   "wersja": "—",
+   "url": "https://bazaspolszczen.pl/games/imscared/nimbostratus",
+   "sprawdzono": "2026-12-18T17:45:28.351Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/imscared/nimbostratus",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "vet:starfox": {
+   "gra": "StarFox",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/miwkSJSY#R0uqtcurCaz0dOGhtnaxqQ",
+   "sprawdzono": "2026-12-18T17:45:35.940Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "StarFox_Spolszczenie_V1.0_Misstgun.zip",
+   "rozmiar": 2095177,
+   "sha256": "8649c1c244945e5ddd0ee5ba48b84403a6af7b9c1258fe1d08a147373d96f85b",
+   "pliki": [
+    {
+     "nazwa": "StarFox_Spolszczenie_V1.0_Misstgun.zip",
+     "rozmiar": 2095177,
+     "sha256": "8649c1c244945e5ddd0ee5ba48b84403a6af7b9c1258fe1d08a147373d96f85b"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
