@@ -30592,6 +30592,31 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:starfox": {
+   "gra": "StarFox",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/miwkSJSY#R0uqtcurCaz0dOGhtnaxqQ",
+   "sprawdzono": "2026-12-18T17:51:19.717Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "plik": "StarFox_Spolszczenie_V1.0_Misstgun.zip",
+   "rozmiar": 2095177,
+   "sha256": "8649c1c244945e5ddd0ee5ba48b84403a6af7b9c1258fe1d08a147373d96f85b",
+   "werdykt": "🟢"
   }
  }
 }
