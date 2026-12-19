@@ -30752,6 +30752,29 @@
    "rozmiar": 166615113,
    "sha256": "331b93d455fc4ca24c760a1d556da46f088c6ea739fd68cc1ef0bcbfc54dd752",
    "werdykt": "🟢"
+  },
+  "u:f04b50e8567a": {
+   "gra": "Toy Story 3 The Video Game [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/psp/toy-story-3-the-video-game/Toy-Story-3-%5BPSP%5D-PL.rar",
+   "sprawdzono": "2026-12-19T14:21:06.498Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Toy-Story-3-[PSP]-PL.rar",
+   "rozmiar": 273805,
+   "sha256": "c9047f507d699e9dc72b8bf830f0666e85b2d1450be00ab058d7801fcd4811e5",
+   "werdykt": "🟢"
   }
  }
 }
