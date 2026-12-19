@@ -20912,9 +20912,9 @@
   "bz:inscryption": {
    "gra": "Inscryption",
    "autor": "kofii12345",
-   "wersja": "2026-10-07 17:46:29",
+   "wersja": "2026-12-19 09:55:28",
    "url": "https://www.mediafire.com/folder/0x4d1vbsbfw90/Inscryption",
-   "sprawdzono": "2026-12-17T02:14:43.136Z",
+   "sprawdzono": "2026-12-19T10:34:14.772Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -20931,14 +20931,14 @@
      "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
-   "plik": "2 plików (pc-v2.1.zip, switch-2.1.zip)",
-   "rozmiar": 212399396,
+   "plik": "2 plików (pc-2.2.zip, switch-2.1.zip)",
+   "rozmiar": 212410990,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "pc-v2.1.zip",
-     "rozmiar": 56157378,
-     "sha256": "b3f3a13e0972c2fd483e39b19deaa13e4235aaf5ce914fb3d0365c2a171b0c80"
+     "nazwa": "pc-2.2.zip",
+     "rozmiar": 56168972,
+     "sha256": "f3a36b15bfa4dd29cfa78440f6f7ed9997f9a3555ba3f6838281d1a74a2d416d"
     },
     {
      "nazwa": "switch-2.1.zip",
