@@ -30729,6 +30729,29 @@
    "rozmiar": 1057207,
    "sha256": "ef6880be0a655f10665659bdcc177e853c2afc8a1c25ee015519194e41e73573",
    "werdykt": "🟢"
+  },
+  "u:9edbf18d7537": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/realrtcw/RealRTCW_PL_Steam.rar",
+   "sprawdzono": "2026-12-19T14:20:40.875Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RealRTCW_PL_Steam.rar",
+   "rozmiar": 166615113,
+   "sha256": "331b93d455fc4ca24c760a1d556da46f088c6ea739fd68cc1ef0bcbfc54dd752",
+   "werdykt": "🟢"
   }
  }
 }
