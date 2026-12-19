@@ -26,7 +26,8 @@ const BZ_API = "https://bazarowespolszczenia.pl/api/games?sort=date";
 const KATALOG = "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
 // katalog: Vet i Bazarowe mają własne źródła; Steam/YouTube/Nexus/CurseForge to nie pliki albo wymagają logowania
 export const POMIN = /^(vetspolszczenia\.pl|bazarowespolszczenia\.pl|steamcommunity\.com|store\.steampowered\.com|youtube\.com|youtu\.be|nexusmods\.com|curseforge\.com)$/;
-export const kluczLinku = u => "u:" + crypto.createHash("sha1").update(String(u || "").trim()).digest("hex").slice(0, 12);
+// (19.12) pliki spolszczeń przeniesione z cdn.grypopolsku.pl na pliki.grypopolsku.pl (osobny bucket) – ten sam klucz, wyniki skanu zostają
+export const kluczLinku = u => "u:" + crypto.createHash("sha1").update(String(u || "").trim().replace(/^https:\/\/pliki\.grypopolsku\.pl\//,"https://cdn.grypopolsku.pl/")).digest("hex").slice(0, 12);
 const PLIK_WYNIKOW = process.env.SKAN_PLIK || "skan-wyniki.json";
 const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
@@ -125,7 +126,7 @@ export function linkiZeStrony(html, baza) {
   const h = u => u.hostname.replace(/^www\./, "");
   let hBazy = ""; try { hBazy = h(new URL(baza)); } catch { /* bez */ }
   const zasob = u => /\.(ico|png|jpe?g|gif|svg|webp|css|js|woff2?|ttf|json|xml)$/i.test(u.pathname);   // ikonki, style, skrypty strony – to nie spolszczenie
-  const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl"));
+  const plikNaHostingu = u => !zasob(u) && (HOSTY.test(h(u)) && (/\/file\/d\/|[?&]id=|\/(s|scl|sh)\/|\/file\/|\/folder\/|#|\/u\/|publink|code=/.test(u.pathname + u.search + u.hash) || h(u) === "cdn.grypopolsku.pl" || h(u) === "pliki.grypopolsku.pl"));
   // <a …> z atrybutem download albo z nazwą archiwum w treści (np. GPP /?gppdl=<numer>, załączniki forum phpBB)
   const zDownload = [], zNazwy = [];
   for (const m of html.matchAll(/<a\b([^>]*)>([\s\S]{0,200}?)<\/a>/gi)) {
@@ -650,17 +651,18 @@ async function main() {
   if (BEZ) lista = lista.filter(p => !p.link.toLowerCase().includes(BEZ));
 
   const teraz = Date.now();
+  const tenSamUrl = (a, b) => String(a || "").trim() === String(b || "").trim() || kluczLinku(a) === kluczLinku(b);   // (19.12) cdn → pliki = ten sam plik (kluczLinku je zrównuje)
   // (16.12) NOWE=1 – „zapas” za program na PC (funkcja Supabase „skan-zapas”, gdy PC milczy albo nie zdążył w 30 min):
   // tylko pliki, których nie sprawdził jeszcze nikt – ani chmura, ani PC (skan-pc.json) – pod tym linkiem i w tej wersji
   if (process.env.NOWE === "1") {
     let pc = {}; try { pc = JSON.parse(fs.readFileSync("skan-pc.json", "utf8")).pliki || {}; } catch { /* brak wyników z PC */ }
-    const znany = (w, p) => w && w.url === p.link && w.wersja === p.wersja;
+    const znany = (w, p) => w && tenSamUrl(w.url, p.link) && w.wersja === p.wersja;
     lista = lista.filter(p => !znany(wyniki.pliki[p.klucz], p) && !znany(pc[p.klucz], p));
   }
   const doZrobienia = lista.filter(p => {
     const w = wyniki.pliki[p.klucz];
     if (p.wymus) return true;                                                             // plik wgrany przez stronę – zawsze od razu
-    if (!w || w.url !== p.link || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
+    if (!w || !tenSamUrl(w.url, p.link) || w.wersja !== p.wersja) return true;                    // nowy albo zmieniony plik
     if (p.zamiast && w.pobierz !== p.pobierz) return true;                                // zmieniony link do pliku w pliki-zamiast.json
     if ((w.blad || w.werdykt !== "🟢") && (w.skaner || 1) < WERSJA_SKANERA) return true;  // skaner się poprawił – błędy i 🟡/🔴 sprawdź od razu
     if (w.blad && /za duży|za dużo/.test(w.blad)) return false;                          // ponad 1 GB – to robota dla programu na komputerze, chmura nie próbuje

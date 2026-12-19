@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.15 (18.12.2026)";
+const WERSJA = "1.3.16 (19.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -152,9 +152,11 @@ function okFiltr(link, t) {
   const o = okT(link); if (!o) return {};
   return (Date.parse(t) || 0) > o + NADAL ? { nadal: true } : null;
 }
+// (19.12) pliki spolszczeń przeniesione z cdn.grypopolsku.pl na pliki.grypopolsku.pl (osobny bucket, te same pliki) – nie pobieramy ich drugi raz
+const tenSamUrl = (a, b) => { const n = u => String(u || "").trim().replace(/^https:\/\/pliki\.grypopolsku\.pl\//, "https://cdn.grypopolsku.pl/"); return n(a) === n(b); };
 function wersjaWKopii(p) {
   const k = ST.kopia.wpisy[p.klucz]; if (!k) return null;
-  return (k.wersje || []).slice().reverse().find(v => v.url === p.link && v.wersja === p.wersja) || null;   // najnowsza (po podmianie pliku jest ich kilka)
+  return (k.wersje || []).slice().reverse().find(v => tenSamUrl(v.url, p.link) && v.wersja === p.wersja) || null;   // najnowsza (po podmianie pliku jest ich kilka)
 }
 // (2.12) chmura co 30 dni pobiera plik spod tego samego linku. Inny odcisk niż w kopii = autor podmienił plik → pobierz jeszcze raz
 // (stary zostaje w archiwum). v.chm = odcisk z chmury zapamiętany przy pobieraniu – gdy strona za każdym razem daje inny plik, nie kręcimy się w kółko.
@@ -173,7 +175,7 @@ function stan(p) {
   if (v && !v.brakPlikow) return zmienionyUZrodla(p, v) && !ST.sesja.has(p.klucz) ? "czeka" : "kopia";
   if (ST.lnd.has(p.link)) return "nie_dziala";                  // (1.3.12) oznaczony na stronie „Link nie działa” – czekamy na nowy link
   const pr = ST.kopia.proby[p.klucz];
-  if (pr && pr.url === p.link && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
+  if (pr && tenSamUrl(pr.url, p.link) && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
     if (pr.recznie) return "reczne";
     if (BLAD_DUZE.test(pr.blad)) return "duze";
     if (BLAD_RECZNE.test(pr.blad)) return "reczne";
@@ -184,7 +186,7 @@ function stan(p) {
   }
   if (p.tylkoRecznie) return "reczne";
   const c = ST.chmura[p.klucz];
-  if (c && c.url === p.link && c.blad && /captcha|logowania/i.test(c.blad)) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
+  if (c && tenSamUrl(c.url, p.link) && c.blad && /captcha|logowania/i.test(c.blad)) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
   return "czeka";
 }
 function werdyktPc(w) {
@@ -421,7 +423,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
         zapisane.push({ nazwa: rel, rozmiar: f.rozmiar, sha256: f.sha256 });
       }
       wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt, chm: odciskiChmury(ST.chmura[p.klucz]) || undefined });
-      if (ost && ost.url === p.link && ost.wersja === p.wersja) log(`🔄 ${p.gra}: autor podmienił plik pod tym samym linkiem – nowy w kopii, poprzedni zostaje w archiwum (${ost.folder}).`, "uw");
+      if (ost && tenSamUrl(ost.url, p.link) && ost.wersja === p.wersja) log(`🔄 ${p.gra}: autor podmienił plik pod tym samym linkiem – nowy w kopii, poprzedni zostaje w archiwum (${ost.folder}).`, "uw");
     }
     delete ST.kopia.proby[p.klucz];
     { const vk = wersjaWKopii(p); if (vk) { if (niepelny) vk.doSkanu = 1; else delete vk.doSkanu; } }
@@ -562,7 +564,7 @@ function doPrzeskanu() {
   const l = [];
   for (const [k, w] of Object.entries(ST.pc.pliki)) {
     if (!w || !w.werdykt || w.werdykt === "✗") continue;
-    const v = (ST.kopia.wpisy[k]?.wersje || []).slice().reverse().find(x => x.url === w.url && x.wersja === w.wersja && !x.brakPlikow);
+    const v = (ST.kopia.wpisy[k]?.wersje || []).slice().reverse().find(x => tenSamUrl(x.url, w.url) && x.wersja === w.wersja && !x.brakPlikow);
     if (v && (v.pliki || []).length) l.push({ k, w, v });
   }
   return l;
@@ -896,8 +898,8 @@ function sondaLista(powtorka) {
   return (ST.lista || []).filter(p => {
     if (p.tylkoRecznie || stan(p) !== "kopia" || ST.lnd.has(p.link)) return false;
     const z = sd[p.klucz];
-    if (powtorka) return z && z.url === p.link && z.n === 1 && Date.now() - (Date.parse(z.t) || 0) > SONDA_PONOW;
-    return !(od && z && z.url === p.link && Date.parse(z.t) >= od);                   // wznowienie przerwanego przebiegu – pomijamy już sprawdzone
+    if (powtorka) return z && tenSamUrl(z.url, p.link) && z.n === 1 && Date.now() - (Date.parse(z.t) || 0) > SONDA_PONOW;
+    return !(od && z && tenSamUrl(z.url, p.link) && Date.parse(z.t) >= od);                   // wznowienie przerwanego przebiegu – pomijamy już sprawdzone
   });
 }
 async function sondaPrzebieg(lista, pelny) {
@@ -921,9 +923,9 @@ async function sondaPrzebieg(lista, pelny) {
       ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: `Sprawdzam link ${ST.sonda.zrobione + 1} / ${ST.sonda.razem} (bez pobierania)…`, bajty: 0, start: Date.now() };
       let blad = "";
       try { await S.pobierzPliki(p.pobierz || p.link, tmp); } catch (e) { blad = String(e.message || e).replace(/\s+/g, " ").slice(0, 160); }
-      const z = ST.kopia.sonda[p.klucz], bylo = z && z.url === p.link ? z.n || 0 : 0;
+      const z = ST.kopia.sonda[p.klucz], bylo = z && tenSamUrl(z.url, p.link) ? z.n || 0 : 0;
       if (!blad) ST.kopia.sonda[p.klucz] = { url: p.link, t: teraz(), n: 0 };
-      else if (SONDA_NIEWIEM.test(blad)) ST.kopia.sonda[p.klucz] = { ...(z && z.url === p.link ? z : { n: 0 }), url: p.link, t: teraz() };
+      else if (SONDA_NIEWIEM.test(blad)) ST.kopia.sonda[p.klucz] = { ...(z && tenSamUrl(z.url, p.link) ? z : { n: 0 }), url: p.link, t: teraz() };
       else {
         ST.kopia.sonda[p.klucz] = { url: p.link, t: teraz(), n: bylo + 1, blad }; ST.sonda.bledy++;
         if (bylo + 1 === 2) { ST.sonda.nowe++; log(`🔗 Link nie działa (sprawdzone 2 razy): ${p.gra} – ${blad}`, "uw"); }
@@ -1066,7 +1068,7 @@ const TOKEN = crypto.randomBytes(18).toString("hex");
 const KATEGORIE = { czeka: "Czeka na pobranie", praca: "W trakcie", kopia: "W kopii", reczne: "Do pobrania ręcznie", duze: "Duże pliki", nie_dziala: "Link nie działa", blad: "Błąd (spróbuje przy następnym starcie)" };
 function wpisDoOkna(p) {
   const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
-  const wynik = w && w.url === p.link && w.wersja === p.wersja ? w : null;
+  const wynik = w && tenSamUrl(w.url, p.link) && w.wersja === p.wersja ? w : null;
   return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
     blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || (s === "nie_dziala" && ST.lnd.has(p.link) ? "oznaczony na stronie „Link nie działa” – czekam na nowy link" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
     werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
@@ -1075,7 +1077,7 @@ function wpisDoOkna(p) {
 }
 function podsumowanie() {
   const ile = {}; let wKopii = 0, zagrozenia = 0, uwagi = 0;
-  for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && w.url === p.link) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
+  for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && tenSamUrl(w.url, p.link)) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
   for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) wKopii += (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
   return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi, vtPodejrzane: vtPodejrzane(), vtWykrycia: new Set(ST.lista.filter(p => vtDlaWpisu(p.klucz)?.podejrzany).map(p => p.klucz)).size };
 }
