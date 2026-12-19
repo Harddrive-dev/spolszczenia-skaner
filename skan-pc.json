@@ -30706,6 +30706,29 @@
    "rozmiar": 956668,
    "sha256": "5343d00df26ac6c27e6b302850744cedfefcddaf7a167a654dce8921c0cf49b0",
    "werdykt": "🟢"
+  },
+  "u:5fa0a3bd77ce": {
+   "gra": "God of War Chains of Olympus [Sony PSP]",
+   "autor": "Zespół Graj Po Polsku",
+   "wersja": "—",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/pc/god-of-war-chains-of-olympus/GOWCOO_PL.7z",
+   "sprawdzono": "2026-12-19T14:20:32.822Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "GOWCOO_PL.7z",
+   "rozmiar": 1057207,
+   "sha256": "ef6880be0a655f10665659bdcc177e853c2afc8a1c25ee015519194e41e73573",
+   "werdykt": "🟢"
   }
  }
 }
