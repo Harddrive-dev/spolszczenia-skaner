@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.16 (19.12.2026)";
+const WERSJA = "1.3.17 (19.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -1274,6 +1274,19 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   { let n = 0; for (const [k, v] of Object.entries(ST.pc.pliki || {})) if (v && v.defender && v.defender.nazwa === "zablokowany przy pobieraniu") { delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++; }
     for (const [k, pr] of Object.entries(ST.kopia.proby || {})) if (pr && pr.blad === "zablokowany przez Defendera" && !(ST.pc.pliki[k] && ST.pc.pliki[k].defender)) { delete ST.kopia.proby[k]; n++; }
     if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto ${n} fałszywy alarm („zablokowany przy pobieraniu” bez wykrycia Defendera) – plik zostanie pobrany ponownie.`, "uw"); } }
+  // (1.3.17, 19.12) pliki przeniesione z cdn.grypopolsku.pl na pliki.grypopolsku.pl: wersja 1.3.15 policzyła im nowe klucze i pobrała 8 z nich drugi raz
+  // (foldery z dopiskiem „(2)”). Wpis z linkiem pliki.*, którego klucz różni się od klucza tego linku, a pod właściwym kluczem są te same pliki (sha256) = dubel:
+  // znika z listy kopii i z wyników (strona /archiwum/ bez podwójnych pozycji). Pliki na dysku zostają nietknięte.
+  { let n = 0; const odc = v => (v?.pliki || []).map(f => f.sha256).filter(Boolean).sort().join(",");
+    for (const [k, wp] of Object.entries(ST.kopia.wpisy || {})) {
+      const v = (wp.wersje || [])[(wp.wersje || []).length - 1];
+      if (!v || !/^https:\/\/pliki\.grypopolsku\.pl\//.test(String(v.url || ""))) continue;
+      let kk = ""; try { kk = S.kluczLinku(v.url); } catch { continue; }
+      if (!kk || kk === k || !ST.kopia.wpisy[kk]) continue;
+      const o = odc(v); if (!o || !(ST.kopia.wpisy[kk].wersje || []).some(x => odc(x) === o)) continue;
+      delete ST.kopia.wpisy[k]; delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++;
+    }
+    if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto z listy kopii ${n} ${n === 1 ? "podwójny wpis" : "podwójne wpisy"} po przeniesieniu plików na pliki.grypopolsku.pl (te same pliki, foldery „(2)” zostają na dysku).`); } }
   await Promise.all([
     wczytajListe().catch(e => { ST.listaBlad = String(e.message || e); log("Nie udało się pobrać listy: " + ST.listaBlad, "zl"); }),
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
