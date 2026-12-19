@@ -30681,6 +30681,31 @@
    "rozmiar": 166615113,
    "sha256": "331b93d455fc4ca24c760a1d556da46f088c6ea739fd68cc1ef0bcbfc54dd752",
    "werdykt": "🟢"
+  },
+  "u:4949cb3c160b": {
+   "gra": "Asterix & Obelix XXL2 Mission WiFix [Sony PSP]",
+   "autor": "kuzo89",
+   "wersja": "—",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/psp/asterix-obelix-xxl2-mission-wifix/%5BPSP%5DAsterix%26Obelix_PL.zip",
+   "sprawdzono": "2026-12-19T14:20:19.252Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "[PSP]Asterix&Obelix_PL.zip",
+   "rozmiar": 956668,
+   "sha256": "5343d00df26ac6c27e6b302850744cedfefcddaf7a167a654dce8921c0cf49b0",
+   "werdykt": "🟢"
   }
  }
 }
