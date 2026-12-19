@@ -30821,6 +30821,29 @@
    "rozmiar": 4052109,
    "sha256": "9b37c0945a284fe2db0b5185b1203fcf5fa2879970d8667975a280d58fb961ce",
    "werdykt": "🟢"
+  },
+  "u:a5a70f55e5d3": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_Steam.rar",
+   "sprawdzono": "2026-12-19T14:21:57.367Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.0_Steam.rar",
+   "rozmiar": 114536351,
+   "sha256": "5760943328f335a6045a9b21a0439bf518f115721b44e72e9d3a9af38d97cf48",
+   "werdykt": "🟢"
   }
  }
 }
