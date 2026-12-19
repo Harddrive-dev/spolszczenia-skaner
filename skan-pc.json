@@ -18009,9 +18009,9 @@
   "vet:starsector": {
    "gra": "Starsector",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
-   "sprawdzono": "2026-12-17T00:50:49.144Z",
+   "sprawdzono": "2026-12-19T01:54:00.781Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -18023,25 +18023,27 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "program Java w paczce: starfarer.api.jar (sprawdza go ClamAV)",
+     "program Java w paczce: starfarer_obf.jar (sprawdza go ClamAV)",
      "prosi o uprawnienia administratora",
      "rozpakowuje archiwum",
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
-     "program Java w paczce: starfarer.api.jar (sprawdza go ClamAV)"
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
     ]
    },
-   "plik": "2 plików (Starsector_V1.1_Vetix_instalator.zip, Starsector_V1.1_Vetix_do_podmiany.zip)",
-   "rozmiar": 36418739,
+   "plik": "2 plików (Starsector_V1.2_Vetix_do_podmiany.zip, Starsector_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 39932780,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Starsector_V1.1_Vetix_instalator.zip",
-     "rozmiar": 20104150,
-     "sha256": "a33e78af9b838c276a37d2d135573d97fb7023d178acf88c259b0e70bef2dfce"
+     "nazwa": "Starsector_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 16307705,
+     "sha256": "884e816a3b52172722c5eb1831965454f423cbc9efdfeee142035bac8f3c17eb"
     },
     {
-     "nazwa": "Starsector_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 16314589,
-     "sha256": "cfdbcb1bb33e2a5b0bb0e5e98aa36aa381059224b1ba2119acc0acb607f35b6b"
+     "nazwa": "Starsector_V1.2_Vetix_instalator.zip",
+     "rozmiar": 23625075,
+     "sha256": "22bff3486962de23eb704f8e66e3418c9ce8f7ab840cfd0ae8401a47348507b7"
     }
    ],
    "werdykt": "🟢"
