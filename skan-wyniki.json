@@ -1678,19 +1678,20 @@
   },
   "vet:icy-tower": {
    "gra": "Icy Tower",
-   "wersja": "1.1",
+   "autor": "Vetix",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/m2YmQZjA#louHF7ehw005BbX2ffysLw",
-   "sprawdzono": "2026-11-29T15:28:29.498Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-19T02:38:27.645Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "IcyTower_V1.1_Vetix+Rogal.zip",
-   "rozmiar": 27743232,
-   "sha256": "e66f419a7d390a223002ec6a262bdfe7b133c279b4f3480b2a0b27f78c109903",
+   "plik": "IcyTower_V1.2_Vetix+Rogal_instalator.zip",
+   "rozmiar": 12351537,
+   "sha256": "9dbb1bc0d1c0c1e667303ec419907abf85ade57cc1c742f57c52e3427192b57d",
    "pliki": [
     {
-     "nazwa": "IcyTower_V1.1_Vetix+Rogal.zip",
-     "rozmiar": 27743232,
-     "sha256": "e66f419a7d390a223002ec6a262bdfe7b133c279b4f3480b2a0b27f78c109903"
+     "nazwa": "IcyTower_V1.2_Vetix+Rogal_instalator.zip",
+     "rozmiar": 12351537,
+     "sha256": "9dbb1bc0d1c0c1e667303ec419907abf85ade57cc1c742f57c52e3427192b57d"
     }
    ],
    "clam": {
@@ -1699,7 +1700,10 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
@@ -2958,24 +2962,24 @@
   "vet:starsector": {
    "gra": "Starsector",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/nv5gDRKb#hRwDFHPCA-7FWP-GP7GzkA",
-   "sprawdzono": "2026-12-01T15:34:49.833Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-19T02:39:00.682Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Starsector_V1.1_Vetix_do_podmiany.zip, Starsector_V1.1_Vetix_instalator.zip)",
-   "rozmiar": 36418739,
+   "plik": "2 plików (Starsector_V1.2_Vetix_do_podmiany.zip, Starsector_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 39932780,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Starsector_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 16314589,
-     "sha256": "cfdbcb1bb33e2a5b0bb0e5e98aa36aa381059224b1ba2119acc0acb607f35b6b"
+     "nazwa": "Starsector_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 16307705,
+     "sha256": "884e816a3b52172722c5eb1831965454f423cbc9efdfeee142035bac8f3c17eb"
     },
     {
-     "nazwa": "Starsector_V1.1_Vetix_instalator.zip",
-     "rozmiar": 20104150,
-     "sha256": "a33e78af9b838c276a37d2d135573d97fb7023d178acf88c259b0e70bef2dfce"
+     "nazwa": "Starsector_V1.2_Vetix_instalator.zip",
+     "rozmiar": 23625075,
+     "sha256": "22bff3486962de23eb704f8e66e3418c9ce8f7ab840cfd0ae8401a47348507b7"
     }
    ],
    "clam": {
@@ -2985,9 +2989,11 @@
     "znalezione": [],
     "opis": [
      "program Java w paczce: starfarer.api.jar (sprawdza go ClamAV)",
+     "program Java w paczce: starfarer_obf.jar (sprawdza go ClamAV)",
      "prosi o uprawnienia administratora",
      "rozpakowuje archiwum",
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
@@ -35163,10 +35169,11 @@
    "werdykt": "🟢"
   },
   "u:4b9e382c8a2e": {
-   "gra": "realrtcw",
-   "wersja": "",
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0",
    "url": "https://cdn.grypopolsku.pl/spolszczenia/tworcy/na100procent/realrtcw/RealRTCW_PL_Steam.rar",
-   "sprawdzono": "2026-12-18T23:03:52.519Z",
+   "sprawdzono": "2026-12-19T02:40:21.312Z",
    "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "RealRTCW_PL_Steam.rar",
@@ -35180,6 +35187,32 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:e51c6cb74d3b": {
+   "gra": "Need for Speed — Klasyczna trylogia [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02",
+   "url": "https://megawrzuta.pl/9ubvljbq",
+   "sprawdzono": "2026-12-19T02:40:28.814Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://megawrzuta.pl/9ubvljbq",
+    "linki": [
+     "https://megawrzuta.pl/",
+     "https://megawrzuta.pl/uploads/pwa/manifest.json",
+     "https://megawrzuta.pl/9ubvljbq/",
+     "https://megawrzuta.pl/9ubvljbq",
+     "https://megawrzuta.pl/en/9ubvljbq",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.svg",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.ico",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon_ios_180x180.png"
+    ],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
   }
  }
 }
