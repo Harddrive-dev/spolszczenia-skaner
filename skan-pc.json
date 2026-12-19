@@ -30766,6 +30766,29 @@
    "rozmiar": 44321290,
    "sha256": "82b69e45a5519ecb7bed0c2259e61467755cfe34687d9ec52ce3bb3a7ac8c4ab",
    "werdykt": "🟢"
+  },
+  "u:15acc5e8aea1": {
+   "gra": "Piraci z Karaibów: Na krańcu świata [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5075",
+   "sprawdzono": "2026-12-19T19:25:21.698Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "[PSP] Piraci z Karaibów - Na krańcu świata (PL by kokos324).zip",
+   "rozmiar": 473576,
+   "sha256": "81d4f8bc2bcf1d4eb258bd7cef2e4fdbf20a9027716af02d61a1443bc3f1644a",
+   "werdykt": "🟢"
   }
  }
 }
