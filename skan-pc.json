@@ -30743,6 +30743,29 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:aad31c3d50c1": {
+   "gra": "Parasite Eve II [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/parasite-eve-ii/",
+   "sprawdzono": "2026-12-19T19:15:21.300Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Parasite-Eve-II-NTSC-PL-1.0.zip",
+   "rozmiar": 44321290,
+   "sha256": "82b69e45a5519ecb7bed0c2259e61467755cfe34687d9ec52ce3bb3a7ac8c4ab",
+   "werdykt": "🟢"
   }
  }
 }
