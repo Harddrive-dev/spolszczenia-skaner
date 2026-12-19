@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-19T19:33:22.295Z",
+ "zrobiono": "2026-12-19T22:03:52.964Z",
  "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21846,6 +21846,23 @@
       {
        "nazwa": "PSP_Piraci_z_Karaibow_-_Na_krancu_swiata_(PL_by_kokos324).zip",
        "rozmiar": 473576
+      }
+     ]
+    }
+   ]
+  },
+  "u:1b0d12d503e7": {
+   "gra": "Jeanne d'Arc [Sony PSP]",
+   "autor": "kofii12345 + RustDragon",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-19",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie_JeanneDArc_PL.zip",
+       "rozmiar": 12578236
       }
      ]
     }
