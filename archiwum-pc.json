@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-19T19:16:40.025Z",
+ "zrobiono": "2026-12-19T19:18:30.353Z",
  "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21419,6 +21419,21 @@
      "pliki": [
       {
        "nazwa": "0-Spolszczenie-Fable-Anniversary.zip",
+       "rozmiar": 1696982
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-19 18:05:17",
+     "data": "2026-12-19",
+     "werdykt": "✗",
+     "pliki": [
+      {
+       "nazwa": "0-dubbing.zip",
+       "rozmiar": 576301249
+      },
+      {
+       "nazwa": "1-Spolszczenie-Fable-Anniversary.zip",
        "rozmiar": 1696982
       }
      ]
