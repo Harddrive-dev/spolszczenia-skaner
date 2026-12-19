@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-19T13:24:18.124Z",
- "program": "1.3.15 (18.12.2026)",
+ "zrobiono": "2026-12-19T19:25:37.591Z",
+ "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:49548c196643": {
    "u": "https://1drv.ms/u/c/014275b5e2fb6d98/IQBp8MyI-NBJTKMoTY3IoFi8ARf2HfgN5B82WX6HG1Zmg8c?e=UcKd6T",
@@ -288,6 +288,14 @@
    "autor": "FeelTHEVoice",
    "b": "strona: strona bez linku do pliku",
    "t": "2026-12-16T17:45:29.766Z",
+   "poz": "pod"
+  },
+  "u:f8c1c702ffc1": {
+   "u": "https://grajpopolsku.pl/forum/viewtopic.php?t=5069",
+   "gra": "Harry Potter i Czara Ognia [Sony PSP]",
+   "autor": "kokos324",
+   "b": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "t": "2026-12-19T19:25:37.566Z",
    "poz": "pod"
   },
   "bz:ale_abbey": {
