@@ -30798,6 +30798,29 @@
    "rozmiar": 6825923,
    "sha256": "1463aa64caa1ba24e68840b6fa92ec7dd4c3c4014f5d1be40a91964fcf67f06d",
    "werdykt": "🟢"
+  },
+  "u:31589ebac6b1": {
+   "gra": "Sonic Rivals [Sony PSP]",
+   "autor": "Studio Zielone Wzgorza",
+   "wersja": "—",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/psp/sonic-rivals/Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "sprawdzono": "2026-12-19T14:21:39.597Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Sonic-Rywale-(By-Studio-Zielone-Wzgorza).zip",
+   "rozmiar": 4052109,
+   "sha256": "9b37c0945a284fe2db0b5185b1203fcf5fa2879970d8667975a280d58fb961ce",
+   "werdykt": "🟢"
   }
  }
 }
