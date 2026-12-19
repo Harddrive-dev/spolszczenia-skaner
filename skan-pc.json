@@ -30681,6 +30681,29 @@
    "rozmiar": 166615113,
    "sha256": "331b93d455fc4ca24c760a1d556da46f088c6ea739fd68cc1ef0bcbfc54dd752",
    "werdykt": "🟢"
+  },
+  "vet:big-dig": {
+   "gra": "Big Dig",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/D2AF1YKY#qNESBWknenT8Nsz-FRhjhQ",
+   "sprawdzono": "2026-12-19T17:31:20.250Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "BigDig_V1.0_Misstgun&Rogal.zip",
+   "rozmiar": 64017,
+   "sha256": "e6aa65f3db264fe9048a6621b5c8f2e2be5ee69959289dc6bda3a6ad052a6a7f",
+   "werdykt": "🟢"
   }
  }
 }
