@@ -16702,7 +16702,7 @@
    "autor": "Vetix",
    "wersja": "1.2",
    "url": "https://mega.nz/folder/m2YmQZjA#louHF7ehw005BbX2ffysLw",
-   "sprawdzono": "2026-12-18T20:14:22.390Z",
+   "sprawdzono": "2026-12-19T14:26:03.829Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16721,8 +16721,8 @@
     ]
    },
    "plik": "IcyTower_V1.2_Vetix+Rogal_instalator.zip",
-   "rozmiar": 12351420,
-   "sha256": "69796c8871c784027210e8734bbe101f3b4cd9d0797d42c75ad4e4e6bf31111d",
+   "rozmiar": 12351537,
+   "sha256": "9dbb1bc0d1c0c1e667303ec419907abf85ade57cc1c742f57c52e3427192b57d",
    "werdykt": "🟢"
   },
   "vet:in-sound-mind": {
@@ -30843,6 +30843,29 @@
    "plik": "SS2_PL_1.0_Steam.rar",
    "rozmiar": 114536351,
    "sha256": "5760943328f335a6045a9b21a0439bf518f115721b44e72e9d3a9af38d97cf48",
+   "werdykt": "🟢"
+  },
+  "u:8d3fba53b16d": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0 (GOG)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.0_GOG.rar",
+   "sprawdzono": "2026-12-19T14:23:42.812Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.0_GOG.rar",
+   "rozmiar": 114535256,
+   "sha256": "bb614814c262ca37afd8cc1b453cdd61deb6f02d84e4d48cc466366fad11ec87",
    "werdykt": "🟢"
   }
  }
