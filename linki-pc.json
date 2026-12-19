@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-17T19:21:16.986Z",
- "program": "1.3.13 (17.12.2026)",
+ "zrobiono": "2026-12-19T13:24:18.124Z",
+ "program": "1.3.15 (18.12.2026)",
  "wpisy": {
   "u:49548c196643": {
    "u": "https://1drv.ms/u/c/014275b5e2fb6d98/IQBp8MyI-NBJTKMoTY3IoFi8ARf2HfgN5B82WX6HG1Zmg8c?e=UcKd6T",
@@ -313,6 +313,14 @@
    "b": "HTTP 404",
    "t": "2026-12-03T13:20:34.998Z",
    "poz": "nie"
+  },
+  "u:9df1cfe0f7a6": {
+   "u": "https://marko22.pl/ashes-escalation",
+   "gra": "Ashes of the Singularity: Escalation [PC]",
+   "autor": "marko22",
+   "b": "strona: strona bez linku do pliku (sprawdzanie linków)",
+   "t": "2026-12-19T13:24:14.083Z",
+   "poz": "pod"
   }
  },
  "dziala": {
