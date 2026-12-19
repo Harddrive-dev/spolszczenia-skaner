@@ -30812,6 +30812,35 @@
    "rozmiar": 473576,
    "sha256": "81d4f8bc2bcf1d4eb258bd7cef2e4fdbf20a9027716af02d61a1443bc3f1644a",
    "werdykt": "🟢"
+  },
+  "u:1b0d12d503e7": {
+   "gra": "Jeanne d'Arc [Sony PSP]",
+   "autor": "kofii12345 + RustDragon",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5046#p50129",
+   "sprawdzono": "2026-12-19T22:03:22.250Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "uruchamia PowerShella w ukrytym oknie",
+      "plik": "INSTALUJ.bat"
+     }
+    ],
+    "opis": []
+   },
+   "plik": "Spolszczenie_JeanneDArc_PL.zip",
+   "rozmiar": 12578236,
+   "sha256": "2bf5eab199b046ac18da3d67a7d2a68fcccedc58a94f39878978f412b0c5e63b",
+   "werdykt": "🟡"
   }
  }
 }
