@@ -30126,9 +30126,9 @@
   "bz:sanitarium_enhanced": {
    "gra": "Sanitarium Enhanced",
    "autor": ".niux",
-   "wersja": "2026-12-16 18:20:11",
-   "url": "https://mega.nz/file/11EiiL5R#2h8RbSFXCNXzhZtcDvyFVS6sa8nVs6t8GH4p_W1tuoQ",
-   "sprawdzono": "2026-12-17T09:35:03.299Z",
+   "wersja": "2026-12-19 23:20:02",
+   "url": "https://mega.nz/file/gpMlWIaC#Bs16-Pn48SI9CvIgTZj6QPxE_2DqS7c_JXPajsz5LxE",
+   "sprawdzono": "2026-12-19T23:31:20.426Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
@@ -30144,9 +30144,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
-   "rozmiar": 1748773,
-   "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1",
+   "plik": "SanitariumEnhanced_Steam-GOG-Deck_PL_v0.92.zip",
+   "rozmiar": 2743921,
+   "sha256": "6bd96b98d36ac324d411500e4db9b383f2499ac557d1c22224937e58485d5af1",
    "werdykt": "🟢"
   },
   "bz:sandcastle": {
