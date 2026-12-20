@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-20T14:52:05.074Z",
+ "zrobiono": "2026-12-20T15:03:40.232Z",
  "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22123,6 +22123,23 @@
       {
        "nazwa": "GTA2_DRE_1.33_PL.rar",
        "rozmiar": 462896371
+      }
+     ]
+    }
+   ]
+  },
+  "u:0733b0197118": {
+   "gra": "Indiana Jones and the Infernal Machine [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.4.7",
+     "data": "2026-12-20",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Indiana_Jones_PL_1.4.7_GOG.rar",
+       "rozmiar": 6817294
       }
      ]
     }
