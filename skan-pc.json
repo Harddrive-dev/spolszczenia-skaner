@@ -10776,9 +10776,9 @@
   "u:619a13d0e830": {
    "gra": "TEKKEN 7 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.4",
    "url": "https://dykugierkuje.pl/spolszczenie/tekken-7",
-   "sprawdzono": "2026-12-16T21:59:25.071Z",
+   "sprawdzono": "2026-12-20T15:35:28.969Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -10793,9 +10793,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-TEKKEN-7-PL-v1.1.zip",
-   "rozmiar": 7063420,
-   "sha256": "a171b83f337967c7a621972ff7803d2d7de6cf2037276e87a5bd073eb5c6fd0d",
+   "plik": "Spolszczenie-TEKKEN-7-PL-v1.4.zip",
+   "rozmiar": 7563202,
+   "sha256": "4fe7ced40f2c6cc3bc01f26a1edcf0f0979c2711e6dc07e3642c51106eb92e2f",
    "werdykt": "🟢"
   },
   "u:e1f888102f0f": {
