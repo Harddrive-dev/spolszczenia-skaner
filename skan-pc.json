@@ -18647,9 +18647,9 @@
   "vet:fable-anniversary": {
    "gra": "Fable Anniversary",
    "autor": "Vetix",
-   "wersja": "1.7",
+   "wersja": "1.8",
    "url": "https://mega.nz/folder/TmpiBAYR#d0lIgCcXzz0AiJt9egkauQ",
-   "sprawdzono": "2026-12-17T01:08:02.630Z",
+   "sprawdzono": "2026-12-20T20:27:32.516Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -18660,11 +18660,30 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
    },
-   "plik": "Spolszczenie_Fable_Anniversary_PL_v1.7.zip",
-   "rozmiar": 2890307,
-   "sha256": "a9a81d090046c584b321918f73296485f7d128b13e140766ad1e1434624351e0",
+   "plik": "3 plików (FableAnniversary_V1.8_Vetix_instalator.zip, FableAnniversary_V1.8_Vetix_do_podmiany.zip, Spolszczenie_Fable_Anniversary_PL_v1.7(Działa z lektorem).zip)",
+   "rozmiar": 7455255,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "FableAnniversary_V1.8_Vetix_instalator.zip",
+     "rozmiar": 2873684,
+     "sha256": "8e6d258c65d568a3a12b9510ad577ac619c79ef27aa1c26b417df4289dc27fc6"
+    },
+    {
+     "nazwa": "FableAnniversary_V1.8_Vetix_do_podmiany.zip",
+     "rozmiar": 1691264,
+     "sha256": "2d4b77f17d10b3fb77b51334687674bb98693250c676db80d232d78b8caec07a"
+    },
+    {
+     "nazwa": "Spolszczenie_Fable_Anniversary_PL_v1.7(Działa z lektorem).zip",
+     "rozmiar": 2890307,
+     "sha256": "a9a81d090046c584b321918f73296485f7d128b13e140766ad1e1434624351e0"
+    }
+   ],
    "werdykt": "🟢"
   },
   "vet:trails-in-the-sky-1st-chapter": {
