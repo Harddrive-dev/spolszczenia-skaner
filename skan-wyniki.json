@@ -34186,19 +34186,19 @@
   "vet:adventure-time-the-secret-of-the-nameless-kingdom": {
    "gra": "Adventure Time: The Secret of the Nameless Kingdom",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/yvokFKhA#Wp3eSNUo1JoHPCTYzuKg2Q",
-   "sprawdzono": "2026-12-15T02:38:33.581Z",
+   "sprawdzono": "2026-12-20T12:52:26.837Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Adventure_Time_Nameless_Kingdom_Spolszczenie.zip",
-   "rozmiar": 24731933,
-   "sha256": "d1e55780274cc73771036d3371cf2faec24ebee2b32977c77d3cc7b322ac9256",
+   "plik": "Adventure_Time_Nameless_Kingdom_Spolszczenie_V1.1_Misstgun.zip",
+   "rozmiar": 3466628,
+   "sha256": "916ee76200c326a2931f7108923f5a2cab87f8a8790a342ecc30ba680ed47b79",
    "pliki": [
     {
-     "nazwa": "Adventure_Time_Nameless_Kingdom_Spolszczenie.zip",
-     "rozmiar": 24731933,
-     "sha256": "d1e55780274cc73771036d3371cf2faec24ebee2b32977c77d3cc7b322ac9256"
+     "nazwa": "Adventure_Time_Nameless_Kingdom_Spolszczenie_V1.1_Misstgun.zip",
+     "rozmiar": 3466628,
+     "sha256": "916ee76200c326a2931f7108923f5a2cab87f8a8790a342ecc30ba680ed47b79"
     }
    ],
    "clam": {
@@ -34964,19 +34964,19 @@
   "vet:cleared-hot": {
    "gra": "Cleared Hot",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
-   "sprawdzono": "2026-12-17T18:31:30.461Z",
+   "sprawdzono": "2026-12-20T12:52:44.063Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "ClearedHot_V1.0_Misstgun.zip",
-   "rozmiar": 4023573,
-   "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f",
+   "plik": "ClearedHot_V1.1_Misstgun.zip",
+   "rozmiar": 7587088,
+   "sha256": "77e7f295531692cecef0d0c22362b2addc520ecece4ee3c83c3a2b725e67bd02",
    "pliki": [
     {
-     "nazwa": "ClearedHot_V1.0_Misstgun.zip",
-     "rozmiar": 4023573,
-     "sha256": "3bee32638d9348802b6cec3ec35004ff134da2f9a91887106f5813f3d9c5a10f"
+     "nazwa": "ClearedHot_V1.1_Misstgun.zip",
+     "rozmiar": 7587088,
+     "sha256": "77e7f295531692cecef0d0c22362b2addc520ecece4ee3c83c3a2b725e67bd02"
     }
    ],
    "clam": {
@@ -35225,19 +35225,19 @@
   "vet:big-dig": {
    "gra": "Big Dig",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/D2AF1YKY#qNESBWknenT8Nsz-FRhjhQ",
-   "sprawdzono": "2026-12-19T19:28:37.284Z",
+   "sprawdzono": "2026-12-20T12:52:36.049Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "BigDig_V1.0_Misstgun&Rogal.zip",
-   "rozmiar": 64017,
-   "sha256": "e6aa65f3db264fe9048a6621b5c8f2e2be5ee69959289dc6bda3a6ad052a6a7f",
+   "plik": "BigDig_V1.1_Misstgun&Rogal.zip",
+   "rozmiar": 4176069,
+   "sha256": "4fabcd04dad244e11079e104617ef5d66349bd762688bf2b2f20bf470c80a3f3",
    "pliki": [
     {
-     "nazwa": "BigDig_V1.0_Misstgun&Rogal.zip",
-     "rozmiar": 64017,
-     "sha256": "e6aa65f3db264fe9048a6621b5c8f2e2be5ee69959289dc6bda3a6ad052a6a7f"
+     "nazwa": "BigDig_V1.1_Misstgun&Rogal.zip",
+     "rozmiar": 4176069,
+     "sha256": "4fabcd04dad244e11079e104617ef5d66349bd762688bf2b2f20bf470c80a3f3"
     }
    ],
    "clam": {
@@ -35390,6 +35390,33 @@
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
    "werdykt": "✗"
+  },
+  "vet:naruto-ultimate-ninja-storm": {
+   "gra": "NARUTO: Ultimate Ninja STORM",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/biwwTDAD#vWBhnr2O6D1OqgxQoboSpg",
+   "sprawdzono": "2026-12-20T12:52:55.317Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "Naruto_Storm_V1.0_Misstgun.zip",
+   "rozmiar": 75366031,
+   "sha256": "793ed58785a79586290805495a341186b0d3aac9ab6381f2405df1630d8bdff7",
+   "pliki": [
+    {
+     "nazwa": "Naruto_Storm_V1.0_Misstgun.zip",
+     "rozmiar": 75366031,
+     "sha256": "793ed58785a79586290805495a341186b0d3aac9ab6381f2405df1630d8bdff7"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
