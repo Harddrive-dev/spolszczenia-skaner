@@ -3575,17 +3575,28 @@
   },
   "vet:fable-anniversary": {
    "gra": "Fable Anniversary",
-   "wersja": "1.7",
+   "autor": "Vetix",
+   "wersja": "1.8",
    "url": "https://mega.nz/folder/TmpiBAYR#d0lIgCcXzz0AiJt9egkauQ",
-   "sprawdzono": "2026-11-29T16:07:45.496Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-20T22:43:38.330Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_Fable_Anniversary_PL_v1.7.zip",
-   "rozmiar": 2890307,
-   "sha256": "a9a81d090046c584b321918f73296485f7d128b13e140766ad1e1434624351e0",
+   "plik": "3 plików (FableAnniversary_V1.8_Vetix_do_podmiany.zip, FableAnniversary_V1.8_Vetix_instalator.zip, Spolszczenie_Fable_Anniversary_PL_v1.7(Działa z lektorem).zip)",
+   "rozmiar": 7455255,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_Fable_Anniversary_PL_v1.7.zip",
+     "nazwa": "FableAnniversary_V1.8_Vetix_do_podmiany.zip",
+     "rozmiar": 1691264,
+     "sha256": "2d4b77f17d10b3fb77b51334687674bb98693250c676db80d232d78b8caec07a"
+    },
+    {
+     "nazwa": "FableAnniversary_V1.8_Vetix_instalator.zip",
+     "rozmiar": 2873684,
+     "sha256": "8e6d258c65d568a3a12b9510ad577ac619c79ef27aa1c26b417df4289dc27fc6"
+    },
+    {
+     "nazwa": "Spolszczenie_Fable_Anniversary_PL_v1.7(Działa z lektorem).zip",
      "rozmiar": 2890307,
      "sha256": "a9a81d090046c584b321918f73296485f7d128b13e140766ad1e1434624351e0"
     }
@@ -3595,7 +3606,9 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
    },
    "werdykt": "🟢"
   },
