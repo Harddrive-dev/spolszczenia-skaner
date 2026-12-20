@@ -15867,9 +15867,9 @@
   "vet:dementium-ii": {
    "gra": "Dementium II HD",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/XnIGCbga#396TG-CcCJLyBqVN5KKVDg",
-   "sprawdzono": "2026-12-16T23:44:52.980Z",
+   "sprawdzono": "2026-12-20T14:31:23.166Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -15880,13 +15880,11 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ]
+    "opis": []
    },
-   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
-   "rozmiar": 31134670,
-   "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243",
+   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.1_Misstgun.zip",
+   "rozmiar": 30855226,
+   "sha256": "3ae9529f0c2c8b6f152977dfef5089cb6fd970d12fd0d1b41140d53a43f524c1",
    "werdykt": "🟢"
   },
   "vet:demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles": {
