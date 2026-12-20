@@ -30958,16 +30958,11 @@
    "autor": "Na100procent",
    "wersja": "2.03",
    "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.03_PL.rar",
-   "sprawdzono": "2026-12-20T14:37:28.406Z",
+   "sprawdzono": "2026-12-20T21:14:50.464Z",
    "skaner": "pc-1",
    "zrodlo": "bezpośredni link",
    "clam": {
     "wynik": "czysty"
-   },
-   "defender": {
-    "wynik": "ZAGROŻENIE",
-    "nazwa": "Trojan:Win32/Pomal!rfn",
-    "lagodne": false
    },
    "czujnik": {
     "znalezione": [],
@@ -30978,7 +30973,7 @@
    "plik": "GTA1_DRE_2.03_PL.rar",
    "rozmiar": 208743646,
    "sha256": "282fb72207293e864b790d58cf24b033d33f46a9bb6c46689bfaf6768b98b735",
-   "werdykt": "🔴"
+   "werdykt": "🟢"
   },
   "u:beac377cbfc7": {
    "gra": "GTA 2: Definitive Retro Edition [PC]",
