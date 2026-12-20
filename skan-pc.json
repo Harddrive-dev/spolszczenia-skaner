@@ -17097,9 +17097,9 @@
   "vet:lil-gator-game": {
    "gra": "Lil Gator Game",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/2qJl3JLa#rIlpxIHgV3TZp2pfaCHibQ",
-   "sprawdzono": "2026-12-17T00:23:41.515Z",
+   "sprawdzono": "2026-12-20T13:03:28.314Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17112,9 +17112,9 @@
     "znalezione": [],
     "opis": []
    },
-   "plik": "LilGator_Spolszczenie.zip",
-   "rozmiar": 160036113,
-   "sha256": "8a50ad9e9f90226481b42140534e8078a9baa1b700a289925220e47f12f40b6c",
+   "plik": "LilGator_Spolszczenie_V1.0_Misstgun.zip",
+   "rozmiar": 164292087,
+   "sha256": "fe844b6658ae6e53afef6a69779b9b6d70582a68cd07ae734eafb7e3d3206802",
    "werdykt": "🟢"
   },
   "vet:lost-ark": {
