@@ -30866,6 +30866,29 @@
    "rozmiar": 10672969,
    "sha256": "36aa5c9390ad89888b82c313efad17e3c86331d09803b491cc95e8518938540a",
    "werdykt": "🟢"
+  },
+  "vet:naruto-ultimate-ninja-storm": {
+   "gra": "NARUTO: Ultimate Ninja STORM",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/biwwTDAD#vWBhnr2O6D1OqgxQoboSpg",
+   "sprawdzono": "2026-12-20T10:44:47.887Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Naruto_Storm_V1.0_Misstgun.zip",
+   "rozmiar": 75366031,
+   "sha256": "793ed58785a79586290805495a341186b0d3aac9ab6381f2405df1630d8bdff7",
+   "werdykt": "🟢"
   }
  }
 }
