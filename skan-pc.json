@@ -30685,9 +30685,9 @@
   "vet:big-dig": {
    "gra": "Big Dig",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/D2AF1YKY#qNESBWknenT8Nsz-FRhjhQ",
-   "sprawdzono": "2026-12-19T17:31:20.250Z",
+   "sprawdzono": "2026-12-20T10:43:51.874Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -30700,9 +30700,9 @@
     "znalezione": [],
     "opis": []
    },
-   "plik": "BigDig_V1.0_Misstgun&Rogal.zip",
-   "rozmiar": 64017,
-   "sha256": "e6aa65f3db264fe9048a6621b5c8f2e2be5ee69959289dc6bda3a6ad052a6a7f",
+   "plik": "BigDig_V1.1_Misstgun&Rogal.zip",
+   "rozmiar": 4176069,
+   "sha256": "4fabcd04dad244e11079e104617ef5d66349bd762688bf2b2f20bf470c80a3f3",
    "werdykt": "🟢"
   },
   "bz:the_mermaid_mask": {
