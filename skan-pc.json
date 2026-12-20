@@ -31105,6 +31105,31 @@
    "rozmiar": 5677479,
    "sha256": "8d9e0bb0d6f6f5656cab996fe2f586575b72fc8e74f85e764d266bd6a061592e",
    "werdykt": "🟢"
+  },
+  "u:f8a8452f19a6": {
+   "gra": "Homeworld Remastered Collection [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/homeworld-remastered-collection",
+   "sprawdzono": "2026-12-20T19:14:17.355Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Homeworld-Remastered-PL-v1.0.zip",
+   "rozmiar": 282707,
+   "sha256": "ed12c660c74141298f9e0234e94953bbd3413f258426632a3feda5f396ae2771",
+   "werdykt": "🟢"
   }
  }
 }
