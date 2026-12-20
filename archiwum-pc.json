@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-20T13:05:23.887Z",
+ "zrobiono": "2026-12-20T13:51:08.177Z",
  "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -13387,6 +13387,17 @@
       {
        "nazwa": "TheWitchsBakery_Spolszczenie 1.3.zip",
        "rozmiar": 23425954
+      }
+     ]
+    },
+    {
+     "wersja": "1.4",
+     "data": "2026-12-20",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "TheWitchsBakery_Spolszczenie 1.4.zip",
+       "rozmiar": 28563962
       }
      ]
     }
