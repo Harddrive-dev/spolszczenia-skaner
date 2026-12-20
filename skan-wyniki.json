@@ -7496,19 +7496,19 @@
   "bz:inscryption": {
    "gra": "Inscryption",
    "autor": "kofii12345",
-   "wersja": "2026-10-07 17:46:29",
+   "wersja": "2026-12-19 09:55:28",
    "url": "https://www.mediafire.com/folder/0x4d1vbsbfw90/Inscryption",
-   "sprawdzono": "2026-11-30T15:17:45.294Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-20T02:39:24.335Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "2 plików (pc-v2.1.zip, switch-2.1.zip)",
-   "rozmiar": 212399396,
+   "plik": "2 plików (pc-2.2.zip, switch-2.1.zip)",
+   "rozmiar": 212410990,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "pc-v2.1.zip",
-     "rozmiar": 56157378,
-     "sha256": "b3f3a13e0972c2fd483e39b19deaa13e4235aaf5ce914fb3d0365c2a171b0c80"
+     "nazwa": "pc-2.2.zip",
+     "rozmiar": 56168972,
+     "sha256": "f3a36b15bfa4dd29cfa78440f6f7ed9997f9a3555ba3f6838281d1a74a2d416d"
     },
     {
      "nazwa": "switch-2.1.zip",
@@ -34612,15 +34612,20 @@
   "bz:fable_anniversary": {
    "gra": "Fable Anniversary",
    "autor": "kofii12345",
-   "wersja": "2026-12-16 17:49:09",
+   "wersja": "2026-12-19 18:05:17",
    "url": "https://www.mediafire.com/folder/hheyjfyf08fkm/Fable+Anniversary",
-   "sprawdzono": "2026-12-16T18:01:11.983Z",
+   "sprawdzono": "2026-12-20T02:38:51.626Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "Spolszczenie-Fable-Anniversary.zip",
-   "rozmiar": 1696982,
-   "sha256": "d28dec3b6656d14c49280eeabbe968d47c0fc543e99c4ee843d315037ba88462",
+   "plik": "2 plików (dubbing.zip, Spolszczenie-Fable-Anniversary.zip)",
+   "rozmiar": 577998231,
+   "sha256": "",
    "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 576301249,
+     "sha256": "4322869352c0c23e8cbe97c4fa7b43c299a0ef7c170487455138ff880b3d7163"
+    },
     {
      "nazwa": "Spolszczenie-Fable-Anniversary.zip",
      "rozmiar": 1696982,
@@ -34633,29 +34638,32 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "archiwum na hasło – zawartości nie dało się sprawdzić",
      "ściąga pliki z: api.github.com",
      "szuka folderu gry w bibliotece Steam",
      "doinstalowuje biblioteki Pythona (pip)"
-    ]
+    ],
+    "haslo": true
    },
-   "werdykt": "🟢"
+   "werdykt": "✗",
+   "blad": "archiwum na hasło – nie da się zajrzeć do środka"
   },
   "bz:sanitarium_enhanced": {
    "gra": "Sanitarium Enhanced",
    "autor": ".niux",
-   "wersja": "2026-12-16 18:20:11",
-   "url": "https://mega.nz/file/11EiiL5R#2h8RbSFXCNXzhZtcDvyFVS6sa8nVs6t8GH4p_W1tuoQ",
-   "sprawdzono": "2026-12-16T21:51:15.135Z",
+   "wersja": "2026-12-19 23:20:02",
+   "url": "https://mega.nz/file/gpMlWIaC#Bs16-Pn48SI9CvIgTZj6QPxE_2DqS7c_JXPajsz5LxE",
+   "sprawdzono": "2026-12-20T02:38:41.455Z",
    "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
-   "rozmiar": 1748773,
-   "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1",
+   "plik": "SanitariumEnhanced_Steam-GOG-Deck_PL_v0.92.zip",
+   "rozmiar": 2743921,
+   "sha256": "6bd96b98d36ac324d411500e4db9b383f2499ac557d1c22224937e58485d5af1",
    "pliki": [
     {
-     "nazwa": "SanitariumEnhanced_PC-Deck_PL_v0.92.zip",
-     "rozmiar": 1748773,
-     "sha256": "1296d25af1ad88f1dd391d9c3a09f4f8d596f8438983dd3df399039e331f73c1"
+     "nazwa": "SanitariumEnhanced_Steam-GOG-Deck_PL_v0.92.zip",
+     "rozmiar": 2743921,
+     "sha256": "6bd96b98d36ac324d411500e4db9b383f2499ac557d1c22224937e58485d5af1"
     }
    ],
    "clam": {
@@ -35240,6 +35248,148 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "vet:the-plucky-squire": {
+   "gra": "The Plucky Squire",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Lz4QSCDA#3QmP991UnpLUc9M9u7usEQ",
+   "sprawdzono": "2026-12-20T02:38:26.671Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "Plucky_V1.0.zip",
+   "rozmiar": 10672969,
+   "sha256": "36aa5c9390ad89888b82c313efad17e3c86331d09803b491cc95e8518938540a",
+   "pliki": [
+    {
+     "nazwa": "Plucky_V1.0.zip",
+     "rozmiar": 10672969,
+     "sha256": "36aa5c9390ad89888b82c313efad17e3c86331d09803b491cc95e8518938540a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:the_mermaid_mask": {
+   "gra": "The Mermaid Mask",
+   "autor": "kofii12345",
+   "wersja": "2026-12-19 16:53:31",
+   "url": "https://www.mediafire.com/folder/13zsis88ebxt3/The+Mermaid+Mask",
+   "sprawdzono": "2026-12-20T02:39:04.211Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "2 plików (dubbing.zip, napisy.zip)",
+   "rozmiar": 302346584,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing.zip",
+     "rozmiar": 283950192,
+     "sha256": "bf0d02d081f64dc054285ed6f9d64eb90ae6449b6ac3814379d9a074f1a12bb4"
+    },
+    {
+     "nazwa": "napisy.zip",
+     "rozmiar": 18396392,
+     "sha256": "35c71c57ac0954b9883b31f0f74cceb2b136c57c0871f57c2e6d103dd26c6495"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:1b0d12d503e7": {
+   "gra": "Jeanne d'Arc [Sony PSP]",
+   "autor": "kofii12345, RustDragon i inni",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5046#p50129",
+   "sprawdzono": "2026-12-20T02:39:33.982Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie_JeanneDArc_PL.zip",
+   "rozmiar": 12578236,
+   "sha256": "2bf5eab199b046ac18da3d67a7d2a68fcccedc58a94f39878978f412b0c5e63b",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "uruchamia PowerShella w ukrytym oknie",
+      "plik": "INSTALUJ.bat"
+     }
+    ],
+    "opis": []
+   },
+   "werdykt": "🟡"
+  },
+  "u:aad31c3d50c1": {
+   "gra": "Parasite Eve II [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/parasite-eve-ii/",
+   "sprawdzono": "2026-12-20T02:39:50.761Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Parasite-Eve-II-NTSC-PL-1.0.zip",
+   "rozmiar": 44321290,
+   "sha256": "82b69e45a5519ecb7bed0c2259e61467755cfe34687d9ec52ce3bb3a7ac8c4ab",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:c445ec64c094": {
+   "gra": "Piraci z Karaibów: Na krańcu świata [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/kokos324/piraci-z-karaibow-na-krancu-swiata/PSP_Piraci_z_Karaibow_-_Na_krancu_swiata_(PL_by_kokos324).zip",
+   "sprawdzono": "2026-12-20T02:40:00.553Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "PSP_Piraci_z_Karaibow_-_Na_krancu_swiata_(PL_by_kokos324).zip",
+   "rozmiar": 473576,
+   "sha256": "81d4f8bc2bcf1d4eb258bd7cef2e4fdbf20a9027716af02d61a1443bc3f1644a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:f8c1c702ffc1": {
+   "gra": "Harry Potter i Czara Ognia [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "—",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5069",
+   "sprawdzono": "2026-12-20T02:40:05.292Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
+   "werdykt": "✗"
   }
  }
 }
