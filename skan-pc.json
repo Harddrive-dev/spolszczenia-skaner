@@ -16936,9 +16936,9 @@
   "vet:kingdoms-of-amalur-re-reckoning": {
    "gra": "Kingdoms of Amalur: Re-Reckoning",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/ympSiLKK#1byooNKQpZFApcbQ6VuOkQ",
-   "sprawdzono": "2026-12-17T00:18:24.744Z",
+   "sprawdzono": "2026-12-20T12:57:28.007Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16954,19 +16954,19 @@
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
     ]
    },
-   "plik": "2 plików (Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip, Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip)",
-   "rozmiar": 1048953633,
+   "plik": "2 plików (Spolszczenie_KoA_Re-Reckoning_PL__V1.1_Vetix+Rogal+NieArek_instalator.zip, Spolszczenie_KoA_Re-Reckoning_PL_V1.1_Vetix+Rogal+NieArek_do_podmiany.zip)",
+   "rozmiar": 1049205365,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip",
-     "rozmiar": 6866957,
-     "sha256": "61363d113514fc351acd7a9923a1a19178e3bff278b51bd55280fe601c92b905"
+     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL__V1.1_Vetix+Rogal+NieArek_instalator.zip",
+     "rozmiar": 7117488,
+     "sha256": "f12345610f2789a732abc2b3bb932187af98ff37f01c5a918d0a3459c34d82bb"
     },
     {
-     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip",
-     "rozmiar": 1042086676,
-     "sha256": "378cd95e81316d102176a9ee335db5c88fc7a54060330276662ab98518bac80a"
+     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.1_Vetix+Rogal+NieArek_do_podmiany.zip",
+     "rozmiar": 1042087877,
+     "sha256": "a3b737dfded57a531865ba020c7dff2c0327bb6fa39eaf618c8bf32860845557"
     }
    ],
    "werdykt": "🟢"
