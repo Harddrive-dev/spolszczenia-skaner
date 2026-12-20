@@ -30910,6 +30910,29 @@
    "rozmiar": 167906901,
    "sha256": "ee0c61c7f1f78fd563efa58e8bafebae44f4efb6debd1025c4300f54c7073d97",
    "werdykt": "🟢"
+  },
+  "u:790a2cda02b1": {
+   "gra": "Thief Gold [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-gold/Thief_Gold_Napisy_PL_1.01_GOG.rar",
+   "sprawdzono": "2026-12-20T14:33:27.671Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Thief_Gold_Napisy_PL_1.01_GOG.rar",
+   "rozmiar": 9257045,
+   "sha256": "198eb4c27a1cc23cb37bb1e4c5e9a3afa5e33f9616abf1f120e3614eb5aaac85",
+   "werdykt": "🟢"
   }
  }
 }
