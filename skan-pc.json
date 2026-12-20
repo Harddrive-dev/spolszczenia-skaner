@@ -31080,6 +31080,31 @@
    "rozmiar": 1174649,
    "sha256": "0230d287bc0503e5c6c3f2dd5bcc9e1811badadfb626954dd32cc0c74f81b3f5",
    "werdykt": "🟢"
+  },
+  "u:f9175bbf1edd": {
+   "gra": "Islands of Insight [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/islands-of-insight",
+   "sprawdzono": "2026-12-20T19:13:50.469Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Islands-of-Insight-PL-v1.0.zip",
+   "rozmiar": 5677479,
+   "sha256": "8d9e0bb0d6f6f5656cab996fe2f586575b72fc8e74f85e764d266bd6a061592e",
+   "werdykt": "🟢"
   }
  }
 }
