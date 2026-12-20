@@ -10824,9 +10824,9 @@
   "u:11d13c6f7e78": {
    "gra": "Forsaken Realms: Vahrin's Call [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.4",
+   "wersja": "1.6",
    "url": "https://dykugierkuje.pl/spolszczenie/vahrins-call",
-   "sprawdzono": "2026-12-16T21:59:38.047Z",
+   "sprawdzono": "2026-12-20T12:05:27.989Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -10841,9 +10841,9 @@
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-Vahrins-Call-PL-v1.4.zip",
-   "rozmiar": 15312020,
-   "sha256": "5bb26e603f018eabfca20bdea8d544e7086040d01545fc77608d4a2130698f77",
+   "plik": "Spolszczenie-Vahrins-Call-PL-v1.6.zip",
+   "rozmiar": 15296134,
+   "sha256": "20698392df2d78a914106a38eaf141d3bc64d20a3b988f08aa85f9888d93c0f4",
    "werdykt": "🟢"
   },
   "u:d283c6f2305e": {
