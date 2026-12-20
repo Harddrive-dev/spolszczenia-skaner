@@ -30889,6 +30889,29 @@
    "rozmiar": 75366031,
    "sha256": "793ed58785a79586290805495a341186b0d3aac9ab6381f2405df1630d8bdff7",
    "werdykt": "🟢"
+  },
+  "u:e944f08b4bb4": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-the-dark-project-remastered/Thief_Remastered_PL_Na100_1.0.rar",
+   "sprawdzono": "2026-12-20T13:57:28.404Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Thief_Remastered_PL_Na100_1.0.rar",
+   "rozmiar": 167906901,
+   "sha256": "ee0c61c7f1f78fd563efa58e8bafebae44f4efb6debd1025c4300f54c7073d97",
+   "werdykt": "🟢"
   }
  }
 }
