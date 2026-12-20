@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-20T10:43:41.917Z",
+ "zrobiono": "2026-12-20T10:44:03.406Z",
  "program": "1.3.16 (19.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21807,6 +21807,17 @@
       {
        "nazwa": "BigDig_V1.0_Misstgun&Rogal.zip",
        "rozmiar": 64017
+      }
+     ]
+    },
+    {
+     "wersja": "1.1",
+     "data": "2026-12-20",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "BigDig_V1.1_Misstgun&Rogal.zip",
+       "rozmiar": 4176069
       }
      ]
     }
