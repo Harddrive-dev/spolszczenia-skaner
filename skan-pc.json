@@ -31009,6 +31009,31 @@
    "rozmiar": 6817294,
    "sha256": "5e9149b8cb06b5cc6d74467e3a785a2b8880600049252a0b82b139c206f30240",
    "werdykt": "🟢"
+  },
+  "u:3a47c4cbcd9a": {
+   "gra": "The Bridge Curse: Road to Salvation [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-bridge-curse-road-to-salvation",
+   "sprawdzono": "2026-12-20T15:43:28.415Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-The-Bridge-Curse-PL-v1.0.zip",
+   "rozmiar": 1144782,
+   "sha256": "c609432cad85c8c4f50038aa56ae16c7c4b575f00d314a4ab833ea473fa5955c",
+   "werdykt": "🟢"
   }
  }
 }
