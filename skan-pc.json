@@ -30986,6 +30986,29 @@
    "rozmiar": 462896371,
    "sha256": "9d1f70b688a7ded5a63b4772fb2515b386e118f4a8c813345cd44d3d79be64b2",
    "werdykt": "🟢"
+  },
+  "u:0733b0197118": {
+   "gra": "Indiana Jones and the Infernal Machine [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.4.7",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/indiana-jones-and-the-infernal-machine/Indiana_Jones_PL_1.4.7_GOG.rar",
+   "sprawdzono": "2026-12-20T15:03:28.869Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Indiana_Jones_PL_1.4.7_GOG.rar",
+   "rozmiar": 6817294,
+   "sha256": "5e9149b8cb06b5cc6d74467e3a785a2b8880600049252a0b82b139c206f30240",
+   "werdykt": "🟢"
   }
  }
 }
