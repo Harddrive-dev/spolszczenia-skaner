@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.17 (20.12.2026)";
+const WERSJA = "1.3.18 (20.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -319,7 +319,11 @@ function mpcmd() {
   c.push(path.join(process.env.ProgramFiles || "C:\\Program Files", "Windows Defender", "MpCmdRun.exe"));
   return c.find(x => fs.existsSync(x)) || "";
 }
-const MP = WIN ? mpcmd() : (process.env.GP_DEFENDER || "");
+// (1.3.18, 20.12 – decyzja właściciela) Microsoft Defender WYŁĄCZONY w programie: pliki sprawdza tylko ClamAV + czujnik skryptów.
+// Powód: fałszywe alarmy „po reputacji” (GTA 1 DRE 2.03 – Trojan:Win32/Pomal!rfn, autor potwierdził fałszywy alarm). Kod zostaje – żeby wrócić, ustaw DEFENDER_W_PROGRAMIE = true.
+// Uwaga: sam Windows Defender na komputerze dalej działa i może zabrać plik z kopii do kwarantanny – to ochrona komputera, program jej nie rusza.
+const DEFENDER_W_PROGRAMIE = !!process.env.GP_DEFENDER;
+const MP = !DEFENDER_W_PROGRAMIE ? "" : WIN ? mpcmd() : process.env.GP_DEFENDER;
 // HackTool / PUA (narzędzia, „niechciane programy”) i wykrycia uczenia maszynowego (!ml, Wacatac) to częste fałszywe alarmy przy łatkach gier → 🟡, nie 🔴
 const LAGODNE = /^(HackTool|PUA|PUADlEnabler|Program|Misleading|SoftwareBundler|BrowserModifier|Adware|RemoteAccess|Tool|MonitoringTool):|!ml\b|Wacatac|!pz\b|Sabsik/i;
 async function defender(folder) {
@@ -337,7 +341,7 @@ async function defender(folder) {
   }
 }
 async function sprawdzDefendera() {
-  if (!MP) { ST.defender = { stan: "brak", opis: WIN ? "nie znaleziono (inny antywirus?) – skanuje tylko ClamAV" : "tylko na Windows" }; return; }
+  if (!MP) { ST.defender = { stan: "brak", opis: !DEFENDER_W_PROGRAMIE ? "wyłączony – pliki sprawdza ClamAV" : WIN ? "nie znaleziono (inny antywirus?) – skanuje tylko ClamAV" : "tylko na Windows" }; return; }
   const t = path.join(os.tmpdir(), "gp-test-defender"); fs.mkdirSync(t, { recursive: true }); fs.writeFileSync(path.join(t, "test.txt"), "GryPoPolsku – test skanera");
   const w = await defender(t); fs.rmSync(t, { recursive: true, force: true });
   ST.defender = w.wynik === "czysty" ? { stan: "ok", opis: "działa" } : { stan: "blad", opis: w.opis || "nie odpowiada (wyłączony?) – skanuje tylko ClamAV" };
@@ -447,7 +451,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
 }
 // ostatnie wykrycia Defendera (gdy zablokował plik w trakcie pobierania)
 async function defenderOstatnie() {
-  if (!WIN) return null;
+  if (!WIN || !DEFENDER_W_PROGRAMIE) return null;
   try {
     const { stdout } = await execFileP("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command",
       "Get-MpThreatDetection | Where-Object { $_.InitialDetectionTime -gt (Get-Date).AddMinutes(-15) } | ForEach-Object { (Get-MpThreat -ThreatID $_.ThreatID).ThreatName } | Select-Object -First 3"],
@@ -1283,6 +1287,11 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   { let n = 0; for (const [k, v] of Object.entries(ST.pc.pliki || {})) if (v && v.defender && v.defender.nazwa === "zablokowany przy pobieraniu") { delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++; }
     for (const [k, pr] of Object.entries(ST.kopia.proby || {})) if (pr && pr.blad === "zablokowany przez Defendera" && !(ST.pc.pliki[k] && ST.pc.pliki[k].defender)) { delete ST.kopia.proby[k]; n++; }
     if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto ${n} fałszywy alarm („zablokowany przy pobieraniu” bez wykrycia Defendera) – plik zostanie pobrany ponownie.`, "uw"); } }
+  // (1.3.18) Defender wyłączony: pliki, przy których Defender coś zgłaszał (🔴 / 🟡), sprawdzamy jeszcze raz samym ClamAV-em (dokonczClam, po 20 co 10 min)
+  if (!DEFENDER_W_PROGRAMIE && !UST.bezDefendera) {
+    let n = 0; for (const { w, v } of doPrzeskanu()) if (w.defender && w.defender.wynik !== "czysty") { v.doSkanu = 1; n++; }
+    UST.bezDefendera = teraz(); zapiszUst(); if (n) { zapiszKopie(); log(`Microsoft Defender wyłączony w programie – ${n} ${n === 1 ? "plik, przy którym" : "pliki, przy których"} coś zgłaszał, sprawdzę jeszcze raz samym ClamAV-em.`); }
+  }
   await Promise.all([
     wczytajListe().catch(e => { ST.listaBlad = String(e.message || e); log("Nie udało się pobrać listy: " + ST.listaBlad, "zl"); }),
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
