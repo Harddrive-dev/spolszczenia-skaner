@@ -1935,37 +1935,14 @@
   },
   "vet:kingdoms-of-amalur-re-reckoning": {
    "gra": "Kingdoms of Amalur: Re-Reckoning",
-   "wersja": "1.0",
+   "autor": "Vetix",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/ympSiLKK#1byooNKQpZFApcbQ6VuOkQ",
-   "sprawdzono": "2026-11-29T15:35:28.007Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-20T13:53:47.131Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip, Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip)",
-   "rozmiar": 1048953633,
-   "sha256": "",
-   "pliki": [
-    {
-     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_INSTALATOR.zip",
-     "rozmiar": 6866957,
-     "sha256": "61363d113514fc351acd7a9923a1a19178e3bff278b51bd55280fe601c92b905"
-    },
-    {
-     "nazwa": "Spolszczenie_KoA_Re-Reckoning_PL_V1.0_Vetix&Rogal&NieArek_do_podmiany.zip",
-     "rozmiar": 1042086676,
-     "sha256": "378cd95e81316d102176a9ee335db5c88fc7a54060330276662ab98518bac80a"
-    }
-   ],
-   "clam": {
-    "wynik": "czysty"
-   },
-   "czujnik": {
-    "znalezione": [],
-    "opis": [
-     "szuka folderu gry w bibliotece Steam",
-     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ]
-   },
-   "werdykt": "🟢"
+   "blad": "za dużo danych (2001 MB)",
+   "werdykt": "✗"
   },
   "vet:kona": {
    "gra": "Kona",
@@ -2090,19 +2067,20 @@
   },
   "vet:lil-gator-game": {
    "gra": "Lil Gator Game",
-   "wersja": "1.0",
+   "autor": "Misstgun",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/2qJl3JLa#rIlpxIHgV3TZp2pfaCHibQ",
-   "sprawdzono": "2026-11-29T15:45:30.141Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-20T13:54:13.873Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "LilGator_Spolszczenie.zip",
-   "rozmiar": 160036113,
-   "sha256": "8a50ad9e9f90226481b42140534e8078a9baa1b700a289925220e47f12f40b6c",
+   "plik": "LilGator_Spolszczenie_V1.0_Misstgun.zip",
+   "rozmiar": 164292087,
+   "sha256": "fe844b6658ae6e53afef6a69779b9b6d70582a68cd07ae734eafb7e3d3206802",
    "pliki": [
     {
-     "nazwa": "LilGator_Spolszczenie.zip",
-     "rozmiar": 160036113,
-     "sha256": "8a50ad9e9f90226481b42140534e8078a9baa1b700a289925220e47f12f40b6c"
+     "nazwa": "LilGator_Spolszczenie_V1.0_Misstgun.zip",
+     "rozmiar": 164292087,
+     "sha256": "fe844b6658ae6e53afef6a69779b9b6d70582a68cd07ae734eafb7e3d3206802"
     }
    ],
    "clam": {
@@ -3404,19 +3382,19 @@
   "vet:the-witch-s-bakery": {
    "gra": "The Witch's Bakery",
    "autor": "Misstgun",
-   "wersja": "1.3",
+   "wersja": "1.4",
    "url": "https://mega.nz/folder/jvoHTAbY#7YeziStUweV4esBspXorog",
-   "sprawdzono": "2026-12-08T02:38:18.096Z",
+   "sprawdzono": "2026-12-20T13:54:20.503Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "TheWitchsBakery_Spolszczenie 1.3.zip",
-   "rozmiar": 23425954,
-   "sha256": "f1e2ecbf0915477c40cec6c4f6ea5256114ab34f270817e3ef03715a860921a0",
+   "plik": "TheWitchsBakery_Spolszczenie 1.4.zip",
+   "rozmiar": 28563962,
+   "sha256": "3ad52961533bca46d55c83727ce96eccf652cb8c4012a85f424e7c91b3c0b3aa",
    "pliki": [
     {
-     "nazwa": "TheWitchsBakery_Spolszczenie 1.3.zip",
-     "rozmiar": 23425954,
-     "sha256": "f1e2ecbf0915477c40cec6c4f6ea5256114ab34f270817e3ef03715a860921a0"
+     "nazwa": "TheWitchsBakery_Spolszczenie 1.4.zip",
+     "rozmiar": 28563962,
+     "sha256": "3ad52961533bca46d55c83727ce96eccf652cb8c4012a85f424e7c91b3c0b3aa"
     }
    ],
    "clam": {
