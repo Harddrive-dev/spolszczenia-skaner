@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.17 (19.12.2026)";
+const WERSJA = "1.3.17 (20.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -706,14 +706,16 @@ function vtPliki() {
     const v = (wpis.wersje || []).filter(x => !x.brakPlikow).slice(-1)[0]; if (!v) continue;
     for (const f of v.pliki || []) if (f.sha256) l.push({ sha: f.sha256, sciezka: path.join(folderKopii(), v.folder, f.nazwa), nazwa: path.basename(f.nazwa), rozmiar: f.rozmiar || 0, klucz: k, gra: wpis.gra });
   }
-  return l;
+  // (1.3.17, 20.12) najpierw pliki z 🔴 / 🟡 na mini PC – to przy nich wynik VirusTotal jest potrzebny od razu (GTA 1 DRE 2.03 czekało na miejscu 398 z 401)
+  const pil = f => /🔴|🟡/.test(ST.pc.pliki[f.klucz]?.werdykt || "") ? 1 : 0;
+  return l.sort((a, b) => pil(b) - pil(a));
 }
 const vtCzeka = x => !x || x.stan === "nieznany" || x.stan === "analiza";
 function vtNastepne() {
   const t = Date.now(), pl = vtPliki(), X = f => VT.pliki[f.sha], dawno = (d, ms) => t - Date.parse(d || 0) > ms;
   const kolejnosc = [   // najpierw odbiór czekających wyników, potem nowe pliki, wysyłka nieznanych, ponowienie błędów (po dobie), odświeżenie starych wyników (30 dni)
     ["analiza", f => X(f)?.stan === "analiza" && t >= Date.parse(X(f).nastepna || 0)],
-    ["sprawdz", f => !X(f)],
+    ["sprawdz", f => !X(f) || !X(f).stan],   // (1.3.17) także plik, przy którym pierwsze pytanie przerwał brak połączenia
     ["wyslij", f => X(f).stan === "nieznany"],
     ["sprawdz", f => X(f).stan === "blad" && dawno(X(f).kiedy, 864e5)],
     ["odnow", f => X(f).stan === "gotowy" && dawno(X(f).sprawdzono, VT_ODNOW) && dawno(X(f).kiedy, 864e5)],
@@ -762,10 +764,17 @@ async function vtKrok({ f, co }) {
       }
       if (x.stan === "analiza" && ++x.proby >= 15) Object.assign(x, { stan: "blad", opis: "VirusTotal długo nie kończy sprawdzania – spróbuję jutro", kiedy: teraz() });
     }
+    delete x.siec;
   } catch (e) {
     if (e.status === 401 || e.status === 403) { ST.vtZlyKlucz = true; log("🧪 VirusTotal: klucz nie działa (" + e.message + ") – wpisz go jeszcze raz w ustawieniach.", "uw"); return; }
     if (e.status === 429) { const l = vtLicznik(); if (l.ile > VT_DZIENNIE * 0.8) l.ile = VT_DZIENNIE; ST.vtPauza = Date.now() + 5 * 60000; zapiszUst(); return; }   // limit VirusTotal – czekamy
-    if (!e.status) { ST.vtPauza = Date.now() + 5 * 60000; ST.vtBlad = String(e.message || e).slice(0, 120); return; }   // brak internetu itp. – plik bez zmian, próba za 5 min
+    if (!e.status) {   // brak internetu itp. – próba za 5 min
+      ST.vtPauza = Date.now() + 5 * 60000; ST.vtBlad = String(e.message || e).slice(0, 120);
+      // (1.3.17, 20.12) ten sam plik 3 razy z rzędu bez połączenia (np. wysyłka 435 MB zrywa się) – odkładamy go na jutro, żeby nie blokował całej kolejki
+      x.siec = (x.siec || 0) + 1;
+      if (x.siec >= 3) { delete x.siec; Object.assign(x, { stan: "blad", opis: "3 razy nie udało się połączyć przy tym pliku (" + ST.vtBlad.slice(0, 60) + ") – spróbuję jutro", kiedy: teraz() }); log(`🧪 VirusTotal: ${f.gra} (${f.nazwa}) – 3 razy bez połączenia, odkładam na jutro i biorę następne pliki.`, "uw"); }
+      return;
+    }
     Object.assign(x, { stan: "blad", opis: String(e.message || e).slice(0, 140), kiedy: teraz() });
   } finally { ST.vt.teraz = ""; }
 }
@@ -1274,19 +1283,6 @@ serwer.listen(PORT, "127.0.0.1", async () => {
   { let n = 0; for (const [k, v] of Object.entries(ST.pc.pliki || {})) if (v && v.defender && v.defender.nazwa === "zablokowany przy pobieraniu") { delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++; }
     for (const [k, pr] of Object.entries(ST.kopia.proby || {})) if (pr && pr.blad === "zablokowany przez Defendera" && !(ST.pc.pliki[k] && ST.pc.pliki[k].defender)) { delete ST.kopia.proby[k]; n++; }
     if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto ${n} fałszywy alarm („zablokowany przy pobieraniu” bez wykrycia Defendera) – plik zostanie pobrany ponownie.`, "uw"); } }
-  // (1.3.17, 19.12) pliki przeniesione z cdn.grypopolsku.pl na pliki.grypopolsku.pl: wersja 1.3.15 policzyła im nowe klucze i pobrała 8 z nich drugi raz
-  // (foldery z dopiskiem „(2)”). Wpis z linkiem pliki.*, którego klucz różni się od klucza tego linku, a pod właściwym kluczem są te same pliki (sha256) = dubel:
-  // znika z listy kopii i z wyników (strona /archiwum/ bez podwójnych pozycji). Pliki na dysku zostają nietknięte.
-  { let n = 0; const odc = v => (v?.pliki || []).map(f => f.sha256).filter(Boolean).sort().join(",");
-    for (const [k, wp] of Object.entries(ST.kopia.wpisy || {})) {
-      const v = (wp.wersje || [])[(wp.wersje || []).length - 1];
-      if (!v || !/^https:\/\/pliki\.grypopolsku\.pl\//.test(String(v.url || ""))) continue;
-      let kk = ""; try { kk = S.kluczLinku(v.url); } catch { continue; }
-      if (!kk || kk === k || !ST.kopia.wpisy[kk]) continue;
-      const o = odc(v); if (!o || !(ST.kopia.wpisy[kk].wersje || []).some(x => odc(x) === o)) continue;
-      delete ST.kopia.wpisy[k]; delete ST.pc.pliki[k]; delete ST.kopia.proby[k]; n++;
-    }
-    if (n) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); ST.doWyslania += n; log(`Usunięto z listy kopii ${n} ${n === 1 ? "podwójny wpis" : "podwójne wpisy"} po przeniesieniu plików na pliki.grypopolsku.pl (te same pliki, foldery „(2)” zostają na dysku).`); } }
   await Promise.all([
     wczytajListe().catch(e => { ST.listaBlad = String(e.message || e); log("Nie udało się pobrać listy: " + ST.listaBlad, "zl"); }),
     sprawdzKlucz(), sprawdzDefendera().catch(() => {}),
