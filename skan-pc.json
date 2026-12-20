@@ -30841,6 +30841,31 @@
    "rozmiar": 12578236,
    "sha256": "2bf5eab199b046ac18da3d67a7d2a68fcccedc58a94f39878978f412b0c5e63b",
    "werdykt": "🟡"
+  },
+  "vet:the-plucky-squire": {
+   "gra": "The Plucky Squire",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/Lz4QSCDA#3QmP991UnpLUc9M9u7usEQ",
+   "sprawdzono": "2026-12-20T02:31:21.941Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "rozpakowuje archiwum"
+    ]
+   },
+   "plik": "Plucky_V1.0.zip",
+   "rozmiar": 10672969,
+   "sha256": "36aa5c9390ad89888b82c313efad17e3c86331d09803b491cc95e8518938540a",
+   "werdykt": "🟢"
   }
  }
 }
