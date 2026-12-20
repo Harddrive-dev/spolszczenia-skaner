@@ -772,19 +772,20 @@
   },
   "vet:dementium-ii": {
    "gra": "Dementium II HD",
-   "wersja": "1.0",
+   "autor": "Misstgun",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/XnIGCbga#396TG-CcCJLyBqVN5KKVDg",
-   "sprawdzono": "2026-11-29T14:34:59.612Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-20T14:32:55.527Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
-   "rozmiar": 31134670,
-   "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243",
+   "plik": "Dementium_II_HD_SPOLSZCZENIE_V1.1_Misstgun.zip",
+   "rozmiar": 30855226,
+   "sha256": "3ae9529f0c2c8b6f152977dfef5089cb6fd970d12fd0d1b41140d53a43f524c1",
    "pliki": [
     {
-     "nazwa": "Dementium_II_HD_SPOLSZCZENIE_V1.0_Misstgun.zip",
-     "rozmiar": 31134670,
-     "sha256": "fb70f90e119024298a3fe44e72e23134344ad0797cce90142358e99525557243"
+     "nazwa": "Dementium_II_HD_SPOLSZCZENIE_V1.1_Misstgun.zip",
+     "rozmiar": 30855226,
+     "sha256": "3ae9529f0c2c8b6f152977dfef5089cb6fd970d12fd0d1b41140d53a43f524c1"
     }
    ],
    "clam": {
@@ -792,9 +793,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ]
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -34942,19 +34941,19 @@
   "vet:cleared-hot": {
    "gra": "Cleared Hot",
    "autor": "Misstgun",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
-   "sprawdzono": "2026-12-20T12:52:44.063Z",
+   "sprawdzono": "2026-12-20T14:32:39.421Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "ClearedHot_V1.1_Misstgun.zip",
-   "rozmiar": 7587088,
-   "sha256": "77e7f295531692cecef0d0c22362b2addc520ecece4ee3c83c3a2b725e67bd02",
+   "plik": "ClearedHot_V1.2_Misstgun.zip",
+   "rozmiar": 7964607,
+   "sha256": "0f29682c635dea09cbfaaef79177a661fab45da127a8d641a6c993583c5400e8",
    "pliki": [
     {
-     "nazwa": "ClearedHot_V1.1_Misstgun.zip",
-     "rozmiar": 7587088,
-     "sha256": "77e7f295531692cecef0d0c22362b2addc520ecece4ee3c83c3a2b725e67bd02"
+     "nazwa": "ClearedHot_V1.2_Misstgun.zip",
+     "rozmiar": 7964607,
+     "sha256": "0f29682c635dea09cbfaaef79177a661fab45da127a8d641a6c993583c5400e8"
     }
    ],
    "clam": {
