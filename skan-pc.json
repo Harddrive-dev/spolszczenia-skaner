@@ -31034,6 +31034,29 @@
    "rozmiar": 1144782,
    "sha256": "c609432cad85c8c4f50038aa56ae16c7c4b575f00d314a4ab833ea473fa5955c",
    "werdykt": "🟢"
+  },
+  "u:f8c1c702ffc1": {
+   "gra": "Harry Potter i Czara Ognia [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "v1.0",
+   "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5069",
+   "sprawdzono": "2026-12-20T17:53:31.289Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "[PSP] Harry Potter i Czara Ognia (PL by kokos324) (v1.0).zip",
+   "rozmiar": 79183386,
+   "sha256": "fbee22558788aa74099a964db7afdefb7901a326b843fd8bc11c2d2d17f27d07",
+   "werdykt": "🟢"
   }
  }
 }
