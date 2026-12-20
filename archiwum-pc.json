@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-20T19:14:21.426Z",
+ "zrobiono": "2026-12-20T20:27:49.426Z",
  "program": "1.3.17 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -13561,6 +13561,25 @@
      "pliki": [
       {
        "nazwa": "Spolszczenie_Fable_Anniversary_PL_v1.7.zip",
+       "rozmiar": 2890307
+      }
+     ]
+    },
+    {
+     "wersja": "1.8",
+     "data": "2026-12-20",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FableAnniversary_V1.8_Vetix_instalator.zip",
+       "rozmiar": 2873684
+      },
+      {
+       "nazwa": "FableAnniversary_V1.8_Vetix_do_podmiany.zip",
+       "rozmiar": 1691264
+      },
+      {
+       "nazwa": "Spolszczenie_Fable_Anniversary_PL_v1.7(Działa z lektorem).zip",
        "rozmiar": 2890307
       }
      ]
