@@ -31057,6 +31057,29 @@
    "rozmiar": 79183386,
    "sha256": "fbee22558788aa74099a964db7afdefb7901a326b843fd8bc11c2d2d17f27d07",
    "werdykt": "🟢"
+  },
+  "u:ba3b7e62d42e": {
+   "gra": "IfSunSets [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/ifsunsets",
+   "sprawdzono": "2026-12-20T19:13:34.454Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "defender": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-IfSunSets-PL-v1.0.zip",
+   "rozmiar": 1174649,
+   "sha256": "0230d287bc0503e5c6c3f2dd5bcc9e1811badadfb626954dd32cc0c74f81b3f5",
+   "werdykt": "🟢"
   }
  }
 }
