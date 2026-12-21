@@ -2094,19 +2094,19 @@
   "vet:lost-ark": {
    "gra": "Lost Ark",
    "autor": "Vetix",
-   "wersja": "1.9",
+   "wersja": "1.9.1",
    "url": "https://mega.nz/folder/PuphnLwS#tsjmtg1E0IYeAsVryZKnvg",
-   "sprawdzono": "2026-12-21T16:56:26.789Z",
+   "sprawdzono": "2026-12-21T21:44:57.046Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
-   "rozmiar": 9677348,
-   "sha256": "7e01919cff78552fae07ff87c625d447dfc6b8a612ca4f99f50379cdbc873c0d",
+   "plik": "Spolszczenie_LostArk_PL_V1.9.1_Vetix.zip",
+   "rozmiar": 9678951,
+   "sha256": "7a716fc373f41ec7d319e1a0a0fdfe3042657ea7c54eb133d282e01e214ac3d7",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
-     "rozmiar": 9677348,
-     "sha256": "7e01919cff78552fae07ff87c625d447dfc6b8a612ca4f99f50379cdbc873c0d"
+     "nazwa": "Spolszczenie_LostArk_PL_V1.9.1_Vetix.zip",
+     "rozmiar": 9678951,
+     "sha256": "7a716fc373f41ec7d319e1a0a0fdfe3042657ea7c54eb133d282e01e214ac3d7"
     }
    ],
    "clam": {
@@ -2447,19 +2447,20 @@
   },
   "vet:overlord-raising-hell": {
    "gra": "Overlord: Raising Hell",
-   "wersja": "1.1",
+   "autor": "Misstgun",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/32YilJrY#1jnJdVFmbNcHIKAGaALNgA",
-   "sprawdzono": "2026-11-29T15:52:31.963Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-21T21:45:09.637Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Overlord_Raising_Hell_Spolszczenie_V1.1_MisstGun.zip",
-   "rozmiar": 298996,
-   "sha256": "9a0fb2ddd4517769bddc1a60a8e3ecf3d7d431634e137409d0b6bf59a812e5d8",
+   "plik": "Overlord_Raising_Hell_Spolszczenie_V1.2_MisstGun.zip",
+   "rozmiar": 6073889,
+   "sha256": "dbffe5a67ba7e0211b1723a4d9989e8565b11eea1a75edc72918d122136a10a7",
    "pliki": [
     {
-     "nazwa": "Overlord_Raising_Hell_Spolszczenie_V1.1_MisstGun.zip",
-     "rozmiar": 298996,
-     "sha256": "9a0fb2ddd4517769bddc1a60a8e3ecf3d7d431634e137409d0b6bf59a812e5d8"
+     "nazwa": "Overlord_Raising_Hell_Spolszczenie_V1.2_MisstGun.zip",
+     "rozmiar": 6073889,
+     "sha256": "dbffe5a67ba7e0211b1723a4d9989e8565b11eea1a75edc72918d122136a10a7"
     }
    ],
    "clam": {
@@ -2616,19 +2617,20 @@
   },
   "vet:pumpkin-jack": {
    "gra": "Pumpkin Jack",
-   "wersja": "1.0",
+   "autor": "Misstgun",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/b64hHRDQ#yfppcW6n0RPH5OyFBoUmcQ",
-   "sprawdzono": "2026-11-29T15:54:38.977Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-21T21:45:20.986Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "PumpkinJack_Spolszczenie_V1.0_MisstGun.zip",
-   "rozmiar": 598902,
-   "sha256": "fbec990168f586a2c2e85e774f761811cddd43df05130414b5795438ba941c5f",
+   "rozmiar": 4989608,
+   "sha256": "6288f5f16fc2b4e7e6988b8cab7dcc1ba6d148386c3d65d7055e420ef7cb6c61",
    "pliki": [
     {
      "nazwa": "PumpkinJack_Spolszczenie_V1.0_MisstGun.zip",
-     "rozmiar": 598902,
-     "sha256": "fbec990168f586a2c2e85e774f761811cddd43df05130414b5795438ba941c5f"
+     "rozmiar": 4989608,
+     "sha256": "6288f5f16fc2b4e7e6988b8cab7dcc1ba6d148386c3d65d7055e420ef7cb6c61"
     }
    ],
    "clam": {
@@ -2636,7 +2638,9 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   },
@@ -3348,24 +3352,24 @@
   "vet:the-thing-that-happened": {
    "gra": "The Thing That Happened",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/jzJVCa7S#Kw3Vg7owhV7CCM13vPacxA",
-   "sprawdzono": "2026-12-01T10:54:38.709Z",
-   "skaner": 15,
+   "sprawdzono": "2026-12-21T21:45:32.794Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (TheThingThatHappened_V1.1_Vetix_do_podmiany.zip, TheThingThatHappened_V1.1_Vetix_instalator.zip)",
-   "rozmiar": 2133288,
+   "plik": "2 plików (TheThingThatHappened_V1.2_Vetix_do_podmiany.zip, TheThingThatHappened_V1.2_Vetix_instalator.zip)",
+   "rozmiar": 2232634,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "TheThingThatHappened_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 1064721,
-     "sha256": "13d0ec79f80842ca635c3cefd51cda12eeafa0546b8950e7161927db8d311c6d"
+     "nazwa": "TheThingThatHappened_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 1114373,
+     "sha256": "96b9a5b8a4925a2d011685154cc3ec5bc5c7f4d8e4576486c6ac9227342e79b0"
     },
     {
-     "nazwa": "TheThingThatHappened_V1.1_Vetix_instalator.zip",
-     "rozmiar": 1068567,
-     "sha256": "16799be7b541fc6cd8e82173c38c083407c900ad5bfdb6d5461f04ef725f6dd5"
+     "nazwa": "TheThingThatHappened_V1.2_Vetix_instalator.zip",
+     "rozmiar": 1118261,
+     "sha256": "cc9f46a0054a5866707388ff08936fcbf4918b8211b377e4aa38f310a68d4222"
     }
    ],
    "clam": {
@@ -12522,14 +12526,14 @@
   "bz:deadly_premonition": {
    "gra": "Deadly Premonition",
    "autor": "wolf_packwp",
-   "wersja": "2026-12-17 23:55:22",
-   "url": "https://bazarowespolszczenia.pl/files/1479801007419555854-6fb60e09-dp_A.zip",
-   "sprawdzono": "2026-12-18T02:40:09.612Z",
+   "wersja": "2026-12-21 18:40:37",
+   "url": "https://www.mediafire.com/file/84h2i9p9kokap1c/dp_112026.zip/file",
+   "sprawdzono": "2026-12-21T21:45:43.768Z",
    "skaner": 18,
-   "zrodlo": "bezpośredni link",
-   "plik": "1479801007419555854-6fb60e09-dp_A.zip",
-   "rozmiar": 620133,
-   "sha256": "1ed0f6f4e1057dafaba6209b8bb537fe301bcc39fc67655b1af410cefdba6dcc",
+   "zrodlo": "MediaFire",
+   "plik": "dp_112026.zip",
+   "rozmiar": 615128,
+   "sha256": "a200698121acf34a40376b1b014bba7590796322441bb9903407da9bd0e54e65",
    "clam": {
     "wynik": "czysty"
    },
@@ -24106,10 +24110,10 @@
   "u:660004c4125f": {
    "gra": "Terranigma [Nintendo SNES]",
    "autor": "RPG",
-   "wersja": "—",
+   "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/terranigma/",
-   "sprawdzono": "2026-11-30T17:20:14.914Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T21:45:51.051Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "terranigma_snes_1.0pl.zip",
    "rozmiar": 128857,
@@ -24119,12 +24123,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -35599,6 +35598,124 @@
    "plik": "Spolszczenie-Homeworld-Remastered-PL-v1.0.zip",
    "rozmiar": 282707,
    "sha256": "ed12c660c74141298f9e0234e94953bbd3413f258426632a3feda5f396ae2771",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:663bee40a8e9": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_Steam_Instalator.zip",
+   "sprawdzono": "2026-12-21T21:45:58.619Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "blad": "HTTP 404",
+   "werdykt": "✗"
+  },
+  "u:2948f2fd8896": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_GOG_Instalator.zip",
+   "sprawdzono": "2026-12-21T21:46:03.200Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "blad": "HTTP 404",
+   "werdykt": "✗"
+  },
+  "u:fc6f9e3a675d": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Epic Games Store)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_Epic_Instalator.zip",
+   "sprawdzono": "2026-12-21T21:46:07.535Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "blad": "HTTP 404",
+   "werdykt": "✗"
+  },
+  "u:fe80c14736bd": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.05",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.05_PL_WYDANIE_2026-12-21.zip",
+   "sprawdzono": "2026-12-21T21:46:11.868Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_DRE_2.05_PL_WYDANIE_2026-12-21.zip",
+   "rozmiar": 222821192,
+   "sha256": "28476e303fafe7d6db6c641539e1dab20b7059b15fc93886e13dc019eafcafb1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (24) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:ccc76082a13b": {
+   "gra": "SILVER PALACE [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "—",
+   "url": "https://tinyurl.com/SILVER-PALACE-PL-PC",
+   "sprawdzono": "2026-12-21T21:46:20.044Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://drive.google.com/file/d/1ufkFF9uCaCip-o7Oa7lhF0xGKXPro0Et/view?usp=sharing",
+    "linki": [
+     "https://ssl.gstatic.com/docs/doclist/images/drive_favicon_2026_32dp.png",
+     "https://www.gstatic.com/_/apps-fileview/_/ss/k=apps-fileview.v.ZlEJTM45svU.L.X.O/am=AAQAAAAG/d=0/rs=AO0039vI-g3IphQIBPl-N5t4TiCoDqqNLA",
+     "https://accounts.google.com/ServiceLogin?service=wise&amp;passive=1209600&amp;osid=1&amp;continue=https://drive.google.com/file/d/1ufkFF9uCaCip-o7Oa7lhF0xGKXPro0Et/view?usp%3Dsharing&amp;followup=https://drive.google.com/file/d/1ufkFF9uCaCip-o7Oa7lhF0xGKXPro0Et/view?usp%3Dsharing&amp;ec=GAZAGQ"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:9531e31404e6": {
+   "gra": "Harry Potter i Czara Ognia [Sony PSP]",
+   "autor": "kokos324",
+   "wersja": "v1.0",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/kokos324/harry-potter-i-czara-ognia/PSP_Harry_Potter_i_Czara_Ognia_(PL_by_kokos324)_(v1.0).zip",
+   "sprawdzono": "2026-12-21T21:46:24.741Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "PSP_Harry_Potter_i_Czara_Ognia_(PL_by_kokos324)_(v1.0).zip",
+   "rozmiar": 79183386,
+   "sha256": "fbee22558788aa74099a964db7afdefb7901a326b843fd8bc11c2d2d17f27d07",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:fb94f6e14410": {
+   "gra": "Yakuza 6: The Song of Life [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/yakuza-6-the-song-of-life",
+   "sprawdzono": "2026-12-21T21:46:30.841Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Yakuza-6-PL-v1.0.zip",
+   "rozmiar": 44558078,
+   "sha256": "aa35aa8913d9d6297795fdfc82c6bb941be4335adfc3dd0cced31af58fa685db",
    "clam": {
     "wynik": "czysty"
    },
