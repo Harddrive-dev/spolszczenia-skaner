@@ -8415,15 +8415,12 @@
   "u:660004c4125f": {
    "gra": "Terranigma [Nintendo SNES]",
    "autor": "RPG",
-   "wersja": "—",
+   "wersja": "1.0",
    "url": "https://grajpopolsku.pl/download/terranigma/",
-   "sprawdzono": "2026-12-16T21:12:18.713Z",
+   "sprawdzono": "2026-12-21T10:22:39.427Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
