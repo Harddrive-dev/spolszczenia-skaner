@@ -17452,15 +17452,12 @@
   "vet:nioh-3": {
    "gra": "Nioh 3",
    "autor": "Vetix",
-   "wersja": "1.5",
+   "wersja": "1.6",
    "url": "https://mega.nz/folder/qqRlzIBB#lDeZuOMWmetdVbYe1lpWIQ",
-   "sprawdzono": "2026-12-17T22:30:24.842Z",
+   "sprawdzono": "2026-12-21T22:34:43.649Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -17469,19 +17466,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (Nioh3_V1.5_Vetix_instalator.zip, Nioh3_V1.5_Vetix_do_podmiany.zip)",
-   "rozmiar": 272950648,
+   "plik": "2 plików (Nioh3_V1.6_Vetix_instalator.zip, Nioh3_V1.6_Vetix_do_podmiany.zip)",
+   "rozmiar": 273010488,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Nioh3_V1.5_Vetix_instalator.zip",
-     "rozmiar": 18783089,
-     "sha256": "c288e24eeb5796974d1dfa0e4324148fb1146ce4b853033a48c446c09a1ede03"
+     "nazwa": "Nioh3_V1.6_Vetix_instalator.zip",
+     "rozmiar": 18813007,
+     "sha256": "6706611c6044d9f4947a45a5308735291ab3b3d4a5013dd1ff6aed39db91684d"
     },
     {
-     "nazwa": "Nioh3_V1.5_Vetix_do_podmiany.zip",
-     "rozmiar": 254167559,
-     "sha256": "a36f283818dc5a62ac873ea37986cc703a382586ecae10fc4569998fe4585249"
+     "nazwa": "Nioh3_V1.6_Vetix_do_podmiany.zip",
+     "rozmiar": 254197481,
+     "sha256": "d1dacde2617d6a944d12435d483f60c134431c78c42f9b031af9668818200b58"
     }
    ],
    "werdykt": "🟢"
