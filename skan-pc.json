@@ -17112,9 +17112,9 @@
   "vet:lost-ark": {
    "gra": "Lost Ark",
    "autor": "Vetix",
-   "wersja": "1.9",
+   "wersja": "1.9.1",
    "url": "https://mega.nz/folder/PuphnLwS#tsjmtg1E0IYeAsVryZKnvg",
-   "sprawdzono": "2026-12-21T16:26:41.966Z",
+   "sprawdzono": "2026-12-21T19:00:42.823Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -17129,9 +17129,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
-   "rozmiar": 9677348,
-   "sha256": "7e01919cff78552fae07ff87c625d447dfc6b8a612ca4f99f50379cdbc873c0d",
+   "plik": "Spolszczenie_LostArk_PL_V1.9.1_Vetix.zip",
+   "rozmiar": 9678951,
+   "sha256": "7a716fc373f41ec7d319e1a0a0fdfe3042657ea7c54eb133d282e01e214ac3d7",
    "werdykt": "🟢"
   },
   "vet:lost-in-random": {
