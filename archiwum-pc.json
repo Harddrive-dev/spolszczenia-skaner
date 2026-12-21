@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-21T17:02:47.778Z",
+ "zrobiono": "2026-12-21T17:25:38.335Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22328,6 +22328,23 @@
       {
        "nazwa": "PSP_Harry_Potter_i_Czara_Ognia_(PL_by_kokos324)_(v1.0).zip",
        "rozmiar": 79183386
+      }
+     ]
+    }
+   ]
+  },
+  "u:fe80c14736bd": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "2.05",
+     "data": "2026-12-21",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA1_DRE_2.05_PL_WYDANIE_2026-12-21.zip",
+       "rozmiar": 222821192
       }
      ]
     }
