@@ -290,19 +290,19 @@
   "vet:black-desert": {
    "gra": "Black Desert",
    "autor": "Vetix",
-   "wersja": "1.13",
+   "wersja": "1.14",
    "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
-   "sprawdzono": "2026-12-04T02:39:05.058Z",
+   "sprawdzono": "2026-12-21T16:56:17.058Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
-   "rozmiar": 36770535,
-   "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda",
+   "plik": "Spolszczenie_BlackDesert_PL_V1.14_Vetix.zip",
+   "rozmiar": 37151775,
+   "sha256": "fd8eeeb6b6b4cc50f953eacf6ae61bced929a07bc35c69b400e357446b3e8071",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
-     "rozmiar": 36770535,
-     "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda"
+     "nazwa": "Spolszczenie_BlackDesert_PL_V1.14_Vetix.zip",
+     "rozmiar": 37151775,
+     "sha256": "fd8eeeb6b6b4cc50f953eacf6ae61bced929a07bc35c69b400e357446b3e8071"
     }
    ],
    "clam": {
@@ -2093,19 +2093,20 @@
   },
   "vet:lost-ark": {
    "gra": "Lost Ark",
-   "wersja": "1.8",
+   "autor": "Vetix",
+   "wersja": "1.9",
    "url": "https://mega.nz/folder/PuphnLwS#tsjmtg1E0IYeAsVryZKnvg",
-   "sprawdzono": "2026-11-29T15:45:51.835Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-21T16:56:26.789Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Spolszczenie_LostArk_PL_V1.8_Vetix.zip",
-   "rozmiar": 9660178,
-   "sha256": "052c0aa216867ca8f393aa6cf45b7df8de263d3db6d9fb1b70ea5fb15171bd7e",
+   "plik": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
+   "rozmiar": 9677348,
+   "sha256": "7e01919cff78552fae07ff87c625d447dfc6b8a612ca4f99f50379cdbc873c0d",
    "pliki": [
     {
-     "nazwa": "Spolszczenie_LostArk_PL_V1.8_Vetix.zip",
-     "rozmiar": 9660178,
-     "sha256": "052c0aa216867ca8f393aa6cf45b7df8de263d3db6d9fb1b70ea5fb15171bd7e"
+     "nazwa": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
+     "rozmiar": 9677348,
+     "sha256": "7e01919cff78552fae07ff87c625d447dfc6b8a612ca4f99f50379cdbc873c0d"
     }
    ],
    "clam": {
