@@ -15442,15 +15442,12 @@
   "vet:black-desert": {
    "gra": "Black Desert",
    "autor": "Vetix",
-   "wersja": "1.13",
+   "wersja": "1.14",
    "url": "https://mega.nz/folder/frRmzQDQ#pREMe9Rm3WBZm2DJCoH6dw",
-   "sprawdzono": "2026-12-16T23:28:26.005Z",
+   "sprawdzono": "2026-12-21T16:42:42.540Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -15460,9 +15457,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "Spolszczenie_BlackDesert_PL_V1.13_Vetix.zip",
-   "rozmiar": 36770535,
-   "sha256": "b01f6f0130bda516370069b55287505faed027103d5c2cc5dccadab50884beda",
+   "plik": "Spolszczenie_BlackDesert_PL_V1.14_Vetix.zip",
+   "rozmiar": 37151775,
+   "sha256": "fd8eeeb6b6b4cc50f953eacf6ae61bced929a07bc35c69b400e357446b3e8071",
    "werdykt": "🟢"
   },
   "vet:blades-of-fire": {
