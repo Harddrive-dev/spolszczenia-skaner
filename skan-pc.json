@@ -17679,24 +17679,23 @@
   "vet:pumpkin-jack": {
    "gra": "Pumpkin Jack",
    "autor": "Misstgun",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/b64hHRDQ#yfppcW6n0RPH5OyFBoUmcQ",
-   "sprawdzono": "2026-12-17T00:45:45.791Z",
+   "sprawdzono": "2026-12-21T20:19:10.255Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
     "wynik": "czysty"
    },
-   "defender": {
-    "wynik": "czysty"
-   },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "plik": "PumpkinJack_Spolszczenie_V1.0_MisstGun.zip",
-   "rozmiar": 598902,
-   "sha256": "fbec990168f586a2c2e85e774f761811cddd43df05130414b5795438ba941c5f",
+   "rozmiar": 4989608,
+   "sha256": "6288f5f16fc2b4e7e6988b8cab7dcc1ba6d148386c3d65d7055e420ef7cb6c61",
    "werdykt": "🟢"
   },
   "vet:recore-definitive-edition": {
