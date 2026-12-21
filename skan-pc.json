@@ -25483,24 +25483,21 @@
   "bz:deadly_premonition": {
    "gra": "Deadly Premonition",
    "autor": "wolf_packwp",
-   "wersja": "2026-12-17 23:55:22",
-   "url": "https://bazarowespolszczenia.pl/files/1479801007419555854-6fb60e09-dp_A.zip",
-   "sprawdzono": "2026-12-18T17:54:58.507Z",
+   "wersja": "2026-12-21 18:40:37",
+   "url": "https://www.mediafire.com/file/84h2i9p9kokap1c/dp_112026.zip/file",
+   "sprawdzono": "2026-12-21T19:01:10.988Z",
    "skaner": "pc-1",
-   "zrodlo": "bezpośredni link",
+   "zrodlo": "MediaFire",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "1479801007419555854-6fb60e09-dp_A.zip",
-   "rozmiar": 620133,
-   "sha256": "1ed0f6f4e1057dafaba6209b8bb537fe301bcc39fc67655b1af410cefdba6dcc",
+   "plik": "dp_112026.zip",
+   "rozmiar": 615128,
+   "sha256": "a200698121acf34a40376b1b014bba7590796322441bb9903407da9bd0e54e65",
    "werdykt": "🟢"
   },
   "bz:coral_island": {
