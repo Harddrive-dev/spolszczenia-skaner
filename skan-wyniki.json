@@ -16978,14 +16978,14 @@
   "u:619a13d0e830": {
    "gra": "TEKKEN 7 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.4",
    "url": "https://dykugierkuje.pl/spolszczenie/tekken-7",
-   "sprawdzono": "2026-11-30T17:38:24.930Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T03:16:43.939Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-TEKKEN-7-PL-v1.1.zip",
-   "rozmiar": 7063420,
-   "sha256": "a171b83f337967c7a621972ff7803d2d7de6cf2037276e87a5bd073eb5c6fd0d",
+   "plik": "Spolszczenie-TEKKEN-7-PL-v1.4.zip",
+   "rozmiar": 7563202,
+   "sha256": "4fe7ced40f2c6cc3bc01f26a1edcf0f0979c2711e6dc07e3642c51106eb92e2f",
    "clam": {
     "wynik": "czysty"
    },
@@ -16993,12 +16993,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 1,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -17030,14 +17025,14 @@
   "u:11d13c6f7e78": {
    "gra": "Forsaken Realms: Vahrin's Call [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.4",
+   "wersja": "1.6",
    "url": "https://dykugierkuje.pl/spolszczenie/vahrins-call",
-   "sprawdzono": "2026-11-30T17:38:49.857Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T03:16:59.045Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Vahrins-Call-PL-v1.4.zip",
-   "rozmiar": 15312020,
-   "sha256": "5bb26e603f018eabfca20bdea8d544e7086040d01545fc77608d4a2130698f77",
+   "plik": "Spolszczenie-Vahrins-Call-PL-v1.6.zip",
+   "rozmiar": 15296134,
+   "sha256": "20698392df2d78a914106a38eaf141d3bc64d20a3b988f08aa85f9888d93c0f4",
    "clam": {
     "wynik": "czysty"
    },
@@ -17045,12 +17040,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 22,
-    "exe": 2,
-    "skrypty": 3,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -17109,25 +17099,20 @@
   "u:6e07e96c2c47": {
    "gra": "The Relic: First Guardian [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.3",
    "url": "https://dykugierkuje.pl/spolszczenie/the-relic-first-guardian",
-   "sprawdzono": "2026-11-30T17:39:45.766Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T03:17:27.622Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-The-Relic-First-Guardian-PL-v1.1.zip",
-   "rozmiar": 6385560,
-   "sha256": "9d3b48c3c62dcc542278bdf08792f35a6f80386d85c62d56169048bc0c05b7d2",
+   "plik": "Spolszczenie-The-Relic-First-Guardian-PL-v1.3.zip",
+   "rozmiar": 6474036,
+   "sha256": "59933418b19db0887fa8424464b5301985d4385bcf49e67e4180a2dc9eb70f67",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 3,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -17186,25 +17171,20 @@
   "u:ab23c175c389": {
    "gra": "Mark of the Deep [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "2.1",
+   "wersja": "2.2",
    "url": "https://dykugierkuje.pl/spolszczenie/mark-of-the-deep",
-   "sprawdzono": "2026-11-30T17:40:17.242Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T03:17:40.935Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Mark-of-the-Deep-PL-v2.1.zip",
-   "rozmiar": 182347,
-   "sha256": "8ef2509d9041ae20bf3fd3efa7b3944cae15f5b9820238d5e7269867ecc98dee",
+   "plik": "Spolszczenie-Mark-of-the-Deep-PL-v2.2.zip",
+   "rozmiar": 183192,
+   "sha256": "16cc99e4a318327883e8340d742df17b2f3ffb33f920b0c29c10917bed476ca0",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -17916,25 +17896,20 @@
   "u:afc5cc2222ab": {
    "gra": "The Path Into The Abyss (demo) [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.0",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
-   "sprawdzono": "2026-11-30T18:18:03.107Z",
-   "skaner": 13,
+   "sprawdzono": "2026-12-21T03:18:00.576Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.0.zip",
-   "rozmiar": 151942,
-   "sha256": "0ae459718b41215e1770af7f31abb8dccc9a803f52c38886012c60c5579f7776",
+   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.2.zip",
+   "rozmiar": 161494,
+   "sha256": "8a668bbb4904a5dddf5dfd63cd3fd1bf13871f9255809c6421f9e3937e48528d",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 7,
-    "exe": 0,
-    "skrypty": 2,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -18346,14 +18321,14 @@
   "u:e36ce73563e8": {
    "gra": "Tales of Graces f Remastered [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.5",
+   "wersja": "1.5.1",
    "url": "https://talesofmaniac.pl/#projekt-graces",
-   "sprawdzono": "2026-12-16T18:00:56.347Z",
+   "sprawdzono": "2026-12-21T03:18:07.723Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "TOGF_PL_Steam_1.5.rar",
-   "rozmiar": 63363057,
-   "sha256": "43416b7563ba744fd7f2d6ea17767eb479aa08332c16a32acfb66b4011e5105a",
+   "plik": "TOGF_PL_Steam_1.5.1.rar",
+   "rozmiar": 60837705,
+   "sha256": "e88c5246619328b08f5430adae0750b3a756d0cb1905a9c6dd301aff2579f924",
    "clam": {
     "wynik": "czysty"
    },
@@ -18366,14 +18341,14 @@
   "u:82b6ba13bedb": {
    "gra": "Tales of Zestiria [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.6",
+   "wersja": "1.7",
    "url": "https://talesofmaniac.pl/#projekt-zestiria",
-   "sprawdzono": "2026-12-04T21:37:18.685Z",
+   "sprawdzono": "2026-12-21T03:18:14.452Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "Tales_of_Zestiria_PL_1_6_Instalator.rar",
-   "rozmiar": 23658465,
-   "sha256": "4fcd5f49583c12d3d5f01d071cd570a2ce5a8d09c1434e38ebc7aa60f6c7b7b9",
+   "plik": "Tales_of_Zestiria_PL_1_7_Instalator.rar",
+   "rozmiar": 23491200,
+   "sha256": "f023657dea231860c4c5d18e56c30a5e5d169a7fd022c6d08bfb34f273273589",
    "clam": {
     "wynik": "czysty"
    },
@@ -35373,13 +35348,22 @@
   "u:f8c1c702ffc1": {
    "gra": "Harry Potter i Czara Ognia [Sony PSP]",
    "autor": "kokos324",
-   "wersja": "—",
+   "wersja": "v1.0",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5069",
-   "sprawdzono": "2026-12-20T02:40:05.292Z",
+   "sprawdzono": "2026-12-21T03:18:44.512Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
-   "werdykt": "✗"
+   "plik": "[PSP] Harry Potter i Czara Ognia (PL by kokos324) (v1.0).zip",
+   "rozmiar": 79183386,
+   "sha256": "fbee22558788aa74099a964db7afdefb7901a326b843fd8bc11c2d2d17f27d07",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "vet:naruto-ultimate-ninja-storm": {
    "gra": "NARUTO: Ultimate Ninja STORM",
@@ -35405,6 +35389,223 @@
    "czujnik": {
     "znalezione": [],
     "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:0733b0197118": {
+   "gra": "Indiana Jones and the Infernal Machine [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.4.7",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/indiana-jones-and-the-infernal-machine/Indiana_Jones_PL_1.4.7_GOG.rar",
+   "sprawdzono": "2026-12-21T03:16:39.043Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Indiana_Jones_PL_1.4.7_GOG.rar",
+   "rozmiar": 6817294,
+   "sha256": "5e9149b8cb06b5cc6d74467e3a785a2b8880600049252a0b82b139c206f30240",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:61ee42a1c2b1": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.03",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.03_PL.rar",
+   "sprawdzono": "2026-12-21T03:17:48.100Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_DRE_2.03_PL.rar",
+   "rozmiar": 208743646,
+   "sha256": "282fb72207293e864b790d58cf24b033d33f46a9bb6c46689bfaf6768b98b735",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (30) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:790a2cda02b1": {
+   "gra": "Thief Gold [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG, napisy dialogowe)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-gold/Thief_Gold_Napisy_PL_1.01_GOG.rar",
+   "sprawdzono": "2026-12-21T03:17:55.741Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Gold_Napisy_PL_1.01_GOG.rar",
+   "rozmiar": 9257045,
+   "sha256": "198eb4c27a1cc23cb37bb1e4c5e9a3afa5e33f9616abf1f120e3614eb5aaac85",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:956252e6be5c": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.34",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_DRE_1.34_PL_Na100procent.zip",
+   "sprawdzono": "2026-12-21T03:18:22.147Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA2_DRE_1.34_PL_Na100procent.zip",
+   "rozmiar": 490411620,
+   "sha256": "16395ac0db9a1810f1c50bb6d1c26d981139827d478c7d08219ef6cf290bf521",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:e944f08b4bb4": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.0",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-the-dark-project-remastered/Thief_Remastered_PL_Na100_1.0.rar",
+   "sprawdzono": "2026-12-21T03:18:34.945Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Remastered_PL_Na100_1.0.rar",
+   "rozmiar": 167906901,
+   "sha256": "ee0c61c7f1f78fd563efa58e8bafebae44f4efb6debd1025c4300f54c7073d97",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:6a934948ad69": {
+   "gra": "Need for Speed — Klasyczna trylogia [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.03",
+   "url": "https://megawrzuta.pl/bwbqiyih",
+   "sprawdzono": "2026-12-21T03:18:39.892Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://megawrzuta.pl/bwbqiyih",
+    "linki": [
+     "https://megawrzuta.pl/",
+     "https://megawrzuta.pl/uploads/pwa/manifest.json",
+     "https://megawrzuta.pl/bwbqiyih/",
+     "https://megawrzuta.pl/bwbqiyih",
+     "https://megawrzuta.pl/en/bwbqiyih",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.svg",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.ico",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon_ios_180x180.png"
+    ],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
+  },
+  "u:3a47c4cbcd9a": {
+   "gra": "The Bridge Curse: Road to Salvation [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/the-bridge-curse-road-to-salvation",
+   "sprawdzono": "2026-12-21T03:18:53.405Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-The-Bridge-Curse-PL-v1.0.zip",
+   "rozmiar": 1144782,
+   "sha256": "c609432cad85c8c4f50038aa56ae16c7c4b575f00d314a4ab833ea473fa5955c",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:ba3b7e62d42e": {
+   "gra": "IfSunSets [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/ifsunsets",
+   "sprawdzono": "2026-12-21T03:19:02.199Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-IfSunSets-PL-v1.0.zip",
+   "rozmiar": 1174649,
+   "sha256": "0230d287bc0503e5c6c3f2dd5bcc9e1811badadfb626954dd32cc0c74f81b3f5",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:f9175bbf1edd": {
+   "gra": "Islands of Insight [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/islands-of-insight",
+   "sprawdzono": "2026-12-21T03:19:10.387Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Islands-of-Insight-PL-v1.0.zip",
+   "rozmiar": 5677479,
+   "sha256": "8d9e0bb0d6f6f5656cab996fe2f586575b72fc8e74f85e764d266bd6a061592e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:f8a8452f19a6": {
+   "gra": "Homeworld Remastered Collection [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/homeworld-remastered-collection",
+   "sprawdzono": "2026-12-21T03:19:23.184Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Homeworld-Remastered-PL-v1.0.zip",
+   "rozmiar": 282707,
+   "sha256": "ed12c660c74141298f9e0234e94953bbd3413f258426632a3feda5f396ae2771",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   }
