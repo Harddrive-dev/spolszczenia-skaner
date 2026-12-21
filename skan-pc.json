@@ -17489,24 +17489,21 @@
   "vet:overlord-raising-hell": {
    "gra": "Overlord: Raising Hell",
    "autor": "Misstgun",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/32YilJrY#1jnJdVFmbNcHIKAGaALNgA",
-   "sprawdzono": "2026-12-17T00:39:16.815Z",
+   "sprawdzono": "2026-12-21T20:18:42.668Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "Overlord_Raising_Hell_Spolszczenie_V1.1_MisstGun.zip",
-   "rozmiar": 298996,
-   "sha256": "9a0fb2ddd4517769bddc1a60a8e3ecf3d7d431634e137409d0b6bf59a812e5d8",
+   "plik": "Overlord_Raising_Hell_Spolszczenie_V1.2_MisstGun.zip",
+   "rozmiar": 6073889,
+   "sha256": "dbffe5a67ba7e0211b1723a4d9989e8565b11eea1a75edc72918d122136a10a7",
    "werdykt": "🟢"
   },
   "vet:oxygen-not-included": {
