@@ -31255,6 +31255,28 @@
    "rozmiar": 146451711,
    "sha256": "e789c500e2024a2a2fe2cbc0c93859c261621a182f61b577b19c0b907859dd70",
    "werdykt": "🟢"
+  },
+  "u:db18bc8d00dc": {
+   "gra": "Kult: Heretic Kingdoms [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG 1.5)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/kult-heretic-kingdoms/Kult_PL_1.01_GOG-2.zip",
+   "sprawdzono": "2026-12-21T22:16:43.049Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Kult_PL_1.01_GOG-2.zip",
+   "rozmiar": 2687697,
+   "sha256": "b5c1033f3ccd4799caadbb153f928a309732d27233b016224a85c22ae7c6a6e6",
+   "werdykt": "🟢"
   }
  }
 }
