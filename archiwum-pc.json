@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-21T10:38:56.145Z",
+ "zrobiono": "2026-12-21T16:27:00.953Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12420,6 +12420,17 @@
       {
        "nazwa": "Spolszczenie_LostArk_PL_V1.8_Vetix.zip",
        "rozmiar": 9660178
+      }
+     ]
+    },
+    {
+     "wersja": "1.9",
+     "data": "2026-12-21",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie_LostArk_PL_V1.9_Vetix.zip",
+       "rozmiar": 9677348
       }
      ]
     }
