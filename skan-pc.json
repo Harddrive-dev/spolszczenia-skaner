@@ -18407,15 +18407,12 @@
   "vet:the-thing-that-happened": {
    "gra": "The Thing That Happened",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/jzJVCa7S#Kw3Vg7owhV7CCM13vPacxA",
-   "sprawdzono": "2026-12-17T01:02:55.841Z",
+   "sprawdzono": "2026-12-21T17:58:42.674Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -18424,19 +18421,19 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "2 plików (TheThingThatHappened_V1.1_Vetix_do_podmiany.zip, TheThingThatHappened_V1.1_Vetix_instalator.zip)",
-   "rozmiar": 2133288,
+   "plik": "2 plików (TheThingThatHappened_V1.2_Vetix_instalator.zip, TheThingThatHappened_V1.2_Vetix_do_podmiany.zip)",
+   "rozmiar": 2232634,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "TheThingThatHappened_V1.1_Vetix_do_podmiany.zip",
-     "rozmiar": 1064721,
-     "sha256": "13d0ec79f80842ca635c3cefd51cda12eeafa0546b8950e7161927db8d311c6d"
+     "nazwa": "TheThingThatHappened_V1.2_Vetix_instalator.zip",
+     "rozmiar": 1118261,
+     "sha256": "cc9f46a0054a5866707388ff08936fcbf4918b8211b377e4aa38f310a68d4222"
     },
     {
-     "nazwa": "TheThingThatHappened_V1.1_Vetix_instalator.zip",
-     "rozmiar": 1068567,
-     "sha256": "16799be7b541fc6cd8e82173c38c083407c900ad5bfdb6d5461f04ef725f6dd5"
+     "nazwa": "TheThingThatHappened_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 1114373,
+     "sha256": "96b9a5b8a4925a2d011685154cc3ec5bc5c7f4d8e4576486c6ac9227342e79b0"
     }
    ],
    "werdykt": "🟢"
