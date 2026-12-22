@@ -31289,6 +31289,26 @@
    "rozmiar": 12858269,
    "sha256": "b4704f8a619c27d40c77e801abf36bdc4c77742b6554dad8bf67975de84b984e",
    "werdykt": "🟢"
+  },
+  "u:e14ebde3f062": {
+   "gra": "Crusader Kings II [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/crusader-kings-ii",
+   "sprawdzono": "2026-12-22T22:30:52.224Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-Crusader-Kings-II-PL-v1.0.zip",
+   "rozmiar": 13963300,
+   "sha256": "8fd2921035faedcbe3a35e7aa45e5559879daefd5a8ef2a6f25ee7549e72e2eb",
+   "werdykt": "🟢"
   }
  }
 }
