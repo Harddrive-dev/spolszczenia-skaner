@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-21T22:36:45.056Z",
+ "zrobiono": "2026-12-22T00:14:08.411Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18660,6 +18660,17 @@
       {
        "nazwa": "DERELIKT_PL_0.85.zip",
        "rozmiar": 185200889
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-21 23:53:43",
+     "data": "2026-12-22",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DERELIKT_PL_0.86.zip",
+       "rozmiar": 246963482
       }
      ]
     }
