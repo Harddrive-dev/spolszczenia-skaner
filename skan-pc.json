@@ -19844,15 +19844,12 @@
   "bz:professor_layton_and_the_curious_village": {
    "gra": "Professor Layton and the Curious Village",
    "autor": "kofii12345",
-   "wersja": "2026-10-27 20:25:55",
+   "wersja": "2026-12-22 09:40:41",
    "url": "https://www.mediafire.com/folder/yx326nwdepbec/Professor+Layton+and+the+Curious+Village",
-   "sprawdzono": "2026-12-17T01:42:18.383Z",
+   "sprawdzono": "2026-12-22T09:48:48.235Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -19862,9 +19859,9 @@
      "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
-   "plik": "v8.zip",
-   "rozmiar": 1940711,
-   "sha256": "a7c9b52eab3337e2d5ace17ac9d631c9066a3a559f3f729c8452dc2bdc6fd73d",
+   "plik": "v9.zip",
+   "rozmiar": 1994132,
+   "sha256": "f44350892449e6b01fed6b1f40a3dac128b3e309c2e370cae83d7f1ba4f2e987",
    "werdykt": "🟢"
   },
   "bz:beast_of_reincarnation": {
