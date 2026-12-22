@@ -31349,6 +31349,26 @@
    "rozmiar": 101983225,
    "sha256": "c269dd20e3b517f8ed0826f14bb3166c13ab2c6ad48855c4b2aef32decb5e079",
    "werdykt": "🟢"
+  },
+  "u:0870f4b1b6b1": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Epic Games Store)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_Epic_Instalator-2.zip",
+   "sprawdzono": "2026-12-22T23:27:29.980Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.01_Epic_Instalator-2.zip",
+   "rozmiar": 101976577,
+   "sha256": "910fb64a37d65e8338c8869ae0870d089539f9f11ba34b5d15eb315cf7eca584",
+   "werdykt": "🟢"
   }
  }
 }
