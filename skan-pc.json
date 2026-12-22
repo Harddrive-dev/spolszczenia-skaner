@@ -25991,15 +25991,12 @@
   "bz:derelikt": {
    "gra": "DERELIKT",
    "autor": ".niux",
-   "wersja": "2026-12-08 17:57:16",
-   "url": "https://mega.nz/file/JoVF0BIJ#-aGH0DfCv1YF-cNzjk45jo9mHzJRlF6R5zWdj22ebkQ",
-   "sprawdzono": "2026-12-17T04:47:40.141Z",
+   "wersja": "2026-12-21 23:53:43",
+   "url": "https://mega.nz/file/95sWBQaI#8pQi-Zs2qrG50Sd_Jd9s3JNK4aM71NILXE3ZxgiyY5A",
+   "sprawdzono": "2026-12-22T00:12:39.099Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -26009,9 +26006,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "DERELIKT_PL_0.85.zip",
-   "rozmiar": 185200889,
-   "sha256": "340fb49845ef80d4aa68ea80d9cbff44d7bfbcb691ce19fd1e888daffd28d074",
+   "plik": "DERELIKT_PL_0.86.zip",
+   "rozmiar": 246963482,
+   "sha256": "2a95beef05520ddfeb86fc65d2ec93dab0ea7729ee45b37990d9d49a68784752",
    "werdykt": "🟢"
   },
   "bz:bloomtown_a_different_story": {
