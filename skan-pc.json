@@ -19893,15 +19893,12 @@
   "bz:jeanne_d_arc": {
    "gra": "Jeanne d'Arc",
    "autor": "kofii12345",
-   "wersja": "2026-10-27 20:08:28",
+   "wersja": "2026-12-22 13:02:13",
    "url": "https://www.mediafire.com/folder/cy8r4hf6k6jno/Jeanne+d'Arc",
-   "sprawdzono": "2026-12-17T01:43:39.397Z",
+   "sprawdzono": "2026-12-22T13:36:49.675Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -19912,8 +19909,8 @@
     ]
    },
    "plik": "Spolszczenie-Jeanne-dArc.zip",
-   "rozmiar": 3794342,
-   "sha256": "2bb514f103dceae3f75f512cc0e7f19d6a87a17aa2f44d2679f2fbda7a7b9fe6",
+   "rozmiar": 6929014,
+   "sha256": "d10501b3e9d06309e98ef8b112d1ce216baa853fa2698221f1d9a4484a61786d",
    "werdykt": "🟢"
   },
   "bz:fall_of_porcupine": {
