@@ -2414,24 +2414,24 @@
   "vet:nioh-3": {
    "gra": "Nioh 3",
    "autor": "Vetix",
-   "wersja": "1.5",
+   "wersja": "1.6",
    "url": "https://mega.nz/folder/qqRlzIBB#lDeZuOMWmetdVbYe1lpWIQ",
-   "sprawdzono": "2026-12-18T02:39:44.908Z",
+   "sprawdzono": "2026-12-22T19:58:14.101Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Nioh3_V1.5_Vetix_do_podmiany.zip, Nioh3_V1.5_Vetix_instalator.zip)",
-   "rozmiar": 272950648,
+   "plik": "2 plików (Nioh3_V1.6_Vetix_do_podmiany.zip, Nioh3_V1.6_Vetix_instalator.zip)",
+   "rozmiar": 273010488,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Nioh3_V1.5_Vetix_do_podmiany.zip",
-     "rozmiar": 254167559,
-     "sha256": "a36f283818dc5a62ac873ea37986cc703a382586ecae10fc4569998fe4585249"
+     "nazwa": "Nioh3_V1.6_Vetix_do_podmiany.zip",
+     "rozmiar": 254197481,
+     "sha256": "d1dacde2617d6a944d12435d483f60c134431c78c42f9b031af9668818200b58"
     },
     {
-     "nazwa": "Nioh3_V1.5_Vetix_instalator.zip",
-     "rozmiar": 18783089,
-     "sha256": "c288e24eeb5796974d1dfa0e4324148fb1146ce4b853033a48c446c09a1ede03"
+     "nazwa": "Nioh3_V1.6_Vetix_instalator.zip",
+     "rozmiar": 18813007,
+     "sha256": "6706611c6044d9f4947a45a5308735291ab3b3d4a5013dd1ff6aed39db91684d"
     }
    ],
    "clam": {
@@ -5777,19 +5777,19 @@
   "bz:derelikt": {
    "gra": "DERELIKT",
    "autor": ".niux",
-   "wersja": "2026-12-08 17:57:16",
-   "url": "https://mega.nz/file/JoVF0BIJ#-aGH0DfCv1YF-cNzjk45jo9mHzJRlF6R5zWdj22ebkQ",
-   "sprawdzono": "2026-12-09T00:12:39.524Z",
+   "wersja": "2026-12-21 23:53:43",
+   "url": "https://mega.nz/file/95sWBQaI#8pQi-Zs2qrG50Sd_Jd9s3JNK4aM71NILXE3ZxgiyY5A",
+   "sprawdzono": "2026-12-22T19:59:05.602Z",
    "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "DERELIKT_PL_0.85.zip",
-   "rozmiar": 185200889,
-   "sha256": "340fb49845ef80d4aa68ea80d9cbff44d7bfbcb691ce19fd1e888daffd28d074",
+   "plik": "DERELIKT_PL_0.86.zip",
+   "rozmiar": 246963482,
+   "sha256": "2a95beef05520ddfeb86fc65d2ec93dab0ea7729ee45b37990d9d49a68784752",
    "pliki": [
     {
-     "nazwa": "DERELIKT_PL_0.85.zip",
-     "rozmiar": 185200889,
-     "sha256": "340fb49845ef80d4aa68ea80d9cbff44d7bfbcb691ce19fd1e888daffd28d074"
+     "nazwa": "DERELIKT_PL_0.86.zip",
+     "rozmiar": 246963482,
+     "sha256": "2a95beef05520ddfeb86fc65d2ec93dab0ea7729ee45b37990d9d49a68784752"
     }
    ],
    "clam": {
@@ -6609,19 +6609,19 @@
   "bz:professor_layton_and_the_curious_village": {
    "gra": "Professor Layton and the Curious Village",
    "autor": "kofii12345",
-   "wersja": "2026-10-27 20:25:55",
+   "wersja": "2026-12-22 11:38:26",
    "url": "https://www.mediafire.com/folder/yx326nwdepbec/Professor+Layton+and+the+Curious+Village",
-   "sprawdzono": "2026-11-30T15:13:03.505Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-22T19:58:58.050Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v8.zip",
-   "rozmiar": 1940711,
-   "sha256": "a7c9b52eab3337e2d5ace17ac9d631c9066a3a559f3f729c8452dc2bdc6fd73d",
+   "plik": "v10.zip",
+   "rozmiar": 1993526,
+   "sha256": "ade524b880320ca72dbab6794e61c06e93ca0073736592e44c9d9b5e7ecc46b7",
    "pliki": [
     {
-     "nazwa": "v8.zip",
-     "rozmiar": 1940711,
-     "sha256": "a7c9b52eab3337e2d5ace17ac9d631c9066a3a559f3f729c8452dc2bdc6fd73d"
+     "nazwa": "v10.zip",
+     "rozmiar": 1993526,
+     "sha256": "ade524b880320ca72dbab6794e61c06e93ca0073736592e44c9d9b5e7ecc46b7"
     }
    ],
    "clam": {
@@ -6669,19 +6669,19 @@
   "bz:jeanne_d_arc": {
    "gra": "Jeanne d'Arc",
    "autor": "kofii12345",
-   "wersja": "2026-10-27 20:08:28",
+   "wersja": "2026-12-22 13:02:13",
    "url": "https://www.mediafire.com/folder/cy8r4hf6k6jno/Jeanne+d'Arc",
-   "sprawdzono": "2026-11-30T15:13:15.042Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-22T19:58:48.042Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "Spolszczenie-Jeanne-dArc.zip",
-   "rozmiar": 3794342,
-   "sha256": "2bb514f103dceae3f75f512cc0e7f19d6a87a17aa2f44d2679f2fbda7a7b9fe6",
+   "rozmiar": 6929014,
+   "sha256": "d10501b3e9d06309e98ef8b112d1ce216baa853fa2698221f1d9a4484a61786d",
    "pliki": [
     {
      "nazwa": "Spolszczenie-Jeanne-dArc.zip",
-     "rozmiar": 3794342,
-     "sha256": "2bb514f103dceae3f75f512cc0e7f19d6a87a17aa2f44d2679f2fbda7a7b9fe6"
+     "rozmiar": 6929014,
+     "sha256": "d10501b3e9d06309e98ef8b112d1ce216baa853fa2698221f1d9a4484a61786d"
     }
    ],
    "clam": {
@@ -35716,6 +35716,84 @@
    "plik": "Spolszczenie-Yakuza-6-PL-v1.0.zip",
    "rozmiar": 44558078,
    "sha256": "aa35aa8913d9d6297795fdfc82c6bb941be4335adfc3dd0cced31af58fa685db",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:metro_awakening": {
+   "gra": "Metro Awakening",
+   "autor": "kofii12345",
+   "wersja": "2026-12-22 14:02:43",
+   "url": "https://mega.nz/folder/DANiGYyR#oDEo2lFGuAiTcM85sJDOgQ",
+   "sprawdzono": "2026-12-22T19:58:36.227Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (pc.zip, pct.zip)",
+   "rozmiar": 228422138,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc.zip",
+     "rozmiar": 114176378,
+     "sha256": "f56fc873ee4410e47d68ac013289f2e12653586f67e0c53cccdee769e4554e30"
+    },
+    {
+     "nazwa": "pct.zip",
+     "rozmiar": 114245760,
+     "sha256": "6b56ffb81d91a040884d53fff481f65453653bfb80c6e3960a6986e45b8346ed"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "archiwum na hasło – zawartości nie dało się sprawdzić"
+    ],
+    "haslo": true
+   },
+   "werdykt": "✗",
+   "blad": "archiwum na hasło – nie da się zajrzeć do środka"
+  },
+  "u:4c9a3cc186cc": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/realrtcw/RealRTCW_PL_1.01_Instalator_Steam.zip",
+   "sprawdzono": "2026-12-22T19:59:21.560Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "RealRTCW_PL_1.01_Instalator_Steam.zip",
+   "rozmiar": 146451711,
+   "sha256": "e789c500e2024a2a2fe2cbc0c93859c261621a182f61b577b19c0b907859dd70",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:db18bc8d00dc": {
+   "gra": "Kult: Heretic Kingdoms [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG 1.5)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/kult-heretic-kingdoms/Kult_PL_1.01_GOG-2.zip",
+   "sprawdzono": "2026-12-22T19:59:28.132Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Kult_PL_1.01_GOG-2.zip",
+   "rozmiar": 2687697,
+   "sha256": "b5c1033f3ccd4799caadbb153f928a309732d27233b016224a85c22ae7c6a6e6",
    "clam": {
     "wynik": "czysty"
    },
