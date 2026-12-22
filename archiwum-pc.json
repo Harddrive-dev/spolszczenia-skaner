@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-22T13:37:12.215Z",
+ "zrobiono": "2026-12-22T15:13:07.305Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22463,6 +22463,27 @@
       {
        "nazwa": "Kult_PL_1.01_GOG-2.zip",
        "rozmiar": 2687697
+      }
+     ]
+    }
+   ]
+  },
+  "bz:metro_awakening": {
+   "gra": "Metro Awakening",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-22 14:02:43",
+     "data": "2026-12-22",
+     "werdykt": "✗",
+     "pliki": [
+      {
+       "nazwa": "pc.zip",
+       "rozmiar": 114176378
+      },
+      {
+       "nazwa": "pct.zip",
+       "rozmiar": 114245760
       }
      ]
     }
