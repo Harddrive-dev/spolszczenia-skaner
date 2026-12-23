@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T10:06:29.506Z",
+ "zrobiono": "2026-12-23T10:12:29.397Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22725,6 +22725,23 @@
       {
        "nazwa": "Citadel Polskie Tlumaczenie 1 1 2026-11-08T12-44Z DUz199Tpi.zip",
        "rozmiar": 724303
+      }
+     ]
+    }
+   ]
+  },
+  "u:df611cedf06a": {
+   "gra": "Detention [PC]",
+   "autor": "Kasuune_Studio",
+   "wersje": [
+    {
+     "wersja": "1.1.4",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Detention PL KasuuneStudio V1.1.4 3 1.1.4 2026-08-30T15-13Z 8MufNI1lA.zip",
+       "rozmiar": 59623025
       }
      ]
     }
