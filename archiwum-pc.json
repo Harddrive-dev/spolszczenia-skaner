@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T00:35:05.951Z",
+ "zrobiono": "2026-12-23T00:35:34.704Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22586,6 +22586,23 @@
       {
        "nazwa": "RealRTCW_1.01_PL_Steam.zip",
        "rozmiar": 144631704
+      }
+     ]
+    }
+   ]
+  },
+  "u:de0c21955f3e": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "2.05",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA1_DRE_2.05_PL.zip",
+       "rozmiar": 222821192
       }
      ]
     }
