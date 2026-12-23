@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T20:05:43.073Z",
+ "zrobiono": "2026-12-23T21:19:46.280Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -13645,6 +13645,17 @@
       {
        "nazwa": "OverTheHill_Spolszczenie_V1.1_Misstgun&Lisa_&,Magic4.zip",
        "rozmiar": 123837323
+      }
+     ]
+    },
+    {
+     "wersja": "1.2",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "OverTheHill_Spolszczenie_V1.2_Misstgun&Lisa_&,Magic4.zip",
+       "rozmiar": 11510454
       }
      ]
     }
