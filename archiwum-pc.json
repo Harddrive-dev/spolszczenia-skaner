@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T08:17:08.533Z",
+ "zrobiono": "2026-12-23T08:19:01.513Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22637,6 +22637,23 @@
       {
        "nazwa": "RealRTCW_PL_1.02_Steam.zip",
        "rozmiar": 159137042
+      }
+     ]
+    }
+   ]
+  },
+  "bz:abyssal_lapidary": {
+   "gra": "Abyssal Lapidary",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-23 07:01:53",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-AbyssalLapidary.zip",
+       "rozmiar": 59133323
       }
      ]
     }
