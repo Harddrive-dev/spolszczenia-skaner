@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T16:04:10.472Z",
+ "zrobiono": "2026-12-23T16:05:04.696Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22836,6 +22836,23 @@
       {
        "nazwa": "SPOLSZCZENIE_P.pak",
        "rozmiar": 2423157
+      }
+     ]
+    }
+   ]
+  },
+  "bz:axiom_verge_2": {
+   "gra": "Axiom Verge 2",
+   "autor": "bearded1305",
+   "wersje": [
+    {
+     "wersja": "2026-12-23 13:40:57",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "AxiomVerge2_PL_1.0.0.zip",
+       "rozmiar": 2273493
       }
      ]
     }
