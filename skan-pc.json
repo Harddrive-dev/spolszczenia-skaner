@@ -31575,6 +31575,29 @@
    "rozmiar": 2423157,
    "sha256": "14922c4e10b45935a91c5f1a15e50b9acecd456bd2ff4ebb4568670b913c54fe",
    "werdykt": "🟢"
+  },
+  "bz:axiom_verge_2": {
+   "gra": "Axiom Verge 2",
+   "autor": "bearded1305",
+   "wersja": "2026-12-23 13:40:57",
+   "url": "https://mega.nz/file/dJ51CQIQ#hgUwTsUXZoNui5dz-zDWz1gLHZtTRugsgoM-_s-e8FE",
+   "sprawdzono": "2026-12-23T16:04:21.655Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "AxiomVerge2_PL_1.0.0.zip",
+   "rozmiar": 2273493,
+   "sha256": "c94538279f6e0754e04e193e2b06453543c5710e9b8d6b318893c50563f6d710",
+   "werdykt": "🟢"
   }
  }
 }
