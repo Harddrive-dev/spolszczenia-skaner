@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T16:03:07.970Z",
+ "zrobiono": "2026-12-23T16:03:30.467Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18167,6 +18167,25 @@
       {
        "nazwa": "Episode 3\\patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
        "rozmiar": 198814
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-23 14:45:13",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
+       "rozmiar": 194461
+      },
+      {
+       "nazwa": "1-patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
+       "rozmiar": 164241
+      },
+      {
+       "nazwa": "2-patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
+       "rozmiar": 196738
       }
      ]
     }
