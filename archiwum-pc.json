@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T10:04:36.805Z",
+ "zrobiono": "2026-12-23T10:06:29.506Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22708,6 +22708,23 @@
       {
        "nazwa": "Spolszczenie-21-1-0-0-1664826325.rar",
        "rozmiar": 9583233
+      }
+     ]
+    }
+   ]
+  },
+  "u:2bff85a03139": {
+   "gra": "Citadel: Forged with Fire [PC]",
+   "autor": "MASIMOSA",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Citadel Polskie Tlumaczenie 1 1 2026-11-08T12-44Z DUz199Tpi.zip",
+       "rozmiar": 724303
       }
      ]
     }
