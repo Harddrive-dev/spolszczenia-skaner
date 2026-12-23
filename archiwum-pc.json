@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T16:05:21.336Z",
+ "zrobiono": "2026-12-23T20:05:43.073Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22010,6 +22010,17 @@
       {
        "nazwa": "ClearedHot_V1.2_Misstgun.zip",
        "rozmiar": 7964607
+      }
+     ]
+    },
+    {
+     "wersja": "1.3",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "ClearedHot_V1.3_Misstgun.zip",
+       "rozmiar": 20281311
       }
      ]
     }
