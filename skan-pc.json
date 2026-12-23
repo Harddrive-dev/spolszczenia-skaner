@@ -25238,39 +25238,36 @@
   "bz:vader_immortal": {
    "gra": "Vader Immortal",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:40",
-   "url": "https://mega.nz/folder/6UtwDQYB#0jwf5jFK_XdKLx2hJ5ItPQ",
-   "sprawdzono": "2026-12-17T04:29:28.485Z",
+   "wersja": "2026-12-23 14:45:13",
+   "url": "https://www.mediafire.com/folder/vyz5hhhy9yf26/Vader+Immortal",
+   "sprawdzono": "2026-12-23T16:03:20.483Z",
    "skaner": "pc-1",
-   "zrodlo": "Mega (folder)",
+   "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "3 plików (Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
-   "rozmiar": 559749,
+   "plik": "3 plików (patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
+   "rozmiar": 555440,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
-     "rozmiar": 196161,
-     "sha256": "7daaeda6889777e8cf464bc4ecc17d98fadafc048b5bee3d85a9263c5af662c5"
+     "nazwa": "patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
+     "rozmiar": 194461,
+     "sha256": "44eec66cc66be9317551e0e57ba3d3980b9d847169639d67165c95ebf345a832"
     },
     {
-     "nazwa": "Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
-     "rozmiar": 164774,
-     "sha256": "85e7147ed098f29e51fceedf3869be056605f621c676763486b3555506abf4f3"
+     "nazwa": "patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
+     "rozmiar": 164241,
+     "sha256": "3e046a9fe9b46a34eca5b96e63feacb5c2b585d300067530c1e3493827372776"
     },
     {
-     "nazwa": "Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
-     "rozmiar": 198814,
-     "sha256": "db3438ff5edd5a887c05c4cc12f7c19bdf4f907920e0de53146dc5f91679f41c"
+     "nazwa": "patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
+     "rozmiar": 196738,
+     "sha256": "b0172b04581893d348555048f0ce5509686613df51cc0ecae66b21612d4215e4"
     }
    ],
    "werdykt": "🟢"
