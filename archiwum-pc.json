@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T16:03:30.467Z",
+ "zrobiono": "2026-12-23T16:03:54.537Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -19448,6 +19448,25 @@
       {
        "nazwa": "v3.rar",
        "rozmiar": 845915
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-23 14:12:41",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-instrukjca.txt",
+       "rozmiar": 90
+      },
+      {
+       "nazwa": "1-overflow1.40035500.com.SDI.TWD.obb",
+       "rozmiar": 1861849
+      },
+      {
+       "nazwa": "2-pakchunk0-WindowsNoEditor_P.pak",
+       "rozmiar": 1861661
       }
      ]
     }
