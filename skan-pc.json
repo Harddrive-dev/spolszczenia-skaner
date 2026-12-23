@@ -26932,24 +26932,38 @@
   "bz:the_walking_dead_saints_sinners": {
    "gra": "The Walking Dead Saints & Sinners",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:39",
-   "url": "https://mega.nz/file/7RsE0DhY#sCFe6FMWUNef4rIszrMXVxc1qfDAAGR0ZWTDPZKb4aI",
-   "sprawdzono": "2026-12-17T05:10:04.813Z",
+   "wersja": "2026-12-23 14:12:41",
+   "url": "https://www.mediafire.com/folder/devp1tladhlxh/The+Walking+Dead+Saints+Sinners",
+   "sprawdzono": "2026-12-23T16:03:41.797Z",
    "skaner": "pc-1",
-   "zrodlo": "Mega",
+   "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "v3.rar",
-   "rozmiar": 845915,
-   "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909",
+   "plik": "3 plików (instrukjca.txt, overflow1.40035500.com.SDI.TWD.obb, pakchunk0-WindowsNoEditor_P.pak)",
+   "rozmiar": 3723600,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "instrukjca.txt",
+     "rozmiar": 90,
+     "sha256": "5d3d4176d07505d71df3edceb83398426605b01644fa1a0c8c5215e9ba881c92"
+    },
+    {
+     "nazwa": "overflow1.40035500.com.SDI.TWD.obb",
+     "rozmiar": 1861849,
+     "sha256": "2993253052a301b268f4f555e2fa83a6fde535f679cb36e7869c791f5e08c09c"
+    },
+    {
+     "nazwa": "pakchunk0-WindowsNoEditor_P.pak",
+     "rozmiar": 1861661,
+     "sha256": "8eedcf9df1a6af601a0613fae0eebf64b34e6e0fd3fb3b26c44120513c47575b"
+    }
+   ],
    "werdykt": "🟢"
   },
   "bz:the_walking_dead_saints_sinners_chapter_2_retribution": {
