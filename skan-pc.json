@@ -31504,6 +31504,26 @@
    "rozmiar": 724303,
    "sha256": "7507e36be94a5d9b0d317ceb772463f7b61e66edbec30dea1fbc9a91a7877493",
    "werdykt": "🟢"
+  },
+  "u:df611cedf06a": {
+   "gra": "Detention [PC]",
+   "autor": "Kasuune_Studio",
+   "wersja": "1.1.4",
+   "url": "https://www.nexusmods.com/detention/mods/3",
+   "sprawdzono": "2026-12-23T10:10:27.909Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Detention PL KasuuneStudio V1.1.4 3 1.1.4 2026-08-30T15-13Z 8MufNI1lA.zip",
+   "rozmiar": 59623025,
+   "sha256": "77fa7fa839ebe1ecd008335378771f54d539fbf3b3fb6d4af341516b542a4d65",
+   "werdykt": "🟢"
   }
  }
 }
