@@ -31484,6 +31484,26 @@
    "rozmiar": 9583233,
    "sha256": "b389599f2db5893cebcd208f3d6ffa20fedf618a117f089d724ea9543f25ca68",
    "werdykt": "🟢"
+  },
+  "u:2bff85a03139": {
+   "gra": "Citadel: Forged with Fire [PC]",
+   "autor": "MASIMOSA",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/citadelforgedwithfire/mods/1",
+   "sprawdzono": "2026-12-23T10:06:27.657Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Citadel Polskie Tlumaczenie 1 1 2026-11-08T12-44Z DUz199Tpi.zip",
+   "rozmiar": 724303,
+   "sha256": "7507e36be94a5d9b0d317ceb772463f7b61e66edbec30dea1fbc9a91a7877493",
+   "werdykt": "🟢"
   }
  }
 }
