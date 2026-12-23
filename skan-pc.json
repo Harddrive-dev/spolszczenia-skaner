@@ -31464,6 +31464,26 @@
    "rozmiar": 59133323,
    "sha256": "965edb262b2821ff6c3dd92b64511b9549c51e04d823d480cb34fb95e94468e2",
    "werdykt": "🟢"
+  },
+  "u:250135825e95": {
+   "gra": "Cultist Simulator [PC]",
+   "autor": "balluk003",
+   "wersja": "1.0.0",
+   "url": "https://www.nexusmods.com/cultistsimulator/mods/21",
+   "sprawdzono": "2026-12-23T10:04:21.947Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-21-1-0-0-1664826325.rar",
+   "rozmiar": 9583233,
+   "sha256": "b389599f2db5893cebcd208f3d6ffa20fedf618a117f089d724ea9543f25ca68",
+   "werdykt": "🟢"
   }
  }
 }
