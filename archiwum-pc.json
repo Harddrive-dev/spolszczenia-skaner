@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T16:03:54.537Z",
+ "zrobiono": "2026-12-23T16:04:10.472Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18271,6 +18271,17 @@
       {
        "nazwa": "patch.439699.com.ilmxlab.tales.obb",
        "rozmiar": 1039636
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-23 14:04:51",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-patch.439699.com.ilmxlab.tales.obb",
+       "rozmiar": 1015038
       }
      ]
     }
