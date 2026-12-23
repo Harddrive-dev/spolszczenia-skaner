@@ -30476,24 +30476,21 @@
   "vet:cleared-hot": {
    "gra": "Cleared Hot",
    "autor": "Misstgun",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
-   "sprawdzono": "2026-12-20T14:25:31.399Z",
+   "sprawdzono": "2026-12-23T20:05:09.292Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "ClearedHot_V1.2_Misstgun.zip",
-   "rozmiar": 7964607,
-   "sha256": "0f29682c635dea09cbfaaef79177a661fab45da127a8d641a6c993583c5400e8",
+   "plik": "ClearedHot_V1.3_Misstgun.zip",
+   "rozmiar": 20281311,
+   "sha256": "5f81c8d47fb1857fcd3c2f1528d8a6fda95ab1a4e943c891558ba4e1560b181f",
    "werdykt": "🟢"
   },
   "bz:final_fantasy_iii_3d_remake": {
