@@ -25370,15 +25370,12 @@
   "bz:star_wars_tales_from_the_galaxy_s_edge": {
    "gra": "Star Wars: Tales from the Galaxy's Edge",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:38",
-   "url": "https://mega.nz/folder/PclhmDxJ#L-CkRm4JDdvXiSpEUGBltg",
-   "sprawdzono": "2026-12-17T04:29:44.389Z",
+   "wersja": "2026-12-23 14:04:51",
+   "url": "https://www.mediafire.com/folder/8jb0b3okaq8it/Star+Wars+Tales+from+the+Galaxy's+Edge",
+   "sprawdzono": "2026-12-23T16:04:05.324Z",
    "skaner": "pc-1",
-   "zrodlo": "Mega (folder)",
+   "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -25386,8 +25383,8 @@
     "opis": []
    },
    "plik": "patch.439699.com.ilmxlab.tales.obb",
-   "rozmiar": 1039636,
-   "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2",
+   "rozmiar": 1015038,
+   "sha256": "cfc7da9147d3ed0d91587fc0beb4f5fa1a0e10d721f92d59a9c186efcfd0f542",
    "werdykt": "🟢"
   },
   "bz:icarus": {
