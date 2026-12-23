@@ -10470,13 +10470,29 @@
   "bz:radiant_historia_perfect_chronology": {
    "gra": "Radiant Historia: Perfect Chronology",
    "autor": ".niux",
-   "wersja": "2026-08-12 09:13:17",
-   "url": "https://www.mediafire.com/file/l4l2p95a1z2kgcn/Radiant_Historia_PC_spolszczenie_PL_v1.0.zip/file",
-   "sprawdzono": "2026-12-03T03:22:52.203Z",
+   "wersja": "2026-12-23 01:25:29",
+   "url": "https://mega.nz/file/w19WDKRY#1Sv-E0vJxDyckJJ1R_ox9q5pXTvcDXafhfA7WcvP-jQ",
+   "sprawdzono": "2026-12-23T02:38:36.349Z",
    "skaner": 18,
-   "zrodlo": "MediaFire",
-   "blad": "HTTP 404",
-   "werdykt": "✗"
+   "zrodlo": "Mega",
+   "plik": "RadiantHistoria_PL_v1.3-test.zip",
+   "rozmiar": 16215957,
+   "sha256": "02a230504b0e7fe0c83614145694a35ec6917862cd84afda9a1a88f14b92d6fa",
+   "pliki": [
+    {
+     "nazwa": "RadiantHistoria_PL_v1.3-test.zip",
+     "rozmiar": 16215957,
+     "sha256": "02a230504b0e7fe0c83614145694a35ec6917862cd84afda9a1a88f14b92d6fa"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "bz:date_everything": {
    "gra": "Date Everything!",
@@ -35802,6 +35818,159 @@
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:silent_hill": {
+   "gra": "Silent Hill",
+   "autor": ".niux",
+   "wersja": "2026-12-22 21:04:42",
+   "url": "https://mega.nz/file/d1tzkAhK#adfBcnG0cEgrWA2XnA-6XEOlXxhS3OHDTiW0TDf0wow",
+   "sprawdzono": "2026-12-23T02:40:05.442Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "Silent Hill PL v0.94.zip",
+   "rozmiar": 12858269,
+   "sha256": "b4704f8a619c27d40c77e801abf36bdc4c77742b6554dad8bf67975de84b984e",
+   "pliki": [
+    {
+     "nazwa": "Silent Hill PL v0.94.zip",
+     "rozmiar": 12858269,
+     "sha256": "b4704f8a619c27d40c77e801abf36bdc4c77742b6554dad8bf67975de84b984e"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (10) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:167ff6d5648e": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/realrtcw/RealRTCW_1.01_PL_Steam.zip",
+   "sprawdzono": "2026-12-23T02:40:40.891Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "RealRTCW_1.01_PL_Steam.zip",
+   "rozmiar": 144631704,
+   "sha256": "b700b8b73e387061d9827ed2754ab6d839e31fdd9bc670c4d5c926576ab7f16a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:27be74803923": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_Steam_Instalator-2.zip",
+   "sprawdzono": "2026-12-23T02:40:50.577Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "SS2_PL_1.01_Steam_Instalator-2.zip",
+   "rozmiar": 101983740,
+   "sha256": "79aca025e227dda90b54cf8eaf085675a1d1c597eb4f6b4e6e5f0857564ac29a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:e54deea4e9c6": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_GOG_Instalator-2.zip",
+   "sprawdzono": "2026-12-23T02:40:58.786Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "SS2_PL_1.01_GOG_Instalator-2.zip",
+   "rozmiar": 101983225,
+   "sha256": "c269dd20e3b517f8ed0826f14bb3166c13ab2c6ad48855c4b2aef32decb5e079",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:0870f4b1b6b1": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Epic Games Store)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/system-shock-2-25th-anniversary-remaster/SS2_PL_1.01_Epic_Instalator-2.zip",
+   "sprawdzono": "2026-12-23T02:41:04.920Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "SS2_PL_1.01_Epic_Instalator-2.zip",
+   "rozmiar": 101976577,
+   "sha256": "910fb64a37d65e8338c8869ae0870d089539f9f11ba34b5d15eb315cf7eca584",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:de0c21955f3e": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.05",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_DRE_2.05_PL.zip",
+   "sprawdzono": "2026-12-23T02:41:11.098Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_DRE_2.05_PL.zip",
+   "rozmiar": 222821192,
+   "sha256": "28476e303fafe7d6db6c641539e1dab20b7059b15fc93886e13dc019eafcafb1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (24) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:e14ebde3f062": {
+   "gra": "Crusader Kings II [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/crusader-kings-ii",
+   "sprawdzono": "2026-12-23T02:41:26.856Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Crusader-Kings-II-PL-v1.0.zip",
+   "rozmiar": 13963300,
+   "sha256": "8fd2921035faedcbe3a35e7aa45e5559879daefd5a8ef2a6f25ee7549e72e2eb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
    },
    "werdykt": "🟢"
   }
