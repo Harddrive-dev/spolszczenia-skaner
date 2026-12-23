@@ -25571,24 +25571,21 @@
   "bz:marvel_s_deadpool_vr": {
    "gra": "Marvel's Deadpool VR",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:32",
+   "wersja": "2026-12-23 08:55:18",
    "url": "https://www.mediafire.com/folder/t89ixlorvdnb6/Deadpool+VR",
-   "sprawdzono": "2026-12-17T04:32:32.698Z",
+   "sprawdzono": "2026-12-23T09:12:43.192Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "v12.zip",
-   "rozmiar": 7748795,
-   "sha256": "c000502d1d2e9f0e584830b34e9179849e1495e1e6afebfb8653a84f89923d32",
+   "plik": "v13.zip",
+   "rozmiar": 7736841,
+   "sha256": "994e946912a997d664e60db3448d773d5aa4e833efdbd95d5b4022b634bfefd2",
    "werdykt": "🟢"
   },
   "bz:ghost_town": {
