@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T10:02:17.596Z",
+ "zrobiono": "2026-12-23T10:37:04.924Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:49548c196643": {
@@ -281,6 +281,14 @@
    "b": "HTTP 404",
    "t": "2026-12-13T10:08:57.064Z",
    "poz": "nie"
+  },
+  "u:5f4935283c61": {
+   "u": "https://tinyurl.com/WUWA-3-8-PL",
+   "gra": "WUTHERING WAVES [PC]",
+   "autor": "FeelTHEVoice",
+   "b": "strona: strona bez linku do pliku",
+   "t": "2026-12-23T10:37:04.903Z",
+   "poz": "pod"
   },
   "u:ccc76082a13b": {
    "u": "https://tinyurl.com/SILVER-PALACE-PL-PC",
