@@ -31411,6 +31411,26 @@
    "rozmiar": 222821192,
    "sha256": "28476e303fafe7d6db6c641539e1dab20b7059b15fc93886e13dc019eafcafb1",
    "werdykt": "🟢"
+  },
+  "bz:radiant_historia_perfect_chronology": {
+   "gra": "Radiant Historia: Perfect Chronology",
+   "autor": ".niux",
+   "wersja": "2026-12-23 01:25:29",
+   "url": "https://mega.nz/file/w19WDKRY#1Sv-E0vJxDyckJJ1R_ox9q5pXTvcDXafhfA7WcvP-jQ",
+   "sprawdzono": "2026-12-23T03:12:43.782Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RadiantHistoria_PL_v1.3-test.zip",
+   "rozmiar": 16215957,
+   "sha256": "02a230504b0e7fe0c83614145694a35ec6917862cd84afda9a1a88f14b92d6fa",
+   "werdykt": "🟢"
   }
  }
 }
