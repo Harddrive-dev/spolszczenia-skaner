@@ -24140,26 +24140,27 @@
   "bz:citizen_sleeper": {
    "gra": "Citizen Sleeper",
    "autor": ".niux",
-   "wersja": "2026-08-13 09:21:17",
-   "url": "https://www.mediafire.com/file/y6rl9rlie1alpjr/Spolszczenie-CitizenSleeper-PC.zip/file",
-   "sprawdzono": "2026-12-17T03:58:26.638Z",
+   "wersja": "2026-12-23 13:21:23",
+   "url": "https://mega.nz/file/UlsAWY4R#ZiEiEoP_y3aZtk9ov0YLdot6MrXdxrucLU8_dlvMLNg",
+   "sprawdzono": "2026-12-23T13:23:03.940Z",
    "skaner": "pc-1",
-   "zrodlo": "MediaFire",
+   "zrodlo": "Mega",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "ściąga pliki z: raw.githubusercontent.com, github.com",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-CitizenSleeper-PC.zip",
-   "rozmiar": 92794375,
-   "sha256": "9ce70bde9a0077af5ae5934dbb66afc7f7eeca0cde8b453d37ffae7b1837198f",
+   "plik": "Spolszczenie-CitizenSleeper-PC-SteamDeck.zip",
+   "rozmiar": 95788046,
+   "sha256": "6f7c217180452c52ab6e932d6631af9575c30a759ffdf38dac4995f05a8b70be",
    "werdykt": "🟢"
   },
   "bz:kill_the_shadow": {
