@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T10:02:17.581Z",
+ "zrobiono": "2026-12-23T10:04:36.805Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22691,6 +22691,23 @@
       {
        "nazwa": "0-AbyssalLapidary.zip",
        "rozmiar": 59133323
+      }
+     ]
+    }
+   ]
+  },
+  "u:250135825e95": {
+   "gra": "Cultist Simulator [PC]",
+   "autor": "balluk003",
+   "wersje": [
+    {
+     "wersja": "1.0.0",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-21-1-0-0-1664826325.rar",
+       "rozmiar": 9583233
       }
      ]
     }
