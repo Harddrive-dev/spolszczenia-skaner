@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-23T13:01:21.319Z",
+ "zrobiono": "2026-12-23T13:25:07.165Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -17383,6 +17383,17 @@
       {
        "nazwa": "Spolszczenie-CitizenSleeper-PC.zip",
        "rozmiar": 92794375
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-23 13:21:23",
+     "data": "2026-12-23",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-CitizenSleeper-PC-SteamDeck.zip",
+       "rozmiar": 95788046
       }
      ]
     }
