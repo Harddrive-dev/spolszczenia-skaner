@@ -31525,9 +31525,9 @@
   "u:3fe2ed7fb78a": {
    "gra": "Yakuza 5 Remastered [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/yakuza-5-remastered",
-   "sprawdzono": "2026-12-24T02:09:01.109Z",
+   "sprawdzono": "2026-12-24T08:07:17.042Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -31539,9 +31539,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-Yakuza-5-PL-v1.1.zip",
-   "rozmiar": 109884553,
-   "sha256": "2c18a3ff149e033962a079d578140af519429006d664ab299124b07b5959267e",
+   "plik": "Spolszczenie-Yakuza-5-PL-v1.2.zip",
+   "rozmiar": 110026773,
+   "sha256": "a046dd4119e1bc45e74f5f03c5116d96d849e5ad7734e2526a3833efaff8b9b1",
    "werdykt": "🟢"
   },
   "u:7e5baa8c160c": {
