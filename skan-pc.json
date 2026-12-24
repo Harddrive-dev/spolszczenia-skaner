@@ -31652,6 +31652,28 @@
    "rozmiar": 3605396,
    "sha256": "9abab192e80f4813636fbe450b780837b28f5aaf423f6f34829c12aff090caa6",
    "werdykt": "🟢"
+  },
+  "vet:final-fantasy-xiv-online": {
+   "gra": "FINAL FANTASY XIV Online",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/HuB20L7T#QwvNRe2_dZrWQU4Ha4f5jw",
+   "sprawdzono": "2026-12-24T19:23:09.576Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "FinalFantasyXIVOnline_V1.0_Vetix_launcher.zip",
+   "rozmiar": 276850542,
+   "sha256": "8e7ebc2acaeed038ed8f17384add81ea3fbda01a00ff46e3b16614160600f509",
+   "werdykt": "🟢"
   }
  }
 }
