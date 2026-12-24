@@ -31608,6 +31608,28 @@
    "rozmiar": 324556858,
    "sha256": "8033898d4810b82e7ba52a640450cd0fc1892f8b88e35b5b202c5f137927fca3",
    "werdykt": "🟢"
+  },
+  "u:7c910aa7c8d3": {
+   "gra": "Yakuza 4 Remastered [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/yakuza-4-remastered",
+   "sprawdzono": "2026-12-24T12:59:14.771Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Yakuza-4-PL-v1.0.zip",
+   "rozmiar": 124594824,
+   "sha256": "417e60c5a7122000269c9a6bfc0ea6fe79031dcfe1c9b9ee2aedf63642f11fe2",
+   "werdykt": "🟢"
   }
  }
 }
