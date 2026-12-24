@@ -14498,24 +14498,21 @@
   "u:afc5cc2222ab": {
    "gra": "The Path Into The Abyss (demo) [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
-   "sprawdzono": "2026-12-20T10:43:39.248Z",
+   "sprawdzono": "2026-12-24T07:37:13.249Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.2.zip",
-   "rozmiar": 161494,
-   "sha256": "8a668bbb4904a5dddf5dfd63cd3fd1bf13871f9255809c6421f9e3937e48528d",
+   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.3.zip",
+   "rozmiar": 161545,
+   "sha256": "223254637ccc3376c4d94799e01586b898aadf38729c0808127133f6c4c281a2",
    "werdykt": "🟢"
   },
   "u:a25d29aa39ea": {
