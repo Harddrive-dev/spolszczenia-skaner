@@ -3554,19 +3554,20 @@
   },
   "vet:over-the-hill": {
    "gra": "over the hill",
-   "wersja": "1.1",
+   "autor": "Misstgun",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/3uRU3TyS#opKaj5XZgLBi_ayQUE3VwA",
-   "sprawdzono": "2026-11-29T16:07:28.554Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-24T02:38:40.351Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "OverTheHill_Spolszczenie_V1.1_Misstgun&Lisa_&,Magic4.zip",
-   "rozmiar": 123837323,
-   "sha256": "4b82ad49a1c6f667b7fa44e3aa178d8a9a4dd5e6aa35dd18bf21bd5286736fbf",
+   "plik": "OverTheHill_Spolszczenie_V1.2_Misstgun&Lisa_&,Magic4.zip",
+   "rozmiar": 11510454,
+   "sha256": "e8c48d56c793ade7924c62ff5d0f83f01a3f632cc100ecca8e40069f732ea227",
    "pliki": [
     {
-     "nazwa": "OverTheHill_Spolszczenie_V1.1_Misstgun&Lisa_&,Magic4.zip",
-     "rozmiar": 123837323,
-     "sha256": "4b82ad49a1c6f667b7fa44e3aa178d8a9a4dd5e6aa35dd18bf21bd5286736fbf"
+     "nazwa": "OverTheHill_Spolszczenie_V1.2_Misstgun&Lisa_&,Magic4.zip",
+     "rozmiar": 11510454,
+     "sha256": "e8c48d56c793ade7924c62ff5d0f83f01a3f632cc100ecca8e40069f732ea227"
     }
    ],
    "clam": {
@@ -10994,27 +10995,33 @@
   "bz:citizen_sleeper": {
    "gra": "Citizen Sleeper",
    "autor": ".niux",
-   "wersja": "2026-08-13 09:21:17",
-   "url": "https://www.mediafire.com/file/y6rl9rlie1alpjr/Spolszczenie-CitizenSleeper-PC.zip/file",
-   "sprawdzono": "2026-11-30T14:54:50.513Z",
-   "skaner": 7,
-   "zrodlo": "MediaFire",
-   "plik": "Spolszczenie-CitizenSleeper-PC.zip",
-   "rozmiar": 92794375,
-   "sha256": "9ce70bde9a0077af5ae5934dbb66afc7f7eeca0cde8b453d37ffae7b1837198f",
+   "wersja": "2026-12-23 13:24:04",
+   "url": "https://mega.nz/file/UlsAWY4R#ZiEiEoP_y3aZtk9ov0YLdot6MrXdxrucLU8_dlvMLNg",
+   "sprawdzono": "2026-12-24T02:40:07.292Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "Spolszczenie-CitizenSleeper-PC-SteamDeck.zip",
+   "rozmiar": 95788046,
+   "sha256": "6f7c217180452c52ab6e932d6631af9575c30a759ffdf38dac4995f05a8b70be",
+   "pliki": [
+    {
+     "nazwa": "Spolszczenie-CitizenSleeper-PC-SteamDeck.zip",
+     "rozmiar": 95788046,
+     "sha256": "6f7c217180452c52ab6e932d6631af9575c30a759ffdf38dac4995f05a8b70be"
+    }
+   ],
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "ściąga pliki z: raw.githubusercontent.com, github.com",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "rozpakowuje archiwum",
+     "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 1,
-    "skrypty": 1,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -11640,19 +11647,19 @@
   "bz:into_the_radius": {
    "gra": "Into the Radius",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:31",
+   "wersja": "2026-12-23 09:38:48",
    "url": "https://www.mediafire.com/folder/4cttcfsryhil6/Into+the+Radius",
-   "sprawdzono": "2026-12-02T08:24:21.377Z",
-   "skaner": 17,
+   "sprawdzono": "2026-12-24T02:40:13.719Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v3.zip",
-   "rozmiar": 18224680,
-   "sha256": "e9063cd6e96ba23c0b0b065fd3fd7be74953bff3dcfebc6b708a6b2b4f4c46be",
+   "plik": "v4.zip",
+   "rozmiar": 21947546,
+   "sha256": "333e158cbe508cec4b9df3acd72657c97fca781e89d78cc842ad8c9558f9fcda",
    "pliki": [
     {
-     "nazwa": "v3.zip",
-     "rozmiar": 18224680,
-     "sha256": "e9063cd6e96ba23c0b0b065fd3fd7be74953bff3dcfebc6b708a6b2b4f4c46be"
+     "nazwa": "v4.zip",
+     "rozmiar": 21947546,
+     "sha256": "333e158cbe508cec4b9df3acd72657c97fca781e89d78cc842ad8c9558f9fcda"
     }
    ],
    "clam": {
@@ -12238,29 +12245,29 @@
   "bz:vader_immortal": {
    "gra": "Vader Immortal",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:40",
-   "url": "https://mega.nz/folder/6UtwDQYB#0jwf5jFK_XdKLx2hJ5ItPQ",
-   "sprawdzono": "2026-11-30T14:57:52.826Z",
-   "skaner": 7,
-   "zrodlo": "Mega (folder)",
-   "plik": "3 plików (Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
-   "rozmiar": 559749,
+   "wersja": "2026-12-23 14:45:13",
+   "url": "https://www.mediafire.com/folder/vyz5hhhy9yf26/Vader+Immortal",
+   "sprawdzono": "2026-12-24T02:39:25.678Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "3 plików (patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb, patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb, patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb)",
+   "rozmiar": 555440,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Episode 1/patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
-     "rozmiar": 196161,
-     "sha256": "7daaeda6889777e8cf464bc4ecc17d98fadafc048b5bee3d85a9263c5af662c5"
+     "nazwa": "patch.387770.com.ILMxLAB.VaderImmortal.ep1.obb",
+     "rozmiar": 194461,
+     "sha256": "44eec66cc66be9317551e0e57ba3d3980b9d847169639d67165c95ebf345a832"
     },
     {
-     "nazwa": "Episode 2/patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
-     "rozmiar": 164774,
-     "sha256": "85e7147ed098f29e51fceedf3869be056605f621c676763486b3555506abf4f3"
+     "nazwa": "patch.387778.com.ILMxLAB.VaderImmortal.ep2.obb",
+     "rozmiar": 164241,
+     "sha256": "3e046a9fe9b46a34eca5b96e63feacb5c2b585d300067530c1e3493827372776"
     },
     {
-     "nazwa": "Episode 3/patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
-     "rozmiar": 198814,
-     "sha256": "db3438ff5edd5a887c05c4cc12f7c19bdf4f907920e0de53146dc5f91679f41c"
+     "nazwa": "patch.387932.com.ILMxLAB.VaderImmortal.ep3.obb",
+     "rozmiar": 196738,
+     "sha256": "b0172b04581893d348555048f0ce5509686613df51cc0ecae66b21612d4215e4"
     }
    ],
    "clam": {
@@ -12411,19 +12418,19 @@
   "bz:star_wars_tales_from_the_galaxy_s_edge": {
    "gra": "Star Wars: Tales from the Galaxy's Edge",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:38",
-   "url": "https://mega.nz/folder/PclhmDxJ#L-CkRm4JDdvXiSpEUGBltg",
-   "sprawdzono": "2026-11-30T14:58:20.756Z",
-   "skaner": 7,
-   "zrodlo": "Mega (folder)",
+   "wersja": "2026-12-23 14:04:51",
+   "url": "https://www.mediafire.com/folder/8jb0b3okaq8it/Star+Wars+Tales+from+the+Galaxy's+Edge",
+   "sprawdzono": "2026-12-24T02:39:45.528Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
    "plik": "patch.439699.com.ilmxlab.tales.obb",
-   "rozmiar": 1039636,
-   "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2",
+   "rozmiar": 1015038,
+   "sha256": "cfc7da9147d3ed0d91587fc0beb4f5fa1a0e10d721f92d59a9c186efcfd0f542",
    "pliki": [
     {
      "nazwa": "patch.439699.com.ilmxlab.tales.obb",
-     "rozmiar": 1039636,
-     "sha256": "8b8d5efa73f41829cb6ff0c8256f522cff7745ff2457d5a811a24e1b444d5af2"
+     "rozmiar": 1015038,
+     "sha256": "cfc7da9147d3ed0d91587fc0beb4f5fa1a0e10d721f92d59a9c186efcfd0f542"
     }
    ],
    "clam": {
@@ -12904,19 +12911,19 @@
   "bz:marvel_s_deadpool_vr": {
    "gra": "Marvel's Deadpool VR",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:32",
+   "wersja": "2026-12-23 08:55:18",
    "url": "https://www.mediafire.com/folder/t89ixlorvdnb6/Deadpool+VR",
-   "sprawdzono": "2026-11-30T15:44:38.728Z",
-   "skaner": 8,
+   "sprawdzono": "2026-12-24T02:40:36.647Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "v12.zip",
-   "rozmiar": 7748795,
-   "sha256": "c000502d1d2e9f0e584830b34e9179849e1495e1e6afebfb8653a84f89923d32",
+   "plik": "v13.zip",
+   "rozmiar": 7736841,
+   "sha256": "994e946912a997d664e60db3448d773d5aa4e833efdbd95d5b4022b634bfefd2",
    "pliki": [
     {
-     "nazwa": "v12.zip",
-     "rozmiar": 7748795,
-     "sha256": "c000502d1d2e9f0e584830b34e9179849e1495e1e6afebfb8653a84f89923d32"
+     "nazwa": "v13.zip",
+     "rozmiar": 7736841,
+     "sha256": "994e946912a997d664e60db3448d773d5aa4e833efdbd95d5b4022b634bfefd2"
     }
    ],
    "clam": {
@@ -13142,19 +13149,29 @@
   "bz:the_walking_dead_saints_sinners": {
    "gra": "The Walking Dead Saints & Sinners",
    "autor": "kofii12345",
-   "wersja": "2026-08-13 09:21:39",
-   "url": "https://mega.nz/file/7RsE0DhY#sCFe6FMWUNef4rIszrMXVxc1qfDAAGR0ZWTDPZKb4aI",
-   "sprawdzono": "2026-11-30T15:01:58.635Z",
-   "skaner": 7,
-   "zrodlo": "Mega",
-   "plik": "v3.rar",
-   "rozmiar": 845915,
-   "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909",
+   "wersja": "2026-12-23 14:12:41",
+   "url": "https://www.mediafire.com/folder/devp1tladhlxh/The+Walking+Dead+Saints+Sinners",
+   "sprawdzono": "2026-12-24T02:39:35.159Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "3 plików (instrukjca.txt, overflow1.40035500.com.SDI.TWD.obb, pakchunk0-WindowsNoEditor_P.pak)",
+   "rozmiar": 3723600,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "v3.rar",
-     "rozmiar": 845915,
-     "sha256": "3b72e8f2929eb2dbcec5dee99d298ccb6bedcf60c4cc792e8767292307f6e909"
+     "nazwa": "instrukjca.txt",
+     "rozmiar": 90,
+     "sha256": "5d3d4176d07505d71df3edceb83398426605b01644fa1a0c8c5215e9ba881c92"
+    },
+    {
+     "nazwa": "overflow1.40035500.com.SDI.TWD.obb",
+     "rozmiar": 1861849,
+     "sha256": "2993253052a301b268f4f555e2fa83a6fde535f679cb36e7869c791f5e08c09c"
+    },
+    {
+     "nazwa": "pakchunk0-WindowsNoEditor_P.pak",
+     "rozmiar": 1861661,
+     "sha256": "8eedcf9df1a6af601a0613fae0eebf64b34e6e0fd3fb3b26c44120513c47575b"
     }
    ],
    "clam": {
@@ -34945,19 +34962,19 @@
   "vet:cleared-hot": {
    "gra": "Cleared Hot",
    "autor": "Misstgun",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://mega.nz/folder/yyplDQhQ#kPpyWvvyh0fa1Ccpdan4xw",
-   "sprawdzono": "2026-12-20T14:32:39.421Z",
+   "sprawdzono": "2026-12-24T02:38:22.349Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "ClearedHot_V1.2_Misstgun.zip",
-   "rozmiar": 7964607,
-   "sha256": "0f29682c635dea09cbfaaef79177a661fab45da127a8d641a6c993583c5400e8",
+   "plik": "ClearedHot_V1.3_Misstgun.zip",
+   "rozmiar": 20281311,
+   "sha256": "5f81c8d47fb1857fcd3c2f1528d8a6fda95ab1a4e943c891558ba4e1560b181f",
    "pliki": [
     {
-     "nazwa": "ClearedHot_V1.2_Misstgun.zip",
-     "rozmiar": 7964607,
-     "sha256": "0f29682c635dea09cbfaaef79177a661fab45da127a8d641a6c993583c5400e8"
+     "nazwa": "ClearedHot_V1.3_Misstgun.zip",
+     "rozmiar": 20281311,
+     "sha256": "5f81c8d47fb1857fcd3c2f1528d8a6fda95ab1a4e943c891558ba4e1560b181f"
     }
    ],
    "clam": {
@@ -35564,14 +35581,14 @@
   "u:ba3b7e62d42e": {
    "gra": "IfSunSets [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://dykugierkuje.pl/spolszczenie/ifsunsets",
-   "sprawdzono": "2026-12-21T03:19:02.199Z",
+   "sprawdzono": "2026-12-24T02:41:09.427Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-IfSunSets-PL-v1.0.zip",
-   "rozmiar": 1174649,
-   "sha256": "0230d287bc0503e5c6c3f2dd5bcc9e1811badadfb626954dd32cc0c74f81b3f5",
+   "plik": "Spolszczenie-IfSunSets-PL-v1.1.zip",
+   "rozmiar": 1167628,
+   "sha256": "64ed135e501b714640d757b6c3ee9e3393c5162a7bd260c536ba2ec30f8016de",
    "clam": {
     "wynik": "czysty"
    },
@@ -35724,14 +35741,14 @@
   "u:fb94f6e14410": {
    "gra": "Yakuza 6: The Song of Life [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://dykugierkuje.pl/spolszczenie/yakuza-6-the-song-of-life",
-   "sprawdzono": "2026-12-21T21:46:30.841Z",
+   "sprawdzono": "2026-12-24T02:41:17.485Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Yakuza-6-PL-v1.0.zip",
-   "rozmiar": 44558078,
-   "sha256": "aa35aa8913d9d6297795fdfc82c6bb941be4335adfc3dd0cced31af58fa685db",
+   "plik": "Spolszczenie-Yakuza-6-PL-v1.1.zip",
+   "rozmiar": 43584842,
+   "sha256": "577920e444eaa0d97fb7322370b0045f1f6345a90f46810a1ec88cf013caff6a",
    "clam": {
     "wynik": "czysty"
    },
@@ -35824,19 +35841,19 @@
   "bz:silent_hill": {
    "gra": "Silent Hill",
    "autor": ".niux",
-   "wersja": "2026-12-22 21:04:42",
-   "url": "https://mega.nz/file/d1tzkAhK#adfBcnG0cEgrWA2XnA-6XEOlXxhS3OHDTiW0TDf0wow",
-   "sprawdzono": "2026-12-23T02:40:05.442Z",
+   "wersja": "2026-12-23 21:16:15",
+   "url": "https://mega.nz/file/ItVBESzC#byhSQ1RdaQpqfS5v6BHdO2-92SBPG56l97wlxjfBLxM",
+   "sprawdzono": "2026-12-24T02:38:59.578Z",
    "skaner": 18,
    "zrodlo": "Mega",
-   "plik": "Silent Hill PL v0.94.zip",
-   "rozmiar": 12858269,
-   "sha256": "b4704f8a619c27d40c77e801abf36bdc4c77742b6554dad8bf67975de84b984e",
+   "plik": "Silent Hill PL v0.96.zip",
+   "rozmiar": 12866104,
+   "sha256": "3f2d6a374ff2bfbe944b4c4e1637189587b2394f90952da08e42317219b64b9b",
    "pliki": [
     {
-     "nazwa": "Silent Hill PL v0.94.zip",
-     "rozmiar": 12858269,
-     "sha256": "b4704f8a619c27d40c77e801abf36bdc4c77742b6554dad8bf67975de84b984e"
+     "nazwa": "Silent Hill PL v0.96.zip",
+     "rozmiar": 12866104,
+     "sha256": "3f2d6a374ff2bfbe944b4c4e1637189587b2394f90952da08e42317219b64b9b"
     }
    ],
    "clam": {
@@ -35971,6 +35988,148 @@
    "czujnik": {
     "znalezione": [],
     "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "bz:axiom_verge_2": {
+   "gra": "Axiom Verge 2",
+   "autor": "bearded1305",
+   "wersja": "2026-12-23 13:40:57",
+   "url": "https://mega.nz/file/dJ51CQIQ#hgUwTsUXZoNui5dz-zDWz1gLHZtTRugsgoM-_s-e8FE",
+   "sprawdzono": "2026-12-24T02:39:52.065Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "AxiomVerge2_PL_1.0.0.zip",
+   "rozmiar": 2273493,
+   "sha256": "c94538279f6e0754e04e193e2b06453543c5710e9b8d6b318893c50563f6d710",
+   "pliki": [
+    {
+     "nazwa": "AxiomVerge2_PL_1.0.0.zip",
+     "rozmiar": 2273493,
+     "sha256": "c94538279f6e0754e04e193e2b06453543c5710e9b8d6b318893c50563f6d710"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:abyssal_lapidary": {
+   "gra": "Abyssal Lapidary",
+   "autor": "kofii12345",
+   "wersja": "2026-12-23 07:01:53",
+   "url": "https://www.mediafire.com/folder/cy8ut8a96cs8d/Abyssal+Lapidary",
+   "sprawdzono": "2026-12-24T02:40:46.727Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire (folder)",
+   "plik": "AbyssalLapidary.zip",
+   "rozmiar": 59133323,
+   "sha256": "965edb262b2821ff6c3dd92b64511b9549c51e04d823d480cb34fb95e94468e2",
+   "pliki": [
+    {
+     "nazwa": "AbyssalLapidary.zip",
+     "rozmiar": 59133323,
+     "sha256": "965edb262b2821ff6c3dd92b64511b9549c51e04d823d480cb34fb95e94468e2"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:392a3a157733": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02 (Steam)",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/realrtcw/RealRTCW_PL_1.02_Steam.zip",
+   "sprawdzono": "2026-12-24T02:40:53.109Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "RealRTCW_PL_1.02_Steam.zip",
+   "rozmiar": 159137042,
+   "sha256": "9572aff62f838cc82cc08c1516425fc6f58821f1449fcb4512c147a512364834",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:7e5baa8c160c": {
+   "gra": "This Bed We Made [PC]",
+   "autor": "Neonrust",
+   "wersja": "1.0",
+   "url": "https://drive.google.com/file/d/1OXZRFcxfYGkIBvD8nRD2I_YB0qtA4NFw/view?usp=sharing",
+   "sprawdzono": "2026-12-24T02:41:00.157Z",
+   "skaner": 18,
+   "zrodlo": "Google Drive",
+   "plik": "SPOLSZCZENIE_P.pak",
+   "rozmiar": 2423157,
+   "sha256": "14922c4e10b45935a91c5f1a15e50b9acecd456bd2ff4ebb4568670b913c54fe",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:5f4935283c61": {
+   "gra": "WUTHERING WAVES [PC]",
+   "autor": "FeelTHEVoice",
+   "wersja": "1.5",
+   "url": "https://tinyurl.com/WUWA-3-8-PL",
+   "sprawdzono": "2026-12-24T02:41:04.908Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://drive.google.com/file/d/1YAzqFSGQRQ_la7vMsM38MtUQT-0wmpAl/view?usp=sharing",
+    "linki": [
+     "https://ssl.gstatic.com/docs/doclist/images/drive_favicon_2026_32dp.png",
+     "https://www.gstatic.com/_/apps-fileview/_/ss/k=apps-fileview.v.ZlEJTM45svU.L.X.O/am=AAQAAAAG/d=0/rs=AO0039vI-g3IphQIBPl-N5t4TiCoDqqNLA",
+     "https://accounts.google.com/ServiceLogin?service=wise&amp;passive=1209600&amp;osid=1&amp;continue=https://drive.google.com/file/d/1YAzqFSGQRQ_la7vMsM38MtUQT-0wmpAl/view?usp%3Dsharing&amp;followup=https://drive.google.com/file/d/1YAzqFSGQRQ_la7vMsM38MtUQT-0wmpAl/view?usp%3Dsharing&amp;ec=GAZAGQ"
+    ],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "u:3fe2ed7fb78a": {
+   "gra": "Yakuza 5 Remastered [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.1",
+   "url": "https://dykugierkuje.pl/spolszczenie/yakuza-5-remastered",
+   "sprawdzono": "2026-12-24T02:41:28.128Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Yakuza-5-PL-v1.1.zip",
+   "rozmiar": 109884553,
+   "sha256": "2c18a3ff149e033962a079d578140af519429006d664ab299124b07b5959267e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   }
