@@ -31589,6 +31589,28 @@
    "rozmiar": 2273493,
    "sha256": "c94538279f6e0754e04e193e2b06453543c5710e9b8d6b318893c50563f6d710",
    "werdykt": "🟢"
+  },
+  "vet:little-inferno": {
+   "gra": "Little Inferno",
+   "autor": "Misstgun",
+   "wersja": "",
+   "url": "https://mega.nz/folder/OzABXCha#AvcFM6cEBbMbDL7Xkxid5A",
+   "sprawdzono": "2026-12-24T07:23:08.066Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "LittleInferno_V1.0_Misstgun.zip",
+   "rozmiar": 324556858,
+   "sha256": "8033898d4810b82e7ba52a640450cd0fc1892f8b88e35b5b202c5f137927fca3",
+   "werdykt": "🟢"
   }
  }
 }
