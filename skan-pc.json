@@ -31154,9 +31154,9 @@
   "u:fb94f6e14410": {
    "gra": "Yakuza 6: The Song of Life [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://dykugierkuje.pl/spolszczenie/yakuza-6-the-song-of-life",
-   "sprawdzono": "2026-12-21T10:36:48.270Z",
+   "sprawdzono": "2026-12-24T02:07:10.352Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
@@ -31168,9 +31168,9 @@
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie-Yakuza-6-PL-v1.0.zip",
-   "rozmiar": 44558078,
-   "sha256": "aa35aa8913d9d6297795fdfc82c6bb941be4335adfc3dd0cced31af58fa685db",
+   "plik": "Spolszczenie-Yakuza-6-PL-v1.1.zip",
+   "rozmiar": 43584842,
+   "sha256": "577920e444eaa0d97fb7322370b0045f1f6345a90f46810a1ec88cf013caff6a",
    "werdykt": "🟢"
   },
   "u:9531e31404e6": {
