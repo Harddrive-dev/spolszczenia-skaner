@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-24T07:25:14.474Z",
+ "zrobiono": "2026-12-24T07:37:15.665Z",
  "program": "1.3.18 (20.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -10485,6 +10485,17 @@
       {
        "nazwa": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.2.zip",
        "rozmiar": 161494
+      }
+     ]
+    },
+    {
+     "wersja": "1.3",
+     "data": "2026-12-24",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.3.zip",
+       "rozmiar": 161545
       }
      ]
     }
