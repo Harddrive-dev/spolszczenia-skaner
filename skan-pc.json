@@ -31630,6 +31630,28 @@
    "rozmiar": 124594824,
    "sha256": "417e60c5a7122000269c9a6bfc0ea6fe79031dcfe1c9b9ee2aedf63642f11fe2",
    "werdykt": "🟢"
+  },
+  "bz:village_in_the_shade": {
+   "gra": "Village in the Shade",
+   "autor": ".niux",
+   "wersja": "2026-12-24 12:54:23",
+   "url": "https://mega.nz/file/89cViYRS#kQZWTO-TAu5tFqgcpGUYVN-T7MXXWKbzZjEI1zagTfA",
+   "sprawdzono": "2026-12-24T13:01:44.888Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "plik": "Village_in_the_Shade_PL_0.8.8.zip",
+   "rozmiar": 3605396,
+   "sha256": "9abab192e80f4813636fbe450b780837b28f5aaf423f6f34829c12aff090caa6",
+   "werdykt": "🟢"
   }
  }
 }
