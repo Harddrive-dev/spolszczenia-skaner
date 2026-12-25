@@ -36241,6 +36241,53 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:8e0ceaaa8c3e": {
+   "gra": "Kona II: Brume [PC]",
+   "autor": "Dregov77",
+   "wersja": "1.0.0",
+   "url": "https://dregov77.github.io/spolszczenia.html#spolszczenie-Kona-II",
+   "sprawdzono": "2026-12-25T14:15:25.736Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://dregov77.github.io/spolszczenia.html",
+    "linki": [],
+    "logowanie": false,
+    "captcha": false
+   },
+   "blad": "strona: strona bez linku do pliku",
+   "werdykt": "✗"
+  },
+  "bz:final_fantasy_iv_3d_remake": {
+   "gra": "Final Fantasy IV (3D REMAKE)",
+   "autor": "bearded1305",
+   "wersja": "2026-12-25 10:29:50",
+   "url": "https://mega.nz/file/tc5EELoB#-8oCPQ-nArtzmJJN9pys3BbjHhgYu7iqZ-SHN8IC0yQ",
+   "sprawdzono": "2026-12-25T14:15:34.638Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "FinalFantasyIV_3D_PL_1.1.3.zip",
+   "rozmiar": 2887359,
+   "sha256": "ce714f66b20519c920ecc3f30bf5268ff7ba3c426831d2f99fdf9cc87b5a9524",
+   "pliki": [
+    {
+     "nazwa": "FinalFantasyIV_3D_PL_1.1.3.zip",
+     "rozmiar": 2887359,
+     "sha256": "ce714f66b20519c920ecc3f30bf5268ff7ba3c426831d2f99fdf9cc87b5a9524"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
