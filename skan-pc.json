@@ -31674,6 +31674,28 @@
    "rozmiar": 276850542,
    "sha256": "8e7ebc2acaeed038ed8f17384add81ea3fbda01a00ff46e3b16614160600f509",
    "werdykt": "🟢"
+  },
+  "u:6a934948ad69": {
+   "gra": "Need for Speed — Klasyczna trylogia [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.03",
+   "url": "https://megawrzuta.pl/bwbqiyih",
+   "sprawdzono": "2026-12-25T10:00:42.128Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (42) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Need for Speed_Trylogia.rar",
+   "rozmiar": 1264199578,
+   "sha256": "7e5e1f8c02bd8d74c0d8c7e59bade7c88283e408335d08d38be34342661d2b1b",
+   "werdykt": "🟢"
   }
  }
 }
