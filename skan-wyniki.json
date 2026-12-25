@@ -17934,14 +17934,14 @@
   "u:afc5cc2222ab": {
    "gra": "The Path Into The Abyss (demo) [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.2",
+   "wersja": "1.3",
    "url": "https://dykugierkuje.pl/spolszczenie/the-path-into-the-abyss",
-   "sprawdzono": "2026-12-21T03:18:00.576Z",
+   "sprawdzono": "2026-12-25T02:39:23.741Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.2.zip",
-   "rozmiar": 161494,
-   "sha256": "8a668bbb4904a5dddf5dfd63cd3fd1bf13871f9255809c6421f9e3937e48528d",
+   "plik": "Spolszczenie-The-Path-Into-The-Abyss-PL-v1.3.zip",
+   "rozmiar": 161545,
+   "sha256": "223254637ccc3376c4d94799e01586b898aadf38729c0808127133f6c4c281a2",
    "clam": {
     "wynik": "czysty"
    },
@@ -35741,14 +35741,14 @@
   "u:fb94f6e14410": {
    "gra": "Yakuza 6: The Song of Life [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/yakuza-6-the-song-of-life",
-   "sprawdzono": "2026-12-24T02:41:17.485Z",
+   "sprawdzono": "2026-12-25T02:39:31.651Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Yakuza-6-PL-v1.1.zip",
-   "rozmiar": 43584842,
-   "sha256": "577920e444eaa0d97fb7322370b0045f1f6345a90f46810a1ec88cf013caff6a",
+   "plik": "Spolszczenie-Yakuza-6-PL-v1.2.zip",
+   "rozmiar": 45325460,
+   "sha256": "3d1bf5f7876b253f7703c58429aa8eab904890548c0290ae1dc49dd06d29b2aa",
    "clam": {
     "wynik": "czysty"
    },
@@ -36114,14 +36114,123 @@
   "u:3fe2ed7fb78a": {
    "gra": "Yakuza 5 Remastered [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/yakuza-5-remastered",
-   "sprawdzono": "2026-12-24T02:41:28.128Z",
+   "sprawdzono": "2026-12-25T02:39:42.002Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Yakuza-5-PL-v1.1.zip",
-   "rozmiar": 109884553,
-   "sha256": "2c18a3ff149e033962a079d578140af519429006d664ab299124b07b5959267e",
+   "plik": "Spolszczenie-Yakuza-5-PL-v1.2.zip",
+   "rozmiar": 110026773,
+   "sha256": "a046dd4119e1bc45e74f5f03c5116d96d849e5ad7734e2526a3833efaff8b9b1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:final-fantasy-xiv-online": {
+   "gra": "FINAL FANTASY XIV Online",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/HuB20L7T#QwvNRe2_dZrWQU4Ha4f5jw",
+   "sprawdzono": "2026-12-25T02:38:49.883Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "FinalFantasyXIVOnline_V1.0_Vetix_launcher.zip",
+   "rozmiar": 276850542,
+   "sha256": "8e7ebc2acaeed038ed8f17384add81ea3fbda01a00ff46e3b16614160600f509",
+   "pliki": [
+    {
+     "nazwa": "FinalFantasyXIVOnline_V1.0_Vetix_launcher.zip",
+     "rozmiar": 276850542,
+     "sha256": "8e7ebc2acaeed038ed8f17384add81ea3fbda01a00ff46e3b16614160600f509"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:little-inferno": {
+   "gra": "Little Inferno",
+   "autor": "Misstgun",
+   "wersja": "",
+   "url": "https://mega.nz/folder/OzABXCha#AvcFM6cEBbMbDL7Xkxid5A",
+   "sprawdzono": "2026-12-25T02:39:00.741Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "LittleInferno_V1.0_Misstgun.zip",
+   "rozmiar": 324556858,
+   "sha256": "8033898d4810b82e7ba52a640450cd0fc1892f8b88e35b5b202c5f137927fca3",
+   "pliki": [
+    {
+     "nazwa": "LittleInferno_V1.0_Misstgun.zip",
+     "rozmiar": 324556858,
+     "sha256": "8033898d4810b82e7ba52a640450cd0fc1892f8b88e35b5b202c5f137927fca3"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "bz:village_in_the_shade": {
+   "gra": "Village in the Shade",
+   "autor": ".niux",
+   "wersja": "2026-12-24 12:54:23",
+   "url": "https://mega.nz/file/89cViYRS#kQZWTO-TAu5tFqgcpGUYVN-T7MXXWKbzZjEI1zagTfA",
+   "sprawdzono": "2026-12-25T02:39:14.200Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "Village_in_the_Shade_PL_0.8.8.zip",
+   "rozmiar": 3605396,
+   "sha256": "9abab192e80f4813636fbe450b780837b28f5aaf423f6f34829c12aff090caa6",
+   "pliki": [
+    {
+     "nazwa": "Village_in_the_Shade_PL_0.8.8.zip",
+     "rozmiar": 3605396,
+     "sha256": "9abab192e80f4813636fbe450b780837b28f5aaf423f6f34829c12aff090caa6"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:7c910aa7c8d3": {
+   "gra": "Yakuza 4 Remastered [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/yakuza-4-remastered",
+   "sprawdzono": "2026-12-25T02:39:55.030Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Yakuza-4-PL-v1.0.zip",
+   "rozmiar": 124594824,
+   "sha256": "417e60c5a7122000269c9a6bfc0ea6fe79031dcfe1c9b9ee2aedf63642f11fe2",
    "clam": {
     "wynik": "czysty"
    },
