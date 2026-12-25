@@ -36315,6 +36315,52 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:02a18977deba": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-the-dark-project-remastered/Thief_Remastered_PL_1.01.zip",
+   "sprawdzono": "2026-12-25T19:45:24.861Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Remastered_PL_1.01.zip",
+   "rozmiar": 164070256,
+   "sha256": "2598323f26c647707834dd1808dd0fc64df5edb2b6ba2c2ea038a4f64c2a8994",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:e3aac90883a1": {
+   "gra": "Need for Speed: High Stakes / Road Challenge [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.03",
+   "url": "https://megawrzuta.pl/tya9ksll",
+   "sprawdzono": "2026-12-25T19:45:31.735Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://megawrzuta.pl/tya9ksll",
+    "linki": [
+     "https://megawrzuta.pl/",
+     "https://megawrzuta.pl/uploads/pwa/manifest.json",
+     "https://megawrzuta.pl/tya9ksll/",
+     "https://megawrzuta.pl/tya9ksll",
+     "https://megawrzuta.pl/en/tya9ksll",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.svg",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.ico",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon_ios_180x180.png"
+    ],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
   }
  }
 }
