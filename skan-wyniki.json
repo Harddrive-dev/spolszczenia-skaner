@@ -36407,6 +36407,70 @@
    },
    "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
    "werdykt": "✗"
+  },
+  "u:c001744a3d14": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.06",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_2.06_PL.rar",
+   "sprawdzono": "2026-12-25T21:55:18.858Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_2.06_PL.rar",
+   "rozmiar": 202842753,
+   "sha256": "233a702be4a2e75a4e4554c51b0e82d38810b6f79ec73b59ab39242d96bb9294",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (27) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:0d380c00666b": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.35",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_1.35_PL.rar",
+   "sprawdzono": "2026-12-25T21:55:26.415Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA2_1.35_PL.rar",
+   "rozmiar": 455201911,
+   "sha256": "7f48965a8ded6786345111dc6c87c02b45e5cbf4f75197edabba58376c8ca871",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:5e3cd774499c": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-the-dark-project-remastered/Thief_Remastered_1.02_PL.zip",
+   "sprawdzono": "2026-12-25T21:58:48.037Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Remastered_1.02_PL.zip",
+   "rozmiar": 164056966,
+   "sha256": "6c75258ef5e8a4f4339ddd18a8d1bc8d4d143f66ebcb2a443e088682235471f8",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
