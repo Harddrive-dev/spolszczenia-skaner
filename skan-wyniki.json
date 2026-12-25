@@ -36361,6 +36361,52 @@
    },
    "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
    "werdykt": "✗"
+  },
+  "u:733fb622f448": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/thief-the-dark-project-remastered/Thief_Remastered_PL_1.02.zip",
+   "sprawdzono": "2026-12-25T20:45:20.775Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Thief_Remastered_PL_1.02.zip",
+   "rozmiar": 164065467,
+   "sha256": "5e694229983c87caa885ed7ee47e0fbe56938d5ac9bff6b34b0e7227ee0da1f1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:4603b680b50b": {
+   "gra": "Need for Speed — Klasyczna trylogia [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.05",
+   "url": "https://megawrzuta.pl/xs3ckjbc",
+   "sprawdzono": "2026-12-25T20:45:28.760Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://megawrzuta.pl/xs3ckjbc",
+    "linki": [
+     "https://megawrzuta.pl/",
+     "https://megawrzuta.pl/uploads/pwa/manifest.json",
+     "https://megawrzuta.pl/xs3ckjbc/",
+     "https://megawrzuta.pl/xs3ckjbc",
+     "https://megawrzuta.pl/en/xs3ckjbc",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.svg",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon.ico",
+     "https://megawrzuta.pl/mw/assets/img/favicons/favicon_ios_180x180.png"
+    ],
+    "logowanie": true,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
   }
  }
 }
