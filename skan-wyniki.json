@@ -36288,6 +36288,33 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "vet:life-is-strange-true-colors": {
+   "gra": "Life is Strange: True Colors",
+   "autor": "Vetix",
+   "wersja": "",
+   "url": "https://mega.nz/folder/mmwRFBiA#EkRoJjWaKsXLTjR_loc3GQ",
+   "sprawdzono": "2026-12-25T17:15:31.414Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "LifeIsStrangeTrueColors_V1.0_Vetix_do_podmiany.zip",
+   "rozmiar": 424677891,
+   "sha256": "4da21a1e665e9a9eb6177e2834fc2ed117fbb21ce270de809fc7c3e95d6ae6a7",
+   "pliki": [
+    {
+     "nazwa": "LifeIsStrangeTrueColors_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 424677891,
+     "sha256": "4da21a1e665e9a9eb6177e2834fc2ed117fbb21ce270de809fc7c3e95d6ae6a7"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
