@@ -36545,6 +36545,35 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "bz:until_then": {
+   "gra": "Until Then",
+   "autor": "bearded1305",
+   "wersja": "2026-12-26 10:13:02",
+   "url": "https://mega.nz/file/EBJQhC4C#KQgr8oIcM4b1rZ1VHNW1gTSz7NxLi6Z3jk_3dNLBtPU",
+   "sprawdzono": "2026-12-26T12:15:57.786Z",
+   "skaner": 18,
+   "zrodlo": "Mega",
+   "plik": "UntilThen_PL_1.0.0.zip",
+   "rozmiar": 3937295,
+   "sha256": "26c323e4048abc9049edb92a3042ab0102b473fd667e60d62f5da978e1df5ee4",
+   "pliki": [
+    {
+     "nazwa": "UntilThen_PL_1.0.0.zip",
+     "rozmiar": 3937295,
+     "sha256": "26c323e4048abc9049edb92a3042ab0102b473fd667e60d62f5da978e1df5ee4"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
