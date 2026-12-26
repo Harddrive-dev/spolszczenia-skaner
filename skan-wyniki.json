@@ -36578,24 +36578,24 @@
   "vet:dwarf-fortress": {
    "gra": "Dwarf Fortress",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/bmBlhISQ#cbLhOQXTR34ZvVOtuUMXyA",
-   "sprawdzono": "2026-12-26T15:25:30.451Z",
+   "sprawdzono": "2026-12-26T17:55:31.361Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (DwarfFortress_V1.0_Vetix_do_podmiany.zip, DwarfFortress_V1.0_Vetix_instalator.zip)",
-   "rozmiar": 2994303,
+   "plik": "2 plików (DwarfFortress_V1.1_Vetix_do_podmiany.zip, DwarfFortress_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 3642149,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "DwarfFortress_V1.0_Vetix_do_podmiany.zip",
-     "rozmiar": 1657165,
-     "sha256": "f8928a7d97b22349311c4ca7d4143ddd40a30393ccdc7dd0fb89606e9731ce68"
+     "nazwa": "DwarfFortress_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 1980974,
+     "sha256": "190745c9a8fa25359995f0ed1785f03fc8b0848cc5ed604279b6fcc05ddb95cc"
     },
     {
-     "nazwa": "DwarfFortress_V1.0_Vetix_instalator.zip",
-     "rozmiar": 1337138,
-     "sha256": "351379fd9fa22b2409100edb154efc3a75fa2f7e230eb08a4f0d5f8194cbe502"
+     "nazwa": "DwarfFortress_V1.1_Vetix_instalator.zip",
+     "rozmiar": 1661175,
+     "sha256": "45f933cc4fe54b18880b37602e04ec20163f388f865da3df4ae2cbc7712b8e5c"
     }
    ],
    "clam": {
@@ -36604,9 +36604,9 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV",
+     "zawiera programy .exe/.dll (4) – sprawdza je ClamAV",
      "szuka folderu gry w bibliotece Steam",
-     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
