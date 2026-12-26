@@ -1558,24 +1558,25 @@
   },
   "vet:hitman-world-of-assassination": {
    "gra": "HITMAN World of Assassination",
-   "wersja": "1.7",
+   "autor": "Vetix",
+   "wersja": "1.7.1",
    "url": "https://mega.nz/folder/Tuh1HJZI#K4wyA3Hpfwy5_0rPFMAZgg",
-   "sprawdzono": "2026-11-29T15:08:57.514Z",
-   "skaner": 3,
+   "sprawdzono": "2026-12-26T20:56:22.780Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "2 plików (Spolszczenie-Hitman-WoA-1.7_Vetix.zip, Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip)",
-   "rozmiar": 115629037,
+   "plik": "2 plików (Spolszczenie-Hitman-WoA-1.7.1_Vetix.zip, Spolszczenie-Hitman-WoA-1.7.1_Vetix_podmiana.zip)",
+   "rozmiar": 115638128,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix.zip",
-     "rozmiar": 57805118,
-     "sha256": "7a874e3adf848066cf8e8d96899d0fa6ccb24df8ccddfc1929fd0bb8410bf67b"
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7.1_Vetix.zip",
+     "rozmiar": 57809774,
+     "sha256": "b16a9df40672f3ce64c4a8b52d606280ee8e1c728345bd9131d3017973ef69c4"
     },
     {
-     "nazwa": "Spolszczenie-Hitman-WoA-1.7_Vetix_podmiana.zip",
-     "rozmiar": 57823919,
-     "sha256": "cb013609d8f43b0b3272d4993edb2c7cc7f602f5f7266247951f25cc6dfaa643"
+     "nazwa": "Spolszczenie-Hitman-WoA-1.7.1_Vetix_podmiana.zip",
+     "rozmiar": 57828354,
+     "sha256": "26e0684f5f2a523c30134a9cbd1345da9a6a386421b0606d890301aba44f96cd"
     }
    ],
    "clam": {
@@ -32661,14 +32662,14 @@
   "u:f1ec25311579": {
    "gra": "Nioh 3 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.4",
+   "wersja": "1.7",
    "url": "https://dykugierkuje.pl/spolszczenie/nioh-3",
-   "sprawdzono": "2026-12-03T03:26:55.322Z",
+   "sprawdzono": "2026-12-26T20:55:25.876Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Nioh-3-PL-v1.4.zip",
-   "rozmiar": 15780736,
-   "sha256": "cd9052bcc71d404a1efe641f11f958d7ddc753aff5a71956b138f91e88f837b6",
+   "plik": "Spolszczenie-Nioh-3-PL-v1.7.zip",
+   "rozmiar": 17131522,
+   "sha256": "8a3390a2c39bb206c299ca1565f135232b09db0409140f70faf34dbe712c44c4",
    "clam": {
     "wynik": "czysty"
    },
@@ -32743,14 +32744,14 @@
   "u:2dd820b20e19": {
    "gra": "1666: Amsterdam [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.6",
+   "wersja": "1.7",
    "url": "https://dykugierkuje.pl/spolszczenie/1666-amsterdam",
-   "sprawdzono": "2026-12-03T03:30:45.063Z",
+   "sprawdzono": "2026-12-26T20:55:44.210Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-1666-Amsterdam-PL-v1.6.zip",
-   "rozmiar": 561679,
-   "sha256": "2bff3a68fde987a8c44d3938374458380358d32973af8ca59c6db76ec0ea3885",
+   "plik": "Spolszczenie-1666-Amsterdam-PL-v1.7.zip",
+   "rozmiar": 677083,
+   "sha256": "cef26e9ccd1e3e03e8766d1fe92e5320c3e78ea3f440c63b50fbb894bfa92f1d",
    "clam": {
     "wynik": "czysty"
    },
@@ -32763,14 +32764,14 @@
   "u:e541a5a9ec7e": {
    "gra": "Code Vein II [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/code-vein-2",
-   "sprawdzono": "2026-12-03T03:30:52.984Z",
+   "sprawdzono": "2026-12-26T20:55:52.256Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Code-Vein-II-PL-v1.1.zip",
-   "rozmiar": 11979274,
-   "sha256": "e6363966f60b5f41cca04abed404e424aea4c77a395a97c2caf7cfc910a8b383",
+   "plik": "Spolszczenie-Code-Vein-II-PL-v1.2.zip",
+   "rozmiar": 11979426,
+   "sha256": "f568e8673c1a5142dbc1d94da3a726a2cb60f860be92e22c4ed047ded7141c7e",
    "clam": {
     "wynik": "czysty"
    },
@@ -33960,9 +33961,9 @@
   "u:77f8fd162b74": {
    "gra": "Resident Evil 2 [Sony PSX]",
    "autor": "Cuba z RetroFajne",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://retrofajne.pl/spolszczenia/playstation-1/resident-evil-2/",
-   "sprawdzono": "2026-12-14T02:45:14.048Z",
+   "sprawdzono": "2026-12-26T20:56:06.709Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Resident Evil 2 PL ver. 1.1.7z",
