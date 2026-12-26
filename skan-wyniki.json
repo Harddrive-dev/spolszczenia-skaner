@@ -36471,6 +36471,80 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "vet:deliver-at-all-costs": {
+   "gra": "Deliver At All Costs",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/y3JClLTJ#6rrg8v5_H_WwUwMl22G7wQ",
+   "sprawdzono": "2026-12-26T07:55:25.088Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (DeliverAtAllCosts_V1.0_Vetix_do_podmiany.zip, DeliverAtAllCosts_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 590726361,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DeliverAtAllCosts_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 519289770,
+     "sha256": "4619c202a1039f87354c1eb68de64ad9968977c7b4c401ce97c29840e751dfd3"
+    },
+    {
+     "nazwa": "DeliverAtAllCosts_V1.0_Vetix_instalator.zip",
+     "rozmiar": 71436591,
+     "sha256": "369a582c54e63755ab8de339036efe001c4f2150bb8b00d064d5f4ac07261322"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [
+     {
+      "poziom": "yel",
+      "opis": "ściąga pliki z mniej znanych stron: nightly.link",
+      "plik": "update_tpk.py"
+     }
+    ],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "rozpakowuje archiwum",
+     "ściąga pliki z: api.github.com",
+     "ściąga pliki z: github.com, api.github.com, git-lfs.github.com",
+     "doinstalowuje biblioteki Pythona (pip)",
+     "ściąga pliki z: nightly.link",
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (13) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟡"
+  },
+  "vet:shantae-risky-s-revenge-director-s-cut": {
+   "gra": "Shantae: Risky's Revenge - Director's Cut",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/H34QBYab#4pSq5lUmCT34oQUMSylrEg",
+   "sprawdzono": "2026-12-26T07:55:40.043Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "Shantae_RRDC_Steam.zip",
+   "rozmiar": 9204418,
+   "sha256": "727f88f364cdf2ef5ec45d5b7b46025125d73e16c73f918d068fa5b1990f35a3",
+   "pliki": [
+    {
+     "nazwa": "Shantae_RRDC_Steam.zip",
+     "rozmiar": 9204418,
+     "sha256": "727f88f364cdf2ef5ec45d5b7b46025125d73e16c73f918d068fa5b1990f35a3"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
