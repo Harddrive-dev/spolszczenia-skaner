@@ -36610,6 +36610,33 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "vet:peace-death": {
+   "gra": "Peace, Death!",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/L3hSSYgL#QVPntrE2Y9Yy9WegLvPz4A",
+   "sprawdzono": "2026-12-26T16:55:53.560Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "Peace Death_V1.0_Misstgun.zip",
+   "rozmiar": 8462877,
+   "sha256": "5a22710dac2a7f150a4fe7ad589fa55679e5cadee9a4bd11452794952db50460",
+   "pliki": [
+    {
+     "nazwa": "Peace Death_V1.0_Misstgun.zip",
+     "rozmiar": 8462877,
+     "sha256": "5a22710dac2a7f150a4fe7ad589fa55679e5cadee9a4bd11452794952db50460"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
