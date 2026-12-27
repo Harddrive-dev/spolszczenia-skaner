@@ -20978,14 +20978,11 @@
    "gra": "Well Dweller",
    "autor": ".niux",
    "wersja": "2026-10-06 14:28:29",
-   "url": "https://www.mediafire.com/file/39gb3lncmca5m7q/WellDweller_PC-Deck_PL_v0.70.zip/file",
-   "sprawdzono": "2026-12-17T02:20:59.267Z",
+   "url": "https://mega.nz/folder/4hNH2TxK#spfnqm2xIRe46CFktkfRbQ",
+   "sprawdzono": "2026-12-27T21:53:57.749Z",
    "skaner": "pc-1",
-   "zrodlo": "MediaFire",
+   "zrodlo": "Mega (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -20996,9 +20993,26 @@
      "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV"
     ]
    },
-   "plik": "WellDweller_PC-Deck_PL_v0.70.zip",
-   "rozmiar": 114288653,
-   "sha256": "612ec59f602b1afff5804bbeeb2adc318067d34acbb4b9702cc0fd6e1eb69504",
+   "plik": "3 plików (WellDweller_Steam-GOG-GamePass-Deck_PL_v0.72.zip, WellDweller_PC-Deck_PL_v0.71.zip, WellDweller_Eden-Switch_PL_v0.71.zip)",
+   "rozmiar": 434776860,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "WellDweller_Steam-GOG-GamePass-Deck_PL_v0.72.zip",
+     "rozmiar": 114292118,
+     "sha256": "51f3af1b0ae5a35b8f632fbb20bedc527c40d0a086dad11319504f9524545fa4"
+    },
+    {
+     "nazwa": "WellDweller_PC-Deck_PL_v0.71.zip",
+     "rozmiar": 114289139,
+     "sha256": "da9df5227d5bd533b5ea592f9533238d572b71ba8324cc38c3730f13c81a4d4e"
+    },
+    {
+     "nazwa": "WellDweller_Eden-Switch_PL_v0.71.zip",
+     "rozmiar": 206195603,
+     "sha256": "d1614542a7b1fd97ed5074a05e1f02bb2a73c1d1f79e1c5be74fe806e9d11e73"
+    }
+   ],
    "werdykt": "🟢"
   },
   "bz:scorched_sun": {
