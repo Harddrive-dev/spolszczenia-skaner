@@ -36667,6 +36667,26 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:17ab89e9634c": {
+   "gra": "Carmageddon II: Carpocalypse Now [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/carmageddon-ii-carpocalypse-now/Carmageddon2_spolszczenie.rar",
+   "sprawdzono": "2026-12-27T03:05:24.780Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "Carmageddon2_spolszczenie.rar",
+   "rozmiar": 63161053,
+   "sha256": "4817417d161588db544e8f71002804f144e35205afc193cc3ced3e9d950d421e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
