@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T10:07:48.452Z",
+ "zrobiono": "2026-12-27T10:20:41.799Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23104,6 +23104,74 @@
       {
        "nazwa": "GTA2_1.36_PL.rar",
        "rozmiar": 455195914
+      }
+     ]
+    }
+   ]
+  },
+  "u:5e3cd774499c": {
+   "gra": "Thief The Dark Project Remastered [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.02",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Thief_Remastered_1.02_PL.zip",
+       "rozmiar": 164056966
+      }
+     ]
+    }
+   ]
+  },
+  "u:17ab89e9634c": {
+   "gra": "Carmageddon II: Carpocalypse Now [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.01",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Carmageddon2_spolszczenie.rar",
+       "rozmiar": 63161053
+      }
+     ]
+    }
+   ]
+  },
+  "u:4603b680b50b": {
+   "gra": "Need for Speed — Klasyczna trylogia [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.05",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS_Trylogia_1.05.rar",
+       "rozmiar": 1263978674
+      }
+     ]
+    }
+   ]
+  },
+  "u:e3aac90883a1": {
+   "gra": "Need for Speed: High Stakes / Road Challenge [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.03",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS4_PL.rar",
+       "rozmiar": 398339525
       }
      ]
     }
