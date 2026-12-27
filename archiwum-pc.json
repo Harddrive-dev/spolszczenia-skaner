@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T20:00:07.990Z",
+ "zrobiono": "2026-12-27T21:02:00.469Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23452,6 +23452,23 @@
       {
        "nazwa": "TheColonists_PL_1.0.0-rc1.zip",
        "rozmiar": 922332
+      }
+     ]
+    }
+   ]
+  },
+  "u:ffef38cf5516": {
+   "gra": "Xenosaga I&II [Nintendo NDS]",
+   "autor": "nylon.gamegirl",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Xenosaga_I_II_DS_PL_v1.2.zip",
+       "rozmiar": 887056
       }
      ]
     }
