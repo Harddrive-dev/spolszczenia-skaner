@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T15:57:30.886Z",
+ "zrobiono": "2026-12-27T15:59:53.026Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23331,6 +23331,17 @@
       {
        "nazwa": "LikeADragon8_PL_0.9.0-beta3.zip",
        "rozmiar": 405087724
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-27 15:25:33",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "LikeADragon8_PL_0.9.0-beta6.2.zip",
+       "rozmiar": 407416678
       }
      ]
     }
