@@ -32149,6 +32149,29 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:the_colonists": {
+   "gra": "The Colonists",
+   "autor": "bearded1305",
+   "wersja": "2026-12-27 19:50:36",
+   "url": "https://mega.nz/file/MVB3BKZb#O_vRk_nQxsbhB8LIPHZFn-ePWtH5mk7VcSotz-6PqAw",
+   "sprawdzono": "2026-12-27T19:59:54.623Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "szuka folderu gry w bibliotece Steam",
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "TheColonists_PL_1.0.0-rc1.zip",
+   "rozmiar": 922332,
+   "sha256": "b989c26da32103485ca7aeaf168fd266581b211614c442b8e5d08ea90ca27b8d",
+   "werdykt": "🟢"
   }
  }
 }
