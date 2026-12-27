@@ -10575,47 +10575,41 @@
   "u:2dd820b20e19": {
    "gra": "1666: Amsterdam [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.6",
+   "wersja": "1.7",
    "url": "https://dykugierkuje.pl/spolszczenie/1666-amsterdam",
-   "sprawdzono": "2026-12-16T21:54:01.033Z",
+   "sprawdzono": "2026-12-27T09:55:43.675Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "Spolszczenie-1666-Amsterdam-PL-v1.6.zip",
-   "rozmiar": 561679,
-   "sha256": "2bff3a68fde987a8c44d3938374458380358d32973af8ca59c6db76ec0ea3885",
+   "plik": "Spolszczenie-1666-Amsterdam-PL-v1.7.zip",
+   "rozmiar": 677083,
+   "sha256": "cef26e9ccd1e3e03e8766d1fe92e5320c3e78ea3f440c63b50fbb894bfa92f1d",
    "werdykt": "🟢"
   },
   "u:e541a5a9ec7e": {
    "gra": "Code Vein II [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/code-vein-2",
-   "sprawdzono": "2026-12-16T21:54:01.976Z",
+   "sprawdzono": "2026-12-27T09:55:50.449Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "Spolszczenie-Code-Vein-II-PL-v1.1.zip",
-   "rozmiar": 11979274,
-   "sha256": "e6363966f60b5f41cca04abed404e424aea4c77a395a97c2caf7cfc910a8b383",
+   "plik": "Spolszczenie-Code-Vein-II-PL-v1.2.zip",
+   "rozmiar": 11979426,
+   "sha256": "f568e8673c1a5142dbc1d94da3a726a2cb60f860be92e22c4ed047ded7141c7e",
    "werdykt": "🟢"
   },
   "u:50fc48067cbe": {
@@ -29349,15 +29343,12 @@
   "u:77f8fd162b74": {
    "gra": "Resident Evil 2 [Sony PSX]",
    "autor": "Cuba z RetroFajne",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://retrofajne.pl/spolszczenia/playstation-1/resident-evil-2/",
-   "sprawdzono": "2026-12-17T08:16:26.919Z",
+   "sprawdzono": "2026-12-27T09:56:22.647Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -31692,6 +31683,50 @@
    "plik": "Need for Speed_Trylogia.rar",
    "rozmiar": 1264199578,
    "sha256": "7e5e1f8c02bd8d74c0d8c7e59bade7c88283e408335d08d38be34342661d2b1b",
+   "werdykt": "🟢"
+  },
+  "u:e64f92fd43d9": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.09",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_2.09_PL.rar",
+   "sprawdzono": "2026-12-27T09:56:51.359Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (24) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA1_2.09_PL.rar",
+   "rozmiar": 202918014,
+   "sha256": "28c7d7acc9d8bd58baa7eaadb77c04c7fce18ed4ccf671595f56c982cc97856b",
+   "werdykt": "🟢"
+  },
+  "u:0aeb29532885": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.36",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_1.36_PL.rar",
+   "sprawdzono": "2026-12-27T09:59:11.979Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_1.36_PL.rar",
+   "rozmiar": 455195914,
+   "sha256": "5f86969e55e21dfed4924983f6b2c759976fc1610a1c9cfed6f8dcfa94ac93f7",
    "werdykt": "🟢"
   }
  }
