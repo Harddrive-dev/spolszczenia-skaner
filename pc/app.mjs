@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.18 (20.12.2026)";
+const WERSJA = "1.3.19 (27.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -121,6 +121,10 @@ async function wczytajListe() {
 // duze = ponad 1 GB (czeka na zgodę); nie_dziala = martwy link; blad = inny błąd (program spróbuje jeszcze raz przy następnym starcie)
 const BLAD_RECZNE = /strona bez linku|captcha|logowania|HTTP 403|obrazek|zamiast pliku|nie da się pobrać pliku|link Mega bez klucza/i;
 const BLAD_DUZE = /za duży|za dużo danych/i;
+// (1.3.19) megawrzuta.pl: pobierana sama, także pliki ponad 1 GB (decyzja właściciela 27.12). Ucięty plik albo brak miejsca na dysku = ponowna próba
+// po 6 h (ucięty najwyżej 5 razy). Stary błąd „strona: … (captcha)” sprzed 1.3.19 był fałszywy (captcha jest tam tylko przy „Zgłoś transfer”).
+const zMegawrzuty = p => /^https?:\/\/(www\.)?megawrzuta\.pl\/(?:(?:pl|en)\/)?[\w-]{4,}\/?(?:[?#]|$)/i.test(p.pobierz || p.link || "");
+const BLAD_NIEPELNY = /niepełny plik/i, BLAD_MIEJSCE = /za mało miejsca na dysku/i, PONOW_CO = +process.env.GP_PONOW_CO || 6 * 3600e3, ZAPAS = 20 * GB;
 // (1.2.1) Mega daje za darmo tylko kilka GB na kilka godzin (błąd 509). Taki plik nie idzie do „Błędów” – czeka, a program sam próbuje co godzinę.
 const BLAD_LIMIT = /HTTP 509|over ?quota|bandwidth limit|limit transferu/i;
 const LIMIT_PRZERWA = 60 * 60000;
@@ -177,6 +181,9 @@ function stan(p) {
   const pr = ST.kopia.proby[p.klucz];
   if (pr && tenSamUrl(pr.url, p.link) && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
     if (pr.recznie) return "reczne";
+    if (zMegawrzuty(p) && /^strona: /.test(pr.blad || "")) return "czeka";                     // (1.3.19) błąd ze starej wersji – teraz umiemy pobrać
+    if (BLAD_MIEJSCE.test(pr.blad) || (BLAD_NIEPELNY.test(pr.blad) && (pr.n || 1) < 5)) return Date.now() - (Date.parse(pr.kiedy) || 0) > PONOW_CO ? "czeka" : "blad";
+    if (BLAD_NIEPELNY.test(pr.blad)) return "blad";
     if (BLAD_DUZE.test(pr.blad)) return "duze";
     if (BLAD_RECZNE.test(pr.blad)) return "reczne";
     if (ponowPoOk(p, pr)) return "czeka";   // (1.3.12) admin: „✓ Działa – odrzuć” → próbujemy jeszcze raz (potem co 14 dni)
@@ -186,7 +193,7 @@ function stan(p) {
   }
   if (p.tylkoRecznie) return "reczne";
   const c = ST.chmura[p.klucz];
-  if (c && tenSamUrl(c.url, p.link) && c.blad && /captcha|logowania/i.test(c.blad)) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
+  if (c && tenSamUrl(c.url, p.link) && c.blad && /captcha|logowania/i.test(c.blad) && !(zMegawrzuty(p) && !/^Megawrzuta: /.test(c.blad))) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
   return "czeka";
 }
 function werdyktPc(w) {
@@ -355,6 +362,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   const tmp = path.join(baza, "_pobieranie", bezpieczna(p.klucz.replace(/:/g, "-")));
   fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
   ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: recznePliki ? "Biorę pliki z folderu Pobrane…" : "Pobieram…", bajty: 0, start: Date.now() };
+  const poprz = ST.kopia.proby[p.klucz], autoDuzy = zMegawrzuty(p);   // (1.3.19)
   const licznik = setInterval(() => { if (ST.praca) ST.praca.bajty = rozmiarFolderu(tmp); }, 1000);
   ST.sesja.add(p.klucz);
   let niepelny = false;
@@ -369,7 +377,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
       }
       w.zrodlo = "pobrane ręcznie";
     } else {
-      S.ustaw(duzy ? { maks: 60 * GB, czas: 8 * 3600e3, megaNode: true, sonda: false } : { maks: GB, czas: 45 * 60000, megaNode: true, sonda: false });   // (2.12) Mega własnym kodem – megatools na Windows stawał na 0 bajtach
+      S.ustaw({ ...(duzy || autoDuzy ? { maks: 60 * GB, czas: 8 * 3600e3 } : { maks: GB, czas: 45 * 60000 }), megaNode: true, sonda: false, zapas: autoDuzy ? ZAPAS : 0 });   // (2.12) Mega własnym kodem – megatools na Windows stawał na 0 bajtach
       const info = {};
       try { const r = await S.pobierzPliki(p.pobierz || p.link, tmp, 0, undefined, info); pliki = r.pliki; w.zrodlo = r.zrodlo; }
       catch (e) {
@@ -438,7 +446,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   } catch (e) {
     w.blad = String(e.message || e).slice(0, 160);
     if (e.defender && e.defender.wynik === "ZAGROŻENIE") { delete w.blad; w.defender = e.defender; w.werdykt = werdyktPc(w) === "✗" ? (e.defender.lagodne ? "🟡" : "🔴") : werdyktPc(w); w.plik = w.plik || "(zablokowany przy pobieraniu)"; w.rozmiar = w.rozmiar || 0; }
-    ST.kopia.proby[p.klucz] = { url: p.link, wersja: p.wersja, ...(p.pobierz ? { pobierz: p.pobierz } : {}), blad: w.blad || "zablokowany przez Defendera", kiedy: teraz(), ...(e.strona ? { strona: e.strona.adres, captcha: e.strona.captcha, logowanie: e.strona.logowanie } : {}) };
+    ST.kopia.proby[p.klucz] = { url: p.link, wersja: p.wersja, ...(p.pobierz ? { pobierz: p.pobierz } : {}), blad: w.blad || "zablokowany przez Defendera", kiedy: teraz(), ...(BLAD_NIEPELNY.test(w.blad || "") ? { n: (poprz && tenSamUrl(poprz.url, p.link) && poprz.wersja === p.wersja && poprz.n || 0) + 1 } : {}), ...(e.strona ? { strona: e.strona.adres, captcha: e.strona.captcha, logowanie: e.strona.logowanie } : {}) };
     log(`✗ ${p.gra}: ${w.blad || "Defender: " + w.defender?.nazwa}`, "uw");
   } finally {
     clearInterval(licznik);
@@ -884,7 +892,7 @@ function linkiWpisy() {
     const pr = ST.kopia.proby[p.klucz];
     if (!pr || pr.recznie || pr.url !== p.link || pr.wersja !== p.wersja || (pr.pobierz || "") !== (p.pobierz || "") || wersjaWKopii(p)) continue;
     const b = String(pr.blad || "");
-    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
+    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || BLAD_NIEPELNY.test(b) || BLAD_MIEJSCE.test(b) || (zMegawrzuty(p) && /^strona: /.test(b)) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
     const f = okFiltr(p.link, pr.kiedy); if (!f) continue;
     if (f.nadal && okT(p.link) && BLAD_RECZNE.test(b)) continue;   // (1.3.14) admin: „działa”, a skaner nie umie pobrać sam (np. przycisk w skrypcie) – nie wracamy co 14 dni
     o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod", ...f };

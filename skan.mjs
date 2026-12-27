@@ -33,12 +33,13 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 let MAKS_ROZMIAR = 1024 * 1024 * 1024;              // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 let CZAS_POBIERANIA = 15 * 60000;
+let ZAPAS_DYSKU = 0;                                // (1.3.19) ile miejsca ma zostać na dysku po pobraniu z megawrzuta.pl (program na PC: 20 GB)
 // (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
 let MEGA_NODE = false;
 // (17.12) SONDA = tylko sprawdzenie, czy plik pod linkiem nadal istnieje (program na PC, cotygodniowe sprawdzanie linków):
 // cała droga jak przy pobieraniu (strona → link → hosting), ale bez ściągania pliku – zwracamy nazwę i rozmiar
 let SONDA = false;                                // (2.12) Mega bez megatools (na Windows megatools potrafi stanąć na 0 bajtach)
-export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; if (o.megaNode !== undefined) MEGA_NODE = !!o.megaNode; if (o.sonda !== undefined) SONDA = !!o.sonda; }
+export function ustaw(o = {}) { if (o.maks) MAKS_ROZMIAR = o.maks; if (o.czas) CZAS_POBIERANIA = o.czas; if (o.megaNode !== undefined) MEGA_NODE = !!o.megaNode; if (o.sonda !== undefined) SONDA = !!o.sonda; if (o.zapas !== undefined) ZAPAS_DYSKU = +o.zapas || 0; }
 const spij = ms => new Promise(r => setTimeout(r, ms));
 const WERSJA_SKANERA = 18;                            // podnieść, gdy skaner nauczy się czegoś nowego – wtedy stare błędy są sprawdzane od razu
 const dzis = () => new Date().toISOString().slice(0, 10);
@@ -70,6 +71,7 @@ export function rozwiaz(url) {
     const code = u.searchParams.get("code");
     return code ? { pcloud: `https://${h.startsWith("e.") ? "eapi" : "api"}.pcloud.com/getpublinkdownload?code=${encodeURIComponent(code)}`, rodzaj: "pCloud" } : { blad: "pCloud bez kodu linku" };
   }
+  if (h === "megawrzuta.pl" && /^\/(?:(?:pl|en)\/)?[\w-]{4,}\/?$/i.test(u.pathname)) return { megawrzuta: true, adres: url, rodzaj: "Megawrzuta" };   // (1.3.19)
   if (h === "mediafire.com" && /^\/folder\//.test(u.pathname)) { const f = (u.pathname.match(/^\/folder\/(\w+)/) || [])[1]; return f ? { folder: "mf", id: f, rodzaj: "MediaFire (folder)" } : { blad: "folder MediaFire bez numeru" }; }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
@@ -165,6 +167,9 @@ export async function sciagnij(adres, cel, skad) {
   if (/^(image|font)\/|text\/(css|javascript)/i.test(typ) || /favicon/i.test(new URL(r.url).pathname)) { r.body?.cancel(); throw new Error("zamiast spolszczenia przyszedł obrazek albo plik strony"); }
   const nazwa = decodeURIComponent(((r.headers.get("content-disposition") || "").match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i) || [])[1] || new URL(r.url).pathname.split("/").pop() || "plik");
   if (SONDA) { r.body?.cancel(); return { nazwa, rozmiar: dlugosc, sonda: true }; }
+  return { nazwa, ...(await zapiszStrumien(r, cel)) };
+}
+async function zapiszStrumien(r, cel) {
   const skrot = crypto.createHash("sha256");
   let ile = 0;
   const fd = fs.openSync(cel, "w");
@@ -175,7 +180,81 @@ export async function sciagnij(adres, cel, skad) {
       skrot.update(k); fs.writeSync(fd, k);
     }
   } finally { fs.closeSync(fd); }
-  return { nazwa, rozmiar: ile, sha256: skrot.digest("hex") };
+  return { rozmiar: ile, sha256: skrot.digest("hex") };
+}
+
+// (1.3.19, 27.12) megawrzuta.pl: strona ma zwykły formularz „Pobierz” (jednorazowy token + ciasteczko sesji), serwer od razu odsyła plik.
+// Captcha (Turnstile) i „Zaloguj się” na tej stronie dotyczą tylko „Zgłoś transfer” / „Kontakt” / menu. Gdyby captcha pojawiła się kiedyś
+// w samym formularzu pobierania – nie omijamy jej, plik idzie do pobrania ręcznego.
+// Serwer nie podaje rozmiaru (Content-Length), więc całość sprawdzamy rozmiarem ze strony (zaokrąglonym) i testem archiwum.
+const JEDN = { B: 1, KB: 1e3, MB: 1e6, GB: 1e9, TB: 1e12 };   // strona liczy po 1000 (398339525 B = „398.34 MB”)
+export function megawrzutaStrona(html) {
+  html = String(html);
+  const form = [...html.matchAll(/<form\b([^>]*)>([\s\S]*?)<\/form>/gi)].find(m => /<input\b[^>]*name="type"[^>]*value="download"/i.test(m[2]));
+  const lista = (html.match(/class="list-area[\s\S]*?(?=id="download-area"|$)/i) || [""])[0];
+  const r = lista.match(/>\s*(\d[\d\s]*(?:[.,]\d+)?)\s*(B|KB|MB|GB|TB)\s*</i);
+  let rozmiar = 0, dokl = 0;
+  if (r) {
+    const l = r[1].replace(/\s/g, "").replace(",", "."), j = JEDN[r[2].toUpperCase()];
+    rozmiar = Math.round(+l * j); dokl = j === 1 ? 0 : Math.ceil(j / 10 ** (l.split(".")[1] || "").length);   // zaokrąglenie: najwyżej 1 na ostatnim miejscu
+  }
+  const nazwy = [...((lista.match(/download-files--scroll[\s\S]*/i) || [""])[0]).matchAll(/<span class="ml-2">\s*([^<]+?)\s*<\/span>/gi)].map(m => m[1].replace(/&amp;/g, "&").replace(/&#0?39;/g, "'").replace(/&quot;/g, '"'));
+  const pola = {};
+  if (form) for (const m of form[2].matchAll(/<input\b[^>]*>/gi)) {
+    const n = (m[0].match(/\sname="([^"]*)"/i) || [])[1]; if (n) pola[n] = (m[0].match(/\svalue="([^"]*)"/i) || [])[1] || "";
+  }
+  return { form: !!form, action: form ? (form[1].match(/\saction="([^"]*)"/i) || [])[1] || "" : "", pola, rozmiar, dokl, nazwy,
+    captcha: !!form && /captcha|turnstile/i.test(form[2]), haslo: !!form && /type="password"/i.test(form[2]) };
+}
+// 7-Zip „t”: czy archiwum jest całe. Zwraca opis błędu albo "" (całe, na hasło albo nie da się sprawdzić).
+export async function testArchiwum(plik, nazwa) {
+  if (!SZ || !/\.(zip|rar|7z|tar|gz)$/i.test(nazwa || plik)) return "";
+  try { await execFileP(SZ, ["t", "-p-", "-bd", plik], { timeout: 2 * 3600e3, windowsHide: true, maxBuffer: 64 << 20 }); return ""; }
+  catch (e) {
+    const t = String(e.stdout || "") + String(e.stderr || "");
+    if (/Unexpected end/i.test(t)) return "archiwum ucięte";
+    if (/Wrong password|in encrypted file|Encrypted = \+|Unsupported Method/i.test(t)) return "";
+    return "archiwum uszkodzone (" + ((t.match(/^.*(?:ERROR|Error).*$/m) || [e.message || "?"])[0]).trim().replace(plik, "").slice(0, 60) + ")";
+  }
+}
+async function sciagnijMegawrzuta(adres, folder) {
+  const pobierz = async (u, o) => {
+    let r = await fetch(u, { ...o, signal: AbortSignal.timeout(CZAS_POBIERANIA) });
+    if (r.status === 429 || r.status === 503) { r.body?.cancel(); await spij(Math.min(120, +r.headers.get("retry-after") || 30) * 1000); r = await fetch(u, { ...o, signal: AbortSignal.timeout(CZAS_POBIERANIA) }); }
+    if (!r.ok) { r.body?.cancel(); throw new Error("HTTP " + r.status); }
+    return r;
+  };
+  let r = await pobierz(adres, { headers: { "user-agent": UA } });
+  const s = megawrzutaStrona(await r.text()), koniec = r.url;
+  if (!s.form) throw new Error("Megawrzuta: strona bez linku do pliku (brak przycisku „Pobierz”)");
+  if (s.captcha) throw new Error("Megawrzuta: captcha przy pobieraniu – trzeba pobrać ręcznie");
+  if (s.haslo) throw new Error("Megawrzuta: transfer na hasło – nie da się pobrać pliku");
+  const jeden = s.nazwy.length === 1, zeStrony = jeden ? s.nazwy[0] : "megawrzuta.zip";
+  if (SONDA) return { nazwa: zeStrony, rozmiar: s.rozmiar, sonda: true };
+  if (s.rozmiar > MAKS_ROZMIAR) throw new Error(`plik za duży (${Math.round(s.rozmiar / 1048576)} MB)`);
+  if (ZAPAS_DYSKU) {
+    const d = fs.statfsSync(folder), wolne = d.bavail * d.bsize;
+    if (wolne - s.rozmiar < ZAPAS_DYSKU) throw new Error(`za mało miejsca na dysku (plik ${Math.round(s.rozmiar / 1048576)} MB, wolne ${Math.round(wolne / 1048576)} MB)`);
+  }
+  const cel = new URL(s.action || koniec, koniec);
+  if (cel.hostname.replace(/^www\./, "") !== "megawrzuta.pl") throw new Error("Megawrzuta: strona bez linku do pliku (nieznany formularz)");
+  const ciastka = r.headers.getSetCookie().map(c => c.split(";")[0]).join("; ");
+  r = await pobierz(cel.href, { method: "POST", headers: { "user-agent": UA, referer: koniec, ...(ciastka ? { cookie: ciastka } : {}) }, body: new URLSearchParams({ ...s.pola, download: "" }) });
+  if (/text\/html/i.test(r.headers.get("content-type") || "")) { r.body?.cancel(); throw new Error("Megawrzuta: serwer nie oddał pliku (przyszła strona)"); }
+  let nazwa = ((r.headers.get("content-disposition") || "").match(/filename="?([^";]+)/i) || [])[1] || zeStrony;
+  try { nazwa = decodeURIComponent(nazwa); } catch { /* zostaje jak jest */ }
+  const plik = path.join(folder, "plik"), mb = b => (b / 1048576).toFixed(1).replace(".", ",") + " MB";
+  let w; try { w = await zapiszStrumien(r, plik); }
+  catch (e) {
+    if (e.code === "ENOSPC" || /za duży/.test(e.message || "")) throw e;
+    let ile = 0; try { ile = fs.statSync(plik).size; } catch { /* brak */ }
+    throw new Error(`Megawrzuta: niepełny plik – przerwane po ${mb(ile)} (${String(e.cause?.code || e.message || e).slice(0, 50)})`);
+  }
+  // kilka plików = serwer pakuje je w ZIP, rozmiar ze strony wtedy nie musi się zgadzać – zostaje test archiwum
+  if (jeden && s.rozmiar && Math.abs(w.rozmiar - s.rozmiar) > s.dokl) throw new Error(`Megawrzuta: niepełny plik – jest ${mb(w.rozmiar)}, na stronie ${mb(s.rozmiar)}`);
+  const zle = await testArchiwum(plik, nazwa);
+  if (zle) throw new Error("Megawrzuta: niepełny plik – " + zle);
+  return { nazwa, ...w };
 }
 
 // Mega: megatools ściąga i odszyfrowuje plik albo cały folder z publicznego linku; potem liczymy odciski gotowych plików
@@ -506,7 +585,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
   }
   if (roz.github) return { zrodlo: info.zrodlo, pliki: await sciagnijGithub(roz, folder) };
   const cel = path.join(folder, "plik");
-  const s = await sciagnij(roz.adres, cel, skad);
+  const s = roz.megawrzuta ? await sciagnijMegawrzuta(roz.adres, folder) : await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
     fs.rmSync(cel, { force: true });
     const kandydaci = linkiZeStrony(s.html, s.koniec).filter(x => x !== link && x !== s.koniec);
