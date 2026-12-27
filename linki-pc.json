@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T20:15:54.058Z",
+ "zrobiono": "2026-12-27T20:19:54.340Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:49548c196643": {
@@ -312,6 +312,14 @@
    "autor": "Twórcy gry",
    "b": "strona: strona bez linku do pliku",
    "t": "2026-12-27T20:15:54.034Z",
+   "poz": "pod"
+  },
+  "u:7facdbd3956c": {
+   "u": "https://kashello.pl/",
+   "gra": "DEFILADE [PC]",
+   "autor": "Kashello",
+   "b": "strona: strona bez linku do pliku",
+   "t": "2026-12-27T20:19:54.322Z",
    "poz": "pod"
   },
   "bz:ale_abbey": {
