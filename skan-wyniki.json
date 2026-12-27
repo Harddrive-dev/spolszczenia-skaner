@@ -36687,6 +36687,106 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "u:e64f92fd43d9": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.09",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_2.09_PL.rar",
+   "sprawdzono": "2026-12-27T09:55:31.076Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA1_2.09_PL.rar",
+   "rozmiar": 202918014,
+   "sha256": "28c7d7acc9d8bd58baa7eaadb77c04c7fce18ed4ccf671595f56c982cc97856b",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (24) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:0aeb29532885": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.36",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_1.36_PL.rar",
+   "sprawdzono": "2026-12-27T09:55:39.695Z",
+   "skaner": 18,
+   "zrodlo": "bezpośredni link",
+   "plik": "GTA2_1.36_PL.rar",
+   "rozmiar": 455195914,
+   "sha256": "5f86969e55e21dfed4924983f6b2c759976fc1610a1c9cfed6f8dcfa94ac93f7",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:43738d3d57d6": {
+   "gra": "Need for Speed: Porsche Unleashed [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02",
+   "url": "https://megawrzuta.pl/spit6vn7/",
+   "sprawdzono": "2026-12-27T09:58:40.935Z",
+   "skaner": 18,
+   "zrodlo": "Megawrzuta",
+   "plik": "NFS5_1.02_PL.rar",
+   "rozmiar": 552580078,
+   "sha256": "ce09fcf0f84aaded5fb05c6b91e18b9e617e8756b2b433a8e944b5cc1530da6a",
+   "pliki": [
+    {
+     "nazwa": "NFS5_1.02_PL.rar",
+     "rozmiar": 552580078,
+     "sha256": "ce09fcf0f84aaded5fb05c6b91e18b9e617e8756b2b433a8e944b5cc1530da6a"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:trash-horror-collection": {
+   "gra": "Trash Horror Collection",
+   "autor": "Misstgun",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/ajIkmKbZ#CJBq1EKSzuVUkJsBlaLv-g",
+   "sprawdzono": "2026-12-27T09:59:42.317Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "THC Spolszczenie Steam.zip",
+   "rozmiar": 21651254,
+   "sha256": "21848a5672da2243587b91d5e8a6ba1b98f3db7b99ef2c25519221b3e4a11d37",
+   "pliki": [
+    {
+     "nazwa": "THC Spolszczenie Steam.zip",
+     "rozmiar": 21651254,
+     "sha256": "21848a5672da2243587b91d5e8a6ba1b98f3db7b99ef2c25519221b3e4a11d37"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
