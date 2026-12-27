@@ -32061,6 +32061,40 @@
    "rozmiar": 2887359,
    "sha256": "ce714f66b20519c920ecc3f30bf5268ff7ba3c426831d2f99fdf9cc87b5a9524",
    "werdykt": "🟢"
+  },
+  "vet:like-a-dragon-gaiden-the-man-who-erased-his-name": {
+   "gra": "Like a Dragon Gaiden: The Man Who Erased His Name",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/zvYEgCab#26YCfUonY6ZDxSqJb5ztvA",
+   "sprawdzono": "2026-12-27T11:19:51.824Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (LikeADragonGaiden_V1.0_Vetix_instalator.zip, LikeADragonGaiden_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 806985685,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "LikeADragonGaiden_V1.0_Vetix_instalator.zip",
+     "rozmiar": 17360349,
+     "sha256": "065da0bd8d688614af3fde365d39a71b8328bd5dd37a943d103301cb905a0eab"
+    },
+    {
+     "nazwa": "LikeADragonGaiden_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 789625336,
+     "sha256": "0332d9da1ebf3466752b80e67d59edf01dddd6f61be97c840147cd25abf6ab66"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
