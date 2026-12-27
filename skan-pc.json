@@ -32095,6 +32095,26 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:stonemachia": {
+   "gra": "Stonemachia",
+   "autor": "Undertaker",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/ujpmlDzT#cGoC5xrgJwudsYbFfWIybQ",
+   "sprawdzono": "2026-12-27T11:23:00.451Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie_Stonemachia_Undertaker_v1.0z",
+   "rozmiar": 550269,
+   "sha256": "d9607322ef0b9d2413ad9e11f193074f5e2f5602444cb64078d32b95710b2e25",
+   "werdykt": "🟢"
   }
  }
 }
