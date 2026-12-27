@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T10:20:41.799Z",
+ "zrobiono": "2026-12-27T10:33:23.172Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -12074,6 +12074,21 @@
        "rozmiar": 57805118
       }
      ]
+    },
+    {
+     "wersja": "1.7.1",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie-Hitman-WoA-1.8_Vetix_podmiana.zip",
+       "rozmiar": 59094119
+      },
+      {
+       "nazwa": "Spolszczenie-Hitman-WoA-1.8_Vetix.zip",
+       "rozmiar": 59075761
+      }
+     ]
     }
    ]
   },
@@ -23172,6 +23187,65 @@
       {
        "nazwa": "NFS4_PL.rar",
        "rozmiar": 398339525
+      }
+     ]
+    }
+   ]
+  },
+  "u:43738d3d57d6": {
+   "gra": "Need for Speed: Porsche Unleashed [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.02",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS5_1.02_PL.rar",
+       "rozmiar": 552580078
+      }
+     ]
+    }
+   ]
+  },
+  "vet:deliver-at-all-costs": {
+   "gra": "Deliver At All Costs",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-27",
+     "werdykt": "🟡",
+     "pliki": [
+      {
+       "nazwa": "DeliverAtAllCosts_V1.0_Vetix_instalator.zip",
+       "rozmiar": 71436591
+      },
+      {
+       "nazwa": "DeliverAtAllCosts_V1.0_Vetix_do_podmiany.zip",
+       "rozmiar": 519289770
+      }
+     ]
+    }
+   ]
+  },
+  "vet:dwarf-fortress": {
+   "gra": "Dwarf Fortress",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.1",
+     "data": "2026-12-27",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DwarfFortress_V1.1_Vetix_do_podmiany.zip",
+       "rozmiar": 1980974
+      },
+      {
+       "nazwa": "DwarfFortress_V1.1_Vetix_instalator.zip",
+       "rozmiar": 1661175
       }
      ]
     }
