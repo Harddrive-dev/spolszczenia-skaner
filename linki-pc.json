@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-27T20:35:57.778Z",
+ "zrobiono": "2026-12-27T20:36:00.843Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:49548c196643": {
@@ -336,6 +336,14 @@
    "autor": "Kashello",
    "b": "strona: strona bez linku do pliku",
    "t": "2026-12-27T20:19:54.322Z",
+   "poz": "pod"
+  },
+  "u:6e8d02ba3345": {
+   "u": "https://dregov77.github.io/#lektor-263a308f-8cf0-422f-bcee-d058eb31a274",
+   "gra": "Ready Or Not [PC]",
+   "autor": "Twórcy gry",
+   "b": "strona: strona bez linku do pliku",
+   "t": "2026-12-27T20:36:00.816Z",
    "poz": "pod"
   },
   "bz:ale_abbey": {
