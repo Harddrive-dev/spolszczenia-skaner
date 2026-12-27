@@ -10058,24 +10058,21 @@
   "u:f1ec25311579": {
    "gra": "Nioh 3 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.4",
+   "wersja": "1.7",
    "url": "https://dykugierkuje.pl/spolszczenie/nioh-3",
-   "sprawdzono": "2026-12-16T21:39:09.565Z",
+   "sprawdzono": "2026-12-27T09:54:39.637Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "Spolszczenie-Nioh-3-PL-v1.4.zip",
-   "rozmiar": 15780736,
-   "sha256": "cd9052bcc71d404a1efe641f11f958d7ddc753aff5a71956b138f91e88f837b6",
+   "plik": "Spolszczenie-Nioh-3-PL-v1.7.zip",
+   "rozmiar": 17131522,
+   "sha256": "8a3390a2c39bb206c299ca1565f135232b09db0409140f70faf34dbe712c44c4",
    "werdykt": "🟢"
   },
   "u:8782a2bbe9c6": {
