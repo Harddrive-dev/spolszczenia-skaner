@@ -32172,6 +32172,26 @@
    "rozmiar": 922332,
    "sha256": "b989c26da32103485ca7aeaf168fd266581b211614c442b8e5d08ea90ca27b8d",
    "werdykt": "🟢"
+  },
+  "u:ffef38cf5516": {
+   "gra": "Xenosaga I&II [Nintendo NDS]",
+   "autor": "nylon.gamegirl",
+   "wersja": "—",
+   "url": "https://www.mediafire.com/file/idnqcjdjh6bs0mg/Xenosaga_I_II_DS_PL_v1.2.zip/file",
+   "sprawdzono": "2026-12-27T21:01:54.805Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Xenosaga_I_II_DS_PL_v1.2.zip",
+   "rozmiar": 887056,
+   "sha256": "99030277c359d97dbdf68fafe648d00946e03084e90235d54d682f4e7872291e",
+   "werdykt": "🟢"
   }
  }
 }
