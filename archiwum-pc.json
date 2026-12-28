@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T20:18:16.751Z",
+ "zrobiono": "2026-12-28T20:32:42.945Z",
  "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -22518,23 +22518,6 @@
     }
    ]
   },
-  "u:392a3a157733": {
-   "gra": "RealRTCW [PC]",
-   "autor": "Na100procent",
-   "wersje": [
-    {
-     "wersja": "1.02 (Steam)",
-     "data": "2026-12-23",
-     "werdykt": "🟢",
-     "pliki": [
-      {
-       "nazwa": "RealRTCW_PL_1.02_Steam.zip",
-       "rozmiar": 159137042
-      }
-     ]
-    }
-   ]
-  },
   "bz:abyssal_lapidary": {
    "gra": "Abyssal Lapidary",
    "autor": "kofii12345",
@@ -23318,6 +23301,23 @@
       {
        "nazwa": "Blackthorne_PL.rar",
        "rozmiar": 64691624
+      }
+     ]
+    }
+   ]
+  },
+  "u:323c12b18dd0": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.02 (Steam)",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "RealRTCW_PL_1.02_Steam.zip",
+       "rozmiar": 159137042
       }
      ]
     }
