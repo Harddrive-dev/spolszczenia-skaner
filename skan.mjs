@@ -33,7 +33,7 @@ const LIMIT = Math.max(1, +process.env.LIMIT || 25);
 const ODNOW_DNI = +process.env.ODNOW_DNI || 30;
 let MAKS_ROZMIAR = 1024 * 1024 * 1024;              // większych paczek nie ściągamy (1 GB – całe obrazy gier to nie spolszczenia)
 let CZAS_POBIERANIA = 15 * 60000;
-let ZAPAS_DYSKU = 0;                                // (1.3.19) ile miejsca ma zostać na dysku po pobraniu z megawrzuta.pl (program na PC: 20 GB)
+let ZAPAS_DYSKU = 0;                                // (1.3.19) ile miejsca ma zostać na dysku po pobraniu z megawrzuta.pl / OneDrive (program na PC: 20 GB)
 // (2.12) program na komputerze (pc/app.mjs) używa tych samych funkcji pobierania – duże pliki (po potwierdzeniu) i dłuższy czas
 let MEGA_NODE = false;
 // (17.12) SONDA = tylko sprawdzenie, czy plik pod linkiem nadal istnieje (program na PC, cotygodniowe sprawdzanie linków):
@@ -72,6 +72,11 @@ export function rozwiaz(url) {
     return code ? { pcloud: `https://${h.startsWith("e.") ? "eapi" : "api"}.pcloud.com/getpublinkdownload?code=${encodeURIComponent(code)}`, rodzaj: "pCloud" } : { blad: "pCloud bez kodu linku" };
   }
   if (h === "megawrzuta.pl" && /^\/(?:(?:pl|en)\/)?[\w-]{4,}\/?$/i.test(u.pathname)) return { megawrzuta: true, adres: url, rodzaj: "Megawrzuta" };   // (1.3.19)
+  if (h === "1drv.ms" || h === "onedrive.live.com") {      // (1.3.21) OneDrive: publiczny link „każdy, kto ma link”; download=1 = od razu plik zamiast strony podglądu
+    let c = u; try { const o = new URL(Buffer.from(u.searchParams.get("redeem") || "", "base64").toString()); if (o.hostname === "1drv.ms") c = o; } catch { /* zwykły link */ }   // adres skopiowany z paska – w „redeem” jest pierwotny link
+    c.protocol = "https:"; c.hostname = c.hostname.replace(/^www\./, ""); if (c.pathname === "/embed") c.pathname = "/download"; c.searchParams.set("download", "1");
+    return { onedrive: true, adres: c.href, rodzaj: "OneDrive" };
+  }
   if (h === "mediafire.com" && /^\/folder\//.test(u.pathname)) { const f = (u.pathname.match(/^\/folder\/(\w+)/) || [])[1]; return f ? { folder: "mf", id: f, rodzaj: "MediaFire (folder)" } : { blad: "folder MediaFire bez numeru" }; }
   if (h === "mediafire.com") return { adres: url, rodzaj: "MediaFire", strona: true };
   if (h === "github.com" && /\/releases\/download\//.test(u.pathname)) return { adres: url, rodzaj: "GitHub" };
@@ -254,6 +259,58 @@ async function sciagnijMegawrzuta(adres, folder) {
   if (jeden && s.rozmiar && Math.abs(w.rozmiar - s.rozmiar) > s.dokl) throw new Error(`Megawrzuta: niepełny plik – jest ${mb(w.rozmiar)}, na stronie ${mb(s.rozmiar)}`);
   const zle = await testArchiwum(plik, nazwa);
   if (zle) throw new Error("Megawrzuta: niepełny plik – " + zle);
+  return { nazwa, ...w };
+}
+
+// (1.3.21, 28.12) OneDrive: publiczny link → przekierowania (po drodze anonimowe ciasteczko gościa, bez żadnego konta) → plik z nazwą i dokładnym
+// rozmiarem w nagłówkach. Sumy kontrolnej OneDrive nie podaje, więc całość sprawdzamy rozmiarem co do bajta i testem archiwum.
+// Folder, hasło i logowanie – nie omijamy, plik idzie do pobrania ręcznego.
+async function sciagnijOneDrive(adres, folder) {
+  const ciastka = {}, usuniety = d => new Error(`OneDrive: link wygasł albo plik usunięty – nie da się pobrać pliku${d}`);
+  let r, a = adres, katalog = false;
+  for (let i = 0; ; i++) {
+    const u = new URL(a), h = u.hostname;
+    if (/^login\.(live|microsoftonline)\.com$/.test(h)) throw new Error("OneDrive: link wymaga logowania – trzeba pobrać ręcznie");
+    if (i >= 10 || u.protocol !== "https:" || !/^(1drv\.ms|onedrive\.live\.com|([\w-]+\.)?microsoftpersonalcontent\.com)$/.test(h)) throw new Error(`OneDrive: strona bez linku do pliku (nieznane przekierowanie: ${h})`);
+    if (/^\/(f|:f:)\//.test(u.pathname)) katalog = true;
+    const pobierz = () => fetch(a, { redirect: "manual", signal: AbortSignal.timeout(CZAS_POBIERANIA), headers: { "user-agent": UA, "accept-language": "en", "accept-encoding": "identity",
+      ...(ciastka[h] ? { cookie: Object.entries(ciastka[h]).map(([k, v]) => k + "=" + v).join("; ") } : {}) } });
+    r = await pobierz();
+    if (r.status === 429 || r.status === 503) { r.body?.cancel(); await spij(Math.min(120, +r.headers.get("retry-after") || 30) * 1000); r = await pobierz(); }
+    for (const c of r.headers.getSetCookie()) { const p = c.split(";")[0], j = p.indexOf("="); if (j > 0) (ciastka[h] ||= {})[p.slice(0, j)] = p.slice(j + 1); }
+    const dalej = r.status >= 300 && r.status < 400 && r.headers.get("location");
+    if (!dalej) break;
+    r.body?.cancel(); a = new URL(dalej, a).href;
+  }
+  if (r.status === 404 || r.status === 410) { r.body?.cancel(); throw usuniety(` (HTTP ${r.status})`); }
+  if (!r.ok) { r.body?.cancel(); throw new Error("OneDrive: HTTP " + r.status); }
+  const cd = r.headers.get("content-disposition") || "";
+  if (/text\/html/i.test(r.headers.get("content-type") || "") && !/attachment/i.test(cd)) {
+    const t = (await r.text()).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, "");
+    if (/has been removed|has expired|no longer available|might not exist|been deleted/i.test(t)) throw usuniety("");
+    if (/<input\b[^>]*type=["']?password/i.test(t)) throw new Error("OneDrive: link na hasło (bez logowania hasłem się nie otworzy) – trzeba pobrać ręcznie");
+    if (katalog && SONDA) return { nazwa: "folder OneDrive", rozmiar: 0, sonda: true };   // link działa, tylko nie umiemy pobrać całego folderu
+    throw new Error(katalog ? "OneDrive: link do folderu – nie da się pobrać pliku automatycznie, trzeba pobrać ręcznie" : "OneDrive: strona bez linku do pliku");
+  }
+  let nazwa = (cd.match(/filename\*=(?:UTF-8'')?"?([^";]+)/i) || cd.match(/filename="?([^";]+)/i) || [])[1] || new URL(a).pathname.split("/").pop() || "plik";
+  try { nazwa = decodeURIComponent(nazwa); } catch { /* zostaje jak jest */ }
+  const rozmiar = +r.headers.get("content-length") || 0;
+  if (SONDA) { r.body?.cancel(); return { nazwa, rozmiar, sonda: true }; }
+  if (rozmiar > MAKS_ROZMIAR) { r.body?.cancel(); throw new Error(`plik za duży (${Math.round(rozmiar / 1048576)} MB)`); }
+  if (ZAPAS_DYSKU) {
+    const d = fs.statfsSync(folder), wolne = d.bavail * d.bsize;
+    if (wolne - rozmiar < ZAPAS_DYSKU) { r.body?.cancel(); throw new Error(`za mało miejsca na dysku (plik ${Math.round(rozmiar / 1048576)} MB, wolne ${Math.round(wolne / 1048576)} MB)`); }
+  }
+  const plik = path.join(folder, "plik"), mb = b => (b / 1048576).toFixed(1).replace(".", ",") + " MB";
+  let w; try { w = await zapiszStrumien(r, plik); }
+  catch (e) {
+    if (e.code === "ENOSPC" || /za duży/.test(e.message || "")) throw e;
+    let ile = 0; try { ile = fs.statSync(plik).size; } catch { /* brak */ }
+    throw new Error(`OneDrive: niepełny plik – przerwane po ${mb(ile)} (${String(e.cause?.code || e.message || e).slice(0, 50)})`);
+  }
+  if (rozmiar && w.rozmiar !== rozmiar) throw new Error(`OneDrive: niepełny plik – jest ${w.rozmiar} z ${rozmiar} bajtów`);
+  const zle = await testArchiwum(plik, nazwa);
+  if (zle) throw new Error("OneDrive: niepełny plik – " + zle);
   return { nazwa, ...w };
 }
 
@@ -585,7 +642,7 @@ export async function pobierzPliki(link, folder, krok = 0, skad = undefined, inf
   }
   if (roz.github) return { zrodlo: info.zrodlo, pliki: await sciagnijGithub(roz, folder) };
   const cel = path.join(folder, "plik");
-  const s = roz.megawrzuta ? await sciagnijMegawrzuta(roz.adres, folder) : await sciagnij(roz.adres, cel, skad);
+  const s = roz.megawrzuta ? await sciagnijMegawrzuta(roz.adres, folder) : roz.onedrive ? await sciagnijOneDrive(roz.adres, folder) : await sciagnij(roz.adres, cel, skad);
   if (s.html) {                                          // dostaliśmy stronę – spróbuj znaleźć na niej plik albo link do hostingu
     fs.rmSync(cel, { force: true });
     const kandydaci = linkiZeStrony(s.html, s.koniec).filter(x => x !== link && x !== s.koniec);

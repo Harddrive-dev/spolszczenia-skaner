@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.19 (27.12.2026)";
+const WERSJA = "1.3.21 (28.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -124,6 +124,9 @@ const BLAD_DUZE = /za duży|za dużo danych/i;
 // (1.3.19) megawrzuta.pl: pobierana sama, także pliki ponad 1 GB (decyzja właściciela 27.12). Ucięty plik albo brak miejsca na dysku = ponowna próba
 // po 6 h (ucięty najwyżej 5 razy). Stary błąd „strona: … (captcha)” sprzed 1.3.19 był fałszywy (captcha jest tam tylko przy „Zgłoś transfer”).
 const zMegawrzuty = p => /^https?:\/\/(www\.)?megawrzuta\.pl\/(?:(?:pl|en)\/)?[\w-]{4,}\/?(?:[?#]|$)/i.test(p.pobierz || p.link || "");
+// (1.3.21) OneDrive (publiczne linki) – te same zasady co megawrzuta.pl: samo, także duże pliki, zapas miejsca, ponowne próby
+const zOneDrive = p => /^https?:\/\/(www\.)?(1drv\.ms|onedrive\.live\.com)\//i.test(p.pobierz || p.link || "");
+const samDuzy = p => zMegawrzuty(p) || zOneDrive(p);
 const BLAD_NIEPELNY = /niepełny plik/i, BLAD_MIEJSCE = /za mało miejsca na dysku/i, PONOW_CO = +process.env.GP_PONOW_CO || 6 * 3600e3, ZAPAS = 20 * GB;
 // (1.2.1) Mega daje za darmo tylko kilka GB na kilka godzin (błąd 509). Taki plik nie idzie do „Błędów” – czeka, a program sam próbuje co godzinę.
 const BLAD_LIMIT = /HTTP 509|over ?quota|bandwidth limit|limit transferu/i;
@@ -181,7 +184,7 @@ function stan(p) {
   const pr = ST.kopia.proby[p.klucz];
   if (pr && tenSamUrl(pr.url, p.link) && pr.wersja === p.wersja && (pr.pobierz || "") === (p.pobierz || "")) {   // (1.2.4) inny link do pliku (pliki-zamiast.json) = próbujemy od nowa
     if (pr.recznie) return "reczne";
-    if (zMegawrzuty(p) && /^strona: /.test(pr.blad || "")) return "czeka";                     // (1.3.19) błąd ze starej wersji – teraz umiemy pobrać
+    if (samDuzy(p) && /^strona: /.test(pr.blad || "")) return "czeka";                         // (1.3.19, 1.3.21) błąd ze starej wersji – teraz umiemy pobrać
     if (BLAD_MIEJSCE.test(pr.blad) || (BLAD_NIEPELNY.test(pr.blad) && (pr.n || 1) < 5)) return Date.now() - (Date.parse(pr.kiedy) || 0) > PONOW_CO ? "czeka" : "blad";
     if (BLAD_NIEPELNY.test(pr.blad)) return "blad";
     if (BLAD_DUZE.test(pr.blad)) return "duze";
@@ -193,7 +196,7 @@ function stan(p) {
   }
   if (p.tylkoRecznie) return "reczne";
   const c = ST.chmura[p.klucz];
-  if (c && tenSamUrl(c.url, p.link) && c.blad && /captcha|logowania/i.test(c.blad) && !(zMegawrzuty(p) && !/^Megawrzuta: /.test(c.blad))) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
+  if (c && tenSamUrl(c.url, p.link) && c.blad && /captcha|logowania/i.test(c.blad) && !(samDuzy(p) && !/^(Megawrzuta|OneDrive): /.test(c.blad))) return "reczne";   // chmura już wie, że tu jest captcha – nie męczymy strony
   return "czeka";
 }
 function werdyktPc(w) {
@@ -362,7 +365,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   const tmp = path.join(baza, "_pobieranie", bezpieczna(p.klucz.replace(/:/g, "-")));
   fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
   ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: recznePliki ? "Biorę pliki z folderu Pobrane…" : "Pobieram…", bajty: 0, start: Date.now() };
-  const poprz = ST.kopia.proby[p.klucz], autoDuzy = zMegawrzuty(p);   // (1.3.19)
+  const poprz = ST.kopia.proby[p.klucz], autoDuzy = samDuzy(p);   // (1.3.19, 1.3.21)
   const licznik = setInterval(() => { if (ST.praca) ST.praca.bajty = rozmiarFolderu(tmp); }, 1000);
   ST.sesja.add(p.klucz);
   let niepelny = false;
@@ -892,7 +895,7 @@ function linkiWpisy() {
     const pr = ST.kopia.proby[p.klucz];
     if (!pr || pr.recznie || pr.url !== p.link || pr.wersja !== p.wersja || (pr.pobierz || "") !== (p.pobierz || "") || wersjaWKopii(p)) continue;
     const b = String(pr.blad || "");
-    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || BLAD_NIEPELNY.test(b) || BLAD_MIEJSCE.test(b) || (zMegawrzuty(p) && /^strona: /.test(b)) || /captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
+    if (BLAD_DUZE.test(b) || BLAD_LIMIT.test(b) || BLAD_NIEPELNY.test(b) || BLAD_MIEJSCE.test(b) || (samDuzy(p) && /^strona: /.test(b)) || /link do folderu|captcha|logowania|HTTP 403|link Mega bez klucza|Defender/i.test(b) || ST.lnd.has(p.link)) continue;
     const f = okFiltr(p.link, pr.kiedy); if (!f) continue;
     if (f.nadal && okT(p.link) && BLAD_RECZNE.test(b)) continue;   // (1.3.14) admin: „działa”, a skaner nie umie pobrać sam (np. przycisk w skrypcie) – nie wracamy co 14 dni
     o[p.klucz] = { u: p.link, gra: p.gra || "", autor: p.autor || "", b: b.replace(/\s+/g, " ").slice(0, 140), t: pr.kiedy || "", poz: BLAD_MARTWY.test(b) ? "nie" : "pod", ...f };
@@ -1047,17 +1050,29 @@ function otworzWPrzegladarce(url) {
   if (WIN) otworzAdres(url);
   else log("Otwórz w przeglądarce: " + url);
 }
+// (1.3.20) czekanie na plik wstrzymuje automatyczną kolejkę (25–27.12 stała 2 dni po porzuconym „Otwórz i pobierz”) – po godzinie bez zmian
+// w Pobranych program sam przestaje czekać. Rosnący plik (także .crdownload) liczy się jako zmiana, więc trwającego pobierania nie przerywa.
+const RECZNE_MAKS = +process.env.GP_RECZNE_MAKS || 60 * 60000;
 setInterval(() => {
   const r = ST.reczne; if (!r) return;
-  let pliki; try { pliki = fs.readdirSync(POBRANE, { withFileTypes: true }).filter(d => d.isFile() && !TYMCZASOWE.test(d.name)); } catch { return; }
-  for (const d of pliki) {
+  if (Date.now() - (r.ruch || r.od) > RECZNE_MAKS) {
+    ST.reczne = null;
+    log(`„${(ST.lista.find(p => p.klucz === r.klucz) || {}).gra || "Ręczne pobieranie"}” – od godziny nic nowego w folderze Pobrane, przestaję czekać i wracam do kolejki. Żeby dodać plik, kliknij „Otwórz i pobierz” jeszcze raz.`, "uw");
+    autoPraca(false); return;
+  }
+  let wsz; try { wsz = fs.readdirSync(POBRANE, { withFileTypes: true }).filter(d => d.isFile()); } catch { return; }
+  const pliki = wsz.filter(d => !TYMCZASOWE.test(d.name)), slad = [];
+  for (const d of wsz) {
     let st; try { st = fs.statSync(path.join(POBRANE, d.name)); } catch { continue; }
     if (Math.max(st.mtimeMs, st.birthtimeMs || 0) < r.od - 2000) continue;
+    slad.push(d.name + ":" + st.size);
+    if (TYMCZASOWE.test(d.name)) continue;
     const x = r.pliki[d.name];
     if (!x) r.pliki[d.name] = { rozmiar: st.size, stabilny: false, wybrany: true };
     else { x.stabilny = x.rozmiar === st.size && st.size > 0; x.rozmiar = st.size; }
   }
   for (const n of Object.keys(r.pliki)) if (!pliki.some(d => d.name === n)) delete r.pliki[n];
+  if (slad.join("|") !== (r.slad || "")) { r.slad = slad.join("|"); r.ruch = Date.now(); }
 }, 2000);
 
 // ---------- kopia kopii: na inny dysk (np. zewnętrzny, offline) ----------
@@ -1199,14 +1214,14 @@ const serwer = http.createServer(async (q, r) => {
         ST.reczne = { klucz: p.klucz, od: Date.now(), pliki: {} };
         return odp(r, 200, { ok: true });
       }
-      case "reczne-anuluj": ST.reczne = null; return odp(r, 200, { ok: true });
+      case "reczne-anuluj": ST.reczne = null; autoPraca(false); return odp(r, 200, { ok: true });
       case "reczne-dodaj": {
         const rr = ST.reczne; if (!rr) throw new Error("nic nie czeka");
         const p = znajdz(rr.klucz), nazwy = (B.pliki || []).filter(n => rr.pliki[n]);
         if (!p || !nazwy.length) throw new Error("zaznacz pliki");
         if (ST.praca || ST.dziala) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");
         ST.reczne = null;
-        zrobJeden(p, { recznePliki: nazwy.map(n => path.join(POBRANE, n)) }).then(() => wyslijWyniki());
+        zrobJeden(p, { recznePliki: nazwy.map(n => path.join(POBRANE, n)) }).then(() => wyslijWyniki()).then(() => autoPraca(false));   // (1.3.20) potem dalej kolejka
         return odp(r, 200, { ok: true });
       }
       case "duzy": case "ponow": {
