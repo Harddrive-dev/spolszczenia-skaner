@@ -15453,26 +15453,35 @@
   "vet:blades-of-fire": {
    "gra": "Blades of Fire",
    "autor": "Vetix",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://mega.nz/folder/PuhkADYI#InLI_yaJmUJbxIdzSHX9GQ",
-   "sprawdzono": "2026-12-16T23:29:21.403Z",
+   "sprawdzono": "2026-12-28T16:56:16.052Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
     "wynik": "czysty"
    },
-   "defender": {
-    "wynik": "czysty"
-   },
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "szuka folderu gry w bibliotece Steam"
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Blades of Fire V1.1_Vetix.zip",
-   "rozmiar": 956678,
-   "sha256": "313e48be9b2c1d9994e0e2e87773901a9d4924dc2fd35f5ec26251891e6fc3c0",
+   "plik": "2 plików (BladesOfFire_V1.2_Vetix_instalator.zip, BladesOfFire_V1.2_Vetix_do_podmiany.zip)",
+   "rozmiar": 4021765,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BladesOfFire_V1.2_Vetix_instalator.zip",
+     "rozmiar": 3169734,
+     "sha256": "fa4121e01e499983d3a876d110a2c786fdd0978275b0b525ffbf0555a47b5691"
+    },
+    {
+     "nazwa": "BladesOfFire_V1.2_Vetix_do_podmiany.zip",
+     "rozmiar": 852031,
+     "sha256": "8fc8188082b959376122d01bb699356156f833359d929025fe5167a14d49adc8"
+    }
+   ],
    "werdykt": "🟢"
   },
   "vet:blades-of-time": {
