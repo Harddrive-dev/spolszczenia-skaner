@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T15:41:18.289Z",
+ "zrobiono": "2026-12-28T16:56:28.895Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -11235,6 +11235,21 @@
       {
        "nazwa": "Blades of Fire V1.1_Vetix.zip",
        "rozmiar": 956678
+      }
+     ]
+    },
+    {
+     "wersja": "1.2",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "BladesOfFire_V1.2_Vetix_instalator.zip",
+       "rozmiar": 3169734
+      },
+      {
+       "nazwa": "BladesOfFire_V1.2_Vetix_do_podmiany.zip",
+       "rozmiar": 852031
       }
      ]
     }
