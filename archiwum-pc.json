@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T17:17:37.860Z",
+ "zrobiono": "2026-12-28T17:30:25.201Z",
  "program": "1.3.21 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23698,6 +23698,57 @@
       {
        "nazwa": "Spolszczenie - Project IGI.7z",
        "rozmiar": 33858
+      }
+     ]
+    }
+   ]
+  },
+  "u:494b6383a4ff": {
+   "gra": "Need for Speed 1 + 2 + 3 [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.06",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS_Trylogia_PL.rar",
+       "rozmiar": 1283048118
+      }
+     ]
+    }
+   ]
+  },
+  "u:adc421347a7f": {
+   "gra": "Need for Speed: High Stakes / Road Challenge [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.03",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS4_PL.rar",
+       "rozmiar": 398376752
+      }
+     ]
+    }
+   ]
+  },
+  "u:c3ed1fb85dbc": {
+   "gra": "Need for Speed: Porsche Unleashed [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.02",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "NFS5_PL.rar",
+       "rozmiar": 552604637
       }
      ]
     }
