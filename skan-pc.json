@@ -32333,6 +32333,26 @@
    "rozmiar": 18684809,
    "sha256": "37a7d548c02e07f4a4fca41b42eececd166cd65c58be7a055d74e1d1fd70d7cc",
    "werdykt": "🟢"
+  },
+  "u:49548c196643": {
+   "gra": "Project I.G.I [PC]",
+   "autor": "—",
+   "wersja": "—",
+   "url": "https://1drv.ms/u/c/014275b5e2fb6d98/IQBp8MyI-NBJTKMoTY3IoFi8ARf2HfgN5B82WX6HG1Zmg8c?e=UcKd6T",
+   "sprawdzono": "2026-12-28T17:17:36.510Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie - Project IGI.7z",
+   "rozmiar": 33858,
+   "sha256": "2b21231c796d4f93b99a60f94722aa8f9ce77ec5d4e7d1452fab15b2cd23b3d6",
+   "werdykt": "🟢"
   }
  }
 }
