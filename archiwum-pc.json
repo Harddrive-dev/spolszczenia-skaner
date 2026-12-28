@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T21:33:50.903Z",
+ "zrobiono": "2026-12-28T21:37:20.325Z",
  "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -18906,17 +18906,6 @@
    "autor": ".niux",
    "wersje": [
     {
-     "wersja": "2026-11-10 09:36:25",
-     "data": "2026-12-03",
-     "werdykt": "🟢",
-     "pliki": [
-      {
-       "nazwa": "SilverPines_PL_v0.96.zip",
-       "rozmiar": 307648325
-      }
-     ]
-    },
-    {
      "wersja": "2026-12-17 13:44:20",
      "data": "2026-12-17",
      "werdykt": "🟢",
@@ -18924,6 +18913,17 @@
       {
        "nazwa": "SilverPines_PL_v0.97.zip",
        "rozmiar": 307665260
+      }
+     ]
+    },
+    {
+     "wersja": "2026-12-28 21:26:48",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "SilverPines_PL_v0.98.zip",
+       "rozmiar": 307719379
       }
      ]
     }
@@ -23373,6 +23373,27 @@
       {
        "nazwa": "Nocturnal2_V1.0_Misstgun+Vetix_do_podmiany.zip",
        "rozmiar": 126849336
+      }
+     ]
+    }
+   ]
+  },
+  "vet:world-of-final-fantasy": {
+   "gra": "WORLD OF FINAL FANTASY",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "WorldOfFinalFantasyMaxima_V1.0_Vetix_instalator.zip",
+       "rozmiar": 14043791
+      },
+      {
+       "nazwa": "WorldOfFinalFantasyMaxima_V1.0_Vetix_do_podmiany.zip",
+       "rozmiar": 12042116
       }
      ]
     }
