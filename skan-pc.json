@@ -32627,6 +32627,40 @@
    "rozmiar": 2687697,
    "sha256": "b5c1033f3ccd4799caadbb153f928a309732d27233b016224a85c22ae7c6a6e6",
    "werdykt": "🟢"
+  },
+  "vet:nocturnal-2": {
+   "gra": "Nocturnal 2",
+   "autor": "VetSpolszczenia",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/zvImHQLb#56JGH0F8UKsy8CcU3XR6qw",
+   "sprawdzono": "2026-12-28T21:32:56.832Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Nocturnal2_V1.0_Misstgun+Vetix_instalator.zip, Nocturnal2_V1.0_Misstgun+Vetix_do_podmiany.zip)",
+   "rozmiar": 133879417,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Nocturnal2_V1.0_Misstgun+Vetix_instalator.zip",
+     "rozmiar": 7030081,
+     "sha256": "667467f369df98d7d8297d9e4b3ece11d4190e67a94afebaab3796679c4296fb"
+    },
+    {
+     "nazwa": "Nocturnal2_V1.0_Misstgun+Vetix_do_podmiany.zip",
+     "rozmiar": 126849336,
+     "sha256": "1f1b55016a5e32ba3862039cc45b1b8635050f91d7c5d341cde9b9ae9beaf599"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
