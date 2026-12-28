@@ -16563,9 +16563,9 @@
   "vet:hitman-world-of-assassination": {
    "gra": "HITMAN World of Assassination",
    "autor": "Vetix",
-   "wersja": "1.7.1",
+   "wersja": "1.9",
    "url": "https://mega.nz/folder/Tuh1HJZI#K4wyA3Hpfwy5_0rPFMAZgg",
-   "sprawdzono": "2026-12-27T10:29:33.130Z",
+   "sprawdzono": "2026-12-28T16:56:39.163Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
@@ -16574,22 +16574,22 @@
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "szuka folderu gry w bibliotece Steam"
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "2 plików (Spolszczenie-Hitman-WoA-1.8_Vetix_podmiana.zip, Spolszczenie-Hitman-WoA-1.8_Vetix.zip)",
-   "rozmiar": 118169880,
+   "plik": "2 plików (HitmanWorldOfAssassination_V1.9_Vetix_instalator.zip, HitmanWorldOfAssassination_V1.9_Vetix_do_podmiany.zip)",
+   "rozmiar": 119762590,
    "sha256": "",
    "pliki": [
     {
-     "nazwa": "Spolszczenie-Hitman-WoA-1.8_Vetix_podmiana.zip",
-     "rozmiar": 59094119,
-     "sha256": "eb037e4522d3e292c174bacbd6e2f34cb30ea5ce835390802f513d99e0e41812"
+     "nazwa": "HitmanWorldOfAssassination_V1.9_Vetix_instalator.zip",
+     "rozmiar": 60581808,
+     "sha256": "5230ee41cb395244bfb0e550cdbeda7e5362f5ff08fa2db797a7d183e5d4f819"
     },
     {
-     "nazwa": "Spolszczenie-Hitman-WoA-1.8_Vetix.zip",
-     "rozmiar": 59075761,
-     "sha256": "acff8800c5c58105063d47fb12096d1fb7fb726e335500f84fd59ebea0a0e2bc"
+     "nazwa": "HitmanWorldOfAssassination_V1.9_Vetix_do_podmiany.zip",
+     "rozmiar": 59180782,
+     "sha256": "5fddc1a5833d49a0e3eb1fbc899a2d7834b160f5fcc8ca072864b7fc9e4ad07c"
     }
    ],
    "werdykt": "🟢"
