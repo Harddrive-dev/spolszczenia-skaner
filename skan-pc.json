@@ -21610,24 +21610,21 @@
   "bz:kingdom_hearts_hd_1_5_2_5": {
    "gra": "Kingdom Hearts HD 1.5+2.5",
    "autor": "kofii12345",
-   "wersja": "2026-09-30 10:09:26",
+   "wersja": "2026-12-28 08:37:09",
    "url": "https://www.mediafire.com/folder/34ql4wyixfhjp/KINGDOM+HEARTS+HD+1.5+2.5",
-   "sprawdzono": "2026-12-17T02:36:32.022Z",
+   "sprawdzono": "2026-12-28T09:54:23.312Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "v3.zip",
-   "rozmiar": 22733579,
-   "sha256": "e7d74bc054777e0bd6d27f65f24a943ab1a23b50a06673658e7afa32a50a3b48",
+   "plik": "v4.zip",
+   "rozmiar": 22668545,
+   "sha256": "9e06bb6083b575808287c2199ed874205ce7a3844d94cda450041d4703bdde67",
    "werdykt": "🟢"
   },
   "bz:gta_chinatown_wars": {
@@ -23381,24 +23378,21 @@
   "bz:kingdom_hearts_iii": {
    "gra": "Kingdom Hearts III",
    "autor": "kofii12345",
-   "wersja": "2026-08-22 16:51:30",
+   "wersja": "2026-12-28 08:22:52",
    "url": "https://www.mediafire.com/folder/fjcahonvzqbgv/Kingdom+Hearts+3",
-   "sprawdzono": "2026-12-17T03:38:23.770Z",
+   "sprawdzono": "2026-12-28T09:56:30.434Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
     "opis": []
    },
-   "plik": "v4.zip",
-   "rozmiar": 3916678,
-   "sha256": "4b2798bf83808b863765f9bc8ced65ca570ff9f1fc6054e5091303e3e4790067",
+   "plik": "SPOLSZCZENIE_2026-08-21-11-36_P.pak",
+   "rozmiar": 6356737,
+   "sha256": "121ca93076a3635fb45aa5434c4ad3588bca4510f071f58028f95cc6a6ac4bc0",
    "werdykt": "🟢"
   },
   "bz:999_nine_hours_nine_persons_nine_doors": {
