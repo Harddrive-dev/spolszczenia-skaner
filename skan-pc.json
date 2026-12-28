@@ -32353,6 +32353,72 @@
    "rozmiar": 33858,
    "sha256": "2b21231c796d4f93b99a60f94722aa8f9ce77ec5d4e7d1452fab15b2cd23b3d6",
    "werdykt": "🟢"
+  },
+  "u:494b6383a4ff": {
+   "gra": "Need for Speed 1 + 2 + 3 [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.06",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQADLC5I00WAQIDLREqdPTfLAbBTdGjQ_vy6LjzyDT7Zecs?e=jedkhe",
+   "sprawdzono": "2026-12-28T17:17:48.853Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (42) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NFS_Trylogia_PL.rar",
+   "rozmiar": 1283048118,
+   "sha256": "b15a35c4eba6bd7ebe521efac5cf4fc50af5b6ec739cd64f024c0e40cd0521dd",
+   "werdykt": "🟢"
+  },
+  "u:adc421347a7f": {
+   "gra": "Need for Speed: High Stakes / Road Challenge [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.03",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQA27V0fjlWWTYeZ2oD47G3mATM9F8hlwg8MdoehUFfb8SQ?e=jXMjbb",
+   "sprawdzono": "2026-12-28T17:22:50.786Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (44) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NFS4_PL.rar",
+   "rozmiar": 398376752,
+   "sha256": "1a81a379e1af3ac2b887fd38b7884a5ba72b9ccd772e6f4c85b20d7992e58fc8",
+   "werdykt": "🟢"
+  },
+  "u:c3ed1fb85dbc": {
+   "gra": "Need for Speed: Porsche Unleashed [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQC9x3bK5UU4R6frAwnxmHMQAZ-U9gi6Gegds7eJAI7AWE0?e=I6Ji9f",
+   "sprawdzono": "2026-12-28T17:26:49.660Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "NFS5_PL.rar",
+   "rozmiar": 552604637,
+   "sha256": "9fc27cdd7756a015d1c9ac17eb3c158afb3b688ce0b70483730980610cb5617a",
+   "werdykt": "🟢"
   }
  }
 }
