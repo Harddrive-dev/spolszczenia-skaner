@@ -26194,15 +26194,12 @@
   "bz:silver_pines": {
    "gra": "Silver Pines",
    "autor": ".niux",
-   "wersja": "2026-12-17 13:44:20",
-   "url": "https://mega.nz/file/N9cxCRRT#Aje5Oo0ZiQFkmLTqVXeRvA8aDAYZPv4nT-0kCJiUOvM",
-   "sprawdzono": "2026-12-17T14:18:55.714Z",
+   "wersja": "2026-12-28 21:26:48",
+   "url": "https://mega.nz/file/Rt0n2YLa#d5kOasqWgLEj-42FqnjWPtCgBeNB00HlG1LUccWOu00",
+   "sprawdzono": "2026-12-28T21:35:09.456Z",
    "skaner": "pc-1",
    "zrodlo": "Mega",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
@@ -26213,9 +26210,9 @@
      "zawiera programy .exe/.dll (219) – sprawdza je ClamAV"
     ]
    },
-   "plik": "SilverPines_PL_v0.97.zip",
-   "rozmiar": 307665260,
-   "sha256": "9a4b46d5cffaf1d11907511c9c569459325b53c721cd05d57a8fe6f152c41edb",
+   "plik": "SilverPines_PL_v0.98.zip",
+   "rozmiar": 307719379,
+   "sha256": "04f2b94946f529883f369854663133e5b48523d68c6aeb860c202a0e00e5ec05",
    "werdykt": "🟢"
   },
   "bz:shovel_knight_treasure_trove": {
@@ -32658,6 +32655,40 @@
      "nazwa": "Nocturnal2_V1.0_Misstgun+Vetix_do_podmiany.zip",
      "rozmiar": 126849336,
      "sha256": "1f1b55016a5e32ba3862039cc45b1b8635050f91d7c5d341cde9b9ae9beaf599"
+    }
+   ],
+   "werdykt": "🟢"
+  },
+  "vet:world-of-final-fantasy": {
+   "gra": "WORLD OF FINAL FANTASY",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/H3Z2FSzQ#K32h_gnwuj2AE-DjYz3rkw",
+   "sprawdzono": "2026-12-28T21:34:02.711Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (WorldOfFinalFantasyMaxima_V1.0_Vetix_instalator.zip, WorldOfFinalFantasyMaxima_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 26085907,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "WorldOfFinalFantasyMaxima_V1.0_Vetix_instalator.zip",
+     "rozmiar": 14043791,
+     "sha256": "099bda1f7dd553b637822e870d98b52960b177cdb8b509e7aa698e5650c0bbad"
+    },
+    {
+     "nazwa": "WorldOfFinalFantasyMaxima_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 12042116,
+     "sha256": "cfe2107f86b0253db813bca335bbf3af582bc79c2448dc54c31b3cc88a63232a"
     }
    ],
    "werdykt": "🟢"
