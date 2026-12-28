@@ -32282,6 +32282,28 @@
    "rozmiar": 202927485,
    "sha256": "ad7301eadd071d9a169861c645fc43ab100d89100eaab3d8d58e0d8e012df479",
    "werdykt": "🟢"
+  },
+  "u:e51e3f818475": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.37",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-2-definitive-retro-edition/GTA2_1.37_PL.rar",
+   "sprawdzono": "2026-12-28T14:49:42.786Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_1.37_PL.rar",
+   "rozmiar": 455216284,
+   "sha256": "0eb43dddb0f527542048f459b007efdce07b151c02c389e0a1b081033fc53d2a",
+   "werdykt": "🟢"
   }
  }
 }
