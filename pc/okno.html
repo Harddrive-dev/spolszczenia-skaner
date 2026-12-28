@@ -185,6 +185,12 @@ td.vtc{width:120px}td.vtc a{font-size:12.5px;display:block;margin-top:2px}
     </div>
   </div>
 
+  <div class="karta" id="kosz" hidden>
+    <details><summary id="koszIle"></summary>
+      <p style="color:var(--mut);font-size:13.5px">W kopii zostaje nowa wersja spolszczenia i jedna poprzednia. Starsze leżą tu 14 dni, potem znikają na stałe. Przywrócona wersja nie wraca sama do kosza.</p>
+      <table><tbody id="koszLista"></tbody></table></details>
+  </div>
+
   <div class="karta">
     <h3 style="margin:0 0 8px;font-size:16px">📜 Dziennik</h3>
     <div class="log" id="log"></div>
@@ -248,6 +254,9 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   if($("dyski").innerHTML!==dk){$("dyski").innerHTML=dk;$("dyski2").innerHTML=dk}
   if(!s.kopia&&$("mStart").hidden){$("mStart").hidden=false;var naj=s.dyski.slice().sort(function(a,b){return b.wolne-a.wolne})[0];if(naj&&!$("iFolder2").value)$("iFolder2").value=naj.dysk.replace(/\\$/,"")+"\\Kopia spolszczeń"}
   if(s.kopia&&!$("iFolder").value)$("iFolder").value=s.kopia;
+  var kz=s.kosz||{ile:0,wpisy:[]};$("kosz").hidden=!kz.ile;$("koszIle").textContent="🗑 Kosz: "+kz.ile+" starych wersji ("+rozm(kz.bajty)+")";
+  var kh=kz.wpisy.map(function(k){return '<tr><td><b>'+esc(k.gra)+'</b><span class="d">'+esc((k.autor||"–")+" · "+(k.wersja||"bez wersji"))+'</span></td><td>'+rozm(k.rozmiar)+'<span class="d">zniknie '+esc(new Date(k.znika).toLocaleDateString("pl-PL"))+'</span></td><td class="ak"><button class="mal" data-a="kosz-przywroc" data-k="'+esc(k.id)+'">↩ Przywróć</button></td></tr>'}).join("");
+  if($("koszLista")._h!==kh){$("koszLista")._h=kh;$("koszLista").innerHTML=kh}
   rysujTaby()}
 function rysujTaby(){var ile=(STAN&&STAN.podsumowanie.ile)||{},p=STAN&&STAN.podsumowanie;
   var h=KATS.map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]==="vt"?(p?p.vtPodejrzane+(p.vtWykrycia>p.vtPodejrzane?" / "+p.vtWykrycia:""):0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");

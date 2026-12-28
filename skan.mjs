@@ -621,6 +621,54 @@ export const werdykt = w => {
   return "🟢";
 };
 
+// ---------- (1.3.22) kosz: które stare wersje z kopii na PC są zbędne (tylko wybór – niczego nie przenosi ani nie kasuje) ----------
+// To samo spolszczenie = gra + autor + wydanie z nawiasu na końcu wersji (Steam / GOG…), także pod różnymi linkami. Zostaje najnowsza wersja
+// i jedna poprzednia; kilka plików z tym samym numerem = jedna wersja (zostaje najnowszy plik). Bez numeru albo bez autora: tylko w obrębie jednego linku.
+// blad = źródła listy z błędem ("kat" / "vet" / "bz"), maPliki(v) = czy pliki wersji są na dysku.
+export function planKosza(kopia, lista, { blad = new Set(), maPliki = v => !v.brakPlikow } = {}) {
+  const n = t => String(t || "").toLowerCase().replace(/\s+/g, " ").trim(), pusty = t => !/[\p{L}\p{N}]/u.test(t || "");
+  const zrodlo = k => k.startsWith("vet:") ? "vet" : k.startsWith("bz:") ? "bz" : "kat", czas = v => Date.parse(v.data) || 0;
+  const wpisy = Object.entries(kopia.wpisy || {}), zle = new Set(blad), kosz = [], pominiete = [];
+  // pusta albo podejrzanie krótka lista ze źródła = traktujemy jak błąd (inaczej aktualne pliki wyglądałyby na stare)
+  for (const z of ["kat", "vet", "bz"]) { const ile = (lista || []).filter(p => zrodlo(p.klucz) === z).length; if (!ile || ile < wpisy.filter(([k]) => zrodlo(k) === z).length / 2) zle.add(z); }
+  const linki = new Set((lista || []).map(p => kluczLinku(p.link))), naLiscie = new Map((lista || []).map(p => [p.klucz, p]));
+  const numer = w => { w = n(w); const d = w.match(/^\d{4}-\d\d-\d\d[ t\d:.z-]*$/); return d ? { typ: "data", t: w.match(/\d+/g).map(Number) } : /^v?\d+(\.\d+)*$/.test(w) ? { typ: "nr", t: w.match(/\d+/g).map(Number) } : null; };
+  const wyzszy = (a, b) => { const x = numer(a), y = numer(b); if (!x || !y || x.typ !== y.typ) return false; for (let i = 0; i < Math.max(x.t.length, y.t.length); i++) { const r = (x.t[i] || 0) - (y.t[i] || 0); if (r) return r > 0; } return false; };
+  const grupy = {};
+  for (const [klucz, w] of wpisy) {
+    const wersje = w.wersje || [], chronione = new Set(), p = naLiscie.get(klucz);
+    // plik spod linku, który jest teraz na liście: najnowszy pod tym linkiem i ten, który odpowiada bieżącej wersji
+    const najLink = {}; for (const v of wersje) { const u = kluczLinku(v.url); if (linki.has(u) && (!najLink[u] || czas(v) >= czas(najLink[u]))) najLink[u] = v; }
+    for (const v of Object.values(najLink)) chronione.add(v);
+    if (p) { const v = wersje.slice().reverse().find(x => x.wersja === p.wersja && kluczLinku(x.url) === kluczLinku(p.link)); if (v) chronione.add(v); }
+    for (const v of wersje) {
+      if (v.zostaw) continue;                              // przywrócona z kosza – nie liczy się i nie wraca do kosza
+      const m = String(v.wersja || "").match(/^(.*?)((?:\s*\([^()]*\))*)\s*$/s), nr = n(m[1]);
+      const id = [n(w.gra), n(w.autor), n(m[2]), pusty(nr) || pusty(w.gra) || pusty(w.autor) ? klucz : ""].join("|");
+      (grupy[id] ||= []).push({ klucz, gra: w.gra, autor: w.autor, v, nr, chroniona: chronione.has(v), jest: maPliki(v) });
+    }
+  }
+  for (const g of Object.values(grupy)) {
+    g.sort((a, b) => czas(b.v) - czas(a.v));
+    const mam = g.filter(x => x.jest); if (mam.length <= 2) continue;
+    const pomin = powod => pominiete.push({ gra: g[0].gra, autor: g[0].autor, wersje: mam.map(x => x.v.wersja), powod });
+    const z = g.map(x => zrodlo(x.klucz)).find(x => zle.has(x)); if (z) { pomin("źródło listy z błędem: " + z); continue; }
+    if (!g[0].jest) { pomin("najnowsza wersja nie ma plików na dysku"); continue; }
+    if (g[0].v.werdykt !== "🟢" || g[0].v.doSkanu) { pomin("najnowsza wersja nie jest 🟢 (" + (g[0].v.werdykt || "?") + ")"); continue; }
+    const zostaja = [];
+    for (const x of mam) {
+      const taSama = !pusty(x.nr) && zostaja.some(y => y.nr === x.nr);
+      if (!taSama && zostaja.length < 2) { zostaja.push(x); continue; }
+      if (x.chroniona) continue;
+      if (!czas(x.v)) { pomin("brak daty przy wersji " + x.v.wersja); continue; }
+      // numer wyższy niż w wersji, która zostaje (np. starsza pobrana później) – nie zgadujemy, plik zostaje
+      if (zostaja.some(y => wyzszy(x.nr, y.nr))) { pomin("wersja " + x.v.wersja + " ma wyższy numer niż ta, która zostaje"); continue; }
+      kosz.push({ klucz: x.klucz, gra: x.gra, autor: x.autor, v: x.v });
+    }
+  }
+  return { kosz, pominiete };
+}
+
 // ---------- przebieg ----------
 
 // (2.12) samo pobieranie (wspólne dla chmury i programu na komputerze): pliki lądują w „folder”, nic nie jest uruchamiane.

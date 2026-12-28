@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.21 (28.12.2026)";
+const WERSJA = "1.3.22 (28.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -58,7 +58,7 @@ function log(t, rodzaj = "") { const w = { t: new Date().toLocaleTimeString("pl-
 const zapiszUst = () => zapiszJson(PLIK_USTAWIEN, UST);
 const folderKopii = () => UST.kopia || "";
 const plikKopii = () => path.join(folderKopii(), "kopia.json");
-function wczytajKopie() { ST.kopia = folderKopii() ? czytajJson(plikKopii(), { wersja: 1, wpisy: {}, proby: {} }) : { wpisy: {}, proby: {} }; ST.kopia.wpisy ||= {}; ST.kopia.proby ||= {}; }
+function wczytajKopie() { ST.kopia = folderKopii() ? czytajJson(plikKopii(), { wersja: 1, wpisy: {}, proby: {} }) : { wpisy: {}, proby: {} }; ST.kopia.wpisy ||= {}; ST.kopia.proby ||= {}; ST.kopia.kosz ||= []; naprawKosz(); }
 function zapiszKopie() {
   if (!folderKopii()) return;
   zapiszJson(plikKopii(), ST.kopia);
@@ -86,12 +86,12 @@ const RECZNE_HOSTY = /(^|\.)(nexusmods\.com|curseforge\.com)$/i;    // tylko po 
 async function wczytajListe() {
   log("Pobieram listę spolszczeń (katalog, VetSpolszczenia, Bazarowe)…");
   let ZAMIAST = {}; try { const r = await fetch(RAW + "/pliki-zamiast.json", { signal: AbortSignal.timeout(30000) }); if (r.ok) ZAMIAST = await r.json(); } catch { /* bez */ }
-  const lista = [], bledy = [];
+  const lista = [], bledy = [], zrBlad = new Set();
   for (const zr of ["kat", "vet", "bz"]) {
     try { lista.push(...(await S.zbierzListe(zr, { ZAMIAST })).map(p => ({ ...p, zr }))); }
     catch (e) {
       // (1.3.11) źródło chwilowo nie działa (17.12: Bazarowe „fetch failed”) – zostaje jego poprzednia lista, zamiast „gubić” setki pozycji
-      const stare = (ST.lista || []).filter(p => p.zr === zr && !p.tylkoRecznie); lista.push(...stare);
+      const stare = (ST.lista || []).filter(p => p.zr === zr && !p.tylkoRecznie); lista.push(...stare); zrBlad.add(zr);
       bledy.push(`${zr === "kat" ? "katalog" : zr === "vet" ? "VetSpolszczenia" : "Bazarowe"}: ${e.message || e}${stare.length ? ` (zostaje poprzednia lista: ${stare.length})` : ""}`);
     }
   }
@@ -106,10 +106,10 @@ async function wczytajListe() {
       if (RECZNE_HOSTY.test(h) && !juz.has(k)) { juz.add(k); lista.push({ klucz: k, gra: String(g.game || "").trim() + (g.platform ? ` [${g.platform}]` : ""), autor: String(s.author || "").trim(), wersja: String(s.ver || s.upd || "").trim().slice(0, 40), link, zr: "kat", tylkoRecznie: true }); }
     }
     ST.lnd = lnd;
-  } catch { /* bez Nexusa (i bez nowej listy „Link nie działa” – zostaje poprzednia) */ }
+  } catch { zrBlad.add("kat"); /* bez Nexusa (i bez nowej listy „Link nie działa” – zostaje poprzednia) */ }
   await okLaduj(true);
   if (!lista.length) throw new Error(bledy.join("; ") || "pusta lista");
-  ST.lista = lista; ST.listaBlad = bledy.join("; "); ST.listaKiedy = Date.now();
+  ST.lista = lista; ST.zrBlad = zrBlad; ST.listaBlad = bledy.join("; "); ST.listaKiedy = Date.now();
   try { const r = await fetch(RAW + "/skan-wyniki.json", { signal: AbortSignal.timeout(60000) }); if (r.ok) ST.chmura = (await r.json()).pliki || {}; } catch { /* bez podpowiedzi z chmury */ }
   log(`Lista gotowa: ${lista.length} spolszczeń.${bledy.length ? " Uwaga: " + bledy.join("; ") : ""}`);
   const zm = lista.filter(p => { const v = wersjaWKopii(p); return v && !v.brakPlikow && zmienionyUZrodla(p, v); });
@@ -368,7 +368,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   const poprz = ST.kopia.proby[p.klucz], autoDuzy = samDuzy(p);   // (1.3.19, 1.3.21)
   const licznik = setInterval(() => { if (ST.praca) ST.praca.bajty = rozmiarFolderu(tmp); }, 1000);
   ST.sesja.add(p.klucz);
-  let niepelny = false;
+  let niepelny = false, nowaWersja = false;
   const w = { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, ...(p.pobierz ? { pobierz: p.pobierz } : {}), sprawdzono: teraz(), skaner: "pc-1" };
   let pliki = [];
   try {
@@ -437,7 +437,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
         await fsp.rename(f.sciezka, cel);
         zapisane.push({ nazwa: rel, rozmiar: f.rozmiar, sha256: f.sha256 });
       }
-      wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt, chm: odciskiChmury(ST.chmura[p.klucz]) || undefined });
+      nowaWersja = true; wpis.wersje.push({ wersja: p.wersja, url: p.link, folder: wzgl, data: teraz(), pliki: zapisane, werdykt: w.werdykt, chm: odciskiChmury(ST.chmura[p.klucz]) || undefined });
       if (ost && tenSamUrl(ost.url, p.link) && ost.wersja === p.wersja) log(`🔄 ${p.gra}: autor podmienił plik pod tym samym linkiem – nowy w kopii, poprzedni zostaje w archiwum (${ost.folder}).`, "uw");
     }
     delete ST.kopia.proby[p.klucz];
@@ -458,6 +458,7 @@ async function zrobJeden(p, { duzy = false, recznePliki = null } = {}) {
   }
   if (w.werdykt && w.werdykt !== "✗") { ST.pc.pliki[p.klucz] = w; ST.doWyslania++; zapiszJson(PLIK_PC, ST.pc); }
   zapiszKopie();
+  if (nowaWersja) porzadkiKosza();                           // (1.3.22) najwyżej 2 wersje tego samego spolszczenia
   return w;
 }
 // ostatnie wykrycia Defendera (gdy zablokował plik w trakcie pobierania)
@@ -570,6 +571,100 @@ async function sprawdzKatalog() {
 const KAT_CO = +process.env.GP_KAT_CO || 2 * 60000;
 setInterval(() => { sprawdzKatalog().catch(() => {}); }, KAT_CO);
 setInterval(zyje, 5 * 60000);
+// ---------- (1.3.22, 28.12 – decyzja właściciela) najwyżej 2 wersje tego samego spolszczenia: nowa i jedna poprzednia ----------
+// Które wersje są zbędne, wybiera S.planKosza (skan.mjs). Folder wersji idzie do „_kosz” w folderze kopii, po 14 dniach jest usuwany na stałe.
+// Spis kosza: kopia.json → kosz [{ id, klucz, gra, autor, kiedy, folder, wersja }]. Na stałe usuwamy tylko pliki z tego spisu.
+const KOSZ_MS = +process.env.GP_KOSZ_MS || 14 * 864e5, KOSZ_DOBA = +process.env.GP_KOSZ_DOBA || 864e5, KOSZ = "_kosz";
+const opisWersji = e => `${e.gra}${e.autor ? " · " + e.autor : ""} · ${e.wersja.wersja || "bez wersji"}`;
+const rozmWersji = v => (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
+// ścieżka wewnątrz „dir” (nigdy sam „dir” ani nic poza nim)
+function wSrodku(dir, wzgl) {
+  const d = path.resolve(dir), p = path.resolve(d, String(wzgl || "")), r = path.relative(d, p);
+  if (!r || path.isAbsolute(r) || r.split(/[\\/]/)[0] === "..") throw new Error("ścieżka poza folderem kopii: " + wzgl);
+  return p;
+}
+// prawdziwy folder (nie skrót / dowiązanie), który naprawdę leży w folderze kopii
+function prawdziwyFolder(p) {
+  const s = fs.lstatSync(p); if (s.isSymbolicLink() || !s.isDirectory()) throw new Error("to nie jest zwykły folder: " + p);
+  wSrodku(fs.realpathSync(folderKopii()), fs.realpathSync(p)); return p;
+}
+function folderWersji(v) {
+  const p = wSrodku(folderKopii(), v.folder), cz = path.relative(path.resolve(folderKopii()), p).split(/[\\/]/);
+  if (cz.length < 2 || cz[0].startsWith("_")) throw new Error("nietypowy folder wersji: " + v.folder);
+  return p;
+}
+function folderKosza(id) { if (!/^[a-z0-9]+-[0-9a-f]{8}$/.test(id || "")) throw new Error("zły numer w koszu"); return path.join(path.resolve(folderKopii()), KOSZ, id); }
+const plikiSa = v => !!v.folder && (v.pliki || []).length > 0 && v.pliki.every(f => fs.existsSync(path.join(folderKopii(), v.folder, f.nazwa)));
+const koszZajety = () => !folderKopii() || !!(ST.praca || ST.przeskan || ST.kopiowanie);
+function wstawWersje(e, v) {                                  // z powrotem do spisu kopii, w kolejności dat (ostatnia = najnowsza)
+  const w = ST.kopia.wpisy[e.klucz] ||= { gra: e.gra, autor: e.autor, wersje: [] }; w.wersje ||= [];
+  const i = w.wersje.findIndex(x => (Date.parse(x.data) || 0) > (Date.parse(v.data) || 0)); w.wersje.splice(i < 0 ? w.wersje.length : i, 0, v);
+}
+function doKosza({ klucz, gra, autor, v }) {
+  const src = prawdziwyFolder(folderWersji(v)), male = x => path.normalize(x).toLowerCase();
+  const moje = new Set(v.pliki.map(f => male(wSrodku(src, f.nazwa))));
+  if (plikiW(src).some(p => !moje.has(male(p)))) throw new Error("w folderze są też inne pliki – zostawiam");
+  for (const w of Object.values(ST.kopia.wpisy)) for (const x of w.wersje || []) if (x !== v && x.folder && !path.relative(src, path.resolve(folderKopii(), x.folder)).startsWith("..")) throw new Error("ten sam folder ma inna wersja – zostawiam");
+  const id = Date.now().toString(36) + "-" + crypto.randomBytes(4).toString("hex"), cel = folderKosza(id);
+  fs.mkdirSync(path.dirname(cel), { recursive: true }); prawdziwyFolder(path.dirname(cel));
+  // najpierw spis, potem przeniesienie – po zaniku prądu naprawKosz() widzi, na czym stanęło
+  const wpis = ST.kopia.wpisy[klucz], i = wpis.wersje.indexOf(v), e = { id, klucz, gra, autor, kiedy: teraz(), folder: v.folder, wersja: v };
+  if (i < 0) throw new Error("brak wersji w spisie");
+  wpis.wersje.splice(i, 1); if (!wpis.wersje.length) delete ST.kopia.wpisy[klucz];
+  ST.kopia.kosz.push(e); zapiszKopie();
+  try { fs.renameSync(src, cel); }
+  catch (b) { ST.kopia.kosz.splice(ST.kopia.kosz.indexOf(e), 1); wpis.wersje.splice(i, 0, v); ST.kopia.wpisy[klucz] = wpis; zapiszKopie(); throw b; }
+  log(`🗑 Do kosza: ${opisWersji(e)} (${rozm(rozmWersji(v))}) – jest nowsza i jedna poprzednia. Zniknie na stałe za ${Math.round(KOSZ_MS / 864e5)} dni, do tego czasu można przywrócić.`);
+}
+function usunZKosza(e) {
+  const dir = folderKosza(e.id);
+  if (fs.existsSync(dir)) {
+    prawdziwyFolder(path.dirname(dir)); prawdziwyFolder(dir);
+    for (const f of e.wersja.pliki || []) fs.rmSync(wSrodku(dir, f.nazwa), { force: true });   // tylko pliki ze spisu
+    const puste = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) if (x.isDirectory()) puste(path.join(d, x.name)); if (!fs.readdirSync(d).length) fs.rmdirSync(d); };
+    puste(dir);
+    if (fs.existsSync(dir)) throw new Error("w folderze kosza są pliki spoza spisu – nie ruszam ich");
+  }
+  ST.kopia.kosz.splice(ST.kopia.kosz.indexOf(e), 1); zapiszKopie();
+  log(`🗑 Usunięto na stałe z kosza: ${opisWersji(e)} (${rozm(rozmWersji(e.wersja))}).`);
+}
+function przywrocZKosza(id) {
+  if (ST.przeskan || ST.kopiowanie) throw new Error("poczekaj, aż skończy się skan albo kopiowanie");
+  const e = (ST.kopia.kosz || []).find(x => x.id === id); if (!e) throw new Error("nie ma tego w koszu");
+  const src = prawdziwyFolder(folderKosza(e.id)); let wzgl = e.folder, n = 2;
+  folderWersji(e); while (fs.existsSync(path.join(folderKopii(), wzgl))) wzgl = `${e.folder} (${n++})`;
+  const cel = folderWersji({ folder: wzgl }), v = { ...e.wersja, folder: wzgl, zostaw: true };   // zostaw = nie wraca sama do kosza
+  fs.mkdirSync(path.dirname(cel), { recursive: true }); fs.renameSync(src, cel);
+  ST.kopia.kosz.splice(ST.kopia.kosz.indexOf(e), 1); wstawWersje(e, v); zapiszKopie();
+  log(`↩ Przywrócono z kosza: ${opisWersji(e)}. Ta wersja nie trafi już sama do kosza.`, "ok");
+}
+// program zamknięty w trakcie przenoszenia: w spisie „w koszu”, a folder dalej w kopii → wraca do spisu kopii
+function naprawKosz() {
+  let n = 0;
+  for (const e of ST.kopia.kosz.slice()) try {
+    if (!fs.existsSync(folderKosza(e.id)) && plikiSa(e.wersja)) { ST.kopia.kosz.splice(ST.kopia.kosz.indexOf(e), 1); wstawWersje(e, e.wersja); n++; }
+  } catch { /* zostaje w spisie */ }
+  if (n) zapiszKopie();
+}
+const koszUwagi = new Set(), koszUwaga = t => { if (!koszUwagi.has(t)) { koszUwagi.add(t); log(t, "uw"); } };   // ta sama uwaga raz na uruchomienie programu
+function porzadkiKosza() {
+  if (koszZajety()) return false;
+  try {
+    for (const e of ST.kopia.kosz.slice()) if (Date.now() - Date.parse(e.kiedy) > KOSZ_MS) { try { usunZKosza(e); } catch (b) { koszUwaga(`Kosz: nie usunięto ${opisWersji(e)} – ${b.message || b}`); } }
+    // wybór tylko ze świeżej listy (najwyżej 6 h); źródła z błędem pomija S.planKosza
+    if (ST.lista.length && Date.now() - ST.listaKiedy < 6 * 3600e3)
+      for (const x of S.planKosza(ST.kopia, ST.lista, { blad: ST.zrBlad, maPliki: plikiSa }).kosz) { try { doKosza(x); } catch (b) { koszUwaga(`Kosz: zostawiam ${x.gra} ${x.v.wersja} – ${b.message || b}`); } }
+  } catch (b) { log("Kosz: " + (b.message || b), "uw"); }
+  return true;
+}
+setInterval(() => {                                          // raz na dobę, gdy program nic innego nie robi
+  if (UST.auto === false || ST.recznyStop || Date.now() - (Date.parse(UST.koszKiedy || "") || 0) < KOSZ_DOBA || !ST.lista.length || !porzadkiKosza()) return;
+  UST.koszKiedy = teraz(); zapiszUst(); wyslijArchiwum().catch(() => {});
+}, +process.env.GP_KOSZ_CO || 10 * 60000);
+function koszOkno() {
+  const l = (ST.kopia.kosz || []).slice().reverse();
+  return { ile: l.length, bajty: l.reduce((a, e) => a + rozmWersji(e.wersja), 0), wpisy: l.slice(0, 200).map(e => ({ id: e.id, gra: e.gra, autor: e.autor || "", wersja: e.wersja.wersja || "", rozmiar: rozmWersji(e.wersja), znika: new Date((Date.parse(e.kiedy) || 0) + KOSZ_MS).toISOString() })) };
+}
 function wolneMiejsce() { try { const s = fs.statfsSync(folderKopii()); return s.bavail * s.bsize; } catch { return 0; } }
 
 // ---------- (2.12) „Przeskanuj kopię”: pliki z dysku jeszcze raz (świeże bazy ClamAV i Defendera), bez pobierania ----------
@@ -1082,7 +1177,7 @@ async function kopiujNaDysk(cel) {
   if (cel.toLowerCase().startsWith(path.resolve(zrod).toLowerCase())) throw new Error("folder docelowy nie może być w środku kopii");
   fs.mkdirSync(cel, { recursive: true });
   const lista = [];
-  const przejdz = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) { if (x.name === "_pobieranie" || x.name === "_rozpakowane") continue; const p = path.join(d, x.name); if (x.isDirectory()) przejdz(p); else lista.push(p); } };
+  const przejdz = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) { if (x.name === "_pobieranie" || x.name === "_rozpakowane" || (x.name === KOSZ && d === zrod)) continue; const p = path.join(d, x.name); if (x.isDirectory()) przejdz(p); else lista.push(p); } };
   przejdz(zrod);
   const razem = lista.reduce((a, p) => a + fs.statSync(p).size, 0);
   ST.kopiowanie = { cel, pliki: lista.length, zrobione: 0, bajty: 0, razem, pominiete: 0 };
@@ -1121,7 +1216,7 @@ function stanOkna() {
   return { wersja: WERSJA, pilne: ST.pilne.slice(), kopia: folderKopii(), wolne: folderKopii() ? wolneMiejsce() : 0, pobrane: POBRANE, dziala: ST.dziala, stop: ST.stop, praca: ST.praca,
     reczne: ST.reczne ? { ...ST.reczne, gra: (ST.lista.find(p => p.klucz === ST.reczne.klucz) || {}).gra } : null,
     clam: ST.clam, defender: ST.defender, github: ST.github, vt: ST.vt, vtKlucz: !!VT_KLUCZ, auto: UST.auto !== false, katalog: ST.katT, katalogSprawdzony: ST.katGotowe, kopiowanie: ST.kopiowanie, doWyslania: ST.doWyslania, wyslano: ST.wyslano, przeskan: ST.przeskan || null, ostatniPrzeskan: UST.przeskan || "", sonda: ST.sonda || null, ostatniaSonda: UST.sondaKiedy || "", doPrzeskanu: ST.dziala ? 0 : doPrzeskanu().length,
-    lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), log: ST.log.slice(0, 80), dyski: dyski() };
+    lista: { ile: ST.lista.length, blad: ST.listaBlad, kiedy: ST.listaKiedy }, podsumowanie: podsumowanie(), kosz: koszOkno(), log: ST.log.slice(0, 80), dyski: dyski() };
 }
 function dyski() {
   const w = [];
@@ -1249,6 +1344,7 @@ const serwer = http.createServer(async (q, r) => {
         const d = path.join(folderKopii(), v.folder); if (WIN) spawn("explorer.exe", [d], { detached: true, stdio: "ignore" }).unref();
         return odp(r, 200, { ok: true });
       }
+      case "kosz-przywroc": przywrocZKosza(String(B.klucz || "")); wyslijArchiwum().catch(() => {}); return odp(r, 200, { ok: true });   // (1.3.22)
       case "kopiuj": {
         if (ST.kopiowanie) throw new Error("kopiowanie już trwa");
         const cel = String(B.cel || "").trim(); if (!cel) throw new Error("podaj folder na drugim dysku");

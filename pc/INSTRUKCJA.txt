@@ -35,6 +35,11 @@ VIRUSTOTAL (TYLKO DLA CIEBIE, OD WERSJI 1.3.0)
   widać tylko szarą liczbą w kolumnie VirusTotal.
 - Wyniki VirusTotal zostają TYLKO na tym komputerze (plik virustotal.json) – nie idą na stronę.
 
+STARE WERSJE (KOSZ, OD WERSJI 1.3.22)
+- W kopii zostają najwyżej 2 wersje tego samego spolszczenia: nowa i jedna poprzednia (Steam / GOG / Epic osobno).
+- Starsze trafiają do folderu _kosz w folderze kopii, a po 14 dniach program usuwa je na stałe.
+- Przywracanie: w oknie programu „🗑 Kosz” → „↩ Przywróć”. Przywrócona wersja nie wraca sama do kosza.
+
 KOPIA NA DYSK ZEWNĘTRZNY (OFFLINE)
 - W oknie programu: „Skopiuj kopię na inny dysk” → wpisz np. E:\Kopia spolszczeń → „Kopiuj”.
   Kopiuje tylko nowe pliki, więc kolejne razy idą szybko.
