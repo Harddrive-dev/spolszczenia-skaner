@@ -213,9 +213,10 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function rozm(b){b=+b||0;return b>=1073741824?(b/1073741824).toFixed(1).replace(".",",")+" GB":b>=1048576?Math.round(b/1048576)+" MB":Math.max(1,Math.round(b/1024))+" KB"}
 function api(a,body){return fetch("/api/"+a,{method:body?"POST":"GET",headers:{"x-gp":T,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.blad||("błąd "+r.status));return d})})}
 function msg(el,t,ok){$(el).innerHTML=t?'<div class="'+(ok?"ok-t":"blad")+'">'+esc(t)+'</div>':""}
-var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
+var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["nexus","🟧 Nexus"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
 var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start”.",
  reczne:"Captcha, strona bez linku do pliku albo logowanie. Kliknij „Otwórz”, pobierz plik w przeglądarce – program sam go weźmie z folderu Pobrane.",
+ nexus:"Tylko pliki z Nexusa, których nie ma jeszcze w kopii. Zaloguj się na Nexusie w przeglądarce, kliknij tu „Otwórz i pobierz” (otwiera od razu listę plików), a na stronie „Manual download”. Gdy plik się pobierze, kliknij „Dodaj do kopii” – gra zniknie z tej listy.",
  duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu, poza megawrzuta.pl i OneDrive, skąd pobiera sam (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
  nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
  uwagi:"Pliki, w których antywirus albo nasz czujnik coś znalazł. 🔴 = na stronie „Pobierz” jest wstrzymane.",
