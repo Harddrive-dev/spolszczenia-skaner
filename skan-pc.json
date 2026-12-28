@@ -32441,6 +32441,28 @@
    "rozmiar": 202927485,
    "sha256": "ad7301eadd071d9a169861c645fc43ab100d89100eaab3d8d58e0d8e012df479",
    "werdykt": "🟢"
+  },
+  "u:103c7a72a560": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.37",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDR4KDffAINRJYbSnFVBT2sAU4EV4UFCIjenWZrYqBstC0?e=21Hv7t",
+   "sprawdzono": "2026-12-28T20:07:14.055Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA2_1.37_PL.rar",
+   "rozmiar": 455216284,
+   "sha256": "0eb43dddb0f527542048f459b007efdce07b151c02c389e0a1b081033fc53d2a",
+   "werdykt": "🟢"
   }
  }
 }
