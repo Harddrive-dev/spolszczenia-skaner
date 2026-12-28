@@ -32226,6 +32226,40 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:captain-tsubasa-rise-of-new-champions": {
+   "gra": "Captain Tsubasa: Rise of New Champions",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/PvxxXJoa#s4S9v3kluAqQTQgijm042A",
+   "sprawdzono": "2026-12-28T13:34:01.343Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_instalator.zip, CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 70901616,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_instalator.zip",
+     "rozmiar": 11948128,
+     "sha256": "63f1d23cd1ec9ca146dbbe70b838997d50abbeb3ad18d661dbfc0555eabcd45b"
+    },
+    {
+     "nazwa": "CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 58953488,
+     "sha256": "26926d3399229c4e2f19fcf3b88f19055ef65c3d7eaf41a396bd1b6c5125de1b"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
