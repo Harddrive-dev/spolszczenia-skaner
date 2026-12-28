@@ -32605,6 +32605,28 @@
    "rozmiar": 63161053,
    "sha256": "4817417d161588db544e8f71002804f144e35205afc193cc3ced3e9d950d421e",
    "werdykt": "🟢"
+  },
+  "u:1938422f5f2a": {
+   "gra": "Kult: Heretic Kingdoms [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (GOG 1.5)",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQC7UhftgNyMRqXL-3sA4FYVAfJ-nDRx7Wk8wGVir8mhe6M",
+   "sprawdzono": "2026-12-28T20:39:10.010Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Kult_PL_1.01_GOG-2.zip",
+   "rozmiar": 2687697,
+   "sha256": "b5c1033f3ccd4799caadbb153f928a309732d27233b016224a85c22ae7c6a6e6",
+   "werdykt": "🟢"
   }
  }
 }
