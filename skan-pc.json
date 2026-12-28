@@ -32463,6 +32463,28 @@
    "rozmiar": 455216284,
    "sha256": "0eb43dddb0f527542048f459b007efdce07b151c02c389e0a1b081033fc53d2a",
    "werdykt": "🟢"
+  },
+  "u:a7b32c5d20ff": {
+   "gra": "Blackthorne [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.1.4",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQBhZphv8r35SJJFRrfCc-T-AdyOCQaddNXsWq3QBpuvypQ?e=oU1T1A",
+   "sprawdzono": "2026-12-28T20:16:31.438Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (32) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Blackthorne_PL.rar",
+   "rozmiar": 64691624,
+   "sha256": "7dc4495c21db20ceec06c1c264fd1f1c6fd15a4123d64a3605d241efeb266f8b",
+   "werdykt": "🟢"
   }
  }
 }
