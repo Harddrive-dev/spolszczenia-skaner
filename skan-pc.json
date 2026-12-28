@@ -32485,6 +32485,26 @@
    "rozmiar": 64691624,
    "sha256": "7dc4495c21db20ceec06c1c264fd1f1c6fd15a4123d64a3605d241efeb266f8b",
    "werdykt": "🟢"
+  },
+  "u:323c12b18dd0": {
+   "gra": "RealRTCW [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.02 (Steam)",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQAIeLzRoVAoQ4TAvr886r0kAXeyqAI9q-3Rj2kdI5tItuM",
+   "sprawdzono": "2026-12-28T20:30:21.441Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "RealRTCW_PL_1.02_Steam.zip",
+   "rozmiar": 159137042,
+   "sha256": "9572aff62f838cc82cc08c1516425fc6f58821f1449fcb4512c147a512364834",
+   "werdykt": "🟢"
   }
  }
 }
