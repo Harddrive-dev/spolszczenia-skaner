@@ -32585,6 +32585,26 @@
    "rozmiar": 164056966,
    "sha256": "6c75258ef5e8a4f4339ddd18a8d1bc8d4d143f66ebcb2a443e088682235471f8",
    "werdykt": "🟢"
+  },
+  "u:680c60ec5bbc": {
+   "gra": "Carmageddon II: Carpocalypse Now [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQA-Vgye3P0zS44HowexBmyHAWx03JBt70OYLR7gcLhTqgo",
+   "sprawdzono": "2026-12-28T20:37:53.223Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Carmageddon2_spolszczenie.rar",
+   "rozmiar": 63161053,
+   "sha256": "4817417d161588db544e8f71002804f144e35205afc193cc3ced3e9d950d421e",
+   "werdykt": "🟢"
   }
  }
 }
