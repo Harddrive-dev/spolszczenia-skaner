@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T20:16:19.762Z",
+ "zrobiono": "2026-12-28T20:18:16.751Z",
  "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23301,6 +23301,23 @@
       {
        "nazwa": "GTA2_1.37_PL.rar",
        "rozmiar": 455216284
+      }
+     ]
+    }
+   ]
+  },
+  "u:a7b32c5d20ff": {
+   "gra": "Blackthorne [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "1.1.4",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Blackthorne_PL.rar",
+       "rozmiar": 64691624
       }
      ]
     }
