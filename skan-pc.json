@@ -31433,9 +31433,9 @@
   "bz:abyssal_lapidary": {
    "gra": "Abyssal Lapidary",
    "autor": "kofii12345",
-   "wersja": "2026-12-23 07:01:53",
+   "wersja": "2026-12-28 17:57:31",
    "url": "https://www.mediafire.com/folder/cy8ut8a96cs8d/Abyssal+Lapidary",
-   "sprawdzono": "2026-12-23T08:17:15.326Z",
+   "sprawdzono": "2026-12-28T18:01:35.250Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -31447,9 +31447,9 @@
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "AbyssalLapidary.zip",
-   "rozmiar": 59133323,
-   "sha256": "965edb262b2821ff6c3dd92b64511b9549c51e04d823d480cb34fb95e94468e2",
+   "plik": "v2.zip",
+   "rozmiar": 59133715,
+   "sha256": "d378683e60e154b749918c6b88437cc8df774b2c3d51c7286879ad8b335f6955",
    "werdykt": "🟢"
   },
   "u:250135825e95": {
