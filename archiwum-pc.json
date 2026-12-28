@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-28T18:02:41.108Z",
- "program": "1.3.22 (28.12.2026)",
+ "zrobiono": "2026-12-28T20:07:01.694Z",
+ "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -23187,23 +23187,6 @@
     }
    ]
   },
-  "u:e18d84a5ee76": {
-   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
-   "autor": "Na100procent",
-   "wersje": [
-    {
-     "wersja": "2.10",
-     "data": "2026-12-28",
-     "werdykt": "🟢",
-     "pliki": [
-      {
-       "nazwa": "GTA1_2.10_PL.rar",
-       "rozmiar": 202927485
-      }
-     ]
-    }
-   ]
-  },
   "u:e51e3f818475": {
    "gra": "GTA 2: Definitive Retro Edition [PC]",
    "autor": "Na100procent",
@@ -23301,6 +23284,23 @@
       {
        "nazwa": "NFS5_PL.rar",
        "rozmiar": 552604637
+      }
+     ]
+    }
+   ]
+  },
+  "u:d695cdd3f506": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersje": [
+    {
+     "wersja": "2.10",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "GTA1_2.10_PL.rar",
+       "rozmiar": 202927485
       }
      ]
     }
