@@ -32206,6 +32206,40 @@
    "rozmiar": 887056,
    "sha256": "99030277c359d97dbdf68fafe648d00946e03084e90235d54d682f4e7872291e",
    "werdykt": "🟢"
+  },
+  "vet:duke-nukem-3d-20th-anniversary-world-tour": {
+   "gra": "Duke Nukem 3D: 20th Anniversary World Tour",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/euQiXTjI#A9IzSJRkBIpr4Hartn9FHQ",
+   "sprawdzono": "2026-12-28T02:00:01.669Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (DukeNukem3D20thAnniversaryWorldTour_V1.0_Vetix_instalator.zip, DukeNukem3D20thAnniversaryWorldTour_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 17591802,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "DukeNukem3D20thAnniversaryWorldTour_V1.0_Vetix_instalator.zip",
+     "rozmiar": 9855131,
+     "sha256": "0e53ab22d6c00ac6d55f0082bd2415c12648a124410f85b48c8f40e0b83a74d7"
+    },
+    {
+     "nazwa": "DukeNukem3D20thAnniversaryWorldTour_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 7736671,
+     "sha256": "341e3703f3870a05ab5d9d5a1203e30064376fb8a91da82bc2516c91a2b3e11c"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
