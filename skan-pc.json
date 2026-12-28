@@ -32505,6 +32505,46 @@
    "rozmiar": 159137042,
    "sha256": "9572aff62f838cc82cc08c1516425fc6f58821f1449fcb4512c147a512364834",
    "werdykt": "🟢"
+  },
+  "u:bc1e1f3b6d92": {
+   "gra": "System Shock 2: 25th Anniversary Remaster [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.01 (Steam)",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQAFzcpPL5u_Q5_zegjg6S7iAbx7wfSRPoJRPySFjlq9hDo",
+   "sprawdzono": "2026-12-28T20:32:54.231Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "SS2_PL_1.01_Steam_Instalator-2.zip",
+   "rozmiar": 101983740,
+   "sha256": "79aca025e227dda90b54cf8eaf085675a1d1c597eb4f6b4e6e5f0857564ac29a",
+   "werdykt": "🟢"
+  },
+  "u:fd2d5ea946ee": {
+   "gra": "Indiana Jones and the Infernal Machine [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.4.7",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDNrCDfX5NpR7TUXBo8iH3xAUy-p6GAjQN8saCda9QgIwQ",
+   "sprawdzono": "2026-12-28T20:35:10.390Z",
+   "skaner": "pc-1",
+   "zrodlo": "OneDrive",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Indiana_Jones_PL_1.4.7_GOG.rar",
+   "rozmiar": 6817294,
+   "sha256": "5e9149b8cb06b5cc6d74467e3a785a2b8880600049252a0b82b139c206f30240",
+   "werdykt": "🟢"
   }
  }
 }
