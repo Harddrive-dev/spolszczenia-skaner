@@ -32260,6 +32260,28 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:e18d84a5ee76": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.10",
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/tworcy/na100procent/gta-1-definitive-retro-edition-gta-1-london-69-london-61/GTA1_2.10_PL.rar",
+   "sprawdzono": "2026-12-28T14:48:02.583Z",
+   "skaner": "pc-1",
+   "zrodlo": "bezpośredni link",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (24) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "GTA1_2.10_PL.rar",
+   "rozmiar": 202927485,
+   "sha256": "ad7301eadd071d9a169861c645fc43ab100d89100eaab3d8d58e0d8e012df479",
+   "werdykt": "🟢"
   }
  }
 }
