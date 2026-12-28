@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-28T17:17:37.867Z",
- "program": "1.3.21 (28.12.2026)",
+ "zrobiono": "2026-12-28T21:40:22.148Z",
+ "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:e112eb0e3112": {
    "u": "https://marko22.pl/well-dweller",
@@ -320,6 +320,14 @@
    "autor": "Twórcy gry",
    "b": "strona: strona bez linku do pliku",
    "t": "2026-12-27T20:36:00.816Z",
+   "poz": "pod"
+  },
+  "u:daf28ef577c0": {
+   "u": "https://dregov77.github.io/#lektor-9e72cfab-44a3-403e-96a5-a465aed42204",
+   "gra": "Murdered: Soul Suspect [PC]",
+   "autor": "dregov77",
+   "b": "strona: strona bez linku do pliku",
+   "t": "2026-12-28T21:40:22.122Z",
    "poz": "pod"
   },
   "bz:ale_abbey": {
