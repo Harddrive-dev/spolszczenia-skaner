@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-28T09:56:38.952Z",
+ "zrobiono": "2026-12-28T13:36:34.271Z",
  "program": "1.3.19 (27.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23568,6 +23568,27 @@
       {
        "nazwa": "DukeNukem3D20thAnniversaryWorldTour_V1.0_Vetix_do_podmiany.zip",
        "rozmiar": 7736671
+      }
+     ]
+    }
+   ]
+  },
+  "vet:captain-tsubasa-rise-of-new-champions": {
+   "gra": "Captain Tsubasa: Rise of New Champions",
+   "autor": "Vetix",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-28",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_instalator.zip",
+       "rozmiar": 11948128
+      },
+      {
+       "nazwa": "CaptainTsubasaRiseOfNewChampions_V1.0_Vetix_do_podmiany.zip",
+       "rozmiar": 58953488
       }
      ]
     }
