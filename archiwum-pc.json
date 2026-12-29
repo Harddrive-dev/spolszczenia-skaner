@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:48:49.993Z",
+ "zrobiono": "2026-12-29T20:49:17.889Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23986,6 +23986,23 @@
       {
        "nazwa": "FF5PR Spolszczenie Manual V1.1 102 1.1 2026-12-02T08-58Z M1F6wFT9D.zip",
        "rozmiar": 3814870
+      }
+     ]
+    }
+   ]
+  },
+  "u:225a406157b3": {
+   "gra": "Final Fantasy VI Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersje": [
+    {
+     "wersja": "1.2",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FF6PR Spolszczenie Manual V1.2 168 1.2 2026-12-04T20-13Z QgpJSeufF.zip",
+       "rozmiar": 4309274
       }
      ]
     }
