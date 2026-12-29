@@ -33123,6 +33123,28 @@
    "rozmiar": 36297139,
    "sha256": "662aafea4063397a7a2bfd23a51348556cc2d5ba6f3a15a850ee26658c3355ea",
    "werdykt": "🟢"
+  },
+  "u:375b9d612a67": {
+   "gra": "Encased: A Sci-Fi Post-Apocalyptic RPG [PC]",
+   "autor": "ZLOCISZ84",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/encased/mods/19",
+   "sprawdzono": "2026-12-29T20:10:54.097Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (216) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Encased Spolszczenie 19 1 2026-12-23T11-23Z V3cgc0qE9.zip",
+   "rozmiar": 36175288,
+   "sha256": "dbd649d90b6e669f11b0b2df343921e965e68f80a499a6c5fa6a5a9847b481d3",
+   "werdykt": "🟢"
   }
  }
 }
