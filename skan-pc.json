@@ -33327,6 +33327,26 @@
    "rozmiar": 3814870,
    "sha256": "7c5f3cd75ac8aa71eb9f6093632accdfb520aef3f020c33e8d0b1505f1c28662",
    "werdykt": "🟢"
+  },
+  "u:225a406157b3": {
+   "gra": "Final Fantasy VI Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersja": "1.2",
+   "url": "https://www.nexusmods.com/finalfantasy6pixelremaster/mods/168",
+   "sprawdzono": "2026-12-29T20:49:07.418Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF6PR Spolszczenie Manual V1.2 168 1.2 2026-12-04T20-13Z QgpJSeufF.zip",
+   "rozmiar": 4309274,
+   "sha256": "80f3cf70ada3cacabe818992bb62a9cc7c5d2a07c2ac0858257c26c4bbca34b4",
+   "werdykt": "🟢"
   }
  }
 }
