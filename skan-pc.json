@@ -30060,13 +30060,10 @@
    "autor": "Mario spolszenia",
    "wersja": "0.99",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5071",
-   "sprawdzono": "2026-12-17T08:33:31.370Z",
+   "sprawdzono": "2026-12-29T16:25:21.319Z",
    "skaner": "pc-1",
    "zrodlo": "strona",
    "clam": {
-    "wynik": "czysty"
-   },
-   "defender": {
     "wynik": "czysty"
    },
    "czujnik": {
