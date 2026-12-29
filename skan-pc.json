@@ -32314,9 +32314,9 @@
   "bz:unbeatable": {
    "gra": "UNBEATABLE",
    "autor": "kofii12345",
-   "wersja": "2026-12-28 15:36:38",
+   "wersja": "2026-12-29 08:59:23",
    "url": "https://www.mediafire.com/folder/ly17zdbsu6xmj/Unbeatable",
-   "sprawdzono": "2026-12-28T15:40:11.768Z",
+   "sprawdzono": "2026-12-29T09:34:11.412Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
@@ -32330,9 +32330,9 @@
      "doinstalowuje biblioteki Pythona (pip)"
     ]
    },
-   "plik": "v1.zip",
-   "rozmiar": 18684809,
-   "sha256": "37a7d548c02e07f4a4fca41b42eececd166cd65c58be7a055d74e1d1fd70d7cc",
+   "plik": "v2.zip",
+   "rozmiar": 18684533,
+   "sha256": "03bfa34138453c159355050f2009ae37a84e04bef630adca480a23124b07bee8",
    "werdykt": "🟢"
   },
   "u:49548c196643": {
