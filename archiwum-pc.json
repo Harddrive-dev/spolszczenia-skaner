@@ -1,6 +1,6 @@
 {
- "zrobiono": "2026-12-29T15:36:16.358Z",
- "program": "1.3.23 (28.12.2026)",
+ "zrobiono": "2026-12-29T15:45:56.581Z",
+ "program": "1.3.24 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
    "gra": "Luigi`s Mansion - [Nintendo 3DS] [PC emu, PC emu- Azahar]",
@@ -21639,6 +21639,17 @@
       {
        "nazwa": "TlumaczenieBeta_Evoland_PL_v5_0.zip",
        "rozmiar": 1494846
+      }
+     ]
+    },
+    {
+     "wersja": "0.99",
+     "data": "2026-12-29",
+     "werdykt": "✗",
+     "pliki": [
+      {
+       "nazwa": "TlumaczenieBeta_Evoland_PL_v8_0_FINAL.exe",
+       "rozmiar": 23745536
       }
      ]
     }
