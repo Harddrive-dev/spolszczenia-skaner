@@ -33307,6 +33307,26 @@
    "rozmiar": 1277562,
    "sha256": "3a5bf3ed88e63d32eba8cbf172f6bbf36c00cffb45743969fc897aeacd20cf7a",
    "werdykt": "🟢"
+  },
+  "u:733d7cecf25f": {
+   "gra": "Final Fantasy V Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersja": "1.1",
+   "url": "https://www.nexusmods.com/finalfantasy5pixelremaster/mods/102",
+   "sprawdzono": "2026-12-29T20:48:37.733Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF5PR Spolszczenie Manual V1.1 102 1.1 2026-12-02T08-58Z M1F6wFT9D.zip",
+   "rozmiar": 3814870,
+   "sha256": "7c5f3cd75ac8aa71eb9f6093632accdfb520aef3f020c33e8d0b1505f1c28662",
+   "werdykt": "🟢"
   }
  }
 }
