@@ -33187,6 +33187,26 @@
    "rozmiar": 1116126744,
    "sha256": "79acaf5e72cd5f6fcc1112614e3347ced1d8f46aa61bc3f96d88bc46156dc09f",
    "werdykt": "🟢"
+  },
+  "u:2a564a3e394e": {
+   "gra": "Fields of Mistria [PC]",
+   "autor": "Nisterioo",
+   "wersja": "0.965",
+   "url": "https://www.nexusmods.com/fieldsofmistria/mods/868",
+   "sprawdzono": "2026-12-29T20:44:46.710Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Fields of Mistria 0.965 868 0.965 2026-10-14T17-42Z alo2ZdUUr.zip",
+   "rozmiar": 2371554,
+   "sha256": "c56316150c40038ebb2cb027f489b93df50b85b396bb791150d8447f2232936f",
+   "werdykt": "🟢"
   }
  }
 }
