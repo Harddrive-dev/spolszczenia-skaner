@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T16:12:21.801Z",
+ "zrobiono": "2026-12-29T16:12:41.337Z",
  "program": "1.3.24 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23572,6 +23572,23 @@
       {
        "nazwa": "DarkSoulsPL-109-1-0-1545074637.zip",
        "rozmiar": 529026289
+      }
+     ]
+    }
+   ]
+  },
+  "u:a8b740df4365": {
+   "gra": "Snatcher [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Snatcher-PS1-PL-1.0-RetroFajne.zip",
+       "rozmiar": 2945513
       }
      ]
     }
