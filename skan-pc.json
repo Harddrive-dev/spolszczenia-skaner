@@ -32845,6 +32845,40 @@
    "rozmiar": 2945513,
    "sha256": "9ce17175d8e969b4f2ec1ab42641e1f2524b127f5ba288af988ca98193c573e0",
    "werdykt": "🟢"
+  },
+  "vet:overlooting": {
+   "gra": "Overlooting",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/eqpETK4A#y6vVJze1DnijLUE7uywQyQ",
+   "sprawdzono": "2026-12-29T16:12:47.324Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (Overlooting_V1.0_Vetix+Rogal_instalator.zip, Overlooting_V1.0_Vetix+Rogal_do_podmiany.zip)",
+   "rozmiar": 2352952,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Overlooting_V1.0_Vetix+Rogal_instalator.zip",
+     "rozmiar": 2306147,
+     "sha256": "262c151acac4f7d6c0d14533187f7440c2c8007c8b9e830df9b40b5bfd66eca2"
+    },
+    {
+     "nazwa": "Overlooting_V1.0_Vetix+Rogal_do_podmiany.zip",
+     "rozmiar": 46805,
+     "sha256": "0a1738d5ed1be7c8c87f609aeedbbe6af10a661a0a513200ed10f9579736c645"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
