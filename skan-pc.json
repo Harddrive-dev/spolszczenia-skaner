@@ -33021,6 +33021,26 @@
    "rozmiar": 140504,
    "sha256": "0a7104ffd940e28309d40e6ae7158b09a2a92b9bbefa97a4ed91d9bc93e1042c",
    "werdykt": "🟢"
+  },
+  "u:2a20e194f73d": {
+   "gra": "Drop Duchy [PC]",
+   "autor": "Xele",
+   "wersja": "1.2.19",
+   "url": "https://www.nexusmods.com/dropduchy/mods/1",
+   "sprawdzono": "2026-12-29T20:05:06.536Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DropDuchy_PL_1.2.19 1 1.2.19 2026-07-19T20-56Z XdGlnNTdW.zip",
+   "rozmiar": 73694,
+   "sha256": "f2f5621ea7162da70c4b8990cb62f07291a7eac51151c2209300f80da283b95c",
+   "werdykt": "🟢"
   }
  }
 }
