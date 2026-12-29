@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:47:09.077Z",
+ "zrobiono": "2026-12-29T20:47:38.171Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23952,6 +23952,23 @@
       {
        "nazwa": "FF1PR Spolszczenie Manual V1.2 163 1.2 2026-12-04T13-29Z qdDMxC5E0.zip",
        "rozmiar": 1412533
+      }
+     ]
+    }
+   ]
+  },
+  "u:73084af00570": {
+   "gra": "Final Fantasy Resonance [PC]",
+   "autor": "Neaniver",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "FFR Resonance Spolszczenie 1.1 230 2 2026-10-29T17-28Z ycWt1z11V.zip",
+       "rozmiar": 1277562
       }
      ]
     }
