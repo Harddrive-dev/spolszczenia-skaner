@@ -32754,6 +32754,30 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "bz:in_stars_and_time": {
+   "gra": "In Stars and Time",
+   "autor": "kofii12345",
+   "wersja": "2026-12-29 09:34:36",
+   "url": "https://www.mediafire.com/folder/lppqt919uk1y0/In+Stars+and+Time",
+   "sprawdzono": "2026-12-29T12:33:40.974Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "Spolszczenie-in-stars-and-time.zip",
+   "rozmiar": 1544621,
+   "sha256": "50ea393cdc2cc8913e7cfee7116dee74d7fae21b5f622090b1b151dc54eb9589",
+   "werdykt": "🟢"
   }
  }
 }
