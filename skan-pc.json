@@ -32778,6 +32778,26 @@
    "rozmiar": 1544621,
    "sha256": "50ea393cdc2cc8913e7cfee7116dee74d7fae21b5f622090b1b151dc54eb9589",
    "werdykt": "🟢"
+  },
+  "u:f70b9ce1ea12": {
+   "gra": "Casualties: Unknown [PC]",
+   "autor": "D3v1l5000",
+   "wersja": "1.0.2",
+   "url": "https://www.nexusmods.com/scavprototype/mods/1684",
+   "sprawdzono": "2026-12-29T15:32:56.490Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PL 1684 1.0.2 2026-12-20T20-53Z NFVZ93hf6.rar",
+   "rozmiar": 128017,
+   "sha256": "3b30a97b3f5c600393ff36658f10f0f39b54ff0771b6f7c629b9d2f650a80037",
+   "werdykt": "🟢"
   }
  }
 }
