@@ -33347,6 +33347,26 @@
    "rozmiar": 4309274,
    "sha256": "80f3cf70ada3cacabe818992bb62a9cc7c5d2a07c2ac0858257c26c4bbca34b4",
    "werdykt": "🟢"
+  },
+  "u:eed059279d4e": {
+   "gra": "Final Fantasy XII: The Zodiac Age [PC]",
+   "autor": "ffgriever",
+   "wersja": "1.3.1",
+   "url": "https://www.nexusmods.com/finalfantasy12/mods/175",
+   "sprawdzono": "2026-12-29T20:50:54.312Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Final Fantasy XII Spolszczenie-175-1-3-1-1771238717.7z",
+   "rozmiar": 20384292,
+   "sha256": "ed27d37762f68d3736fd0707133703f0da7dd9231126d870a4b938eb8b2ad278",
+   "werdykt": "🟢"
   }
  }
 }
