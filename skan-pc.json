@@ -32698,6 +32698,28 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:d3d68ca5fb1e": {
+   "gra": "Quantum Break [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/quantum-break",
+   "sprawdzono": "2026-12-29T03:48:25.422Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-Quantum-Break-PL-v1.0.zip",
+   "rozmiar": 9838081,
+   "sha256": "ffa2c480784d6a5921570b6b7923a4a664601405b0cf9f885e643d29a1f9fd0e",
+   "werdykt": "🟢"
   }
  }
 }
