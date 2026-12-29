@@ -32981,6 +32981,26 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:29c3d5d4dd24": {
+   "gra": "Distant Worlds 2 [PC]",
+   "autor": "Szczepan9205",
+   "wersja": "1.1l",
+   "url": "https://www.nexusmods.com/distantworlds2/mods/10",
+   "sprawdzono": "2026-12-29T18:10:56.899Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Distant Worlds 2 spolszczenie podstawki i DLC 10 1.1l 2026-12-20T14-44Z 4StvhoB1o.rar",
+   "rozmiar": 3205593,
+   "sha256": "dfd086b8685ddba76989220dd58e05ef05eede1c1d8aada0dc00122ec2fcdc91",
+   "werdykt": "🟢"
   }
  }
 }
