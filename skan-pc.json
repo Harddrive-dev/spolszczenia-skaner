@@ -33081,6 +33081,26 @@
    "rozmiar": 509688,
    "sha256": "d5447e5a81353b29b978ddcee9da60b88bc3f73d2d0cf6aeb03ca1d47cb1f832",
    "werdykt": "🟢"
+  },
+  "u:ad935216a02d": {
+   "gra": "Elegos [PC]",
+   "autor": "Mellin",
+   "wersja": "0.8.0.2",
+   "url": "https://www.nexusmods.com/elegos/mods/3",
+   "sprawdzono": "2026-12-29T20:08:35.673Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Polish Translation-3-0-8-0-2-1662474976.zip",
+   "rozmiar": 5557,
+   "sha256": "b35706ecfc29ba7ab9f852180c195e829b382e3a2268b480d46ad1ae9f3f33ab",
+   "werdykt": "🟢"
   }
  }
 }
