@@ -33367,6 +33367,26 @@
    "rozmiar": 20384292,
    "sha256": "ed27d37762f68d3736fd0707133703f0da7dd9231126d870a4b938eb8b2ad278",
    "werdykt": "🟢"
+  },
+  "u:812f39d2e66e": {
+   "gra": "Game Of Thrones: Kingsroad [PC]",
+   "autor": "NBCoo",
+   "wersja": "6",
+   "url": "https://www.nexusmods.com/gameofthroneskingsroad/mods/7",
+   "sprawdzono": "2026-12-29T20:52:20.514Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "V6 7 6 2026-11-10T05-53Z v2BuzVLOh.zip",
+   "rozmiar": 30953959,
+   "sha256": "d5df02f090654197df4cce6bbaf79e457d04db4ddf0a1a10f79f1d18a6c9484c",
+   "werdykt": "🟢"
   }
  }
 }
