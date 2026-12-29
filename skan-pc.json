@@ -33387,6 +33387,26 @@
    "rozmiar": 30953959,
    "sha256": "d5df02f090654197df4cce6bbaf79e457d04db4ddf0a1a10f79f1d18a6c9484c",
    "werdykt": "🟢"
+  },
+  "u:91f8aa3c888f": {
+   "gra": "Grounded 2 [PC]",
+   "autor": "konrad7869",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/grounded2/mods/169",
+   "sprawdzono": "2026-12-29T20:55:33.176Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Grounded2 Polish 169 3 2026-08-23T10-31Z cGD0MDNy2.zip",
+   "rozmiar": 4208817,
+   "sha256": "0911c76ba50d423be886b344ba1757a39d3360a3a9f2372ff7522e5bd9785582",
+   "werdykt": "🟢"
   }
  }
 }
