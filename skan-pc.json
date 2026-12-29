@@ -33207,6 +33207,26 @@
    "rozmiar": 2371554,
    "sha256": "c56316150c40038ebb2cb027f489b93df50b85b396bb791150d8447f2232936f",
    "werdykt": "🟢"
+  },
+  "u:33f569f1d92b": {
+   "gra": "Final Fantasy II Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersja": "1.1",
+   "url": "https://www.nexusmods.com/finalfantasy2pixelremaster/mods/87",
+   "sprawdzono": "2026-12-29T20:45:16.587Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF2PR Spolszczenie Instalator V1.1 87 1.1 2026-12-03T12-01Z 9KWwnGekM.zip",
+   "rozmiar": 3078113,
+   "sha256": "6a11fcff1b9bd28b9168d44f9069c1b99c635ee0d80fa7c97c7e9122ac9770a8",
+   "werdykt": "🟢"
   }
  }
 }
