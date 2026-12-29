@@ -32718,6 +32718,42 @@
    "rozmiar": 9838081,
    "sha256": "ffa2c480784d6a5921570b6b7923a4a664601405b0cf9f885e643d29a1f9fd0e",
    "werdykt": "🟢"
+  },
+  "bz:sea_of_stars_sunset_edition": {
+   "gra": "Sea of Stars: Sunset Edition",
+   "autor": "kofii12345",
+   "wersja": "2026-12-29 09:15:00",
+   "url": "https://www.mediafire.com/folder/5wc15i0cfuj4p/Sea+of+Stars",
+   "sprawdzono": "2026-12-29T09:32:58.524Z",
+   "skaner": "pc-1",
+   "zrodlo": "MediaFire (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "ściąga pliki z: api.github.com",
+     "szuka folderu gry w bibliotece Steam",
+     "doinstalowuje biblioteki Pythona (pip)"
+    ]
+   },
+   "plik": "2 plików (pc-v1.zip, switch-v1.zip)",
+   "rozmiar": 9562947,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "pc-v1.zip",
+     "rozmiar": 822597,
+     "sha256": "14fdb85ee89f9472ffcf8e3e41a519c82d92224e92d92f0cc68b0ac3f678a139"
+    },
+    {
+     "nazwa": "switch-v1.zip",
+     "rozmiar": 8740350,
+     "sha256": "d306be20cdb3aa00933e93fb5686f810a006ba3cd211c63604cfb7e2178e5fc6"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
