@@ -33001,6 +33001,26 @@
    "rozmiar": 3205593,
    "sha256": "dfd086b8685ddba76989220dd58e05ef05eede1c1d8aada0dc00122ec2fcdc91",
    "werdykt": "🟢"
+  },
+  "u:0d526fd8de58": {
+   "gra": "Door Kickers 2: Task Force North [PC]",
+   "autor": "FLATlabs",
+   "wersja": "0.34.1",
+   "url": "https://www.nexusmods.com/doorkickers2/mods/200",
+   "sprawdzono": "2026-12-29T20:04:41.458Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie-200-0-34-1-1680113199.zip",
+   "rozmiar": 140504,
+   "sha256": "0a7104ffd940e28309d40e6ae7158b09a2a92b9bbefa97a4ed91d9bc93e1042c",
+   "werdykt": "🟢"
   }
  }
 }
