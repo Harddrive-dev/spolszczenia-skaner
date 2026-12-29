@@ -32805,6 +32805,26 @@
    "rozmiar": 128017,
    "sha256": "3b30a97b3f5c600393ff36658f10f0f39b54ff0771b6f7c629b9d2f650a80037",
    "werdykt": "🟢"
+  },
+  "u:d093b1edb008": {
+   "gra": "Dark Souls Remastered [Nintendo Switch]",
+   "autor": "Masagrator",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/darksoulsremastered/mods/109",
+   "sprawdzono": "2026-12-29T16:10:16.828Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "DarkSoulsPL-109-1-0-1545074637.zip",
+   "rozmiar": 529026289,
+   "sha256": "08916fa0599025e0b93b850a316ea78aaf43d855b7250e28e273930bbe51f165",
+   "werdykt": "🟢"
   }
  }
 }
