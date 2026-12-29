@@ -32918,6 +32918,38 @@
    "rozmiar": 226805,
    "sha256": "dbf4e96e59a2cd5546f5e6bdc4bb1dd6481437617b7a7153e3da9d1819424b2d",
    "werdykt": "🟢"
+  },
+  "vet:killzone": {
+   "gra": "killzone",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/LrgQyCxI#8jj7hfx9mX3vTZ7k4iLX9w",
+   "sprawdzono": "2026-12-29T17:50:10.930Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "2 plików (Killzone_HD_PS3_V1.0_Vetix&Misstgun&Pavlik.zip, Killzone_PS2_V1.0_Vetix&Misstgun&Pavlik.zip)",
+   "rozmiar": 15839036,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Killzone_HD_PS3_V1.0_Vetix&Misstgun&Pavlik.zip",
+     "rozmiar": 13249018,
+     "sha256": "fb66127ecf7edc2d04c0ce0a0f86438c9e91e1962972e2aaf2b1af7753bfe09b"
+    },
+    {
+     "nazwa": "Killzone_PS2_V1.0_Vetix&Misstgun&Pavlik.zip",
+     "rozmiar": 2590018,
+     "sha256": "d304404b0e1dc9230df620f77b5fdfc54058b9f3f26dc4b1441d47682bce001a"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
