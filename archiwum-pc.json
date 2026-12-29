@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T15:47:34.634Z",
+ "zrobiono": "2026-12-29T16:12:21.801Z",
  "program": "1.3.24 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23555,6 +23555,23 @@
       {
        "nazwa": "PL 1684 1.0.2 2026-12-20T20-53Z NFVZ93hf6.rar",
        "rozmiar": 128017
+      }
+     ]
+    }
+   ]
+  },
+  "u:d093b1edb008": {
+   "gra": "Dark Souls Remastered [Nintendo Switch]",
+   "autor": "Masagrator",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "DarkSoulsPL-109-1-0-1545074637.zip",
+       "rozmiar": 529026289
       }
      ]
     }
