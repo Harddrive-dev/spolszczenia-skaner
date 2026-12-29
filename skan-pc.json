@@ -32898,6 +32898,26 @@
    "rozmiar": 69267875,
    "sha256": "613a948d92001c4feea7448dfd23486df51a7536a1b29f4411ef96d4e087ee3a",
    "werdykt": "🟢"
+  },
+  "u:55a974d25fcb": {
+   "gra": "Diplomacy is Not an Option [PC]",
+   "autor": "Devtyy",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/diplomacyisnotanoption/mods/6",
+   "sprawdzono": "2026-12-29T17:21:49.764Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Diplomacy Is Not An Optionl Spolszczenie0.1 Alpha-6-1-1779724923.zip",
+   "rozmiar": 226805,
+   "sha256": "dbf4e96e59a2cd5546f5e6bdc4bb1dd6481437617b7a7153e3da9d1819424b2d",
+   "werdykt": "🟢"
   }
  }
 }
