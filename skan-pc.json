@@ -18370,27 +18370,25 @@
   "vet:the-seven-deadly-sins-origin": {
    "gra": "The Seven Deadly Sins: Origin",
    "autor": "Misstgun",
-   "wersja": "1.9",
+   "wersja": "2.0",
    "url": "https://mega.nz/folder/P3Iy2QjK#EVrBlOPMtsi4O-gFt8zStw",
-   "sprawdzono": "2026-12-17T01:02:49.288Z",
+   "sprawdzono": "2026-12-29T07:08:25.626Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
     "wynik": "czysty"
    },
-   "defender": {
-    "wynik": "czysty"
-   },
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "doinstalowuje biblioteki Pythona (pip)",
      "ściąga pliki z: api.github.com, github.com",
      "szuka folderu gry w bibliotece Steam"
     ]
    },
-   "plik": "Spolszczenie_SevenDeadlySins_Origin_PL_V1.9_MisstGun.zip",
-   "rozmiar": 5118127,
-   "sha256": "bc94cf49fb34ce98ee31d94af9e67888c1f73e730fe0049f217fa068dbbb221d",
+   "plik": "SevenDeadlySinsOriginPL_V2.0_Misstgun.zip",
+   "rozmiar": 5130100,
+   "sha256": "9a895a90e7afabd0ac4b76c5c9186ecbaaa6a9cd7d6faa6e5f70db38cb57ed4e",
    "werdykt": "🟢"
   },
   "vet:the-thing-that-happened": {
