@@ -16237,26 +16237,35 @@
   "vet:fantasy-life-i-the-girl-who-steals-time": {
    "gra": "FANTASY LIFE i: The Girl Who Steals Time",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/iuoUADCB#LS_1kuflTGQH6CaS3xaqlQ",
-   "sprawdzono": "2026-12-16T23:52:28.293Z",
+   "sprawdzono": "2026-12-29T00:02:32.505Z",
    "skaner": "pc-1",
    "zrodlo": "Mega (folder)",
    "clam": {
     "wynik": "czysty"
    },
-   "defender": {
-    "wynik": "czysty"
-   },
    "czujnik": {
     "znalezione": [],
     "opis": [
-     "szuka folderu gry w bibliotece Steam"
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "Spolszczenie_FantasyLifei_V1.0_Vetix.zip",
-   "rozmiar": 49834233,
-   "sha256": "e783323a797d2b4b16842bc4562dda4aca55dcd0cc0208818c5797f63ffde287",
+   "plik": "2 plików (FantasyLifeI_V1.1_Vetix_do_podmiany.zip, FantasyLifeI_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 51513739,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "FantasyLifeI_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 24820948,
+     "sha256": "d0a889061c3d71c868a8b94c4fec0c283a4e1d82062fb4c818bfa83d3b5ed91f"
+    },
+    {
+     "nazwa": "FantasyLifeI_V1.1_Vetix_instalator.zip",
+     "rozmiar": 26692791,
+     "sha256": "9ec4d16cdd9d8575605ae2af6adfcabda7aea08f4003cb76335694b0e3ee46be"
+    }
+   ],
    "werdykt": "🟢"
   },
   "vet:fatal-frame-project-zero-mask-of-the-lunar-eclipse": {
