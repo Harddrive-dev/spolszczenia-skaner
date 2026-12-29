@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:08:36.114Z",
+ "zrobiono": "2026-12-29T20:09:39.740Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23799,6 +23799,23 @@
       {
        "nazwa": "Polish Translation-3-0-8-0-2-1662474976.zip",
        "rozmiar": 5557
+      }
+     ]
+    }
+   ]
+  },
+  "u:3af654d27297": {
+   "gra": "ELEX [PC]",
+   "autor": "Barbor92",
+   "wersje": [
+    {
+     "wersja": "2.0a",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Elex 1000 PLUS 2.0-54-2-0a-1655843815.rar",
+       "rozmiar": 36297139
       }
      ]
     }
