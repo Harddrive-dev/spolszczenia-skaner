@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:08:02.874Z",
+ "zrobiono": "2026-12-29T20:08:36.114Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23782,6 +23782,23 @@
       {
        "nazwa": "Spolszczenie do Nightreign Daybreak 701 1.10 2026-12-23T13-58Z Lglb2fodG.rar",
        "rozmiar": 509688
+      }
+     ]
+    }
+   ]
+  },
+  "u:ad935216a02d": {
+   "gra": "Elegos [PC]",
+   "autor": "Mellin",
+   "wersje": [
+    {
+     "wersja": "0.8.0.2",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Polish Translation-3-0-8-0-2-1662474976.zip",
+       "rozmiar": 5557
       }
      ]
     }
