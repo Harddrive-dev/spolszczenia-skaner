@@ -20106,26 +20106,36 @@
   "bz:phoenix_wright_ace_attorney_trilogy": {
    "gra": "Phoenix Wright: Ace Attorney Trilogy",
    "autor": "kofii12345",
-   "wersja": "2026-10-21 10:59:07",
+   "wersja": "2026-12-29 14:20:39",
    "url": "https://www.mediafire.com/folder/44nl5l5xdt52h/Ace+Attorney+Trilogy",
-   "sprawdzono": "2026-12-17T01:49:27.342Z",
+   "sprawdzono": "2026-12-29T15:33:00.504Z",
    "skaner": "pc-1",
    "zrodlo": "MediaFire (folder)",
    "clam": {
     "wynik": "czysty"
    },
-   "defender": {
-    "wynik": "czysty"
-   },
    "czujnik": {
     "znalezione": [],
     "opis": [
+     "zawiera programy .exe/.dll (14) – sprawdza je ClamAV",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
    },
-   "plik": "v3.0.zip",
-   "rozmiar": 119970527,
-   "sha256": "02da56537e503e1ae65e0379287149bfec1be33c9a9edb6b7ba819a140baf9ee",
+   "plik": "2 plików (dubbing-rozdział1.zip, v3.0.zip)",
+   "rozmiar": 212593466,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "dubbing-rozdział1.zip",
+     "rozmiar": 92622939,
+     "sha256": "dfbc36b5445de2cde5c8458aaceb7a8238c8105b59f75b68a9c075d66fd9aa9e"
+    },
+    {
+     "nazwa": "v3.0.zip",
+     "rozmiar": 119970527,
+     "sha256": "02da56537e503e1ae65e0379287149bfec1be33c9a9edb6b7ba819a140baf9ee"
+    }
+   ],
    "werdykt": "🟢"
   },
   "bz:cast_n_chill": {
