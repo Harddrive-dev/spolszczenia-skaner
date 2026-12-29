@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:40:45.116Z",
+ "zrobiono": "2026-12-29T20:43:38.478Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23850,6 +23850,23 @@
       {
        "nazwa": "Esoteric Ebb Polski 33 1 2026-10-13T16-09Z 4oqal6Mgj.zip",
        "rozmiar": 2085097
+      }
+     ]
+    }
+   ]
+  },
+  "vet:lost-odyssey": {
+   "gra": "Lost Odyssey",
+   "autor": "Pawelclub",
+   "wersje": [
+    {
+     "wersja": "1.0",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie AI Lost Oddysey.zip",
+       "rozmiar": 1116126744
       }
      ]
     }
