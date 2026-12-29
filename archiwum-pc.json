@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T16:25:50.235Z",
+ "zrobiono": "2026-12-29T17:21:50.631Z",
  "program": "1.3.24 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23627,6 +23627,23 @@
       {
        "nazwa": "DTD PL (0.3.0) 11 0.3.0 2026-06-18T21-08Z 5HwAcMneR.exe",
        "rozmiar": 69267875
+      }
+     ]
+    }
+   ]
+  },
+  "u:55a974d25fcb": {
+   "gra": "Diplomacy is Not an Option [PC]",
+   "autor": "Devtyy",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Diplomacy Is Not An Optionl Spolszczenie0.1 Alpha-6-1-1779724923.zip",
+       "rozmiar": 226805
       }
      ]
     }
