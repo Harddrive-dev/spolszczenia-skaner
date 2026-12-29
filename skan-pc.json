@@ -33145,6 +33145,26 @@
    "rozmiar": 36175288,
    "sha256": "dbd649d90b6e669f11b0b2df343921e965e68f80a499a6c5fa6a5a9847b481d3",
    "werdykt": "🟢"
+  },
+  "u:70e13a8151b8": {
+   "gra": "Esoteric Ebb [PC]",
+   "autor": "Astralieta",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/esotericebb/mods/33",
+   "sprawdzono": "2026-12-29T20:40:40.436Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Esoteric Ebb Polski 33 1 2026-10-13T16-09Z 4oqal6Mgj.zip",
+   "rozmiar": 2085097,
+   "sha256": "07a0b3c3286f9e4fc735ab52c786b43f54df3ca5a6a396828d02bf79f581f72c",
+   "werdykt": "🟢"
   }
  }
 }
