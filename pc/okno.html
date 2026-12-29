@@ -118,10 +118,12 @@ td.vtc{width:120px}td.vtc a{font-size:12.5px;display:block;margin-top:2px}
   </div>
 
   <div class="karta czek" id="czek" hidden>
-    <h3>⬇ Pobierz plik w przeglądarce: <span id="czGra"></span></h3>
+    <h3><span id="czTyt">⬇ Pobierz plik w przeglądarce:</span> <span id="czGra"></span></h3>
     <div style="color:var(--mut)">Strona otworzyła się w przeglądarce. Kliknij tam „Pobierz” (captchę rozwiąż sam) i zapisz plik w folderze <b id="czPob"></b>.
-      Program sam go zauważy – potem kliknij „Dodaj do kopii”. Po godzinie bez zmian przestanie czekać i wróci do kolejki.</div>
+      Program sam go zauważy – potem kliknij „Dodaj do kopii”.
+      <b>Spolszczenie ma kilka plików?</b> Pobierz najpierw wszystkie, a przycisk kliknij raz, na końcu. Po godzinie bez zmian przestanie czekać i wróci do kolejki.</div>
     <ul id="czPliki"></ul>
+    <p id="czTrwa" style="color:var(--uw);margin:0 0 10px" hidden></p>
     <button class="gl" id="bCzDodaj" disabled>✔ Dodaj do kopii i sprawdź</button> <button id="bCzAnuluj">Anuluj</button>
   </div>
 
@@ -216,7 +218,7 @@ function msg(el,t,ok){$(el).innerHTML=t?'<div class="'+(ok?"ok-t":"blad")+'">'+e
 var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["nexus","🟧 Nexus"],["pominiete","🙈 Pominięte"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
 var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start”.",
  reczne:"Captcha, strona bez linku do pliku albo logowanie. Kliknij „Otwórz”, pobierz plik w przeglądarce – program sam go weźmie z folderu Pobrane.",
- nexus:"Tylko pliki z Nexusa, których nie ma jeszcze w kopii. Zaloguj się na Nexusie w przeglądarce, kliknij tu „Otwórz i pobierz” (otwiera od razu listę plików), a na stronie „Manual download”. Gdy plik się pobierze, kliknij „Dodaj do kopii” – gra zniknie z tej listy. Nie chcesz tej wersji? Kliknij „Pomiń”.",
+ nexus:"Tylko pliki z Nexusa, których nie ma jeszcze w kopii. Zaloguj się na Nexusie w przeglądarce, kliknij tu „Otwórz i pobierz” (otwiera od razu listę plików), a na stronie „Manual download”. Gdy plik się pobierze, kliknij „Dodaj do kopii” – gra zniknie z tej listy. Kilka plików do jednej gry: pobierz wszystkie i dodaj naraz, a zapomniany dołożysz w zakładce „W kopii”. Nie chcesz tej wersji? Kliknij „Pomiń”.",
  pominiete:"Pliki z Nexusa pominięte przyciskiem „Pomiń”. Pozycja wróci sama na listę, gdy autor wyda kolejną wersję. Możesz ją też przywrócić od razu.",
  duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu, poza megawrzuta.pl i OneDrive, skąd pobiera sam (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
  nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
@@ -246,9 +248,9 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   var pr=s.praca||(s.kopiowanie?{gra:"Kopiowanie na "+s.kopiowanie.cel,etap:s.kopiowanie.zrobione+" / "+s.kopiowanie.pliki+" plików · "+rozm(s.kopiowanie.bajty)+" z "+rozm(s.kopiowanie.razem)}:null);
   $("teraz").hidden=!pr;if(pr){$("tGra").textContent=pr.gra+(pr.autor?" · "+pr.autor:"");$("tEtap").textContent=pr.etap+(pr.bajty?" · "+rozm(pr.bajty):"")}
   var r=s.reczne;$("czek").hidden=!r;
-  if(r){$("czGra").textContent=r.gra||"";$("czPob").textContent=s.pobrane;var n=Object.keys(r.pliki);
+  if(r){$("czGra").textContent=r.gra||"";$("czTyt").textContent=r.doloz?"➕ Dołóż brakujące pliki:":"⬇ Pobierz plik w przeglądarce:";$("czTrwa").hidden=!r.trwa;$("czTrwa").textContent="⏳ Przeglądarka jeszcze pobiera ("+r.trwa+"). Poczekaj, jeśli to część tego spolszczenia.";$("czPob").textContent=s.pobrane;var n=Object.keys(r.pliki);
     $("czPliki").innerHTML=n.length?n.map(function(x){var f=r.pliki[x];if(ZAZN[x]===undefined)ZAZN[x]=true;return '<li><input type="checkbox" data-pl="'+esc(x)+'"'+(ZAZN[x]?" checked":"")+'> <b>'+esc(x)+'</b> <span style="color:var(--mut)">'+rozm(f.rozmiar)+(f.stabilny?" · gotowy":" · pobiera się…")+'</span></li>'}).join(""):'<li style="color:var(--mut)">Czekam na nowy plik w folderze Pobrane…</li>';
-    $("bCzDodaj").disabled=!n.some(function(x){return ZAZN[x]&&r.pliki[x].stabilny})||!!s.praca}
+    var zz=n.filter(function(x){return ZAZN[x]});$("bCzDodaj").disabled=!zz.length||!zz.every(function(x){return r.pliki[x].stabilny})||!!s.praca;$("bCzDodaj").textContent=zz.length>1?"✔ Dodaj wszystkie zaznaczone ("+zz.length+") i sprawdź":"✔ Dodaj do kopii i sprawdź"}
   else ZAZN={};
   $("tWyslij").textContent=s.doWyslania?("czeka "+s.doWyslania+" wyników"):(s.wyslano?"wysłano "+s.wyslano+" w tej sesji":"");
   var lg=s.log.map(function(l){return '<div class="'+l.rodzaj+'"><i>'+esc(l.t)+'</i> '+esc(l.tekst)+'</div>'}).join("");if($("log").innerHTML!==lg)$("log").innerHTML=lg;
@@ -274,6 +276,7 @@ function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"
     if(w.stan==="nie_dziala"||w.stan==="blad"||w.stan==="reczne")ak.push(wk?'<span class="d" style="display:inline">⏭ następne w kolejce</span>':'<button class="mal" data-a="teraz" data-k="'+esc(w.klucz)+'" title="Spróbuj pobrać automatycznie jeszcze raz – jako następne">↻ Spróbuj</button>');
     if(w.stan==="czeka")ak.push('<button class="mal" data-a="recznie" data-k="'+esc(w.klucz)+'" title="Przenieś na listę „Do pobrania ręcznie”">Pobiorę sam</button>');
     if(w.stan==="kopia")ak.push('<button class="mal" data-a="skanuj1" data-k="'+esc(w.klucz)+'" title="Sprawdź ten plik jeszcze raz (ClamAV, świeże bazy) – bez pobierania">🔄 Skanuj</button>');
+    if(w.doloz)ak.push('<button class="mal" data-a="doloz" data-k="'+esc(w.klucz)+'" title="Spolszczenie ma więcej plików? Otwiera stronę i dokłada kolejne pliki do tego, co już jest w kopii">➕ Dołóż plik</button>');
     if(w.stan==="kopia")ak.push('<button class="mal" data-a="pokaz" data-k="'+esc(w.klucz)+'">📁 Pokaż</button>');
     if(w.vt&&w.vt.podejrzany)ak.push(w.vt.przejrzane?'<button class="mal" data-a="vt-cofnij" data-k="'+esc(w.klucz)+'" title="Przywróć do licznika podejrzanych">↩ Cofnij „Sprawdziłem”</button>':'<button class="mal gl" data-a="vt-ok" data-k="'+esc(w.klucz)+'" title="Sprawdziłem ręcznie – schowaj z licznika (wróci, gdy autor podmieni plik)">✔ Sprawdziłem</button>');
     return '<tr><td class="wd">'+esc(w.werdykt||"")+'</td><td><b>'+esc(w.gra)+'</b><span class="d">'+esc(w.plik?w.plik+" · "+rozm(w.rozmiar):"")+'</span>'+(w.wykryto?'<span class="d" style="color:var(--uw)">'+esc(w.wykryto)+'</span>':'')+(w.vt&&w.vt.wykrycia>0?'<span class="d"'+(w.vt.podejrzany?' style="color:var(--uw)"':'')+'>🧪 VirusTotal: '+esc(w.vt.nazwy.slice(0,4).join("; "))+'</span>':'')+'</td>'+

@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.24 (29.12.2026)";
+const WERSJA = "1.3.25 (29.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -686,6 +686,38 @@ function listaPrzeskanu() {
   const lista = doPrzeskanu(); if (!lista.length) throw new Error("w kopii nie ma jeszcze nic do sprawdzenia");
   return lista;
 }
+// (1.3.25) nazwa, rozmiar i odcisk w wyniku zawsze z plików, które naprawdę były sprawdzane (wcześniej po podmianie pliku u autora albo
+// dołożeniu pliku zostawała stara nazwa i stary odcisk – Evoland 29.12)
+function opisPlikow(v) {
+  const l = v.pliki || []; if (!l.length || !l.every(f => f.sha256)) return {};
+  const n = l.map(f => f.nazwa.split(/[\\/]/).pop());
+  return { plik: l.length === 1 ? n[0] : `${l.length} plików (${n.slice(0, 3).join(", ")}${l.length > 3 ? "…" : ""})`, rozmiar: l.reduce((a, f) => a + (f.rozmiar || 0), 0),
+    sha256: l.length === 1 ? l[0].sha256 : "", pliki: l.length > 1 ? l.map(({ nazwa, rozmiar, sha256 }) => ({ nazwa, rozmiar, sha256 })) : undefined };
+}
+// (1.3.25) „➕ Dołóż plik”: spolszczenie z kilku plików, a do kopii trafił tylko jeden. Nowe pliki idą do tego samego folderu i tej samej wersji,
+// potem skaner sprawdza wszystkie razem – wynik dotyczy całości.
+async function dolozPliki(p, zrodla) {
+  const v = wersjaWKopii(p); if (!v || v.brakPlikow) throw new Error("nie ma tej wersji w kopii – użyj „Otwórz i pobierz”");
+  const dir = path.join(folderKopii(), v.folder); let nowe = 0;
+  ST.praca = { klucz: p.klucz, gra: p.gra, autor: p.autor, etap: "Dokładam pliki do kopii…", bajty: 0, start: Date.now() };
+  try {
+    for (const src of zrodla) {
+      const sha256 = await odciskAsync(src), rozmiar = fs.statSync(src).size;
+      if (v.pliki.some(f => f.sha256 === sha256)) { log(`${p.gra}: ${path.basename(src)} już jest w kopii – pomijam.`); try { fs.rmSync(src, { force: true }); } catch { /* zostaje w Pobranych */ } continue; }
+      const x = path.parse(bezKropki(path.basename(src)) || "plik"); let nazwa = x.base, n = 2;
+      while (fs.existsSync(path.join(dir, nazwa))) nazwa = `${x.name} (${n++})${x.ext}`;
+      const cel = path.join(dir, nazwa);
+      try { await fsp.copyFile(src, cel + ".kopiuje"); await fsp.rename(cel + ".kopiuje", cel); }
+      catch (e) { fs.rmSync(cel + ".kopiuje", { force: true }); throw e; }
+      v.pliki.push({ nazwa, rozmiar, sha256 }); v.doSkanu = 1; if (v.werdykt !== "🔴") v.werdykt = "✗"; nowe++; zapiszKopie();
+      try { fs.rmSync(src, { force: true }); } catch { /* zostaje w Pobranych */ }
+    }
+  } finally { ST.praca = null; }
+  if (!nowe) return;
+  log(`➕ ${p.gra}: ${nowe === 1 ? "dołożony 1 plik" : "dołożone pliki: " + nowe}, razem w kopii: ${v.pliki.length}.`, "ok");
+  const w = ST.pc.pliki[p.klucz];
+  await przeskanujKopie([{ k: p.klucz, v, w: w && tenSamUrl(w.url, p.link) && w.wersja === p.wersja ? w : { gra: p.gra, autor: p.autor || undefined, wersja: p.wersja, url: p.link, skaner: "pc-1", zrodlo: "pobrane ręcznie" } }], true);
+}
 async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego spolszczenia (przycisk „🔄 Skanuj” przy wierszu) – nie liczy się jako skan całej kopii
   ST.dziala = true; ST.stop = false;
   // (1.3.7) skan całej kopii przeżywa restart / zanik prądu: początek zapisany w ustawieniach, po starcie programu wznawiamy
@@ -708,7 +740,7 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
       const dir = path.join(folderKopii(), v.folder), pliki = v.pliki.map(f => ({ ...f, sciezka: path.join(dir, f.nazwa) }));
       ST.praca = { klucz: k, gra: w.gra, autor: w.autor, etap: `Skan kopii ${ST.przeskan.zrobione + 1} / ${ST.przeskan.razem}: ClamAV…`, bajty: 0, start: Date.now() };
       if (!pliki.every(f => fs.existsSync(f.sciezka))) { v.brakPlikow = true; ST.przeskan.brak++; ST.przeskan.zrobione++; log(`✗ ${w.gra}: brak plików w kopii – pobiorę jeszcze raz przy „Start”.`, "uw"); continue; }
-      const n = { ...w, sprawdzono: teraz() };
+      const n = { ...w, ...opisPlikow(v), sprawdzono: teraz() }; if (!n.pliki) delete n.pliki;
       const clamy = [];
       for (const f of pliki) clamy.push(ST.clam.stan === "ok" ? await clamSkanujGleboko(f.sciezka) : { wynik: "brak" });
       n.clam = clamy.find(c => c.wynik === "ZAGROŻENIE") || clamy.find(c => c.wynik !== "czysty") || clamy[0];
@@ -731,16 +763,19 @@ async function przeskanujKopie(lista, jeden) {   // jeden = skan pojedynczego sp
           log(`⏳ ${w.gra}: ClamAV nie dokończył sprawdzania – zostaje poprzedni wynik${w.werdykt && w.werdykt !== "✗" ? " (" + w.werdykt + ")" : ""}, sprawdzę ponownie za kilka minut.`, "uw");
           continue;
         }
+        // (1.3.25) poprzedni wynik wolno zostawić tylko dla tych samych plików – nowy albo dołożony czeka na skan (próba co 6 h)
+        const odc = x => (Array.isArray(x.pliki) && x.pliki.length ? x.pliki.map(f => f.sha256) : [x.sha256]).filter(Boolean).sort().join(",");
+        if (odc(w) !== odc(v)) { v.skanKiedy = teraz(); ST.przeskan.zrobione++; log(`⏳ ${w.gra}: ClamAV znowu nie dokończył – nowy plik zostaje bez wyniku, następna próba za 6 godzin.`, "uw"); continue; }
         delete v.doSkanu;
         if (w.clam && !clamNiepelny(w.clam) && w.clam.wynik !== "błąd") n.clam = w.clam; else delete n.clam;
         n.werdykt = werdyktPc(n);
         log(`${w.gra}: ClamAV 3 razy nie dokończył – zostaje jego poprzedni wynik, Defender sprawdził od nowa.`, "uw");
-      } else delete v.doSkanu;
+      } else { delete v.doSkanu; delete v.skanKiedy; }
       if (n.werdykt === "✗") { ST.przeskan.zrobione++; log(`✗ ${w.gra}: antywirusy nie zadziałały – zostaje poprzedni wynik.`, "uw"); continue; }
       if (n.werdykt !== w.werdykt) {
         ST.przeskan.zmiany++;
         const zn = [n.clam?.nazwa, n.defender?.nazwa].filter(Boolean).join(", ");
-        log(`${w.werdykt} → ${n.werdykt} ${w.gra}: ${w.plik}${zn ? " – wykryto: " + zn : ""}`, n.werdykt === "🔴" ? "zl" : n.werdykt === "🟡" ? "uw" : "ok");
+        log(`${w.werdykt || "nowy"} → ${n.werdykt} ${w.gra}: ${n.plik}${zn ? " – wykryto: " + zn : ""}`, n.werdykt === "🔴" ? "zl" : n.werdykt === "🟡" ? "uw" : "ok");
       }
       ST.pc.pliki[k] = n; v.werdykt = n.werdykt; ST.doWyslania++; ST.przeskan.zrobione++;
       if (ST.przeskan.zrobione % 20 === 0) { zapiszJson(PLIK_PC, ST.pc); zapiszKopie(); }
@@ -770,6 +805,7 @@ async function dokonczClam() {
   for (const [k, wp] of Object.entries(ST.kopia.wpisy)) {
     const v = (wp.wersje || [])[(wp.wersje || []).length - 1];
     if (!v || !v.doSkanu || v.brakPlikow || !(v.pliki || []).length) continue;
+    if (v.doSkanu > 3 && Date.now() - (Date.parse(v.skanKiedy || 0) || 0) < 6 * 3600e3) continue;
     let w = ST.pc.pliki[k];
     if (!w || w.url !== v.url || w.wersja !== v.wersja) w = { gra: wp.gra, autor: wp.autor || undefined, wersja: v.wersja, url: v.url, skaner: "pc-1",
       plik: v.pliki.length === 1 ? v.pliki[0].nazwa : `${v.pliki.length} plików`, rozmiar: v.pliki.reduce((a, f) => a + (f.rozmiar || 0), 0), sha256: v.pliki.length === 1 ? v.pliki[0].sha256 : "" };
@@ -1167,6 +1203,7 @@ setInterval(() => {
     else { x.stabilny = x.rozmiar === st.size && st.size > 0; x.rozmiar = st.size; }
   }
   for (const n of Object.keys(r.pliki)) if (!pliki.some(d => d.name === n)) delete r.pliki[n];
+  r.trwa = slad.filter(x => TYMCZASOWE.test(x.replace(/:\d+$/, "")) && !/^desktop\.ini:/i.test(x)).length;   // (1.3.25) ile plików przeglądarka jeszcze pobiera
   if (slad.join("|") !== (r.slad || "")) { r.slad = slad.join("|"); r.ruch = Date.now(); }
 }, 2000);
 
@@ -1205,10 +1242,11 @@ const pominiety = (p, s) => { const x = (UST.pominNexus || {})[p.klucz]; return 
 function wpisDoOkna(p) {
   const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
   const wynik = w && tenSamUrl(w.url, p.link) && w.wersja === p.wersja ? w : null;
+  const czekaNaSkan = !!v?.doSkanu && wynik?.werdykt !== "🔴", oV = v && !v.brakPlikow ? opisPlikow(v) : {};   // (1.3.25) nowy plik bez wyniku – nie pokazujemy 🟢 poprzedniego
   return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s, nexus: doNexusa(p, s), pominiete: pominiety(p, s),
-    blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || (s === "nie_dziala" && ST.lnd.has(p.link) ? "oznaczony na stronie „Link nie działa” – czekam na nowy link" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
-    werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
-    plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "",
+    blad: (czekaNaSkan ? "czeka na sprawdzenie ClamAV-em – jeszcze nie uruchamiaj" : "") || (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || (s === "nie_dziala" && ST.lnd.has(p.link) ? "oznaczony na stronie „Link nie działa” – czekam na nowy link" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie && s !== "kopia" ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
+    werdykt: czekaNaSkan ? "⏳" : wynik?.werdykt || v?.werdykt || "", doloz: s === "kopia" && (zNexusa(p) || w?.zrodlo === "pobrane ręcznie"), wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
+    plik: oV.plik || wynik?.plik || "", rozmiar: oV.rozmiar || wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "",
     vt: s === "kopia" || s === "czeka" ? vtDlaWpisu(p.klucz) : null };
 }
 function podsumowanie() {
@@ -1309,13 +1347,14 @@ const serwer = http.createServer(async (q, r) => {
         if (a === "vt-ok") VT.przejrzane[B.klucz] = (v.pliki || []).map(f => f.sha256).filter(Boolean).sort().join(","); else delete VT.przejrzane[B.klucz];
         zapiszVT(); return odp(r, 200, { ok: true });
       }
-      case "otworz": {
+      case "otworz": case "doloz": {
         const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        if (a === "doloz" && stan(p) !== "kopia") throw new Error("tego spolszczenia nie ma jeszcze w kopii – użyj „Otwórz i pobierz”");
         const pr = ST.kopia.proby[p.klucz];
         let adres = B.strona && pr?.strona ? pr.strona : (p.pobierz || p.link);
         if (zNexusa(p) && /\/mods\/\d+\/?$/.test(adres)) adres = adres.replace(/\/$/, "") + "?tab=files";   // (1.3.23) od razu zakładka z plikami
         otworzWPrzegladarce(adres);
-        ST.reczne = { klucz: p.klucz, od: Date.now(), pliki: {} };
+        ST.reczne = { klucz: p.klucz, od: Date.now(), pliki: {}, doloz: a === "doloz" };
         return odp(r, 200, { ok: true });
       }
       case "pomin": case "pomin-cofnij": {               // (1.3.24) „Pomiń” / „Przywróć” przy pliku z Nexusa
@@ -1336,7 +1375,8 @@ const serwer = http.createServer(async (q, r) => {
         if (!p || !nazwy.length) throw new Error("zaznacz pliki");
         if (ST.praca || ST.dziala) throw new Error("poczekaj, aż skończy się bieżący plik (albo zatrzymaj pobieranie)");
         ST.reczne = null;
-        zrobJeden(p, { recznePliki: nazwy.map(n => path.join(POBRANE, n)) }).then(() => wyslijWyniki()).then(() => autoPraca(false));   // (1.3.20) potem dalej kolejka
+        const sciezki = nazwy.map(n => path.join(POBRANE, n));
+        (rr.doloz ? dolozPliki(p, sciezki) : zrobJeden(p, { recznePliki: sciezki })).catch(e => log(`${p.gra}: ${e.message || e}`, "zl")).then(() => wyslijWyniki()).then(() => autoPraca(false));   // (1.3.20) potem dalej kolejka
         return odp(r, 200, { ok: true });
       }
       case "duzy": case "ponow": {
