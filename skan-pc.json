@@ -32947,6 +32947,40 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "vet:lollipop-chainsaw-repop": {
+   "gra": "LOLLIPOP CHAINSAW RePOP",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/z2QlBAKR#RmPhbGqr4JVcRIrI42EW2w",
+   "sprawdzono": "2026-12-29T18:07:48.122Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "2 plików (LOLLIPOPCHAINSAWRePOP_V1.0_Vetix_instalator.zip, LOLLIPOPCHAINSAWRePOP_V1.0_Vetix_do_podmiany.zip)",
+   "rozmiar": 35445651,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "LOLLIPOPCHAINSAWRePOP_V1.0_Vetix_instalator.zip",
+     "rozmiar": 18286853,
+     "sha256": "e216954cc43ef23e4132815aec69a5182dd05132937f54f0ba25f73ab01d3fb3"
+    },
+    {
+     "nazwa": "LOLLIPOPCHAINSAWRePOP_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 17158798,
+     "sha256": "77aa9b3dda3c73dd4b2fa9904952442ccc98723b111cdb7d9b2649a2481daa81"
+    }
+   ],
+   "werdykt": "🟢"
   }
  }
 }
