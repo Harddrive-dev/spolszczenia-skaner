@@ -33165,6 +33165,28 @@
    "rozmiar": 2085097,
    "sha256": "07a0b3c3286f9e4fc735ab52c786b43f54df3ca5a6a396828d02bf79f581f72c",
    "werdykt": "🟢"
+  },
+  "vet:lost-odyssey": {
+   "gra": "Lost Odyssey",
+   "autor": "Pawelclub",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/inBBlahT#z9VgKLOy5pI11f_D7oT5LQ",
+   "sprawdzono": "2026-12-29T20:41:15.526Z",
+   "skaner": "pc-1",
+   "zrodlo": "Mega (folder)",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie AI Lost Oddysey.zip",
+   "rozmiar": 1116126744,
+   "sha256": "79acaf5e72cd5f6fcc1112614e3347ced1d8f46aa61bc3f96d88bc46156dc09f",
+   "werdykt": "🟢"
   }
  }
 }
