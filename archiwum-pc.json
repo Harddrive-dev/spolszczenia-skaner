@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:49:17.889Z",
+ "zrobiono": "2026-12-29T20:52:16.871Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24003,6 +24003,23 @@
       {
        "nazwa": "FF6PR Spolszczenie Manual V1.2 168 1.2 2026-12-04T20-13Z QgpJSeufF.zip",
        "rozmiar": 4309274
+      }
+     ]
+    }
+   ]
+  },
+  "u:eed059279d4e": {
+   "gra": "Final Fantasy XII: The Zodiac Age [PC]",
+   "autor": "ffgriever",
+   "wersje": [
+    {
+     "wersja": "1.3.1",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Final Fantasy XII Spolszczenie-175-1-3-1-1771238717.7z",
+       "rozmiar": 20384292
       }
      ]
     }
