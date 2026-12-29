@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T16:20:41.026Z",
+ "zrobiono": "2026-12-29T16:25:50.235Z",
  "program": "1.3.24 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -21656,7 +21656,7 @@
     {
      "wersja": "0.99",
      "data": "2026-12-29",
-     "werdykt": "✗",
+     "werdykt": "🟢",
      "pliki": [
       {
        "nazwa": "TlumaczenieBeta_Evoland_PL_v8_0_FINAL.exe",
