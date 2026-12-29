@@ -33287,6 +33287,26 @@
    "rozmiar": 1412533,
    "sha256": "ad4ba03e49ed6367bad96b3d4c183db81ea1c298a53eb6f69af073d80a1f6851",
    "werdykt": "🟢"
+  },
+  "u:73084af00570": {
+   "gra": "Final Fantasy Resonance [PC]",
+   "autor": "Neaniver",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/finalfantasyresonance/mods/230",
+   "sprawdzono": "2026-12-29T20:47:36.022Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FFR Resonance Spolszczenie 1.1 230 2 2026-10-29T17-28Z ycWt1z11V.zip",
+   "rozmiar": 1277562,
+   "sha256": "3a5bf3ed88e63d32eba8cbf172f6bbf36c00cffb45743969fc897aeacd20cf7a",
+   "werdykt": "🟢"
   }
  }
 }
