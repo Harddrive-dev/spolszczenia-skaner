@@ -32879,6 +32879,28 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:2801eadfbfee": {
+   "gra": "Dave the Diver [PC]",
+   "autor": "CrashOrange",
+   "wersja": "0.3.0",
+   "url": "https://www.nexusmods.com/davethediver/mods/11",
+   "sprawdzono": "2026-12-29T16:20:07.617Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "plik": "DTD PL (0.3.0) 11 0.3.0 2026-06-18T21-08Z 5HwAcMneR.exe",
+   "rozmiar": 69267875,
+   "sha256": "613a948d92001c4feea7448dfd23486df51a7536a1b29f4411ef96d4e087ee3a",
+   "werdykt": "🟢"
   }
  }
 }
