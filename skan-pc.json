@@ -33227,6 +33227,26 @@
    "rozmiar": 3078113,
    "sha256": "6a11fcff1b9bd28b9168d44f9069c1b99c635ee0d80fa7c97c7e9122ac9770a8",
    "werdykt": "🟢"
+  },
+  "u:304313b9e83f": {
+   "gra": "Final Fantasy III Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersja": "1.1",
+   "url": "https://www.nexusmods.com/finalfantasy3pixelremaster/mods/103",
+   "sprawdzono": "2026-12-29T20:46:12.838Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF3PR Spolszczenie Instalator V1.1 103 1.1 2026-12-04T14-20Z 56OiKjFK2.zip",
+   "rozmiar": 3258378,
+   "sha256": "4fb18ce45920c034e5b8d3b2ae49c8439d6fbc25bf3dfa312477a5bd819ec579",
+   "werdykt": "🟢"
   }
  }
 }
