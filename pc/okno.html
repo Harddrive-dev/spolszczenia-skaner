@@ -213,10 +213,11 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function rozm(b){b=+b||0;return b>=1073741824?(b/1073741824).toFixed(1).replace(".",",")+" GB":b>=1048576?Math.round(b/1048576)+" MB":Math.max(1,Math.round(b/1024))+" KB"}
 function api(a,body){return fetch("/api/"+a,{method:body?"POST":"GET",headers:{"x-gp":T,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.blad||("błąd "+r.status));return d})})}
 function msg(el,t,ok){$(el).innerHTML=t?'<div class="'+(ok?"ok-t":"blad")+'">'+esc(t)+'</div>':""}
-var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["nexus","🟧 Nexus"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
+var KATS=[["czeka","Czeka"],["reczne","Do pobrania ręcznie"],["nexus","🟧 Nexus"],["pominiete","🙈 Pominięte"],["duze","Duże pliki"],["nie_dziala","Link nie działa"],["uwagi","🔴 / 🟡"],["vt","🧪 Podejrzane (VirusTotal)"],["kopia","W kopii"],["blad","Błędy"],["","Wszystkie"]];
 var OPISY={czeka:"Te spolszczenia program pobierze sam po kliknięciu „Start”.",
  reczne:"Captcha, strona bez linku do pliku albo logowanie. Kliknij „Otwórz”, pobierz plik w przeglądarce – program sam go weźmie z folderu Pobrane.",
- nexus:"Tylko pliki z Nexusa, których nie ma jeszcze w kopii. Zaloguj się na Nexusie w przeglądarce, kliknij tu „Otwórz i pobierz” (otwiera od razu listę plików), a na stronie „Manual download”. Gdy plik się pobierze, kliknij „Dodaj do kopii” – gra zniknie z tej listy.",
+ nexus:"Tylko pliki z Nexusa, których nie ma jeszcze w kopii. Zaloguj się na Nexusie w przeglądarce, kliknij tu „Otwórz i pobierz” (otwiera od razu listę plików), a na stronie „Manual download”. Gdy plik się pobierze, kliknij „Dodaj do kopii” – gra zniknie z tej listy. Nie chcesz tej wersji? Kliknij „Pomiń”.",
+ pominiete:"Pliki z Nexusa pominięte przyciskiem „Pomiń”. Pozycja wróci sama na listę, gdy autor wyda kolejną wersję. Możesz ją też przywrócić od razu.",
  duze:"Ponad 1 GB – program pobiera je dopiero po Twoim kliknięciu, poza megawrzuta.pl i OneDrive, skąd pobiera sam (sprawdź, czy to na pewno spolszczenie, a nie cała gra).",
  nie_dziala:"Link nie działa (usunięty plik, 404). Możesz sprawdzić w przeglądarce albo spróbować jeszcze raz.",
  uwagi:"Pliki, w których antywirus albo nasz czujnik coś znalazł. 🔴 = na stronie „Pobierz” jest wstrzymane.",
@@ -260,12 +261,13 @@ function rysujStan(s){STAN=s;var p=s.podsumowanie,ile=p.ile||{};
   if($("koszLista")._h!==kh){$("koszLista")._h=kh;$("koszLista").innerHTML=kh}
   rysujTaby()}
 function rysujTaby(){var ile=(STAN&&STAN.podsumowanie.ile)||{},p=STAN&&STAN.podsumowanie;
-  var h=KATS.map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]==="vt"?(p?p.vtPodejrzane+(p.vtWykrycia>p.vtPodejrzane?" / "+p.vtWykrycia:""):0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");
+  var h=KATS.filter(function(k){return k[0]!=="pominiete"||ile.pominiete||KAT==="pominiete"}).map(function(k){var n=k[0]==="uwagi"?(p?p.zagrozenia+p.uwagi:0):k[0]==="vt"?(p?p.vtPodejrzane+(p.vtWykrycia>p.vtPodejrzane?" / "+p.vtWykrycia:""):0):k[0]===""?(p?p.razem:0):(ile[k[0]]||0);return '<button class="tab'+(KAT===k[0]?" on":"")+'" data-kat="'+k[0]+'">'+k[1]+'<em>'+n+'</em></button>'}).join("");
   if($("tabs").innerHTML!==h)$("tabs").innerHTML=h;$("opisKat").textContent=OPISY[KAT]||""}
 var STANY={czeka:"czeka",praca:"⏳ pobieram…",kopia:"w kopii",reczne:"ręcznie",duze:"duży plik",nie_dziala:"link nie działa",blad:"błąd"};
 function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"&q="+encodeURIComponent($("szukaj").value)).then(function(d){if(t!==LISTA_T)return;
   $("lista").innerHTML=d.wpisy.length?d.wpisy.map(function(w){var ak=[];
     if(w.stan==="reczne"||w.stan==="nie_dziala"||w.stan==="blad"||w.stan==="duze")ak.push('<button class="mal" data-a="otworz" data-k="'+esc(w.klucz)+'" title="Otwiera stronę w przeglądarce i czeka na plik w folderze Pobrane">↗ Otwórz i pobierz</button>');
+    if(w.nexus)ak.push(w.pominiete?'<button class="mal gl" data-a="pomin-cofnij" data-k="'+esc(w.klucz)+'" title="Wraca na listę Nexus">↩ Przywróć</button>':'<button class="mal" data-a="pomin" data-k="'+esc(w.klucz)+'" title="Schowaj z listy – wróci, gdy autor wyda kolejną wersję">🙈 Pomiń</button>');
     if(w.stan==="duze")ak.push('<button class="mal gl" data-a="duzy" data-k="'+esc(w.klucz)+'">⬇ Pobierz duży</button>');
     var wk=STAN&&STAN.pilne&&STAN.pilne.indexOf(w.klucz)>=0;
     if(w.stan==="czeka")ak.push(wk?'<span class="d" style="display:inline">⏭ następne w kolejce</span>':'<button class="mal gl" data-a="teraz" data-k="'+esc(w.klucz)+'" title="Pobierz i sprawdź jako następne – nawet gdy program pobiera coś innego">⬇ Pobierz teraz</button>');
@@ -275,7 +277,7 @@ function rysujListe(){var t=++LISTA_T;api("lista?kat="+encodeURIComponent(KAT)+"
     if(w.stan==="kopia")ak.push('<button class="mal" data-a="pokaz" data-k="'+esc(w.klucz)+'">📁 Pokaż</button>');
     if(w.vt&&w.vt.podejrzany)ak.push(w.vt.przejrzane?'<button class="mal" data-a="vt-cofnij" data-k="'+esc(w.klucz)+'" title="Przywróć do licznika podejrzanych">↩ Cofnij „Sprawdziłem”</button>':'<button class="mal gl" data-a="vt-ok" data-k="'+esc(w.klucz)+'" title="Sprawdziłem ręcznie – schowaj z licznika (wróci, gdy autor podmieni plik)">✔ Sprawdziłem</button>');
     return '<tr><td class="wd">'+esc(w.werdykt||"")+'</td><td><b>'+esc(w.gra)+'</b><span class="d">'+esc(w.plik?w.plik+" · "+rozm(w.rozmiar):"")+'</span>'+(w.wykryto?'<span class="d" style="color:var(--uw)">'+esc(w.wykryto)+'</span>':'')+(w.vt&&w.vt.wykrycia>0?'<span class="d"'+(w.vt.podejrzany?' style="color:var(--uw)"':'')+'>🧪 VirusTotal: '+esc(w.vt.nazwy.slice(0,4).join("; "))+'</span>':'')+'</td>'+
-      '<td>'+esc(w.autor||"–")+'<span class="d">'+esc(w.wersja||"")+'</span></td><td>'+esc(STANY[w.stan]||w.stan)+(w.blad?'<span class="d">'+esc(w.blad)+'</span>':'')+'</td><td class="vtc">'+vtKom(w.vt)+'</td><td class="ak">'+ak.join("")+'</td></tr>'}).join(""):'<tr><td colspan="6" class="pusto">Nic tu nie ma 🎉</td></tr>';
+      '<td>'+esc(w.autor||"–")+'<span class="d">'+esc(w.wersja||"")+'</span></td><td>'+esc(w.pominiete?"pominięte":STANY[w.stan]||w.stan)+(w.blad&&!w.pominiete?'<span class="d">'+esc(w.blad)+'</span>':'')+'</td><td class="vtc">'+vtKom(w.vt)+'</td><td class="ak">'+ak.join("")+'</td></tr>'}).join(""):'<tr><td colspan="6" class="pusto">Nic tu nie ma 🎉</td></tr>';
   $("wiecej").textContent=d.ile>d.wpisy.length?"Pokazuję "+d.wpisy.length+" z "+d.ile+" – użyj wyszukiwania.":""}).catch(function(){})}
 function vtKom(v){if(!v)return "";var h,l=v.sha?'<a href="https://www.virustotal.com/gui/file/'+esc(v.sha)+'" target="_blank" rel="noopener">otwórz w VirusTotal ↗</a>':"";
   if(v.wykrycia>0)h='<span class="vtk '+(v.podejrzany?"zl":"mut")+'" title="'+esc(v.nazwy.join("\n"))+(v.podejrzany?"":"\n(1–2 antywirusy – zwykle fałszywy alarm, poza „Podejrzanymi”)")+'">🧪 '+v.wykrycia+" / "+(v.silniki||"?")+'</span>'+(v.przejrzane?'<span class="d">✔ sprawdzone</span>':'');

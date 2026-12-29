@@ -21,7 +21,7 @@ const WIN = process.platform === "win32";
 const NARZ = process.env.GP_NARZEDZIA || path.join(KAT, "narzedzia");
 const SKAN_MJS = fs.existsSync(path.join(KAT, "skan.mjs")) ? path.join(KAT, "skan.mjs") : path.join(KAT, "..", "skan.mjs");
 const S = await import(pathToFileURL(SKAN_MJS).href);
-const WERSJA = "1.3.23 (28.12.2026)";
+const WERSJA = "1.3.24 (29.12.2026)";
 const UA = "SpolszczeniaBot/1.0 (+https://grypopolsku.pl)";
 const RAW = process.env.GP_RAW || "https://raw.githubusercontent.com/Harddrive-dev/spolszczenia-skaner/main";
 const KATALOG = process.env.GP_KATALOG || "https://raw.githubusercontent.com/Harddrive-dev/Spolszczenia/main/spolszczenia.json";
@@ -1200,10 +1200,12 @@ const KATEGORIE = { czeka: "Czeka na pobranie", praca: "W trakcie", kopia: "W ko
 // (1.3.23) zakładka „Nexus”: pliki z nexusmods.com, których jeszcze nie ma w kopii (Nexus nie pozwala na automaty – pobiera właściciel)
 const zNexusa = p => /^https?:\/\/([\w-]+\.)*nexusmods\.com\//i.test(p.pobierz || p.link || "");
 const doNexusa = (p, s) => (s === "reczne" || s === "blad") && zNexusa(p);
+// (1.3.24) „Pomiń” w zakładce Nexus: właściciel nie chce tej wersji. Pozycja znika z list do pobrania i wraca sama, gdy zmieni się wersja albo link.
+const pominiety = (p, s) => { const x = (UST.pominNexus || {})[p.klucz]; return !!x && doNexusa(p, s) && x.wersja === p.wersja && tenSamUrl(x.url, p.link); };
 function wpisDoOkna(p) {
   const s = stan(p), v = wersjaWKopii(p), pr = ST.kopia.proby[p.klucz], w = ST.pc.pliki[p.klucz], c = ST.chmura[p.klucz];
   const wynik = w && tenSamUrl(w.url, p.link) && w.wersja === p.wersja ? w : null;
-  return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s,
+  return { klucz: p.klucz, gra: p.gra, autor: p.autor, wersja: p.wersja, link: p.pobierz || p.link, strona: pr?.strona || "", stan: s, nexus: doNexusa(p, s), pominiete: pominiety(p, s),
     blad: (s === "czeka" && v && !v.brakPlikow ? "🔄 plik u źródła się zmienił (wykryła chmura) – pobiorę ponownie, poprzedni zostaje w archiwum" : "") || (s === "nie_dziala" && ST.lnd.has(p.link) ? "oznaczony na stronie „Link nie działa” – czekam na nowy link" : "") || pr?.blad || (s === "reczne" && c?.blad) || (p.tylkoRecznie ? "wymaga logowania (Nexus Mods / CurseForge)" : ""),
     werdykt: wynik?.werdykt || v?.werdykt || "", wykryto: [wynik?.clam?.nazwa && "ClamAV: " + wynik.clam.nazwa, wynik?.defender?.nazwa && "Defender: " + wynik.defender.nazwa, ...(wynik?.czujnik?.znalezione || []).map(z => z.opis)].filter(Boolean).join("; "),
     plik: wynik?.plik || "", rozmiar: wynik?.rozmiar || (v ? (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0) : 0), folder: v?.folder || "",
@@ -1211,7 +1213,7 @@ function wpisDoOkna(p) {
 }
 function podsumowanie() {
   const ile = {}; let wKopii = 0, zagrozenia = 0, uwagi = 0;
-  for (const p of ST.lista) { const s = stan(p); ile[s] = (ile[s] || 0) + 1; if (doNexusa(p, s)) ile.nexus = (ile.nexus || 0) + 1; const w = ST.pc.pliki[p.klucz]; if (w && tenSamUrl(w.url, p.link)) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
+  for (const p of ST.lista) { const s = stan(p); if (pominiety(p, s)) ile.pominiete = (ile.pominiete || 0) + 1; else { ile[s] = (ile[s] || 0) + 1; if (doNexusa(p, s)) ile.nexus = (ile.nexus || 0) + 1; } const w = ST.pc.pliki[p.klucz]; if (w && tenSamUrl(w.url, p.link)) { if (w.werdykt === "🔴") zagrozenia++; else if (w.werdykt === "🟡") uwagi++; } }
   for (const k of Object.values(ST.kopia.wpisy)) for (const v of k.wersje || []) wKopii += (v.pliki || []).reduce((a, f) => a + (f.rozmiar || 0), 0);
   return { ile, razem: ST.lista.length, wKopiiBajty: wKopii, zagrozenia, uwagi, vtPodejrzane: vtPodejrzane(), vtWykrycia: new Set(ST.lista.filter(p => vtDlaWpisu(p.klucz)?.podejrzany).map(p => p.klucz)).size };
 }
@@ -1249,10 +1251,12 @@ const serwer = http.createServer(async (q, r) => {
       case "stan": return odp(r, 200, stanOkna());
       case "lista": {
         const kat = u.searchParams.get("kat") || "", fraza = (u.searchParams.get("q") || "").toLowerCase();
-        let l = (kat === "nexus" ? ST.lista.filter(p => doNexusa(p, stan(p))) : ST.lista).map(wpisDoOkna);
+        let l = ST.lista.map(wpisDoOkna);
         if (kat === "uwagi") l = l.filter(x => x.werdykt === "🔴" || x.werdykt === "🟡");
         else if (kat === "vt") l = l.filter(x => x.vt && x.vt.podejrzany);
-        else if (kat && kat !== "nexus") l = l.filter(x => x.stan === kat);
+        else if (kat === "nexus") l = l.filter(x => x.nexus && !x.pominiete);
+        else if (kat === "pominiete") l = l.filter(x => x.pominiete);
+        else if (kat) l = l.filter(x => x.stan === kat && !x.pominiete);
         if (fraza) l = l.filter(x => (x.gra + " " + x.autor).toLowerCase().includes(fraza));
         if (kat === "vt") l.sort((x, y) => (x.vt.przejrzane ? 1 : 0) - (y.vt.przejrzane ? 1 : 0) || y.vt.wykrycia - x.vt.wykrycia || x.gra.localeCompare(y.gra, "pl"));   // nieprzejrzane i najwięcej wykryć na górze
         else l.sort((x, y) => (x.werdykt === "🔴" ? -1 : 0) - (y.werdykt === "🔴" ? -1 : 0) || x.gra.localeCompare(y.gra, "pl"));
@@ -1312,6 +1316,17 @@ const serwer = http.createServer(async (q, r) => {
         if (zNexusa(p) && /\/mods\/\d+\/?$/.test(adres)) adres = adres.replace(/\/$/, "") + "?tab=files";   // (1.3.23) od razu zakładka z plikami
         otworzWPrzegladarce(adres);
         ST.reczne = { klucz: p.klucz, od: Date.now(), pliki: {} };
+        return odp(r, 200, { ok: true });
+      }
+      case "pomin": case "pomin-cofnij": {               // (1.3.24) „Pomiń” / „Przywróć” przy pliku z Nexusa
+        const p = znajdz(B.klucz); if (!p) throw new Error("nie ma takiego spolszczenia");
+        UST.pominNexus = UST.pominNexus || {};
+        if (a === "pomin") {
+          if (!doNexusa(p, stan(p))) throw new Error("pominąć można tylko plik z Nexusa, którego nie ma w kopii");
+          UST.pominNexus[p.klucz] = { url: p.link, wersja: p.wersja, kiedy: teraz() };
+        } else delete UST.pominNexus[p.klucz];
+        zapiszUst();
+        if (a === "pomin" && ST.reczne?.klucz === p.klucz) { ST.reczne = null; autoPraca(false); }   // nie czekamy już na ten plik
         return odp(r, 200, { ok: true });
       }
       case "reczne-anuluj": ST.reczne = null; autoPraca(false); return odp(r, 200, { ok: true });
