@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T12:33:29.705Z",
+ "zrobiono": "2026-12-29T12:33:51.886Z",
  "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23484,6 +23484,23 @@
       {
        "nazwa": "1-switch-v2.zip",
        "rozmiar": 8739498
+      }
+     ]
+    }
+   ]
+  },
+  "bz:in_stars_and_time": {
+   "gra": "In Stars and Time",
+   "autor": "kofii12345",
+   "wersje": [
+    {
+     "wersja": "2026-12-29 09:34:36",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "0-Spolszczenie-in-stars-and-time.zip",
+       "rozmiar": 1544621
       }
      ]
     }
