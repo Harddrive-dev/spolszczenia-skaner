@@ -33101,6 +33101,28 @@
    "rozmiar": 5557,
    "sha256": "b35706ecfc29ba7ab9f852180c195e829b382e3a2268b480d46ad1ae9f3f33ab",
    "werdykt": "🟢"
+  },
+  "u:3af654d27297": {
+   "gra": "ELEX [PC]",
+   "autor": "Barbor92",
+   "wersja": "2.0a",
+   "url": "https://www.nexusmods.com/elex/mods/54",
+   "sprawdzono": "2026-12-29T20:09:24.023Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
+    ]
+   },
+   "plik": "Elex 1000 PLUS 2.0-54-2-0a-1655843815.rar",
+   "rozmiar": 36297139,
+   "sha256": "662aafea4063397a7a2bfd23a51348556cc2d5ba6f3a15a850ee26658c3355ea",
+   "werdykt": "🟢"
   }
  }
 }
