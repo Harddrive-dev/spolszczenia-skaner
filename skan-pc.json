@@ -33061,6 +33061,26 @@
    "rozmiar": 822240,
    "sha256": "a29ccdcc9edcbfcafaf58960d131e80e73843ce63d0e4107a224fcc3355f9ae5",
    "werdykt": "🟢"
+  },
+  "u:4ef7c4cba755": {
+   "gra": "Elden Ring Nightreign [PC]",
+   "autor": "Pr0rokLive",
+   "wersja": "1.10",
+   "url": "https://www.nexusmods.com/eldenringnightreign/mods/701",
+   "sprawdzono": "2026-12-29T20:08:01.995Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie do Nightreign Daybreak 701 1.10 2026-12-23T13-58Z Lglb2fodG.rar",
+   "rozmiar": 509688,
+   "sha256": "d5447e5a81353b29b978ddcee9da60b88bc3f73d2d0cf6aeb03ca1d47cb1f832",
+   "werdykt": "🟢"
   }
  }
 }
