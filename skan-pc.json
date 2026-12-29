@@ -33267,6 +33267,26 @@
    "rozmiar": 2597068,
    "sha256": "09370bac2852945f0d09780c7424995a06d0ebb20bb9299656a655a592200645",
    "werdykt": "🟢"
+  },
+  "u:db505d817cf9": {
+   "gra": "Final Fantasy Pixel Remaster [PC]",
+   "autor": "Piopal1",
+   "wersja": "1.2",
+   "url": "https://www.nexusmods.com/finalfantasypixelremaster/mods/163",
+   "sprawdzono": "2026-12-29T20:47:05.472Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "FF1PR Spolszczenie Manual V1.2 163 1.2 2026-12-04T13-29Z qdDMxC5E0.zip",
+   "rozmiar": 1412533,
+   "sha256": "ad4ba03e49ed6367bad96b3d4c183db81ea1c298a53eb6f69af073d80a1f6851",
+   "werdykt": "🟢"
   }
  }
 }
