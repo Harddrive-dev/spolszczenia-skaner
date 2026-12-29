@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T12:33:51.886Z",
+ "zrobiono": "2026-12-29T15:32:57.171Z",
  "program": "1.3.23 (28.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -23501,6 +23501,23 @@
       {
        "nazwa": "0-Spolszczenie-in-stars-and-time.zip",
        "rozmiar": 1544621
+      }
+     ]
+    }
+   ]
+  },
+  "u:f70b9ce1ea12": {
+   "gra": "Casualties: Unknown [PC]",
+   "autor": "D3v1l5000",
+   "wersje": [
+    {
+     "wersja": "1.0.2",
+     "data": "2026-12-29",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "PL 1684 1.0.2 2026-12-20T20-53Z NFVZ93hf6.rar",
+       "rozmiar": 128017
       }
      ]
     }
