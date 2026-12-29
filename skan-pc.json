@@ -32825,6 +32825,26 @@
    "rozmiar": 529026289,
    "sha256": "08916fa0599025e0b93b850a316ea78aaf43d855b7250e28e273930bbe51f165",
    "werdykt": "🟢"
+  },
+  "u:a8b740df4365": {
+   "gra": "Snatcher [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/snatcher/",
+   "sprawdzono": "2026-12-29T16:12:29.622Z",
+   "skaner": "pc-1",
+   "zrodlo": "strona",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Snatcher-PS1-PL-1.0-RetroFajne.zip",
+   "rozmiar": 2945513,
+   "sha256": "9ce17175d8e969b4f2ec1ab42641e1f2524b127f5ba288af988ca98193c573e0",
+   "werdykt": "🟢"
   }
  }
 }
