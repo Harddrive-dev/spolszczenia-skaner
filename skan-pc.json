@@ -33447,6 +33447,26 @@
    "rozmiar": 338249,
    "sha256": "7d278368a1a5e71efa15d5153eff6573630896625a1c054e5d6c8a68b2366c04",
    "werdykt": "🟢"
+  },
+  "u:ad3af37f907a": {
+   "gra": "Icarus [PC]",
+   "autor": "Dariush",
+   "wersja": "1.4",
+   "url": "https://www.nexusmods.com/icarus/mods/158",
+   "sprawdzono": "2026-12-30T11:06:00.198Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Polski Ikarus P-158-1-4-1778296883.rar",
+   "rozmiar": 962122,
+   "sha256": "6aea75ba9531781b25b5759c494021e1b07152f8feaadf023ae43f3f15bbd51b",
+   "werdykt": "🟢"
   }
  }
 }
