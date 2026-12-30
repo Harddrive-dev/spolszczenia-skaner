@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T17:46:34.092Z",
+ "zrobiono": "2026-12-30T18:38:16.986Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24494,6 +24494,23 @@
       {
        "nazwa": "PhantombladezeroPL 3 Pliki Ffix 110 1.1 2026-11-04T19-16Z qSEeUau1i (1).zip",
        "rozmiar": 641145
+      }
+     ]
+    }
+   ]
+  },
+  "u:87148daa5a74": {
+   "gra": "Poppy Playtime [PC]",
+   "autor": "SmartBear Studio",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Poppy Playtime Chapter 1 Spolszczenie 294 1 2026-08-02T19-11Z eZ2P7m9o0.zip",
+       "rozmiar": 417827378
       }
      ]
     }
