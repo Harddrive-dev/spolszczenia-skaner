@@ -37743,6 +37743,40 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "vet:shadows-of-the-afterland": {
+   "gra": "Shadows of the afterland",
+   "autor": "niszownik",
+   "wersja": "1.02",
+   "url": "https://www.youtube.com/watch?v=3hvTAwPek_Q",
+   "sprawdzono": "2026-12-30T11:45:41.445Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://www.youtube.com/watch?v=3hvTAwPek_Q",
+    "linki": [],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
+  },
+  "vet:thimbleweed-park": {
+   "gra": "Thimbleweed park",
+   "autor": "niszownik",
+   "wersja": "2.0",
+   "url": "https://www.youtube.com/watch?v=BWCfVhG5r8Y",
+   "sprawdzono": "2026-12-30T11:45:46.037Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "strona": {
+    "adres": "https://www.youtube.com/watch?v=BWCfVhG5r8Y",
+    "linki": [],
+    "logowanie": false,
+    "captcha": true
+   },
+   "blad": "strona: strona bez linku do pliku (captcha)",
+   "werdykt": "✗"
   }
  }
 }
