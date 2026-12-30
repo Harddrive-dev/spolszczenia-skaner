@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T11:59:41.992Z",
+ "zrobiono": "2026-12-30T12:03:11.204Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24262,6 +24262,23 @@
       {
        "nazwa": "Game 68 1 2026-06-18T15-04Z CN5PoZemY.zip",
        "rozmiar": 1356172
+      }
+     ]
+    }
+   ]
+  },
+  "u:018ee67f405c": {
+   "gra": "MechWarrior 5: Mercenaries [PC]",
+   "autor": "Tomek",
+   "wersje": [
+    {
+     "wersja": "Beta",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "MechWarrior 5 - Spolszczenie-967-1-0-1699296605.rar",
+       "rozmiar": 6025023
       }
      ]
     }
