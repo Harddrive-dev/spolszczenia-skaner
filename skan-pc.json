@@ -33603,6 +33603,26 @@
     }
    ],
    "werdykt": "🟢"
+  },
+  "u:f2c62fe5b110": {
+   "gra": "Loop Hero [PC]",
+   "autor": "A100N",
+   "wersja": "6v6",
+   "url": "https://www.nexusmods.com/loophero/mods/3",
+   "sprawdzono": "2026-12-30T11:50:09.920Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Loop Hero autorstwa vito74m A100N-3-6v6-1651488632.rar",
+   "rozmiar": 2046203,
+   "sha256": "ac4867620eee2c98dde42ae574c752f43b13b99d42f0babf20349c863010b212",
+   "werdykt": "🟢"
   }
  }
 }
