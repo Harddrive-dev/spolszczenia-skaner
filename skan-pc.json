@@ -33527,6 +33527,26 @@
    "rozmiar": 7197108,
    "sha256": "43bf2dfe417cfd98214feaf1ed0d7e6a07a1dd8990f529e72c45f30fc6864e46",
    "werdykt": "🟢"
+  },
+  "u:29331bea8e60": {
+   "gra": "Kenshi [PC]",
+   "autor": "FLATlabs",
+   "wersja": "1.0.0",
+   "url": "https://www.nexusmods.com/kenshi/mods/529",
+   "sprawdzono": "2026-12-30T11:27:07.809Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie 1.0.0-529-1-0-0-1698507181.zip",
+   "rozmiar": 3285392,
+   "sha256": "c0042af9025633c9713020ba9ccc510ebf23397dc15ec1878e916e04e12cea86",
+   "werdykt": "🟢"
   }
  }
 }
