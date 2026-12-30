@@ -33643,6 +33643,26 @@
    "rozmiar": 1605768,
    "sha256": "e2b39972019e9fe5ed18ce977cdb856c2ce75585cb69b40b506f496537333254",
    "werdykt": "🟢"
+  },
+  "u:a1f6939e25a9": {
+   "gra": "MechWarrior 5: Clans [PC]",
+   "autor": "website83",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/mechwarrior5clans/mods/68",
+   "sprawdzono": "2026-12-30T11:59:38.757Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Game 68 1 2026-06-18T15-04Z CN5PoZemY.zip",
+   "rozmiar": 1356172,
+   "sha256": "e4932d526193e880d632fd99381dfb2722e5fc1e2df0775e8318054fe9155249",
+   "werdykt": "🟢"
   }
  }
 }
