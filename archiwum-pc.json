@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-29T20:55:40.979Z",
+ "zrobiono": "2026-12-30T10:54:40.817Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24054,6 +24054,23 @@
       {
        "nazwa": "Grounded2 Polish 169 3 2026-08-23T10-31Z cGD0MDNy2.zip",
        "rozmiar": 4208817
+      }
+     ]
+    }
+   ]
+  },
+  "u:f1cd87bd5335": {
+   "gra": "Grounded 2 [PC]",
+   "autor": "Martuth",
+   "wersje": [
+    {
+     "wersja": "0.6.0.5",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Grounded 2 Spolszczenie Do Gry 0.6.0.5 247 1.3.1 2026-11-03T19-32Z Lg9It9GhF.7z",
+       "rozmiar": 14688833
       }
      ]
     }
