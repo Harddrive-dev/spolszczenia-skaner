@@ -33910,6 +33910,26 @@
    "rozmiar": 641145,
    "sha256": "d6c2bf8e9bccc598cf8083bc514413c3e2142fe388acfc26c9b8babc4561adc5",
    "werdykt": "🟢"
+  },
+  "u:87148daa5a74": {
+   "gra": "Poppy Playtime [PC]",
+   "autor": "SmartBear Studio",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/poppyplaytime/mods/294",
+   "sprawdzono": "2026-12-30T18:36:37.988Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Poppy Playtime Chapter 1 Spolszczenie 294 1 2026-08-02T19-11Z eZ2P7m9o0.zip",
+   "rozmiar": 417827378,
+   "sha256": "4e9e2b942f06c98d69461f67332be018edb6c80ae3c1f81358366db84bbd4bad",
+   "werdykt": "🟢"
   }
  }
 }
