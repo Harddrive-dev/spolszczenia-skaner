@@ -33507,6 +33507,26 @@
    "rozmiar": 598375,
    "sha256": "270209c1428adb674ca7e052a5b69802d5bc3ea6ce4aba65d7c2cdbcc0e670a3",
    "werdykt": "🟢"
+  },
+  "u:42d06663b7b1": {
+   "gra": "Into The Radius 2 [PC]",
+   "autor": "Maksolmix",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/intotheradius2/mods/237",
+   "sprawdzono": "2026-12-30T11:22:35.460Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie 1.0 i Tekstury 237 1.0 2026-07-31T16-30Z xYPyfkdG4.zip",
+   "rozmiar": 7197108,
+   "sha256": "43bf2dfe417cfd98214feaf1ed0d7e6a07a1dd8990f529e72c45f30fc6864e46",
+   "werdykt": "🟢"
   }
  }
 }
