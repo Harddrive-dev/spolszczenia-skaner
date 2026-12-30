@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T11:08:34.182Z",
+ "zrobiono": "2026-12-30T11:20:15.893Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24122,6 +24122,23 @@
       {
        "nazwa": "IoF Polish Translation 6 1 2026-10-10T13-08Z yP18G9Szy.zip",
        "rozmiar": 1864738
+      }
+     ]
+    }
+   ]
+  },
+  "u:7c0c29618ba5": {
+   "gra": "Incursion Red River [PC]",
+   "autor": "sliwka313",
+   "wersje": [
+    {
+     "wersja": "1.0.1",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "En 325 1.0.2 2026-12-17T12-07Z kgD3ei6hc.rar",
+       "rozmiar": 598375
       }
      ]
     }
