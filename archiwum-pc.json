@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T10:57:29.309Z",
+ "zrobiono": "2026-12-30T11:06:02.292Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24088,6 +24088,23 @@
       {
        "nazwa": "Spolszczenie Highfleet 1.2-55-1-2-1751568582.zip",
        "rozmiar": 338249
+      }
+     ]
+    }
+   ]
+  },
+  "u:ad3af37f907a": {
+   "gra": "Icarus [PC]",
+   "autor": "Dariush",
+   "wersje": [
+    {
+     "wersja": "1.4",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Polski Ikarus P-158-1-4-1778296883.rar",
+       "rozmiar": 962122
       }
      ]
     }
