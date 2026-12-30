@@ -33427,6 +33427,26 @@
    "rozmiar": 14688833,
    "sha256": "9650985d8974503c3804d9ac3aa003c0382a5aed868f826b10d5fe10bd11604a",
    "werdykt": "🟢"
+  },
+  "u:d777a5735bbb": {
+   "gra": "HighFleet [PC]",
+   "autor": "PanCherbadka",
+   "wersja": "1.2",
+   "url": "https://www.nexusmods.com/highfleet/mods/55",
+   "sprawdzono": "2026-12-30T10:57:28.382Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Highfleet 1.2-55-1-2-1751568582.zip",
+   "rozmiar": 338249,
+   "sha256": "7d278368a1a5e71efa15d5153eff6573630896625a1c054e5d6c8a68b2366c04",
+   "werdykt": "🟢"
   }
  }
 }
