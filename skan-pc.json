@@ -33703,6 +33703,26 @@
    "rozmiar": 5839460,
    "sha256": "935f2815bfd74112e93e0ea3db4069df1551a1aa3a9e1850d0831264753ecd8d",
    "werdykt": "🟢"
+  },
+  "u:fe1803256c35": {
+   "gra": "Metal Wolf Chaos XD [PC]",
+   "autor": "keyunlong i inni",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/metalwolfchaosxd/mods/5",
+   "sprawdzono": "2026-12-30T14:33:04.026Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "MWC XD Spolszczenie PL-5-1-1776746455.zip",
+   "rozmiar": 27783777,
+   "sha256": "357aa45fab707eef4d6fdaeb46300c324b4ccb95bc2b37799342932136fd0600",
+   "werdykt": "🟢"
   }
  }
 }
