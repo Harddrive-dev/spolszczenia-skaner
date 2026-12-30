@@ -33765,6 +33765,28 @@
    "rozmiar": 669116600,
    "sha256": "600932a2bcde7bb6cce30853add8d2ca767954dd012dfafa8df5dd527ab76f56",
    "werdykt": "🟢"
+  },
+  "u:910662295a56": {
+   "gra": "Moonlight Peaks [PC]",
+   "autor": "Ask for Mods",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/moonlightpeaks/mods/86",
+   "sprawdzono": "2026-12-30T15:08:04.515Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Polish Translation 1.0 86 1.0 2026-07-21T17-53Z pXUqp7y1W.zip",
+   "rozmiar": 1590538,
+   "sha256": "2eedddfa882592357c8a0ad8c9083b51d208074113100e8001a6336347b4e4b4",
+   "werdykt": "🟢"
   }
  }
 }
