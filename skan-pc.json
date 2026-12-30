@@ -33787,6 +33787,28 @@
    "rozmiar": 1590538,
    "sha256": "2eedddfa882592357c8a0ad8c9083b51d208074113100e8001a6336347b4e4b4",
    "werdykt": "🟢"
+  },
+  "u:f3f2e53b6635": {
+   "gra": "My Summer Car [PC]",
+   "autor": "Malkovitz",
+   "wersja": "1.9",
+   "url": "https://www.nexusmods.com/mysummercar/mods/229",
+   "sprawdzono": "2026-12-30T15:08:44.415Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MSC Translate 1.9-229-1-9-1767794548.zip",
+   "rozmiar": 1400489,
+   "sha256": "7beb71f2567a1560d3249004fd8f646872ba77359ec0ba3551ca8a948a8b8134",
+   "werdykt": "🟢"
   }
  }
 }
