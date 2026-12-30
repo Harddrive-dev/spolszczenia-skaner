@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T11:06:02.292Z",
+ "zrobiono": "2026-12-30T11:08:34.182Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24105,6 +24105,23 @@
       {
        "nazwa": "Polski Ikarus P-158-1-4-1778296883.rar",
        "rozmiar": 962122
+      }
+     ]
+    }
+   ]
+  },
+  "u:3ab0adfe3a92": {
+   "gra": "Idol of Fear [PC]",
+   "autor": "Cinderveil93425",
+   "wersje": [
+    {
+     "wersja": "1",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "IoF Polish Translation 6 1 2026-10-10T13-08Z yP18G9Szy.zip",
+       "rozmiar": 1864738
       }
      ]
     }
