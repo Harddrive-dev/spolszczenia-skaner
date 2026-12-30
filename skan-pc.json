@@ -33930,6 +33930,26 @@
    "rozmiar": 417827378,
    "sha256": "4e9e2b942f06c98d69461f67332be018edb6c80ae3c1f81358366db84bbd4bad",
    "werdykt": "🟢"
+  },
+  "u:09117d9015c1": {
+   "gra": "Retro Rewind - Video Store Simulator [PC]",
+   "autor": "NBCoo",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/retrorewindvideostoresimulator/mods/384",
+   "sprawdzono": "2026-12-30T18:52:08.765Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Z RetroRewind Polish P 384 1 2026-11-08T02-39Z AqTJXWj9i.zip",
+   "rozmiar": 658802,
+   "sha256": "dd6730b595c09b4767dd0b69ae552e813f5dbe2de2c6a8a2ba251487c93d299a",
+   "werdykt": "🟢"
   }
  }
 }
