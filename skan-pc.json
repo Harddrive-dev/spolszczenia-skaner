@@ -33547,6 +33547,26 @@
    "rozmiar": 3285392,
    "sha256": "c0042af9025633c9713020ba9ccc510ebf23397dc15ec1878e916e04e12cea86",
    "werdykt": "🟢"
+  },
+  "u:3e7d399eb323": {
+   "gra": "KRUM - Edge Of Darkness [PC]",
+   "autor": "MrD",
+   "wersja": "1.0.1",
+   "url": "https://www.nexusmods.com/krumedgeofdarkness/mods/1",
+   "sprawdzono": "2026-12-30T11:39:49.783Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "KRUM - Edge Of Darkness spolszczenie bez pl znakow-1-1-0-1-1757681422.7z",
+   "rozmiar": 5824963,
+   "sha256": "cd55c553ad8194cd3597ac91814187a539706104c8ac6e1fd8a19943426f2376",
+   "werdykt": "🟢"
   }
  }
 }
