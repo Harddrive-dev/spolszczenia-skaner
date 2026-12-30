@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T12:03:11.204Z",
+ "zrobiono": "2026-12-30T13:30:57.853Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24279,6 +24279,23 @@
       {
        "nazwa": "MechWarrior 5 - Spolszczenie-967-1-0-1699296605.rar",
        "rozmiar": 6025023
+      }
+     ]
+    }
+   ]
+  },
+  "u:367fb75e53b2": {
+   "gra": "METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version [PC]",
+   "autor": "kubaskubas4",
+   "wersje": [
+    {
+     "wersja": "—",
+     "data": "2026-12-30",
+     "werdykt": "✗",
+     "pliki": [
+      {
+       "nazwa": "MGS2 PL 1.0 BUILD 21578573 140 1 2026-08-24T19-58Z AbbOSaBgY.zip",
+       "rozmiar": 4201681875
       }
      ]
     }
