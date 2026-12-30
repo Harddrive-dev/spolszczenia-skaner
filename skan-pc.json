@@ -33972,6 +33972,26 @@
    "rozmiar": 28733244,
    "sha256": "03a386678bbb0e2dd0bc5ca33edc7b08fb77c4aa3020ae0d8dde10f4d5dfac47",
    "werdykt": "🟢"
+  },
+  "u:0a3d994e29ec": {
+   "gra": "Scavland [PC]",
+   "autor": "met0ri94",
+   "wersja": "1",
+   "url": "https://www.nexusmods.com/scavland/mods/4",
+   "sprawdzono": "2026-12-30T20:10:52.782Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Scavland Polish Translation 1.0 4 1 2026-09-11T18-03Z FgY4Te6gL.zip",
+   "rozmiar": 140663090,
+   "sha256": "24fd6a5c696b3295e31147f96851265c28f55a2f0c695b36ea25b0d65fec0da7",
+   "werdykt": "🟢"
   }
  }
 }
