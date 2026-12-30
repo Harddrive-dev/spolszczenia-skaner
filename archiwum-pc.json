@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T11:45:48.588Z",
+ "zrobiono": "2026-12-30T11:50:13.186Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24211,6 +24211,23 @@
       {
        "nazwa": "Main File-765-1-3-8-1748791700.zip",
        "rozmiar": 107290450
+      }
+     ]
+    }
+   ]
+  },
+  "u:f2c62fe5b110": {
+   "gra": "Loop Hero [PC]",
+   "autor": "A100N",
+   "wersje": [
+    {
+     "wersja": "6v6",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie Loop Hero autorstwa vito74m A100N-3-6v6-1651488632.rar",
+       "rozmiar": 2046203
       }
      ]
     }
