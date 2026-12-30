@@ -33487,6 +33487,26 @@
    "rozmiar": 1864738,
    "sha256": "290f5c747468b8254e489485e90f74c228cf11f18ba6bddd9fdfa2b6d9c80116",
    "werdykt": "🟢"
+  },
+  "u:7c0c29618ba5": {
+   "gra": "Incursion Red River [PC]",
+   "autor": "sliwka313",
+   "wersja": "1.0.1",
+   "url": "https://www.nexusmods.com/incursionredriver/mods/325",
+   "sprawdzono": "2026-12-30T11:20:12.872Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "En 325 1.0.2 2026-12-17T12-07Z kgD3ei6hc.rar",
+   "rozmiar": 598375,
+   "sha256": "270209c1428adb674ca7e052a5b69802d5bc3ea6ce4aba65d7c2cdbcc0e670a3",
+   "werdykt": "🟢"
   }
  }
 }
