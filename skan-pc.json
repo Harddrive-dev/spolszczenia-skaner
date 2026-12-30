@@ -33683,6 +33683,26 @@
    "rozmiar": 6025023,
    "sha256": "5e61a8a0c9d7e7abbaed932eb47b2b08c61629f688707d4a4998c7e0053794a4",
    "werdykt": "🟢"
+  },
+  "bz:metal_gear_solid_v_the_phantom_pain": {
+   "gra": "Metal Gear Solid V: The Phantom Pain",
+   "autor": "kofii12345",
+   "wersja": "2026-12-10 12:41:21",
+   "url": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2595",
+   "sprawdzono": "2026-12-30T14:23:05.393Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie 2595 8 2026-12-10T12-42Z ARIKAqBYl.zip",
+   "rozmiar": 5839460,
+   "sha256": "935f2815bfd74112e93e0ea3db4069df1551a1aa3a9e1850d0831264753ecd8d",
+   "werdykt": "🟢"
   }
  }
 }
