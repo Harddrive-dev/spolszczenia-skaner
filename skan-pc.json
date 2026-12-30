@@ -33407,6 +33407,26 @@
    "rozmiar": 4208817,
    "sha256": "0911c76ba50d423be886b344ba1757a39d3360a3a9f2372ff7522e5bd9785582",
    "werdykt": "🟢"
+  },
+  "u:f1cd87bd5335": {
+   "gra": "Grounded 2 [PC]",
+   "autor": "Martuth",
+   "wersja": "0.6.0.5",
+   "url": "https://www.nexusmods.com/grounded2/mods/247",
+   "sprawdzono": "2026-12-30T10:54:32.853Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Grounded 2 Spolszczenie Do Gry 0.6.0.5 247 1.3.1 2026-11-03T19-32Z Lg9It9GhF.7z",
+   "rozmiar": 14688833,
+   "sha256": "9650985d8974503c3804d9ac3aa003c0382a5aed868f826b10d5fe10bd11604a",
+   "werdykt": "🟢"
   }
  }
 }
