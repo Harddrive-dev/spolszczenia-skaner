@@ -33743,6 +33743,28 @@
    "rozmiar": 14341,
    "sha256": "e9857dae42d661fa2691983b1f47914d1271f68f3e9245b8dfd4d382e29b5ee0",
    "werdykt": "🟢"
+  },
+  "u:6c56d767dd0b": {
+   "gra": "Monochrome Mobius: Rights and Wrongs Forgotten [PC]",
+   "autor": "VVeasel",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/monochromemobiusrightsandwrongsforgotten/mods/9",
+   "sprawdzono": "2026-12-30T15:04:24.594Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "MonochromeMobius PL 1.0 Steam 24644334 9 1.0 2026-11-20T10-12Z PjsWu6HxZ.zip",
+   "rozmiar": 669116600,
+   "sha256": "600932a2bcde7bb6cce30853add8d2ca767954dd012dfafa8df5dd527ab76f56",
+   "werdykt": "🟢"
   }
  }
 }
