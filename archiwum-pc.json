@@ -1,5 +1,5 @@
 {
- "zrobiono": "2026-12-30T15:28:01.976Z",
+ "zrobiono": "2026-12-30T15:29:11.580Z",
  "program": "1.3.25 (29.12.2026)",
  "wpisy": {
   "u:b9cc716e8b4c": {
@@ -24415,6 +24415,23 @@
       {
        "nazwa": "Night in the Woods po polsku-2-1-2-6-1760477085.7z",
        "rozmiar": 14833090
+      }
+     ]
+    }
+   ]
+  },
+  "u:0d344945a894": {
+   "gra": "Nightingale [PC]",
+   "autor": "macmassa",
+   "wersje": [
+    {
+     "wersja": "1.7",
+     "data": "2026-12-30",
+     "werdykt": "🟢",
+     "pliki": [
+      {
+       "nazwa": "Spolszczenie Nightingale V1.9 12 1.9 2026-12-26T20-48Z ih8qYnTAs.zip",
+       "rozmiar": 1542522
       }
      ]
     }
