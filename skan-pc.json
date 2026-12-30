@@ -33663,6 +33663,26 @@
    "rozmiar": 1356172,
    "sha256": "e4932d526193e880d632fd99381dfb2722e5fc1e2df0775e8318054fe9155249",
    "werdykt": "🟢"
+  },
+  "u:018ee67f405c": {
+   "gra": "MechWarrior 5: Mercenaries [PC]",
+   "autor": "Tomek",
+   "wersja": "Beta",
+   "url": "https://www.nexusmods.com/mechwarrior5mercenaries/mods/967",
+   "sprawdzono": "2026-12-30T12:02:54.680Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "MechWarrior 5 - Spolszczenie-967-1-0-1699296605.rar",
+   "rozmiar": 6025023,
+   "sha256": "5e61a8a0c9d7e7abbaed932eb47b2b08c61629f688707d4a4998c7e0053794a4",
+   "werdykt": "🟢"
   }
  }
 }
