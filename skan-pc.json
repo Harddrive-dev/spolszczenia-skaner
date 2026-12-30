@@ -33868,6 +33868,28 @@
    "rozmiar": 7166,
    "sha256": "cfa6764d8f278c4e071984dbd186c3fe11934ed4607489868b78fffff4afac27",
    "werdykt": "🟢"
+  },
+  "u:557004b1c938": {
+   "gra": "Pathfinder: Wrath of The Righteous [PC]",
+   "autor": "PWR_PL",
+   "wersja": "v.2.7.0x...t.v.2.04-BETA",
+   "url": "https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/342",
+   "sprawdzono": "2026-12-30T15:39:45.811Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Paczka-PWR_PL v.2.7.0x...t.v.2.04-BETA.zip-342-v-2-7-0x---t-v-2-04-BETA-1762364960.zip",
+   "rozmiar": 67652969,
+   "sha256": "d2920cc9958ac29f935b16395672f81179bfc6fef175e075206bf7aa0b300178",
+   "werdykt": "🟢"
   }
  }
 }
