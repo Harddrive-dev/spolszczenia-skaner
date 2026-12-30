@@ -33890,6 +33890,26 @@
    "rozmiar": 67652969,
    "sha256": "d2920cc9958ac29f935b16395672f81179bfc6fef175e075206bf7aa0b300178",
    "werdykt": "🟢"
+  },
+  "u:82da79262943": {
+   "gra": "Phantom Blade Zero [PC]",
+   "autor": "Muggas",
+   "wersja": "1.1",
+   "url": "https://www.nexusmods.com/phantombladezero/mods/110",
+   "sprawdzono": "2026-12-30T17:46:32.590Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "PhantombladezeroPL 3 Pliki Ffix 110 1.1 2026-11-04T19-16Z qSEeUau1i (1).zip",
+   "rozmiar": 641145,
+   "sha256": "d6c2bf8e9bccc598cf8083bc514413c3e2142fe388acfc26c9b8babc4561adc5",
+   "werdykt": "🟢"
   }
  }
 }
