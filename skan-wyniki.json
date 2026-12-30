@@ -37777,6 +37777,69 @@
    },
    "blad": "strona: strona bez linku do pliku (captcha)",
    "werdykt": "✗"
+  },
+  "u:8a468c8a9b13": {
+   "gra": "Path Of Exile 2 [PC]",
+   "autor": "GrandeDios",
+   "wersja": "1.1.1",
+   "url": "https://github.com/Grande-Dios/Path-of-Exile-2-Polish-Fan-Translation",
+   "sprawdzono": "2026-12-30T16:17:06.251Z",
+   "skaner": 18,
+   "zrodlo": "GitHub (wydanie)",
+   "plik": "PolishStudio_1.1.1.exe",
+   "rozmiar": 67375163,
+   "sha256": "0262eed7d52af4830ef8fff89069a68eb7a75997cef943ee4289e45e28960821",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
+     "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:d8ee6e33a63f": {
+   "gra": "Thimbleweed Park [PC]",
+   "autor": "niszownik",
+   "wersja": "1.0",
+   "url": "https://www.niszownik.pl/spolszczenia/thimbleweed-park",
+   "sprawdzono": "2026-12-30T16:17:13.741Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Thimbleweed-Park.exe",
+   "rozmiar": 13116928,
+   "sha256": "1573f268eba67c334adc5534e582ea276769cf9039c7662c255c53115c8bbd64",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
+  },
+  "u:3b1aaf8d671e": {
+   "gra": "Shadows of the afterland [PC]",
+   "autor": "niszownik",
+   "wersja": "1.02",
+   "url": "https://www.niszownik.pl/spolszczenia/shadows-of-the-afterland",
+   "sprawdzono": "2026-12-30T16:17:28.465Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Shadows-of-the-Afterland.exe",
+   "rozmiar": 13212672,
+   "sha256": "2e36ccdf1ec2800e6df5aa40d19c78152f9e9bbbbe8295a824bae8ab6cb5c78f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
