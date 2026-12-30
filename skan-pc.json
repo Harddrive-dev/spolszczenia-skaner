@@ -33831,6 +33831,26 @@
    "rozmiar": 14833090,
    "sha256": "89e889a7ad26f199f197cc4e5d8c29b43cf08e9bb7d590ece170080efa78787b",
    "werdykt": "🟢"
+  },
+  "u:0d344945a894": {
+   "gra": "Nightingale [PC]",
+   "autor": "macmassa",
+   "wersja": "1.7",
+   "url": "https://www.nexusmods.com/nightingale/mods/12",
+   "sprawdzono": "2026-12-30T15:29:09.007Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "plik": "Spolszczenie Nightingale V1.9 12 1.9 2026-12-26T20-48Z ih8qYnTAs.zip",
+   "rozmiar": 1542522,
+   "sha256": "a073bbd284a36805169efd6900ed1c385afb1c52b712f3b34f6e441277da9a84",
+   "werdykt": "🟢"
   }
  }
 }
