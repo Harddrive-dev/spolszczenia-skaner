@@ -33950,6 +33950,28 @@
    "rozmiar": 658802,
    "sha256": "dd6730b595c09b4767dd0b69ae552e813f5dbe2de2c6a8a2ba251487c93d299a",
    "werdykt": "🟢"
+  },
+  "u:bd466e28e164": {
+   "gra": "Sacred 2 [PC]",
+   "autor": "DIOX",
+   "wersja": "1.0",
+   "url": "https://www.nexusmods.com/sacred2/mods/39",
+   "sprawdzono": "2026-12-30T19:12:08.292Z",
+   "skaner": "pc-1",
+   "zrodlo": "pobrane ręcznie",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "plik": "Spolszczenie-39-1-0-1657472331.rar",
+   "rozmiar": 28733244,
+   "sha256": "03a386678bbb0e2dd0bc5ca33edc7b08fb77c4aa3020ae0d8dde10f4d5dfac47",
+   "werdykt": "🟢"
   }
  }
 }
