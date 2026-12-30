@@ -37675,19 +37675,19 @@
   "vet:valkyria-chronicles": {
    "gra": "Valkyria Chronicles",
    "autor": "Vetix",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://mega.nz/folder/enZhFZgL#xP9voBA8anJB3RIsiN6BOg",
-   "sprawdzono": "2026-12-29T23:47:13.616Z",
+   "sprawdzono": "2026-12-30T22:25:28.581Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "ValkyriaChronicles_V1.0_Vetix_instalator.zip",
-   "rozmiar": 249502337,
-   "sha256": "855d140549d730ead05f951d28e048a78f61a41ee810d81745022d25ab6c50ea",
+   "plik": "ValkyriaChronicles_V1.1_Vetix_instalator.zip",
+   "rozmiar": 249485144,
+   "sha256": "5280a90d77ac7791ac0e4af78a5af70a630ab51917e44d13519f579f87eecd2c",
    "pliki": [
     {
-     "nazwa": "ValkyriaChronicles_V1.0_Vetix_instalator.zip",
-     "rozmiar": 249502337,
-     "sha256": "855d140549d730ead05f951d28e048a78f61a41ee810d81745022d25ab6c50ea"
+     "nazwa": "ValkyriaChronicles_V1.1_Vetix_instalator.zip",
+     "rozmiar": 249485144,
+     "sha256": "5280a90d77ac7791ac0e4af78a5af70a630ab51917e44d13519f579f87eecd2c"
     }
    ],
    "clam": {
