@@ -4356,8 +4356,8 @@
    "autor": "bearded1305",
    "wersja": "2026-11-12 19:23:05",
    "url": "https://mega.nz/file/VRgj2CDB#4f3tf7WQFjyGgaZjhS4XQgnJYg4jy_OuRKPxQXEdZS4",
-   "sprawdzono": "2026-11-29T19:40:08.645Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-30T02:38:26.186Z",
+   "skaner": 18,
    "zrodlo": "Mega",
    "plik": "BeaconPines_PL_v0.9.3.zip",
    "rozmiar": 122498176,
@@ -4387,8 +4387,8 @@
    "autor": "bearded1305",
    "wersja": "2026-09-30 10:10:30",
    "url": "https://www.mediafire.com/file/38rxm8h75k3zqa5/IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip/file",
-   "sprawdzono": "2026-11-29T19:40:44.067Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-30T02:38:35.247Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "IWaTE_Spolszczenie_PL_v1.1.0-rc9.zip",
    "rozmiar": 7772087,
@@ -4401,12 +4401,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (16) – sprawdza je ClamAV"
-    ],
-    "pliki": 87,
-    "exe": 16,
-    "skrypty": 5,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -4415,8 +4410,8 @@
    "autor": "bearded1305",
    "wersja": "2026-09-27 21:14:53",
    "url": "https://www.mediafire.com/file/x7tuul90l53h853/DreamsInTheWitchHouse_Polish_1.0-rc7.zip/file",
-   "sprawdzono": "2026-11-29T19:41:03.460Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-30T02:38:49.390Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "DreamsInTheWitchHouse_Polish_1.0-rc7.zip",
    "rozmiar": 171826967,
@@ -4428,12 +4423,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 40,
-    "exe": 0,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -4453,8 +4443,8 @@
    "autor": "bearded1305",
    "wersja": "2026-11-02 18:58:57",
    "url": "https://www.mediafire.com/file/1689gyvl9a8ndwm/TSoBM_Spolszczenie_PL_v1.2.2.zip/file",
-   "sprawdzono": "2026-11-29T19:41:37.736Z",
-   "skaner": 4,
+   "sprawdzono": "2026-12-30T02:38:56.724Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "TSoBM_Spolszczenie_PL_v1.2.2.zip",
    "rozmiar": 4551554,
@@ -4467,12 +4457,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (17) – sprawdza je ClamAV"
-    ],
-    "pliki": 78,
-    "exe": 17,
-    "skrypty": 5,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10505,10 +10490,10 @@
   "bz:rogue_galaxy": {
    "gra": "Rogue Galaxy",
    "autor": ".niux",
-   "wersja": "2026-09-13 22:38:02",
+   "wersja": "2026-12-29 00:56:21",
    "url": "https://www.mediafire.com/file/gtyzd2hu7z2rbml/Spolszczenie_Rogue_Galaxy_PS2_v1.2.zip/file",
-   "sprawdzono": "2026-11-30T14:49:54.260Z",
-   "skaner": 7,
+   "sprawdzono": "2026-12-30T02:39:08.541Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Spolszczenie Rogue Galaxy PS2 v1.2.zip",
    "rozmiar": 1735177,
@@ -10520,12 +10505,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 1,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -37719,6 +37699,48 @@
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
     ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:d3d68ca5fb1e": {
+   "gra": "Quantum Break [PC]",
+   "autor": "DykuGierkuje",
+   "wersja": "1.0",
+   "url": "https://dykugierkuje.pl/spolszczenie/quantum-break",
+   "sprawdzono": "2026-12-30T02:39:16.297Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Spolszczenie-Quantum-Break-PL-v1.0.zip",
+   "rozmiar": 9838081,
+   "sha256": "ffa2c480784d6a5921570b6b7923a4a664601405b0cf9f885e643d29a1f9fd0e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:a8b740df4365": {
+   "gra": "Snatcher [Sony PSX]",
+   "autor": "Cuba z RetroFajne",
+   "wersja": "1.0",
+   "url": "https://retrofajne.pl/spolszczenia/playstation-1/snatcher/",
+   "sprawdzono": "2026-12-30T02:39:30.175Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Snatcher-PS1-PL-1.0-RetroFajne.zip",
+   "rozmiar": 2945513,
+   "sha256": "9ce17175d8e969b4f2ec1ab42641e1f2524b127f5ba288af988ca98193c573e0",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
    },
    "werdykt": "🟢"
   }
