@@ -31331,9 +31331,9 @@
   "u:f1ec25311579": {
    "gra": "Nioh 3 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.7",
+   "wersja": "1.8",
    "url": "https://dykugierkuje.pl/spolszczenie/nioh-3",
-   "sprawdzono": "2026-12-26T20:55:25.876Z",
+   "sprawdzono": "2026-12-31T18:35:43.961Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-Nioh-3-PL-v1.7.zip",
@@ -36807,6 +36807,41 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:mary-skelter-nightmares": {
+   "gra": "Mary Skelter: Nightmares",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/DzJVma5B#0Aoxk5LXryiECz0oLEn-PQ",
+   "sprawdzono": "2026-12-31T18:36:06.390Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (MarySkelterNightmares_V1.0_Vetix+Zombik_do_podmiany.zip, MarySkelterNightmares_V1.0_Vetix+Zombik_instalator.zip)",
+   "rozmiar": 459703495,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "MarySkelterNightmares_V1.0_Vetix+Zombik_do_podmiany.zip",
+     "rozmiar": 229850743,
+     "sha256": "e52870c20dfe6486176bc6769709ae46094ca00e2a4ddd5720b48c1c6e37fc51"
+    },
+    {
+     "nazwa": "MarySkelterNightmares_V1.0_Vetix+Zombik_instalator.zip",
+     "rozmiar": 229852752,
+     "sha256": "cda9284e3ca326963603c7288abcf77244fa44edd4ed9a01d8d6725737bb1093"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
+     "szuka folderu gry w bibliotece Steam"
     ]
    },
    "werdykt": "🟢"
