@@ -36788,6 +36788,28 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:b1f1eb5f6dba": {
+   "gra": "Beholder 3 [PC]",
+   "autor": "Lymor",
+   "wersja": "—",
+   "url": "https://www.mediafire.com/file/739f3zm48vp708j/Beholder_3_Spolszczenie_v1.3.exe/file",
+   "sprawdzono": "2026-12-31T16:25:14.629Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Beholder_3_Spolszczenie_v1.3.exe",
+   "rozmiar": 15063145,
+   "sha256": "5864a4665a9e5d0e8c10ee92a93eccfe07628810bcdc0853c588342b19e2b52f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "to instalator .exe – sprawdza go tylko ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
