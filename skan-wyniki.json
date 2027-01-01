@@ -35678,6 +35678,26 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:765a5915b697": {
+   "gra": "Lands of Lore [PC]",
+   "autor": "Rysław",
+   "wersja": "1.1",
+   "url": "https://ryslaw.pl/lands-of-lore/",
+   "sprawdzono": "2027-01-01T11:15:25.307Z",
+   "skaner": 18,
+   "zrodlo": "strona",
+   "plik": "Lands-of-Lore-PL-1.1-DOSBox.zip",
+   "rozmiar": 309748,
+   "sha256": "0276563429969e6c6bd2eed469666f2dd6885dcbf005be2abe7786778217ade1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   }
  }
 }
