@@ -35853,6 +35853,40 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "vet:shadowrun-hong-kong": {
+   "gra": "Shadowrun: Hong Kong",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/D7p0FKZb#HDhLJHaE1MdrYbYr9uuM1g",
+   "sprawdzono": "2027-01-01T20:55:22.031Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (ShadowrunHongKong_V1.0_Vetix_do_podmiany.zip, ShadowrunHongKong_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 318607059,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "ShadowrunHongKong_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 151913445,
+     "sha256": "c46a6179d8ee9603e674038bb6487ae663331a672c8891cb65e540949b32648e"
+    },
+    {
+     "nazwa": "ShadowrunHongKong_V1.0_Vetix_instalator.zip",
+     "rozmiar": 166693614,
+     "sha256": "e64c115a83cf307da5a05c830c3b55c02fce7bf304b3e3b394d480162fbbdbef"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
