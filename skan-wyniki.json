@@ -7946,13 +7946,25 @@
    "gra": "Pokémon Ultra Sun / Ultra Moon",
    "autor": ".niux",
    "wersja": "2026-09-30 09:05:05",
-   "url": "https://www.mediafire.com/file/brexk45is8ro91u/PokemonUltraSun_3DS_PL_v0.9.zip/file",
-   "sprawdzono": "2026-12-31T02:55:36.290Z",
+   "url": "https://mega.nz/folder/A4EkHbqL#qBcHYlyCKbOEcWGfjMefiA",
+   "sprawdzono": "2027-01-01T01:25:32.847Z",
    "skaner": 18,
-   "zrodlo": "MediaFire",
-   "plik": "PokemonUltraSun_3DS_PL_v0.9.zip",
-   "rozmiar": 243938506,
-   "sha256": "d0ee34e6d2c12c1f5e98b49418a0d518ab1e9b9a28498d4362c7502c74d520d6",
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (PokemonUltraMoon_3DS_PL_v0.91.zip, PokemonUltraSun_3DS_PL_v0.91.zip)",
+   "rozmiar": 492193956,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "PokemonUltraMoon_3DS_PL_v0.91.zip",
+     "rozmiar": 248255545,
+     "sha256": "1c627418c89d91643005dd7b433c1ec927b6992386ebf791460cc13f26350c4b"
+    },
+    {
+     "nazwa": "PokemonUltraSun_3DS_PL_v0.91.zip",
+     "rozmiar": 243938411,
+     "sha256": "69e3470fc232bf0f7e023941d00714354d83c8b6d3d18e49fe6868e0d4346700"
+    }
+   ],
    "clam": {
     "wynik": "czysty"
    },
@@ -36842,6 +36854,28 @@
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV",
      "szuka folderu gry w bibliotece Steam"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:baa435cfd160": {
+   "gra": "Dark Vengeance [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.07",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQA7a8bd2ZU5RKhBWj2mRYH9ATBFlzRJy1Qm2UjhmPHc81c",
+   "sprawdzono": "2027-01-01T01:25:17.744Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "Dark_Vengeance_PL_1.07.rar",
+   "rozmiar": 61625540,
+   "sha256": "35334d4ef228b7457af93afb106c5c707bde528934bb4be3bff2773e3fc84c62",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (6) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
