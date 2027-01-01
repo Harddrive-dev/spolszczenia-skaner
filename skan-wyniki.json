@@ -30163,14 +30163,14 @@
   "u:f1ec25311579": {
    "gra": "Nioh 3 [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.8",
+   "wersja": "1.9",
    "url": "https://dykugierkuje.pl/spolszczenie/nioh-3",
-   "sprawdzono": "2026-12-31T18:35:43.961Z",
+   "sprawdzono": "2027-01-01T17:15:17.483Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Nioh-3-PL-v1.7.zip",
-   "rozmiar": 17131522,
-   "sha256": "8a3390a2c39bb206c299ca1565f135232b09db0409140f70faf34dbe712c44c4",
+   "plik": "Spolszczenie-Nioh-3-PL-v1.9.zip",
+   "rozmiar": 17131924,
+   "sha256": "b6e713bea23d7d56cc1a716768c8fd699ba2f5859d8801e2e0437b345bc06444",
    "clam": {
     "wynik": "czysty"
    },
@@ -35784,6 +35784,72 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:76246e827997": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.17",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDRf2wf3WheTJ-2iPZ5ihhFAVnwv1Sa-P8pK_kV4cwDma8",
+   "sprawdzono": "2027-01-01T17:15:38.652Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "GTA1_DRE_2.17_PL.zip",
+   "rozmiar": 224198093,
+   "sha256": "21c83862c51e452ea0ce1c1dd8cc4181057148d2755296d879a096792af7799e",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (23) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:9f1677b3c2b0": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.41",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQDOAA6YbXZ8QYxEFfJTHdMqAc39uyaqhsbiD_5x4rSJe2Q",
+   "sprawdzono": "2027-01-01T17:15:49.192Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "GTA2_1.41_PL.zip",
+   "rozmiar": 488566118,
+   "sha256": "25db27bf048a97b5074079789215ccc6cd89d75999bac7a6f6945fe85a370481",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:dc860dbcea6f": {
+   "gra": "Dark Vengeance [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.14",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQBarPfUlk0oTZlXCPZOhgW4AWbY8mY4BwjYMtVw3px8SkI",
+   "sprawdzono": "2027-01-01T17:16:05.007Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "Dark_Vengeance_PL_1.14.rar",
+   "rozmiar": 61673797,
+   "sha256": "966280b6d565ef46ddf69146d58f575b594e06bae3a537501a47588c9520880a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (6) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
