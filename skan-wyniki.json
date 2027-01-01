@@ -1292,8 +1292,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/Huh3nTTb#6dBRExayUr4aOb_KXsIClA",
-   "sprawdzono": "2026-12-01T11:06:05.646Z",
-   "skaner": 16,
+   "sprawdzono": "2027-01-01T02:38:35.323Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_INSTALATOR.zip, Spolszczenie_FatalFrameII_Remake_PL_V1.0_Vetix_do_podmiany.zip)",
    "rozmiar": 15006435,
@@ -1656,12 +1656,19 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://www.dropbox.com/scl/fo/xd123bfliqa0797yaezny/AD56xwkBHr9ho7Imonjuo0M?rlkey=4pitxio8qbhnbp8i44urmkz1k&st=7dngwgi3&dl=0",
-   "sprawdzono": "2026-12-01T10:53:05.264Z",
-   "skaner": 15,
+   "sprawdzono": "2027-01-01T02:38:57.927Z",
+   "skaner": 18,
    "zrodlo": "Dropbox (folder)",
    "plik": "Hearth-.zip",
    "rozmiar": 823477959,
    "sha256": "a197ac8e4915be7ba18f0fdb5512ee363a022bf170bf1c3328345f05156b9855",
+   "pliki": [
+    {
+     "nazwa": "Hearth-.zip",
+     "rozmiar": 823477959,
+     "sha256": "a197ac8e4915be7ba18f0fdb5512ee363a022bf170bf1c3328345f05156b9855"
+    }
+   ],
    "clam": {
     "wynik": "czysty"
    },
@@ -1669,12 +1676,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -4927,8 +4929,8 @@
    "autor": "Manuel Czaszka, twig, Rael, domen16",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/american-mcgees-alice-wersja-lekka/",
-   "sprawdzono": "2026-12-01T11:46:35.939Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-01T02:57:36.827Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "AlicePLDev.zip",
    "rozmiar": 446565,
@@ -4940,12 +4942,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 25,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9244,8 +9241,8 @@
    "autor": "wolf_packwp",
    "wersja": "2026-09-06 18:01:03",
    "url": "https://www.mediafire.com/file/s3kfiekmeuoa1dd/dp2.zip/file",
-   "sprawdzono": "2026-11-30T14:32:15.309Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:39:31.485Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "dp2.zip",
    "rozmiar": 23473462,
@@ -9255,12 +9252,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -9269,8 +9261,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-06 16:28:14",
    "url": "https://drive.google.com/file/d/1WlHxYFnJb-7Dip84xCOv5uTdakfO_lLR/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:32:49.718Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:39:55.556Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Potionomics_PL.zip",
    "rozmiar": 1155273,
@@ -9283,12 +9275,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 1,
-    "skrypty": 3,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9297,8 +9284,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-06 11:45:56",
    "url": "https://drive.google.com/file/d/12HYB263dKIrGjrDJWKrlRpZG3f37asu6/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:33:05.351Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:02.984Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "zeroparades_pl.zip",
    "rozmiar": 201023033,
@@ -9311,12 +9298,7 @@
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (447) – sprawdza je ClamAV"
-    ],
-    "pliki": 466,
-    "exe": 447,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9325,8 +9307,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-06 10:29:53",
    "url": "https://drive.google.com/file/d/1e-80atadp1OROFtHOnFeF3-lnakdvy0s/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:35:19.330Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:10.319Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "wheelmates_PL_1.0.zip",
    "rozmiar": 133092,
@@ -9338,12 +9320,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 7,
-    "exe": 0,
-    "skrypty": 3,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9352,8 +9329,8 @@
    "autor": ".niux",
    "wersja": "2026-09-03 22:38:20",
    "url": "https://www.mediafire.com/file/c9y07tggifcd0qf/TriangleStrategy-PL-PC-v1.3.zip/file",
-   "sprawdzono": "2026-11-30T14:35:31.361Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:15.322Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "TriangleStrategy-PL-PC-v1.3.zip",
    "rozmiar": 8448471,
@@ -9363,12 +9340,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -9377,8 +9349,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-05 14:40:51",
    "url": "https://drive.google.com/file/d/1j0gXPrNwsUHP5FjGa9S9ZZX3L19B3Yd6/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:35:50.577Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:28.530Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Sudeki-spolszczenie-PL-1.0.zip",
    "rozmiar": 921229,
@@ -9390,12 +9362,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 7,
-    "exe": 1,
-    "skrypty": 1,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9404,8 +9371,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-05 14:53:10",
    "url": "https://drive.google.com/file/d/1per7b2t3tfeFU24sLtOgLQ_gufDfejpF/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:36:03.989Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:35.349Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Silly_Polly_Beast_PL_1.2.zip",
    "rozmiar": 31668695,
@@ -9417,12 +9384,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9431,8 +9393,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-31 20:24:27",
    "url": "https://drive.google.com/file/d/1SCrf1RN0LqIegOI30h6rSbtgfbfhpCwZ/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:36:43.236Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:41.032Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Divinum_PL_v1.2_gra_1.0.3c.zip",
    "rozmiar": 101426897,
@@ -9444,12 +9406,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9458,8 +9415,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-05 14:54:27",
    "url": "https://drive.google.com/file/d/1FqjsSsrg6WGPBy1K-FqQzKlub1aaZcPo/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:38:16.415Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:40:49.555Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "NORCO_BazarowePL_v1.0.0-gra22763880-alt.zip",
    "rozmiar": 2692195,
@@ -9471,12 +9428,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
-    ],
-    "pliki": 28,
-    "exe": 15,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9485,8 +9437,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-27 22:52:55",
    "url": "https://drive.google.com/file/d/1C3MvGlpWznnsN_6IK8qhe1hWH5JUsi3P/view?usp=drive_link",
-   "sprawdzono": "2026-11-30T14:38:37.007Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:03.559Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "DeathsDoor_PL.zip",
    "rozmiar": 2778219,
@@ -9498,12 +9450,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (15) – sprawdza je ClamAV"
-    ],
-    "pliki": 27,
-    "exe": 15,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9512,8 +9459,8 @@
    "autor": ".niux",
    "wersja": "2026-08-28 09:23:54",
    "url": "https://www.mediafire.com/file/0a4mub96vo6hq7g/TacticsOgreReborn_PC-Deck_PL_v0.9.2.zip/file",
-   "sprawdzono": "2026-11-30T14:38:58.611Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:13.956Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "TacticsOgreReborn_PC-Deck_PL_v0.9.2.zip",
    "rozmiar": 51096177,
@@ -9525,12 +9472,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 780,
-    "exe": 0,
-    "skrypty": 3,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9539,8 +9481,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-27 06:50:19",
    "url": "https://drive.google.com/file/d/1V3HrWWEjAnEo3ar7wgA7MSmrLSxQ-nvL/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:39:54.861Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:20.619Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Dark_Rites_of_Arkham_BazaroweSpolszczenie_v1.0.zip",
    "rozmiar": 566888,
@@ -9552,12 +9494,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 12,
-    "exe": 0,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9566,8 +9503,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-05 14:47:08",
    "url": "https://drive.google.com/file/d/1w0_IOLiNhOAb3juVGCggIDBgS6RYoRh6/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:40:07.336Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:26.352Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "AFE2_Spolszczenie_v1.0_build24828799.zip",
    "rozmiar": 3373244,
@@ -9577,12 +9514,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -9591,8 +9523,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-09-09 17:23:21",
    "url": "https://drive.google.com/file/d/11PJZJNeyjYt3KCeUzkSBSWRBEHJ0dHoK/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:40:24.605Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:36.640Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Battletech_Spolszczenie_v1.7_gra_1.9.1.zip",
    "rozmiar": 92976362,
@@ -9604,12 +9536,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 20,
-    "exe": 0,
-    "skrypty": 6,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9618,8 +9545,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-24 15:59:29",
    "url": "https://drive.google.com/file/d/1z-2UOE1DRBTrUneVVOtjqplg0Y_5JvHV/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:42:10.411Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:42.791Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Maseylia_PL_1.0.0.zip",
    "rozmiar": 36013552,
@@ -9631,12 +9558,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (219) – sprawdza je ClamAV"
-    ],
-    "pliki": 236,
-    "exe": 219,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9672,8 +9594,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-16 12:46:05",
    "url": "https://www.mediafire.com/folder/nac239v6fnmts/999",
-   "sprawdzono": "2026-11-30T15:37:40.661Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:41:48.498Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (nds.zip, pc.zip)",
    "rozmiar": 2761353,
@@ -9774,8 +9696,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-14 21:33:28",
    "url": "https://drive.google.com/file/d/14F71BBMUjXLkty3rCsu7TEDqk-hPhB5N/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:44:32.534Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:41:58.906Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Static_Dread_Lighthouse_PL_22243634.zip",
    "rozmiar": 11527815,
@@ -9787,12 +9709,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9801,8 +9718,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-25 16:02:59",
    "url": "https://drive.google.com/file/d/1-ems00hJXuXeREDnYuy5CfvKY5Kb8xB9/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:45:00.385Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:42:17.856Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Static_Dread_PL_v1.0_7135374773439653993.zip",
    "rozmiar": 6191828,
@@ -9814,12 +9731,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9828,8 +9740,8 @@
    "autor": ".niux",
    "wersja": "2026-08-14 14:30:48",
    "url": "https://www.mediafire.com/file/uv58w7wpohoxgbp/Duskfade_PC-Deck_PL_v1.0.zip/file",
-   "sprawdzono": "2026-11-30T14:45:21.044Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:42:31.863Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Duskfade_PC-Deck_PL_v1.0.zip",
    "rozmiar": 1473841,
@@ -9841,12 +9753,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 7,
-    "exe": 0,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9855,8 +9762,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-14 17:30:15",
    "url": "https://drive.google.com/file/d/15bH8fy_o_ayA0BgIs6BPIl4tKtylF5so/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:45:35.316Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:42:39.554Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "GearsTactics_PL_korekta_v1.1.zip",
    "rozmiar": 10801439,
@@ -9869,12 +9776,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 9,
-    "exe": 1,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9883,8 +9785,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 20:34:46",
    "url": "https://drive.google.com/file/d/12kyzQLA8VzYp3q-oiSG_YhwnDWrZH017/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:46:20.392Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:43:05.162Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Echoes_PL_24662307.zip",
    "rozmiar": 420025271,
@@ -9896,12 +9798,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9910,8 +9807,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-14 22:06:00",
    "url": "https://drive.google.com/file/d/1x7r8J1UA66Wx31wQCBsqrJMMtKjiIknc/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:47:44.795Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:43:17.113Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Rue_Valley_PL_21669970-korekta_v2.zip",
    "rozmiar": 36851628,
@@ -9923,12 +9820,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -9968,8 +9860,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:34",
    "url": "https://www.mediafire.com/folder/t52etkk049371/Professor+Layton+and+the+Azran+Legacy",
-   "sprawdzono": "2026-11-30T15:38:03.500Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:43:22.446Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 151236473,
@@ -10022,8 +9914,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:18",
    "url": "https://www.mediafire.com/folder/fwee5sap83fam/Date+Everything",
-   "sprawdzono": "2026-11-30T15:38:11.174Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:43:29.353Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v2.zip",
    "rozmiar": 16694941,
@@ -10054,8 +9946,8 @@
    "autor": ".niux",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/file/8w7fshx89jtwaq9/FFT_IC_PL.zip/file",
-   "sprawdzono": "2026-11-30T14:48:53.830Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:43:51.446Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "FFT_IC_PL.zip",
    "rozmiar": 955559,
@@ -10067,12 +9959,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 5,
-    "exe": 0,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10081,8 +9968,8 @@
    "autor": ".niux",
    "wersja": "2026-08-13 09:21:16",
    "url": "https://www.mediafire.com/file/uruzc8zb74hoeiz/Agent64-PL-1.0.zip/file",
-   "sprawdzono": "2026-11-30T14:49:07.229Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:43:58.343Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Agent64-PL-1.0.zip",
    "rozmiar": 10567441,
@@ -10095,12 +9982,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 1,
-    "skrypty": 2,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10109,8 +9991,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:37",
    "url": "https://www.mediafire.com/folder/s7nurr01xzkgw/Scarlet+Deer+Inn",
-   "sprawdzono": "2026-11-30T15:38:28.421Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:44:16.602Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 1493972,
@@ -10140,8 +10022,8 @@
    "autor": "cevsky",
    "wersja": "2026-08-13 09:21:17",
    "url": "https://www.mediafire.com/folder/6281du9o9suzm/Chop_Chop_Inc",
-   "sprawdzono": "2026-11-30T15:38:34.313Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:44:24.176Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "Chop_Chop_Inc_Spolszczenie_PL_v1.0.1.zip",
    "rozmiar": 1633327,
@@ -10167,8 +10049,8 @@
    "autor": ".niux",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/file/stx7xrd7jrsjnks/Spolszczenie-Kynseed-v1.1.zip/file",
-   "sprawdzono": "2026-11-30T14:49:37.450Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:44:33.486Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Spolszczenie-Kynseed-v1.1.zip",
    "rozmiar": 1906661,
@@ -10180,12 +10062,7 @@
     "znalezione": [],
     "opis": [
      "szuka folderu gry w bibliotece Steam"
-    ],
-    "pliki": 68,
-    "exe": 0,
-    "skrypty": 3,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10216,8 +10093,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-14 12:15:08",
    "url": "https://drive.google.com/file/d/12uubrseuPMZq4mxR8dOX0uIjHfzNQiWg/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:50:08.648Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:44:42.439Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "NieR_Replicant_PL_7396468-korekta.zip",
    "rozmiar": 391372219,
@@ -10229,12 +10106,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10243,8 +10115,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/folder/zp32ywisqyli6/Fears+to+Fathom",
-   "sprawdzono": "2026-11-30T15:38:41.642Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:44:53.928Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "5 plików (episode 1.zip, episode 2.zip, episode 3.zip…)",
    "rozmiar": 113853871,
@@ -10294,8 +10166,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:37",
    "url": "https://www.mediafire.com/folder/qfemy4ptx1eqq/Schedule+1",
-   "sprawdzono": "2026-11-30T15:39:20.769Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:45:38.285Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v7.zip",
    "rozmiar": 33888206,
@@ -10325,8 +10197,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:34",
    "url": "https://www.mediafire.com/file/2whkz5ib1ibwx0n/SPOLSZCZENIE_2026-08-08-01-12_P.pak/file",
-   "sprawdzono": "2026-11-30T14:51:42.669Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:45:44.720Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "SPOLSZCZENIE_2026-08-08-01-12_P.pak",
    "rozmiar": 429398,
@@ -10336,12 +10208,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -10350,8 +10217,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 09:21:16",
    "url": "https://drive.google.com/file/d/1_oykv0Ta2auVu3bwtXHKncakGSUSyWk7/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:51:55.192Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:45:50.875Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "Akatori_PL_24583991.zip",
    "rozmiar": 93852811,
@@ -10363,12 +10230,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10377,8 +10239,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-07 14:00:22",
    "url": "https://www.mediafire.com/folder/hzm4941zm8qen/Gemini+Rue",
-   "sprawdzono": "2026-11-30T15:39:25.296Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:45:57.762Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "gemini_v1.zip",
    "rozmiar": 94972132,
@@ -10433,8 +10295,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:17",
    "url": "https://www.mediafire.com/folder/w25buosufytt9/Brutal+Legend",
-   "sprawdzono": "2026-11-30T15:39:30.072Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:46:04.310Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 11858305,
@@ -10462,8 +10324,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/folder/0usfpc7g53u6q/Fatal+Frame+2+Remake",
-   "sprawdzono": "2026-11-30T15:39:43.875Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:46:21.295Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v3.zip",
    "rozmiar": 31366152,
@@ -10489,8 +10351,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 09:21:38",
    "url": "https://drive.google.com/file/d/12x6BMtWLtRSLcn524oQXlqf9QXgTl_XD/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:54:45.428Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:46:27.894Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "ZAU_PL_v1.zip",
    "rozmiar": 676466,
@@ -10500,12 +10362,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 3,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -10547,8 +10404,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://drive.google.com/file/d/12KE_9qPZWo6-sl37jRCDC7HmGWB61kzY/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:54:54.856Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:46:34.418Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "kts_pl.zip",
    "rozmiar": 1504517,
@@ -10561,12 +10418,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (14) – sprawdza je ClamAV"
-    ],
-    "pliki": 29,
-    "exe": 14,
-    "skrypty": 2,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10575,8 +10427,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:32",
    "url": "https://www.mediafire.com/folder/ged35ionim8et/Moldrise",
-   "sprawdzono": "2026-11-30T15:39:48.591Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:46:43.039Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 8527078,
@@ -10602,8 +10454,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 09:21:41",
    "url": "https://drive.google.com/file/d/1DO_fDxFE6B8g-TMQvJp5yMLLLVpV5su4/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:55:07.270Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:46:57.568Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "wuchang_pl.zip",
    "rozmiar": 1365298,
@@ -10615,12 +10467,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10629,8 +10476,8 @@
    "autor": ".niux",
    "wersja": "2026-10-19 08:00:16",
    "url": "https://mega.nz/file/d5F0lJpI#FDC97-SosROaHKduew72Oq79Jcd1rsZxbH8SC2l7UnM",
-   "sprawdzono": "2026-11-30T14:55:13.396Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:47:04.650Z",
+   "skaner": 18,
    "zrodlo": "Mega",
    "plik": "DQ8_Spolszczenie_PL_v1.2.zip",
    "rozmiar": 3687886,
@@ -10656,8 +10503,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/folder/i6wdfjyrxelit/Foghorns+Drown",
-   "sprawdzono": "2026-11-30T15:40:00.377Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:47:19.702Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 8665456,
@@ -10683,8 +10530,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-14 17:35:41",
    "url": "https://drive.google.com/file/d/1AsalGB7WjTA3c03E_mrI-e0acdR98BKc/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:55:27.892Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:47:34.128Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "granblue_fantasy_relink-2.0.4-korekta.zip",
    "rozmiar": 45885968,
@@ -10697,12 +10544,7 @@
     "opis": [
      "szuka folderu gry w bibliotece Steam",
      "zawiera programy .exe/.dll (190) – sprawdza je ClamAV"
-    ],
-    "pliki": 373,
-    "exe": 190,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -10711,8 +10553,8 @@
    "autor": "kofii12345",
    "wersja": "2026-11-04 15:37:00",
    "url": "https://www.mediafire.com/folder/dhzlt9xckmb48/Kona",
-   "sprawdzono": "2026-11-30T15:40:13.840Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:47:39.828Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v3.zip",
    "rozmiar": 6235311,
@@ -10742,8 +10584,8 @@
    "autor": "leonardinio",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://drive.google.com/drive/folders/1T9ykkBE70rNl6Bi-GsMg6jotuGPdZqWR",
-   "sprawdzono": "2026-11-30T15:40:22.746Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:47:51.344Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
    "plik": "How-Many-Dudes-spolszczenie-PL-v2-20260802.rar",
    "rozmiar": 417812,
@@ -10769,8 +10611,8 @@
    "autor": "leonardinio",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://drive.google.com/drive/folders/1VNaJW9fOpUUBI8ILPiLzYOhHdyovk0Q9",
-   "sprawdzono": "2026-11-30T15:40:27.913Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:47:58.062Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
    "plik": "4 plików (Hand of Fate Hordes  aktualne spolszczenie.rar, HordesOfFate_Polish_pl_DisplayFix_RC1.rar, HordesOfFate_Polski_Dubbing_Final.rar…)",
    "rozmiar": 108211292,
@@ -10811,8 +10653,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/folder/bu5zg1uiaobk5/Escape+from+Duckov",
-   "sprawdzono": "2026-11-30T15:40:47.257Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:48:18.944Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v2.zip",
    "rozmiar": 80473807,
@@ -10840,8 +10682,8 @@
    "autor": "oktopoganini",
    "wersja": "2026-08-13 09:21:24",
    "url": "https://drive.google.com/file/d/1wLKczW1La73ZWzSTAGA2_37eGTNHi2Nd/view?usp=sharing",
-   "sprawdzono": "2026-11-30T14:55:43.574Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:48:26.429Z",
+   "skaner": 18,
    "zrodlo": "Google Drive",
    "plik": "dq7r_pl.zip",
    "rozmiar": 2663148,
@@ -10851,12 +10693,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 6,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -10865,8 +10702,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:39",
    "url": "https://www.mediafire.com/folder/q0ws82le4yqaj/Tears+of+Metal",
-   "sprawdzono": "2026-11-30T15:40:52.840Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:48:36.836Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v5.zip",
    "rozmiar": 98895342,
@@ -10894,8 +10731,8 @@
    "autor": "kofii12345",
    "wersja": "2026-07-26 07:41:06",
    "url": "https://www.mediafire.com/folder/20e6kzzdaf3jg/Tormented+Souls+2",
-   "sprawdzono": "2026-11-30T15:40:58.218Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:48:48.313Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 1011569,
@@ -10921,8 +10758,8 @@
    "autor": "cevsky",
    "wersja": "2026-08-13 09:21:18",
    "url": "https://www.mediafire.com/folder/xwc23mv44e6or/Dead_Weight_PL",
-   "sprawdzono": "2026-11-30T15:41:03.138Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:48:55.500Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "Dead_Weight_PL_V3_4_Setup.exe",
    "rozmiar": 30413310,
@@ -10950,8 +10787,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:39",
    "url": "https://www.mediafire.com/folder/7z2ghwozasvts/The+Alley",
-   "sprawdzono": "2026-11-30T15:41:07.765Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:49:01.659Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-07-24-13-54_P.pak",
    "rozmiar": 26227345,
@@ -10977,8 +10814,8 @@
    "autor": "kofii12345",
    "wersja": "2026-10-30 10:18:47",
    "url": "https://mega.nz/folder/OANSmZYL#xPk2BVY5T-xDJomjSbJi2g",
-   "sprawdzono": "2026-11-30T14:56:06.314Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:49:07.885Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "dubbing.zip",
    "rozmiar": 317351391,
@@ -11004,8 +10841,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:34",
    "url": "https://www.mediafire.com/folder/8n9h7wgqfyrib/Professor+Layton+and+Pandora's+Box",
-   "sprawdzono": "2026-11-30T15:41:12.192Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:49:21.280Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 27612976,
@@ -11031,8 +10868,8 @@
    "autor": "kofii12345",
    "wersja": "2026-07-15 07:04:37",
    "url": "https://www.mediafire.com/folder/3sasarcz932o7/Tormented+Souls",
-   "sprawdzono": "2026-11-30T15:41:16.912Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:49:27.297Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v2.zip",
    "rozmiar": 3959644,
@@ -11062,8 +10899,8 @@
    "autor": "diablos88xd",
    "wersja": "2026-07-04 19:13:12",
    "url": "https://www.mediafire.com/file/yd65au87x1jqeuu/Dragon_Quest_III_HD-2D_Remake_PL.rar/file",
-   "sprawdzono": "2026-11-30T14:56:21.927Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:49:38.167Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Dragon Quest III HD-2D Remake PL.rar",
    "rozmiar": 10633885,
@@ -11073,12 +10910,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -11087,8 +10919,8 @@
    "autor": "robertboomer79",
    "wersja": "2026-08-13 09:21:37",
    "url": "https://drive.google.com/drive/folders/1G6h8LHK3LufNyevdTMlZcFLHOFCjhqyu?usp=sharing",
-   "sprawdzono": "2026-11-30T15:41:25.552Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:49:45.050Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
    "plik": "Shadowrun_Return_Epic_v2.zip",
    "rozmiar": 78059617,
@@ -11114,8 +10946,8 @@
    "autor": "kofii12345",
    "wersja": "2026-06-20 11:02:45",
    "url": "https://www.mediafire.com/folder/6o488ttaqpcxf/The+Adventures+of+Elliot",
-   "sprawdzono": "2026-11-30T15:41:31.099Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:49:52.591Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v1.zip",
    "rozmiar": 27371081,
@@ -11141,8 +10973,8 @@
    "autor": "diablos88xd",
    "wersja": "2026-08-13 09:21:17",
    "url": "https://www.mediafire.com/file/n72wnekkbshs1t8/Bravely_Default_Flying_Fairy_HD_Remaster_PL.rar/file",
-   "sprawdzono": "2026-11-30T14:56:32.221Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:49:58.667Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Bravely Default Flying Fairy HD Remaster PL.rar",
    "rozmiar": 1466398,
@@ -11152,12 +10984,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 419,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -11228,8 +11055,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:40",
    "url": "https://www.mediafire.com/folder/cw8iga2t105oy/Visions+of+Mana",
-   "sprawdzono": "2026-11-30T15:42:14.512Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:50:04.868Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-06-09-19-48_P.pak",
    "rozmiar": 7764886,
@@ -11255,8 +11082,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:25",
    "url": "https://www.mediafire.com/folder/fvdpairmbrszf/Fatekeeper",
-   "sprawdzono": "2026-11-30T15:42:19.370Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:50:11.242Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "spolszczenie_early_access.zip",
    "rozmiar": 1683900,
@@ -11282,8 +11109,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/folder/7gyfiz9ythuqh/It+Reaches",
-   "sprawdzono": "2026-11-30T15:42:25.379Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:50:18.508Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "spolszczenie.zip",
    "rozmiar": 2234636,
@@ -11309,8 +11136,8 @@
    "autor": "diablos88xd",
    "wersja": "2026-08-13 09:21:38",
    "url": "https://www.mediafire.com/file/x2ujp3ajdjad3dr/Suikoden_I%2526II_HD_Remaster_Spolszczenie.rar/file",
-   "sprawdzono": "2026-11-30T14:56:54.600Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:50:26.290Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Suikoden I&II HD Remaster Spolszczenie.rar",
    "rozmiar": 10973732,
@@ -11320,12 +11147,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 3,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -11334,8 +11156,8 @@
    "autor": "diablos88xd",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://www.mediafire.com/file/1lhq5ilymiizuoi/Haven_Spolszczenie_v.1.1.302s.rar/file",
-   "sprawdzono": "2026-11-30T14:56:59.270Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:50:33.511Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Haven Spolszczenie v.1.1.302s.rar",
    "rozmiar": 8173579,
@@ -11345,12 +11167,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -11359,8 +11176,8 @@
    "autor": "robertboomer79",
    "wersja": "2026-08-13 09:21:40",
    "url": "https://drive.google.com/drive/folders/1YYIuLxMPuFA-X5lm5y2S3de4ur85k8zZ?usp=sharing",
-   "sprawdzono": "2026-11-30T15:42:31.260Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:50:40.222Z",
+   "skaner": 18,
    "zrodlo": "Google Drive (folder)",
    "plik": "3 plików (LanguageSource-PL-FINAL_2026-05-16-ver1.txt, mechanicus_pl_gog_v1.zip, mechanicus_pl_steam_v1.zip)",
    "rozmiar": 562409295,
@@ -11407,8 +11224,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:15",
    "url": "https://www.mediafire.com/folder/hyyyud6w9osgb/A+Fisherman's+Tale+2",
-   "sprawdzono": "2026-11-30T15:42:52.795Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:50:59.340Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (dubbing.zip, patch.59.com.innerspacevr.theseus.obb)",
    "rozmiar": 78500469,
@@ -11441,8 +11258,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:15",
    "url": "https://www.mediafire.com/folder/dwojm8iq6jc2q/A+Fisherman's+Tale",
-   "sprawdzono": "2026-11-30T15:42:59.933Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:07.474Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (dubbing.zip, patch.25.com.innerspacevr.afishermanstale.obb)",
    "rozmiar": 59010284,
@@ -11475,8 +11292,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://www.mediafire.com/folder/g4vqqq5p7d97d/Goblin+Vyke",
-   "sprawdzono": "2026-11-30T15:43:06.796Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:16.152Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "instalator.zip",
    "rozmiar": 43362369,
@@ -11502,8 +11319,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/folder/6gqjuon1i7tsy/Industria",
-   "sprawdzono": "2026-11-30T15:43:11.391Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:22.265Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-04-30-10-51_P.pak",
    "rozmiar": 103533,
@@ -11529,8 +11346,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/folder/59ua3yb3a6zzt/Industria+2",
-   "sprawdzono": "2026-11-30T15:43:15.234Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:27.943Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "spolszczenie_v3.zip",
    "rozmiar": 1629913,
@@ -11556,8 +11373,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:18",
    "url": "https://www.mediafire.com/folder/mqvvstjqyvobl/Dave+the+Diver",
-   "sprawdzono": "2026-11-30T15:43:21.331Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:35.434Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "Spolszczenie-DaveTheDiver.zip",
    "rozmiar": 3638431,
@@ -11587,8 +11404,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:33",
    "url": "https://www.mediafire.com/folder/8avmtr5ngjf8c/Nocturnal",
-   "sprawdzono": "2026-11-30T15:43:28.181Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:51:44.553Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (manual.rar, steam-build_22921258.rar)",
    "rozmiar": 32494880,
@@ -11619,8 +11436,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:33",
    "url": "https://www.mediafire.com/folder/gd103498dmjtl/Opus+Prism+Peak",
-   "sprawdzono": "2026-11-30T15:43:34.555Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:52:16.038Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "instalator.zip",
    "rozmiar": 43695417,
@@ -11646,8 +11463,8 @@
    "autor": "kofii12345",
    "wersja": "2026-04-21 13:42:39",
    "url": "https://www.mediafire.com/folder/pdujdb0y39lbh/Lisa",
-   "sprawdzono": "2026-11-30T15:43:39.234Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:52:22.201Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "3 plików (legacy.zip, manual.rar, steam.rar)",
    "rozmiar": 53105414,
@@ -11683,8 +11500,8 @@
    "autor": "wolf_packwp",
    "wersja": "2026-11-16 18:21:06",
    "url": "https://www.mediafire.com/file/liw6nkttmr7czf2/Banquet_for_Fools_PL.zip/file",
-   "sprawdzono": "2026-11-30T14:57:41.032Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:52:48.053Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "Banquet for Fools_PL.zip",
    "rozmiar": 31137699,
@@ -11696,12 +11513,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (81) – sprawdza je ClamAV"
-    ],
-    "pliki": 108,
-    "exe": 81,
-    "skrypty": 4,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -11710,8 +11522,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:39",
    "url": "https://www.mediafire.com/folder/mbixenrmmddqn/The+Expanse+A+Telltale+Series",
-   "sprawdzono": "2026-11-30T15:44:02.212Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:52:54.579Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_P.rar",
    "rozmiar": 1082421,
@@ -11737,8 +11549,8 @@
    "autor": "kofii12345",
    "wersja": "2026-04-09 18:22:42",
    "url": "https://www.mediafire.com/folder/rrisoel4xqg7a/Samson",
-   "sprawdzono": "2026-11-30T15:44:06.468Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:53:00.393Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "samson-1.zip",
    "rozmiar": 5633409,
@@ -11801,8 +11613,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:17",
    "url": "https://www.mediafire.com/folder/rfqe37olmqjnn/Darwin+Paradox",
-   "sprawdzono": "2026-11-30T15:44:14.967Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:53:11.476Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-04-14-13-36_P.pak",
    "rozmiar": 182616,
@@ -11828,8 +11640,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:16",
    "url": "https://www.mediafire.com/folder/4v8tmdlbipgy7/Back+To+The+Dawn",
-   "sprawdzono": "2026-11-30T15:44:19.160Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:53:17.257Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "Spolszczenie-back-to-the-dawn.zip",
    "rozmiar": 3112272,
@@ -11858,8 +11670,8 @@
    "autor": "devdev0294",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://www.mediafire.com/file/upshljh3k9gc9m1/LIS-RE-v3.rar/file",
-   "sprawdzono": "2026-11-30T14:58:07.432Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:53:26.065Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "LIS-RE-v3.rar",
    "rozmiar": 3080896,
@@ -11869,12 +11681,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -11883,8 +11690,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:33",
    "url": "https://mega.nz/folder/LUdTRTKY#v5xWQ7mZkZDQaeYoPszQvg",
-   "sprawdzono": "2026-11-30T14:58:12.100Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:53:32.486Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "SPOLSZCZENIE_2026-03-30-10-00.zip",
    "rozmiar": 1778079,
@@ -11910,8 +11717,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:15",
    "url": "https://mega.nz/folder/7cUnjBSK#RpdxBCb8lvXGlEBJDDKwnA",
-   "sprawdzono": "2026-11-30T14:58:17.306Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:53:41.052Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "SPOLSZCZENIE_2026-03-12-16-53_P.pak",
    "rozmiar": 295404,
@@ -11964,8 +11771,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:32",
    "url": "https://mega.nz/folder/DFthjIYC#paUzxYrCx8jEPpIkTRCEAw",
-   "sprawdzono": "2026-11-30T14:58:26.171Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:53:47.827Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "spolszczenie_v2.zip",
    "rozmiar": 474681,
@@ -11991,8 +11798,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://www.mediafire.com/folder/w49zh778q04ad/Icarus",
-   "sprawdzono": "2026-11-30T15:44:25.912Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:53:54.533Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-03-07-19-07_P.zip",
    "rozmiar": 1125614,
@@ -12018,8 +11825,8 @@
    "autor": "wolf_packwp",
    "wersja": "2026-08-13 09:21:37",
    "url": "https://www.mediafire.com/file/rbqehfekegxueci/RiaDM.zip/file",
-   "sprawdzono": "2026-11-30T14:58:34.236Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:54:01.398Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "RiaDM.zip",
    "rozmiar": 22290806,
@@ -12029,12 +11836,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -12043,8 +11845,8 @@
    "autor": "wolf_packwp",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://www.mediafire.com/file/srbmsjduw868cye/GoaT_Data.zip/file",
-   "sprawdzono": "2026-11-30T14:58:52.697Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:54:24.781Z",
+   "skaner": 18,
    "zrodlo": "MediaFire",
    "plik": "GoaT_Data.zip",
    "rozmiar": 83655967,
@@ -12054,12 +11856,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -12088,8 +11885,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:34",
    "url": "https://mega.nz/folder/PclwVboS#pGhW3mQ-3DEptzRl_KECSA",
-   "sprawdzono": "2026-11-30T14:58:59.723Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:54:31.629Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Quest.zip, WINDOWS.zip)",
    "rozmiar": 2295070,
@@ -12179,8 +11976,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:40",
    "url": "https://mega.nz/folder/vJ1hjZjJ#nSr7VZvEO9pYyUFkmtgxDw",
-   "sprawdzono": "2026-11-30T14:59:21.639Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:54:42.063Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (SPOLSZCZENIE_V3.zip, SPOLSZCZENIE_V4.zip)",
    "rozmiar": 29953563,
@@ -12211,8 +12008,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://mega.nz/folder/DV0TVbaR#h2oA7B7X5YtM5PDlEYGOtA",
-   "sprawdzono": "2026-11-30T14:59:57.649Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:55:30.822Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "SPOLSZCZENIE_2026-02-24-07-57_P.pak",
    "rozmiar": 267609,
@@ -12238,8 +12035,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:30",
    "url": "https://mega.nz/folder/GdcVxbCJ#U1l0u1kOVAPBEw1SJXfc8Q",
-   "sprawdzono": "2026-11-30T15:00:01.110Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:55:37.769Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (SPOLSZCZENIE_2026-02-20-18-04_P.pak, SPOLSZCZENIE_2026-02-23-15-46_P.pak)",
    "rozmiar": 16992043,
@@ -12270,8 +12067,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:16",
    "url": "https://mega.nz/folder/DVUQAJ5Q#kwGzo9WYcqkjvaX8A0zSRQ",
-   "sprawdzono": "2026-11-30T15:00:09.325Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:55:48.237Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "SPOLSZCZENIE_2026-02-11-13-01_P.pak",
    "rozmiar": 571376,
@@ -12297,8 +12094,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:33",
    "url": "https://mega.nz/folder/LFFVWKLQ#eNrcNa4aBjXGXZSdyKeLTA",
-   "sprawdzono": "2026-11-30T15:00:12.340Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:55:53.883Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "4 plików (gamepass/spolszczenie.rar, plikigog/plikigog.rar, plikigog/translations_compiled.json…)",
    "rozmiar": 30694133,
@@ -12339,8 +12136,8 @@
    "autor": "kofii12345",
    "wersja": "2026-01-27 17:26:45",
    "url": "https://mega.nz/folder/DdkHkIJA#bgZh4ZuELbu59YNoDy7YcA",
-   "sprawdzono": "2026-11-30T15:00:21.911Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:56:07.801Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "3 plików (Audio_en-US.obb, v1/spolszczenie_napisy.rar, v2/spolszczenie_napisy.rar)",
    "rozmiar": 815827588,
@@ -12376,8 +12173,8 @@
    "autor": "kofii12345",
    "wersja": "2026-01-23 17:21:43",
    "url": "https://mega.nz/folder/WNsAER4J#O0TViMFshR18EFKyzQa_rw",
-   "sprawdzono": "2026-11-30T15:00:50.419Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:56:40.257Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "SPOLSZCZENIE_P.pak",
    "rozmiar": 2412494,
@@ -12403,8 +12200,8 @@
    "autor": "kofii12345",
    "wersja": "2026-01-23 17:11:05",
    "url": "https://mega.nz/file/XYsh3ZQZ#PbtzvJjCBe6WFrJaX3wYifUbwN7vq7so5pWsLXHr5LQ",
-   "sprawdzono": "2026-11-30T15:00:54.404Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:56:48.219Z",
+   "skaner": 18,
    "zrodlo": "Mega",
    "plik": "Habitat-Windows_P.pak",
    "rozmiar": 1214148,
@@ -12457,8 +12254,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:31",
    "url": "https://mega.nz/folder/6EtWEKDT#lphsub2bwrxa3wV1fcztPg",
-   "sprawdzono": "2026-11-30T15:01:01.693Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:56:54.311Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (pc/localization-string-tables-english(en)_assets_all_fac3c2d0e1a3abbc2b91aa7aeacf659d.bundle, quest/localization-string-tables-english(en)_assets_all_b1929c02664125b029a9fbfba398eac7.bundle)",
    "rozmiar": 543528,
@@ -12489,8 +12286,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:15",
    "url": "https://mega.nz/folder/rZk31KoR#qfgC3iDUoXX7It4vnDKGUA",
-   "sprawdzono": "2026-11-30T15:01:06.203Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:57:01.709Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "3 plików (Quest/overflow2.66.com.VertigoGames.The7thGuestVR.obb, Windows/SPOLSZCZENIE_2026-01-18-09-56_P.pak, Windows/SigBypasser_v1.1-1416-1-1-0-1763833513.zip)",
    "rozmiar": 644723,
@@ -12604,8 +12401,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:40",
    "url": "https://www.mediafire.com/folder/d61xwj2s54tbe/Trover+Saves+The+Universe",
-   "sprawdzono": "2026-11-30T15:44:57.190Z",
-   "skaner": 8,
+   "sprawdzono": "2027-01-01T02:57:12.142Z",
+   "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "3 plików (dubbing_P.rar, PC.zip, quest.zip)",
    "rozmiar": 315040543,
@@ -12641,8 +12438,8 @@
    "autor": "kofii12345",
    "wersja": "2026-08-13 09:21:32",
    "url": "https://mega.nz/file/OV0WwAxA#iHnOY-u7F5Lwb07qa3Fkq1ICXNkK6WH6uWvO3nRU-m4",
-   "sprawdzono": "2026-11-30T15:01:53.823Z",
-   "skaner": 7,
+   "sprawdzono": "2027-01-01T02:57:29.142Z",
+   "skaner": 18,
    "zrodlo": "Mega",
    "plik": "patch.20.12297.com.Virtuos.R6DLM.obb",
    "rozmiar": 1265969,
@@ -14789,8 +14586,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/medievil-spolszczenie-napisy/",
-   "sprawdzono": "2026-11-30T15:57:08.869Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:01:35.409Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "medievil_pl.rar",
    "rozmiar": 751593,
@@ -14802,12 +14599,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -14816,8 +14608,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/medievil-2-spolszczenie-napisy/",
-   "sprawdzono": "2026-11-30T15:57:14.335Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:01:46.060Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "MediEvil 2 PL.rar",
    "rozmiar": 45293414,
@@ -14829,12 +14621,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 7,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -14843,8 +14630,8 @@
    "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/medievil-resurrection-spolszczenie-1-0/",
-   "sprawdzono": "2026-11-30T15:57:23.149Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:01:58.283Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "MediEvil_Resurrection_spolszczenie_1.0.zip",
    "rozmiar": 390824460,
@@ -14854,12 +14641,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 5,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -14868,8 +14650,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/mental-repairs-inc-spolszczenie/",
-   "sprawdzono": "2026-11-30T15:57:52.544Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:02:49.977Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mental_repairs_inc_-_spolszczenie.zip",
    "rozmiar": 5375505,
@@ -14881,12 +14663,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -14912,25 +14689,17 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/oneshot/grupa-karambola",
-   "sprawdzono": "2026-11-30T15:58:06.450Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:07:47.952Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie OneShot 3.0.zip",
-   "rozmiar": 25247787,
-   "sha256": "a830e1ea2461d0426d6a4f9a73f8376f011d1d806344abc1a21fde0507a23721",
-   "clam": {
-    "wynik": "czysty"
+   "strona": {
+    "adres": "https://bazaspolszczen.pl/games/oneshot/grupa-karambola",
+    "linki": [],
+    "logowanie": true,
+    "captcha": true
    },
-   "czujnik": {
-    "znalezione": [],
-    "opis": [],
-    "pliki": 104,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
-   },
-   "werdykt": "🟢"
+   "blad": "strona: strona bez linku do pliku (wymaga logowania?) (captcha)",
+   "werdykt": "✗"
   },
   "u:a7af65c7f424": {
    "gra": "OneShot: World Machine Edition [PC]",
@@ -14954,8 +14723,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/papo-yo-spolszczenie/",
-   "sprawdzono": "2026-11-30T15:58:33.527Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:08:08.788Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Papo & Yo spolszczenie.zip",
    "rozmiar": 387958,
@@ -14965,12 +14734,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -14996,8 +14760,8 @@
    "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/psp-silent-hill-shattered-memories-spolszczenie-v1-0/",
-   "sprawdzono": "2026-11-30T15:58:42.968Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:19:28.645Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Silent_Hill_SM_Spolszczenie_v1.0.zip",
    "rozmiar": 2164983,
@@ -15007,12 +14771,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15021,8 +14780,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/pc-snake-pass-spolszczenie/",
-   "sprawdzono": "2026-11-30T15:58:50.554Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:19:39.964Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Snake_Pass_spolszczenie_v1.0.zip",
    "rozmiar": 311959,
@@ -15032,12 +14791,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15046,8 +14800,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/pc-super-space-pug-spolszczenie-v1-0/",
-   "sprawdzono": "2026-11-30T15:58:57.071Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:22:12.162Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Super-Space-Pug-spolszczenie-v1.0.zip",
    "rozmiar": 2349457,
@@ -15057,12 +14811,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15071,8 +14820,8 @@
    "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/psx-tekken-3-spolszczenie-v1-0/",
-   "sprawdzono": "2026-11-30T15:59:05.712Z",
-   "skaner": 9,
+   "sprawdzono": "2027-01-01T03:24:22.130Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tekken_3_spolszczenie_v1.0.zip",
    "rozmiar": 82513,
@@ -15082,12 +14831,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15164,8 +14908,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/the-silent-age-spolszczenie/",
-   "sprawdzono": "2026-11-30T17:24:15.836Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:28:42.159Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "The Silent Age - spolszczenie.zip",
    "rozmiar": 15355526,
@@ -15175,12 +14919,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15189,8 +14928,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/the-simpsons-hit-run-spolszczenie/",
-   "sprawdzono": "2026-11-30T17:24:37.248Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:29:03.895Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "The Simpsons Hit & Run - spolszczenie.zip",
    "rozmiar": 280067947,
@@ -15202,12 +14941,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -15216,8 +14950,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/pc-tony-hawks-pro-skater-hd-spolszczenie-1-0/",
-   "sprawdzono": "2026-11-30T17:28:10.698Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:32:37.123Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tony-Hawk039s-Pro-Skater-HD-spolszczenie-v1.0.zip",
    "rozmiar": 4964068,
@@ -15227,12 +14961,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15240,9 +14969,9 @@
    "gra": "Toy Story 3 The Video Game [Sony PSP]",
    "autor": "kokos324",
    "wersja": "—",
-   "url": "https://cdn.grypopolsku.pl/spolszczenia/psp/toy-story-3-the-video-game/Toy-Story-3-%5BPSP%5D-PL.rar",
-   "sprawdzono": "2026-11-30T15:59:34.790Z",
-   "skaner": 9,
+   "url": "https://pliki.grypopolsku.pl/spolszczenia/psp/toy-story-3-the-video-game/Toy-Story-3-%5BPSP%5D-PL.rar",
+   "sprawdzono": "2027-01-01T03:33:00.152Z",
+   "skaner": 18,
    "zrodlo": "bezpośredni link",
    "plik": "Toy-Story-3-[PSP]-PL.rar",
    "rozmiar": 273805,
@@ -15252,12 +14981,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 5,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -15266,8 +14990,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/urban-chaos-spolszczenie-1-0/",
-   "sprawdzono": "2026-11-30T17:29:35.787Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:01.312Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Urban Chaos Spolszczenie 1.0.zip",
    "rozmiar": 64539513,
@@ -15279,12 +15003,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -15293,8 +15012,8 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/pc-waking-mars-spolszczenie/",
-   "sprawdzono": "2026-11-30T17:30:25.174Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:50.995Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Waking_Mars_spolszczenie_v1.0.zip",
    "rozmiar": 2616065,
@@ -15304,12 +15023,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 25,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -18442,8 +18156,8 @@
    "autor": "mendosa",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/gabriel-knight-sins-of-the-fathers/",
-   "sprawdzono": "2026-12-01T11:47:24.450Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-01T02:57:45.451Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "gabrielknightpl.zip",
    "rozmiar": 5198968,
@@ -18455,12 +18169,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 207,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -18858,8 +18567,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/half-life-2/",
-   "sprawdzono": "2026-12-01T11:47:44.987Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-01T02:57:59.544Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Half-Life2PLv1.9b.exe",
    "rozmiar": 8518366,
@@ -18871,12 +18580,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 365,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19469,8 +19173,8 @@
    "autor": "Hikooo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lego-island-2-the-bricksters-revenge/",
-   "sprawdzono": "2026-11-30T16:55:08.371Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:58:15.280Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "lego-island-2-spolszczenie-10.zip",
    "rozmiar": 2171649,
@@ -19482,12 +19186,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 683,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19496,8 +19195,8 @@
    "autor": "AwwBurnPL",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lego-star-wars-cs/",
-   "sprawdzono": "2026-11-30T16:55:27.315Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:58:32.090Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Lego Star Wars The Complete Saga.rar",
    "rozmiar": 5253749,
@@ -19509,12 +19208,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 99,
-    "exe": 1,
-    "skrypty": 1,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19523,8 +19217,8 @@
    "autor": "aRPI",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/les-adventures-de-tintin-le-temple-du-soleil/",
-   "sprawdzono": "2026-11-30T16:55:36.295Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:58:40.858Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "gbc_tintin.zip",
    "rozmiar": 7261,
@@ -19534,12 +19228,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19548,8 +19237,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/life-is-strange/",
-   "sprawdzono": "2026-11-30T16:55:43.417Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:58:47.904Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "LIS_PL.exe",
    "rozmiar": 13939370,
@@ -19561,12 +19250,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 121,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19575,8 +19259,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lis_bts/",
-   "sprawdzono": "2026-11-30T16:55:58.988Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:02.400Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "LISBTS_PL.7z",
    "rozmiar": 3538800,
@@ -19588,12 +19272,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 7,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19602,8 +19281,8 @@
    "autor": "bax001 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/life-is-strange-true-colors/",
-   "sprawdzono": "2026-11-30T16:56:09.319Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:12.495Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "listc-pl-10-instalator.zip",
    "rozmiar": 8891891,
@@ -19613,12 +19292,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19627,8 +19301,8 @@
    "autor": "karhorus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lifeless-moon/",
-   "sprawdzono": "2026-11-30T16:56:28.304Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:30.887Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "lifeless-moon.zip",
    "rozmiar": 570922,
@@ -19640,12 +19314,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19654,8 +19323,8 @@
    "autor": "karhorus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lifeless-planet/",
-   "sprawdzono": "2026-11-30T16:56:38.614Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:40.897Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "lifeless-planet-premier-edition.zip",
    "rozmiar": 575735,
@@ -19667,22 +19336,17 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:b8ab19ab9932": {
-   "gra": "Little Nemo – The Dream Master [Nintendo NES]",
+   "gra": "Little Nemo – The Dream Master [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/little-nemo-the-dream-master/",
-   "sprawdzono": "2026-11-30T16:56:47.468Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:49.761Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Little Nemo - The Dream Master (E) [!].ips",
    "rozmiar": 6389,
@@ -19692,12 +19356,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19706,8 +19365,8 @@
    "autor": "Si54R i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lobotomy-corporation/",
-   "sprawdzono": "2026-11-30T16:56:54.611Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T02:59:57.090Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "lobcorp-pl.zip",
    "rozmiar": 670368,
@@ -19717,12 +19376,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 188,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19731,8 +19385,8 @@
    "autor": "sparks i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/lord-of-the-rings-fellowship-of-the-ring/",
-   "sprawdzono": "2026-11-30T16:57:05.404Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:00:07.052Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "patch_lotr_v110.zip",
    "rozmiar": 54783,
@@ -19742,12 +19396,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19756,8 +19405,8 @@
    "autor": "L-Voss",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/love-hina-advance/",
-   "sprawdzono": "2026-11-30T16:57:12.907Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:00:14.575Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "0097 - Love Hina Advance - Shukufuku no Kane ha Naru Kana (J).ips",
    "rozmiar": 84535,
@@ -19767,12 +19416,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19781,8 +19425,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/magic-knight-rayearth/",
-   "sprawdzono": "2026-11-30T16:57:20.904Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:00:22.094Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mkrpl121.zip",
    "rozmiar": 87436,
@@ -19792,12 +19436,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19806,8 +19445,8 @@
    "autor": "PLProjekt",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/manhunt/",
-   "sprawdzono": "2026-11-30T16:57:28.456Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:00:29.858Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "manhuntplv10.exe",
    "rozmiar": 5551443,
@@ -19819,12 +19458,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19833,8 +19467,8 @@
    "autor": "TTTr96 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/mass-effect-2-geneza/",
-   "sprawdzono": "2026-11-30T16:57:39.672Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:00:40.945Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "me2_geneza_compatibility_patch_spolszczenie_12.zip",
    "rozmiar": 24128080,
@@ -19847,12 +19481,7 @@
     "opis": [
      "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 2,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -19861,8 +19490,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/mass-effect-2-lair-of-shadow-broker/",
-   "sprawdzono": "2026-11-30T16:58:13.913Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:01:16.480Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Kryjówka Handlarza Cieni PL.zip",
    "rozmiar": 431534,
@@ -19872,12 +19501,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19886,8 +19510,8 @@
    "autor": "TNTalib",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/medal-of-honor-allied-assault-war-chest/",
-   "sprawdzono": "2026-11-30T16:58:22.648Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:01:25.153Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mohaa-war-chest-spolszczenie-v13.zip",
    "rozmiar": 41181174,
@@ -19897,22 +19521,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 6,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:33629c48930b": {
-   "gra": "Megaman II [Nintendo NES]",
+   "gra": "Megaman II [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/megaman-ii/",
-   "sprawdzono": "2026-11-30T16:58:32.930Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:02:35.793Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Megaman II (E) [!].ips",
    "rozmiar": 646,
@@ -19922,22 +19541,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:8008a654e85a": {
-   "gra": "Megaman III [Nintendo NES]",
+   "gra": "Megaman III [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/megaman-iii/",
-   "sprawdzono": "2026-11-30T16:58:40.154Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:02:42.727Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Megaman III (U) [!].ips",
    "rozmiar": 432,
@@ -19947,12 +19561,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19961,8 +19570,8 @@
    "autor": "sparks",
    "wersja": "0.9",
    "url": "https://grajpopolsku.pl/download/miami-vice-the-game/",
-   "sprawdzono": "2026-11-30T16:58:52.817Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:03.265Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Miami Vice The Game [PSP].rar",
    "rozmiar": 336877,
@@ -19972,12 +19581,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 8,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -19986,8 +19590,8 @@
    "autor": "F1xat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/mickeys-speedway-usa/",
-   "sprawdzono": "2026-11-30T16:59:00.699Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:11.123Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mickey_pl.zip",
    "rozmiar": 294916,
@@ -19997,22 +19601,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 20,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:ff11fdc8d22c": {
-   "gra": "Micro Machines [Nintendo NES]",
+   "gra": "Micro Machines [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/micro-machines/",
-   "sprawdzono": "2026-11-30T16:59:09.035Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:19.035Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Micro Machines (Camerica) (Aladdin) [!].ips",
    "rozmiar": 980,
@@ -20022,12 +19621,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20036,8 +19630,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/monkey-island-2/",
-   "sprawdzono": "2026-11-30T16:59:16.059Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:26.026Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mi2_pl.zip",
    "rozmiar": 1135475,
@@ -20047,12 +19641,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20061,8 +19650,8 @@
    "autor": "Alvaro i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/monkey-island-2-special-edition-lechucks-revenge/",
-   "sprawdzono": "2026-11-30T16:59:25.996Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:35.411Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mi2sepl.zip",
    "rozmiar": 7559619,
@@ -20072,22 +19661,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 139,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:1188d897bb3a": {
-   "gra": "Monster In My Pocket [Nintendo NES]",
+   "gra": "Monster In My Pocket [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/monster-in-my-pocket/",
-   "sprawdzono": "2026-11-30T16:59:41.824Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:50.463Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Monster In My Pocket (U) [!].ips",
    "rozmiar": 4230,
@@ -20097,12 +19681,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20111,8 +19690,8 @@
    "autor": "Arkon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/moonlight-walks/",
-   "sprawdzono": "2026-11-30T16:59:48.944Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:03:57.386Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Moonlight Walks PL-win32.zip",
    "rozmiar": 17361322,
@@ -20125,12 +19704,7 @@
     "opis": [
      "rozpakowuje archiwum",
      "zawiera programy .exe/.dll (12) – sprawdza je ClamAV"
-    ],
-    "pliki": 436,
-    "exe": 12,
-    "skrypty": 64,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20139,8 +19713,8 @@
    "autor": "Śledziks i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/mortal-kombat-komplete-edition/",
-   "sprawdzono": "2026-11-30T17:00:37.529Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:04:39.441Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "MortalKombatKompleteEditionPL.exe",
    "rozmiar": 99911134,
@@ -20152,12 +19726,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20166,8 +19735,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/need-for-speed-underground-2/",
-   "sprawdzono": "2026-11-30T17:00:52.026Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:04:52.809Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "NFSU2PL.zip",
    "rozmiar": 63605863,
@@ -20179,22 +19748,17 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:f3607dbde810": {
-   "gra": "Nekketsu Kakutou Densetsu [Nintendo NES]",
+   "gra": "Nekketsu Kakutou Densetsu [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/nekketsu-kakutou-densetsu/",
-   "sprawdzono": "2026-11-30T17:01:03.841Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:04.333Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Nekketsu Kakutou Densetsu (J).ips",
    "rozmiar": 7370,
@@ -20204,22 +19768,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:43d37e598b0d": {
-   "gra": "Nekketsu Kouha – Kunio-kun [Nintendo NES]",
+   "gra": "Nekketsu Kouha – Kunio-kun [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/nekketsu-kouha-kunio-kun/",
-   "sprawdzono": "2026-11-30T17:01:10.896Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:11.411Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Nekketsu Kouha - Kunio-kun (J) [!].ips",
    "rozmiar": 175,
@@ -20229,12 +19788,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20243,8 +19797,8 @@
    "autor": "maximo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/new-super-mario-bros/",
-   "sprawdzono": "2026-11-30T17:01:17.914Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:18.490Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "NEW SUPER MARIO BROS.PL.rar",
    "rozmiar": 13370100,
@@ -20257,12 +19811,7 @@
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20271,8 +19820,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/nnk2/",
-   "sprawdzono": "2026-11-30T17:01:27.737Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:28.440Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "nino-spolszczenie-v2.0.exe",
    "rozmiar": 58225017,
@@ -20284,12 +19833,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20298,8 +19842,8 @@
    "autor": "tomcio",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/nightmare-creatures-2/",
-   "sprawdzono": "2026-11-30T17:01:38.767Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:39.989Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Nightmare Creatures 2 PL BETA.zip",
    "rozmiar": 26469336,
@@ -20309,22 +19853,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 63,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:e35bc77665de": {
-   "gra": "Nintendo World Cup [Nintendo NES]",
+   "gra": "Nintendo World Cup [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/nintendo-world-cup/",
-   "sprawdzono": "2026-11-30T17:01:48.448Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:49.601Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Nintendo World Cup (E) [!].ips",
    "rozmiar": 2738,
@@ -20334,12 +19873,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20348,8 +19882,8 @@
    "autor": "Hikooo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/obscure/",
-   "sprawdzono": "2026-11-30T17:01:55.460Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:05:56.656Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "obscure-nieoficjlane-spolszczenie-1-0-1.zip",
    "rozmiar": 85457516,
@@ -20361,12 +19895,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20375,8 +19904,8 @@
    "autor": "Hikooo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/obscure-gog/",
-   "sprawdzono": "2026-11-30T17:02:08.091Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:06:09.238Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "obscure-nieoficjalne-spolszczenie-gog-1-0-1.zip",
    "rozmiar": 8920869,
@@ -20388,12 +19917,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20402,8 +19926,8 @@
    "autor": "ffgriever i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/okami/",
-   "sprawdzono": "2026-11-30T17:02:26.758Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:06:27.751Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "patchuj_10c.exe",
    "rozmiar": 14854439,
@@ -20415,12 +19939,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20429,8 +19948,8 @@
    "autor": "ffgriever i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/okami-hd/",
-   "sprawdzono": "2026-11-30T17:02:45.723Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:06:45.113Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "okami-hd-pl-v1.0.7z",
    "rozmiar": 285530884,
@@ -20440,12 +19959,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 401,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20454,8 +19968,8 @@
    "autor": "senmou i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/omori/",
-   "sprawdzono": "2026-11-30T17:03:10.264Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:07:08.916Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PLOMORI_1.3.zip",
    "rozmiar": 144182383,
@@ -20465,12 +19979,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 418,
-    "exe": 0,
-    "skrypty": 24,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20479,8 +19988,8 @@
    "autor": "Arkon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/one-afternoon/",
-   "sprawdzono": "2026-11-30T17:03:25.945Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:07:24.888Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "One-Afternoon-PL.zip",
    "rozmiar": 18023982,
@@ -20493,12 +20002,7 @@
     "opis": [
      "rozpakowuje archiwum",
      "zawiera programy .exe/.dll (11) – sprawdza je ClamAV"
-    ],
-    "pliki": 375,
-    "exe": 11,
-    "skrypty": 64,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20507,8 +20011,8 @@
    "autor": "Optimystique",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/osmos/",
-   "sprawdzono": "2026-11-30T17:03:54.555Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:07:53.342Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "osmos_spolszczenie.exe",
    "rozmiar": 376213,
@@ -20520,22 +20024,17 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:eca5446bae98": {
-   "gra": "Pac-Man [Nintendo NES]",
+   "gra": "Pac-Man [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pac-man/",
-   "sprawdzono": "2026-11-30T17:04:03.029Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:01.700Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Pac-Man (U) (Tengen) [!].ips",
    "rozmiar": 552,
@@ -20545,12 +20044,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20559,8 +20053,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pathologic/",
-   "sprawdzono": "2026-11-30T17:04:10.252Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:18.725Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PathologicPL.rar",
    "rozmiar": 1377613,
@@ -20570,12 +20064,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20584,8 +20073,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pes-2009/",
-   "sprawdzono": "2026-11-30T17:04:18.499Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:26.736Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie Pro Evolution Soccer 2009 [Final Version].rar",
    "rozmiar": 64002784,
@@ -20597,12 +20086,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20611,8 +20095,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/phantasy-star-iv-the-end-of-the-millennium/",
-   "sprawdzono": "2026-11-30T17:04:30.093Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:38.077Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ps4pl_v097.zip",
    "rozmiar": 270121,
@@ -20622,12 +20106,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20636,8 +20115,8 @@
    "autor": "Borg",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pharaoh-a-new-era/",
-   "sprawdzono": "2026-11-30T17:04:38.087Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:45.923Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "spolszczenie.zip",
    "rozmiar": 1131414,
@@ -20649,12 +20128,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20663,8 +20137,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/piec-magicznych-amuletow/",
-   "sprawdzono": "2026-11-30T17:04:50.339Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:08:57.977Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "fma_polish.zip",
    "rozmiar": 1415988,
@@ -20674,12 +20148,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20688,8 +20157,8 @@
    "autor": "GramBezMonitora",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/planet-coaster/",
-   "sprawdzono": "2026-11-30T17:05:00.583Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:07.616Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "pl-translation-planetcoaster.zip",
    "rozmiar": 429744,
@@ -20699,12 +20168,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20713,8 +20177,8 @@
    "autor": "Margus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/planetarian-hd/",
-   "sprawdzono": "2026-11-30T17:05:09.038Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:16.041Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "planetarian-hd.rar",
    "rozmiar": 5419754,
@@ -20724,12 +20188,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 89,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20738,8 +20197,8 @@
    "autor": "Tegron",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pocket-mirror-goldenertraum/",
-   "sprawdzono": "2026-11-30T17:05:17.854Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:24.788Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PMGT_Spolszczenie_1.0.8.zip",
    "rozmiar": 157925416,
@@ -20749,12 +20208,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 44,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20763,8 +20217,8 @@
    "autor": "Texel i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-emerald/",
-   "sprawdzono": "2026-11-30T17:05:33.878Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:40.903Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "emerald.zip",
    "rozmiar": 1116604,
@@ -20776,12 +20230,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20790,8 +20239,8 @@
    "autor": "dark_archon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-fire-red/",
-   "sprawdzono": "2026-11-30T17:05:43.632Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:50.585Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "frpl_02.zip",
    "rozmiar": 166427,
@@ -20801,12 +20250,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20815,8 +20259,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-heartgold/",
-   "sprawdzono": "2026-11-30T17:05:51.461Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:09:58.203Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "1441618103wpdm_hgplv1.zip",
    "rozmiar": 11887012,
@@ -20828,12 +20272,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20842,8 +20281,8 @@
    "autor": "Galactic",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-mystery-dungeon-explorers-of-time/",
-   "sprawdzono": "2026-11-30T17:06:11.156Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:10:17.469Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "pmdeot_pl.zip",
    "rozmiar": 2082575,
@@ -20855,12 +20294,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -20869,8 +20303,8 @@
    "autor": "dark_archon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-platinum/",
-   "sprawdzono": "2026-11-30T17:06:21.320Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:10:27.495Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "plat099.rar",
    "rozmiar": 19728133,
@@ -20882,22 +20316,17 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 6,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:deae59d65938": {
    "gra": "Pokémon Red [Game Boy / GBC]",
-   "autor": "Cin25",
+   "autor": "cin25",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-red/",
-   "sprawdzono": "2026-11-30T17:06:31.835Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:10:38.162Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "gb_pokemonred.zip",
    "rozmiar": 58678,
@@ -20907,12 +20336,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20921,8 +20345,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pokemon-soulsilver/",
-   "sprawdzono": "2026-11-30T17:06:39.339Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:10:45.672Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ssplv1.zip",
    "rozmiar": 12165742,
@@ -20934,22 +20358,17 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:4d1aa61b516f": {
-   "gra": "Prince of Persia [Nintendo NES]",
+   "gra": "Prince of Persia [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/prince-of-persia/",
-   "sprawdzono": "2026-11-30T17:06:57.902Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:03.866Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Prince of Persia (U) [!].ips",
    "rozmiar": 1579,
@@ -20959,12 +20378,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -20973,8 +20387,8 @@
    "autor": "Cierpa",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/prince-of-persia-the-forgotten-sands/",
-   "sprawdzono": "2026-11-30T17:07:04.923Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:10.879Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "poptfspl.rar",
    "rozmiar": 190553,
@@ -20986,12 +20400,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21000,8 +20409,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/prison-tycoon-2-maximum-security/",
-   "sprawdzono": "2026-11-30T17:07:12.943Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:18.498Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PrisonTycoon2PLv1.0.exe",
    "rozmiar": 1326605,
@@ -21013,12 +20422,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21027,8 +20431,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/psychonauts/",
-   "sprawdzono": "2026-11-30T17:07:22.826Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:28.279Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Psychonauts PL.exe",
    "rozmiar": 958553,
@@ -21040,12 +20444,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21054,8 +20453,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/psychotoxic/",
-   "sprawdzono": "2026-11-30T17:07:31.488Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:37.011Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PsychotoxicPLv1.0.exe",
    "rozmiar": 1271934,
@@ -21067,12 +20466,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21081,8 +20475,8 @@
    "autor": "Iron Squad",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/pt-boats/",
-   "sprawdzono": "2026-11-30T17:07:40.546Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:46.038Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PTBoats_spolszczenie.exe",
    "rozmiar": 4430335,
@@ -21094,12 +20488,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21108,8 +20497,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/ranma-12-treasure-of-the-red-cat-gang/",
-   "sprawdzono": "2026-11-30T17:07:55.573Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:11:56.220Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ranmapl.zip",
    "rozmiar": 87657,
@@ -21119,12 +20508,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21133,8 +20517,8 @@
    "autor": "Antanta",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/rayman/",
-   "sprawdzono": "2026-11-30T17:08:03.307Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:12:03.883Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "spolszczenierayman.zip",
    "rozmiar": 10540385,
@@ -21144,12 +20528,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21158,8 +20537,8 @@
    "autor": "Frey79",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/real-kanojo/",
-   "sprawdzono": "2026-11-30T17:08:19.920Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:12:20.591Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tlumaczenie-pl-real_kanojo.zip",
    "rozmiar": 2691201,
@@ -21171,12 +20550,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21185,8 +20559,8 @@
    "autor": "SneakiestDuke68 i inni",
    "wersja": "1.7",
    "url": "https://grajpopolsku.pl/download/realrtcw/",
-   "sprawdzono": "2026-11-30T17:08:31.739Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:12:32.307Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "realrtcw-plzip.7z",
    "rozmiar": 41669836,
@@ -21196,22 +20570,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:9ef2a1c95b01": {
    "gra": "Resident Evil 0 HD Remaster [PC]",
-   "autor": "Hiko i inni",
+   "autor": "Hikooo i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-0-hd-remaster/",
-   "sprawdzono": "2026-11-30T17:08:42.014Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:12:42.715Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "re0hd-nieoficjalne-spolszczenie-wer-133.zip",
    "rozmiar": 253667507,
@@ -21221,12 +20590,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 25,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21235,8 +20599,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-code-veronica-ps2/",
-   "sprawdzono": "2026-11-30T17:09:03.198Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:13:04.418Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Resident_Evil_Code_Veronica_Polska_Wersja_PS2.rar",
    "rozmiar": 405914228,
@@ -21246,12 +20610,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21260,8 +20619,8 @@
    "autor": "goliat i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-hd-remaster/",
-   "sprawdzono": "2026-11-30T17:09:32.416Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:13:51.842Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Resident_Evil_HD_Remaster_PL.rar",
    "rozmiar": 293805362,
@@ -21271,12 +20630,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1289,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21285,8 +20639,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-mercenaries-3d-3ds/",
-   "sprawdzono": "2026-11-30T17:09:54.998Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:14:15.258Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "resident-evil-mercenaries-3d-3ds-polska-wersja.rar",
    "rozmiar": 14467793,
@@ -21296,12 +20650,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21310,8 +20659,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-outbreak-file-2-ps2/",
-   "sprawdzono": "2026-11-30T17:10:06.248Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:14:25.075Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "resident-evil-outbreak-files-2-ps2-polska-wersja.rar",
    "rozmiar": 7366695,
@@ -21321,12 +20670,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 8,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21335,8 +20679,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-survivor-2-code-veronica-ps2/",
-   "sprawdzono": "2026-11-30T17:10:15.153Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:14:34.486Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "resident-evil-survivor-2-code-veronica-ps2-polska-wersja.rar",
    "rozmiar": 4051173,
@@ -21346,12 +20690,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21360,8 +20699,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/resident-evil-survivor-psx/",
-   "sprawdzono": "2026-11-30T17:10:23.755Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:14:43.334Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "resident-evil-survivor-ps1-polska-wersja.rar",
    "rozmiar": 90219875,
@@ -21371,12 +20710,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21385,8 +20719,8 @@
    "autor": "tirey93 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/return-to-monkey-island/",
-   "sprawdzono": "2026-11-30T17:10:36.388Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:14:58.684Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "returntomonkeyisland.zip",
    "rozmiar": 3884317,
@@ -21396,12 +20730,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21410,8 +20739,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/revelations-the-demon-slayer/",
-   "sprawdzono": "2026-11-30T17:10:47.650Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:10.065Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "revelations_gbc_1.0pl.zip",
    "rozmiar": 22563,
@@ -21421,22 +20750,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:daa57121a946": {
-   "gra": "Road Fighter [Nintendo NES]",
+   "gra": "Road Fighter [NES / Famicom]",
    "autor": "sparks",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/road-fighter/",
-   "sprawdzono": "2026-11-30T17:10:55.056Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:17.742Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "roadfighter.rar",
    "rozmiar": 2679,
@@ -21446,22 +20770,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:7854142c160f": {
-   "gra": "Rockin' Kats [Nintendo NES]",
+   "gra": "Rockin' Kats [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/rockin-kats/",
-   "sprawdzono": "2026-11-30T17:11:02.102Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:24.776Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "rockin_kats_u_.zip",
    "rozmiar": 2703,
@@ -21471,12 +20790,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21485,8 +20799,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/rox-psx/",
-   "sprawdzono": "2026-11-30T17:11:09.159Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:31.794Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "rox-ps1-polska-wersja.rar",
    "rozmiar": 366659,
@@ -21496,12 +20810,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21510,8 +20819,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/rune/",
-   "sprawdzono": "2026-11-30T17:11:17.022Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:39.651Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "rune_pl.rar",
    "rozmiar": 11671,
@@ -21521,12 +20830,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 5,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21535,8 +20839,8 @@
    "autor": "goliat i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/ryse-son-of-rome/",
-   "sprawdzono": "2026-11-30T17:11:24.014Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:46.620Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "instalator-ryse-son-of-rome-polska-lokalizacja-v101.exe",
    "rozmiar": 3515571,
@@ -21548,12 +20852,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21562,8 +20861,8 @@
    "autor": "twig",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/safecracker/",
-   "sprawdzono": "2026-11-30T17:11:34.513Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:15:57.268Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Safecracker_PL(1.0).7z",
    "rozmiar": 341012,
@@ -21575,12 +20874,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21589,8 +20883,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sailor-moon-dating-sim/",
-   "sprawdzono": "2026-11-30T17:11:42.475Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:16:05.139Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tlumaczenie-pl-sailor_moon_dating_sim.zip",
    "rozmiar": 181968,
@@ -21600,12 +20894,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 14,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21614,8 +20903,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sailor-moon-dating-simulator-sailor-saturn/",
-   "sprawdzono": "2026-11-30T17:11:50.619Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:16:13.147Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "smds-ss11-pl.zip",
    "rozmiar": 7656958,
@@ -21627,12 +20916,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 106,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21641,8 +20925,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sailor-moon-another-story/",
-   "sprawdzono": "2026-11-30T17:12:08.602Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:16:32.002Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "smaspl_0996.zip",
    "rozmiar": 267568,
@@ -21652,12 +20936,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21666,8 +20945,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sailor-venus-dating-sim/",
-   "sprawdzono": "2026-11-30T17:12:16.582Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:16:40.137Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tlumaczenie-pl-sailor_venus_dating_sim.zip",
    "rozmiar": 3313980,
@@ -21679,12 +20958,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 36,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21693,8 +20967,8 @@
    "autor": "Zagadka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sam-max-201-ice-station-santa/",
-   "sprawdzono": "2026-11-30T17:12:31.249Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:16:55.609Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SamMax201_PL.exe",
    "rozmiar": 4882205,
@@ -21706,12 +20980,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
-    ],
-    "pliki": 192,
-    "exe": 4,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21720,8 +20989,8 @@
    "autor": "Zagadka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sam-max-202/",
-   "sprawdzono": "2026-11-30T17:12:46.503Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:17:11.473Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SamMax202_PL.exe",
    "rozmiar": 2427777,
@@ -21733,12 +21002,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
-    ],
-    "pliki": 165,
-    "exe": 4,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21747,8 +21011,8 @@
    "autor": "Zagadka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sam-max-203/",
-   "sprawdzono": "2026-11-30T17:12:58.137Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:17:23.551Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SamMax203_PL.exe",
    "rozmiar": 2502759,
@@ -21760,12 +21024,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
-    ],
-    "pliki": 159,
-    "exe": 4,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21774,8 +21033,8 @@
    "autor": "Zagadka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sam-max-204/",
-   "sprawdzono": "2026-11-30T17:13:15.051Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:17:35.795Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SamMax204_PL.exe",
    "rozmiar": 2841134,
@@ -21787,12 +21046,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
-    ],
-    "pliki": 210,
-    "exe": 4,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21801,8 +21055,8 @@
    "autor": "Zagadka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sam-max-season-2-whats-new-beelzebub/",
-   "sprawdzono": "2026-11-30T17:13:27.909Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:17:48.169Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "sm205pl.rar",
    "rozmiar": 333914,
@@ -21812,12 +21066,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 9,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21826,8 +21075,8 @@
    "autor": "Manuel Czaszka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sanitarium/",
-   "sprawdzono": "2026-11-30T17:13:35.733Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:17:56.065Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "sanipl.rar",
    "rozmiar": 492653,
@@ -21839,12 +21088,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 17,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21853,8 +21097,8 @@
    "autor": "Rotanimret i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/serious-sam-2/",
-   "sprawdzono": "2026-11-30T17:13:43.717Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:03.994Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "spolszczenie-do-serious-sam-2-v102.zip",
    "rozmiar": 1586543,
@@ -21864,12 +21108,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21878,8 +21117,8 @@
    "autor": "goliat i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/shadow-of-comet/",
-   "sprawdzono": "2026-11-30T17:13:55.746Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:15.586Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "spolszczenie-shadow-of-comet.rar",
    "rozmiar": 145338,
@@ -21891,12 +21130,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21905,8 +21139,8 @@
    "autor": "Abaddon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill/",
-   "sprawdzono": "2026-11-30T17:14:03.851Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:23.348Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "silent_hill_pl_1.1.rar",
    "rozmiar": 2495097,
@@ -21916,12 +21150,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -21930,8 +21159,8 @@
    "autor": "belek666 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill-2-wr/",
-   "sprawdzono": "2026-11-30T17:14:12.266Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:31.872Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SH2WR.rar",
    "rozmiar": 29205895,
@@ -21943,12 +21172,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -21957,8 +21181,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill-2-ee/",
-   "sprawdzono": "2026-11-30T17:14:22.053Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:41.619Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "sh2ee_pl.zip",
    "rozmiar": 185183576,
@@ -21968,12 +21192,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 117,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22008,8 +21227,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill-3/",
-   "sprawdzono": "2026-11-30T17:14:48.434Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:18:59.345Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Silent Hill 3 PL.rar",
    "rozmiar": 5437308,
@@ -22019,12 +21238,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22033,8 +21247,8 @@
    "autor": "Nergal i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill-4-the-room/",
-   "sprawdzono": "2026-11-30T17:14:57.372Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:19:08.080Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Silent Hill 4 PL v1.5.zip",
    "rozmiar": 9800540,
@@ -22047,12 +21261,7 @@
     "opis": [
      "w środku są kolejne archiwa (2) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 2,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22061,8 +21270,8 @@
    "autor": "SneakiestDuke68 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/soldier-of-fortune/",
-   "sprawdzono": "2026-11-30T17:15:17.340Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:19:48.074Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "sof-pl.7z",
    "rozmiar": 189552,
@@ -22072,12 +21281,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 3,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22086,8 +21290,8 @@
    "autor": "Izzie i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/soma/",
-   "sprawdzono": "2026-11-30T17:15:25.280Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:19:55.974Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SOMA_PL.exe",
    "rozmiar": 665486,
@@ -22099,22 +21303,17 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (4) – sprawdza je ClamAV"
-    ],
-    "pliki": 37,
-    "exe": 4,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:a6f38dddfaa6": {
-   "gra": "Spider-Man – Return of the Sinister Six [Nintendo NES]",
+   "gra": "Spider-Man – Return of the Sinister Six [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/spider-man-return-of-the-sinister-six/",
-   "sprawdzono": "2026-11-30T17:15:35.569Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:05.871Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spider-Man - Return of the Sinister Six (U) [!].ips",
    "rozmiar": 383,
@@ -22124,12 +21323,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22138,8 +21332,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-ii-jedi-outcast/",
-   "sprawdzono": "2026-11-30T17:15:42.623Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:12.745Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "JOPLnapisy.rar",
    "rozmiar": 2755597,
@@ -22149,12 +21343,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22163,8 +21352,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-ii-jedi-outcast-z-dubbingiem/",
-   "sprawdzono": "2026-11-30T17:15:51.285Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:21.118Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "JOPL.rar",
    "rozmiar": 115754708,
@@ -22176,12 +21365,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22190,8 +21374,8 @@
    "autor": "Colek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-dark-forces-2/",
-   "sprawdzono": "2026-11-30T17:16:05.341Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:38.489Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "dark_forces_2.rar",
    "rozmiar": 256210,
@@ -22201,12 +21385,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22215,8 +21394,8 @@
    "autor": "SneakiestDuke68",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/star-wars-jedi-knight-mysteries-of-the-sith/",
-   "sprawdzono": "2026-11-30T17:16:13.287Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:46.057Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mysteries-of-the-sith-pl.7z",
    "rozmiar": 105857,
@@ -22226,22 +21405,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 23,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:3ca682748858": {
    "gra": "Stories Untold [PC]",
-   "autor": "ValthemarPL",
+   "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/stories-untold/",
-   "sprawdzono": "2026-11-30T17:16:21.048Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:20:53.562Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "stories-untold-pl-v20.exe",
    "rozmiar": 32193251,
@@ -22253,12 +21427,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 20,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22267,8 +21436,8 @@
    "autor": "Hikooo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/stubbs-the-zombie-rebel-without-a-pulse/",
-   "sprawdzono": "2026-11-30T17:16:31.088Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:03.244Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "stubbs-the-zombie-nieoficjalne-spolszczenie-102.zip",
    "rozmiar": 5302009,
@@ -22280,12 +21449,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22294,8 +21458,8 @@
    "autor": "Kochatak Group",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/suikoden/",
-   "sprawdzono": "2026-11-30T17:16:45.417Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:17.727Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SuikodenPL 1.00.PPF",
    "rozmiar": 2251902,
@@ -22305,12 +21469,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22319,8 +21478,8 @@
    "autor": "Valthemar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sunblaze/",
-   "sprawdzono": "2026-11-30T17:16:53.897Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:26.005Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "sunblaze-pl-v10.exe",
    "rozmiar": 2189069,
@@ -22332,12 +21491,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22346,8 +21500,8 @@
    "autor": "mziab i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/super-back-to-the-future-part-2/",
-   "sprawdzono": "2026-11-30T17:17:04.363Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:36.932Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "bttf2_v096_1.zip",
    "rozmiar": 8687,
@@ -22357,22 +21511,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:085c12260397": {
-   "gra": "Super Contra [Nintendo NES]",
+   "gra": "Super Contra [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/super-contra/",
-   "sprawdzono": "2026-11-30T17:17:11.928Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:43.928Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Super Contra (J).ips",
    "rozmiar": 45614,
@@ -22382,22 +21531,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:d4aa3e73f82f": {
-   "gra": "Super Mario Bros. [Nintendo NES]",
+   "gra": "Super Mario Bros. [NES / Famicom]",
    "autor": "bemberg i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/super-mario-bros/",
-   "sprawdzono": "2026-11-30T17:17:19.273Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:51.301Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "super_mario_bros_pl (1).rar",
    "rozmiar": 19565,
@@ -22407,22 +21551,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:b1e16a48868c": {
-   "gra": "Super Mario Bros. 2 [Nintendo NES]",
+   "gra": "Super Mario Bros. 2 [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/super-mario-bros-2/",
-   "sprawdzono": "2026-11-30T17:17:26.484Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:21:58.317Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Super Mario Bros. 2 (U) (PRG0) [!].ips",
    "rozmiar": 810,
@@ -22432,22 +21571,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:a538c46c8ba3": {
-   "gra": "Super Mario Bros. 3 [Nintendo NES]",
+   "gra": "Super Mario Bros. 3 [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/super-mario-bros-3/",
-   "sprawdzono": "2026-11-30T17:17:33.529Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:22:05.293Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Super Mario Bros. 3 (U) (PRG0) [!].ips",
    "rozmiar": 3321,
@@ -22457,12 +21591,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22471,8 +21600,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/superbike-racing/",
-   "sprawdzono": "2026-11-30T17:17:40.592Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:22:25.318Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "PL_Superbike_Racing.exe",
    "rozmiar": 89088,
@@ -22482,12 +21611,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 13,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22496,8 +21620,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/sword-of-mana/",
-   "sprawdzono": "2026-11-30T17:17:48.448Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:22:33.285Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "som_gba_1.1pl.zip",
    "rozmiar": 195384,
@@ -22507,12 +21631,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22521,8 +21640,8 @@
    "autor": "Czarnobrody i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/swordsoldiers/",
-   "sprawdzono": "2026-11-30T17:17:56.319Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:22:41.016Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "swordsoldiers_10.zip",
    "rozmiar": 2465659,
@@ -22532,12 +21651,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 11,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22546,8 +21660,8 @@
    "autor": "Vader i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/syberia/",
-   "sprawdzono": "2026-11-30T17:18:07.761Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:22:52.258Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "SyberiaPLv1.00.rar",
    "rozmiar": 25495581,
@@ -22559,12 +21673,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (2) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 2,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22573,8 +21682,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tactics-ogre-the-knight-of-lodis/",
-   "sprawdzono": "2026-11-30T17:18:19.098Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:23:03.601Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "0432 - Tactics Ogre - The Knight Of Lodis (U).ips",
    "rozmiar": 251145,
@@ -22584,12 +21693,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22598,8 +21702,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tales-from-the-borderlands/",
-   "sprawdzono": "2026-11-30T17:18:26.921Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:23:11.746Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TFTB_PL.exe",
    "rozmiar": 17626273,
@@ -22611,12 +21715,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 242,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22625,33 +21724,28 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tales-of-destiny/",
-   "sprawdzono": "2026-11-30T17:18:42.641Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:23:27.800Z",
+   "skaner": 18,
    "zrodlo": "strona",
-   "plik": "tod-pl-v106.7z",
-   "rozmiar": 7737846,
-   "sha256": "ea31eede0ae2b96c610651f9be68e14666dc8f731b87369b8e13cdde4bb9af1b",
+   "plik": "tod-pl-v107.7z",
+   "rozmiar": 7212091,
+   "sha256": "facaa433e0e2c02ae5f44c484761f7992227769b4d57c5ab95023600ef304fd7",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:2f2a4e67e74b": {
    "gra": "Tales of Monkey Island [PC]",
-   "autor": "Pawcio i inni",
+   "autor": "Pawcio5021 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tales-of-monkey-island-rise-of-the-pirate-god/",
-   "sprawdzono": "2026-11-30T17:18:52.773Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:23:37.838Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tales_of_Monkey_Island.zip",
    "rozmiar": 15459718,
@@ -22663,12 +21757,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (4) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 4,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22677,8 +21766,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tales-of-phantasia/",
-   "sprawdzono": "2026-11-30T17:19:22.716Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:24:07.188Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "toppl100.zip",
    "rozmiar": 341142,
@@ -22688,22 +21777,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:979e341a9af0": {
-   "gra": "Tank 1990 [Nintendo NES]",
+   "gra": "Tank 1990 [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tank-1990/",
-   "sprawdzono": "2026-11-30T17:19:31.106Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:24:15.140Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tank 1990 (Ch).ips",
    "rozmiar": 264,
@@ -22713,12 +21797,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22727,8 +21806,8 @@
    "autor": "cin25",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tenchi-muyo-rpg/",
-   "sprawdzono": "2026-11-30T17:19:38.162Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:24:30.811Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tenchi_muyo_pl.rar",
    "rozmiar": 28085,
@@ -22738,12 +21817,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22752,8 +21826,8 @@
    "autor": "Berion i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tenchu-stealth-assassins/",
-   "sprawdzono": "2026-11-30T17:19:45.436Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:24:38.040Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tenchu-sa_pl_btep-ffg_v1.0-rls.rar",
    "rozmiar": 131466877,
@@ -22763,22 +21837,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 7,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:a2e8a372d1f9": {
-   "gra": "Tennis [Nintendo NES]",
+   "gra": "Tennis [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tennis/",
-   "sprawdzono": "2026-11-30T17:20:00.459Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:24:53.131Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tennis (E) [!].ips",
    "rozmiar": 1119,
@@ -22788,22 +21857,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:dcbc3d09bd1c": {
-   "gra": "Terminator 2 – Judgment Day [Nintendo NES]",
+   "gra": "Terminator 2 – Judgment Day [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/terminator-2-judgment-day/",
-   "sprawdzono": "2026-11-30T17:20:07.866Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:25:00.135Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Terminator 2 - Judgment Day (U) [!].ips",
    "rozmiar": 3936,
@@ -22813,12 +21877,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22843,12 +21902,12 @@
    "werdykt": "🟢"
   },
   "u:abfae5d0a4f1": {
-   "gra": "Tetris [Nintendo NES]",
+   "gra": "Tetris [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tetris/",
-   "sprawdzono": "2026-11-30T17:20:22.598Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:25:07.301Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tetris (U) [!].ips",
    "rozmiar": 348,
@@ -22858,22 +21917,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:3ce736287577": {
-   "gra": "The Addams Family [Nintendo NES]",
+   "gra": "The Addams Family [NES / Famicom]",
    "autor": "Markiz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-addams-family/",
-   "sprawdzono": "2026-11-30T17:20:29.709Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:25:14.391Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Addams_Family_The_(U)pl1.1.zip",
    "rozmiar": 2179,
@@ -22883,22 +21937,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:d1ab0d456d74": {
-   "gra": "The Adventures of Rad Gravity [Nintendo NES]",
+   "gra": "The Adventures of Rad Gravity [NES / Famicom]",
    "autor": "Markiz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-adventures-of-rad-gravity/",
-   "sprawdzono": "2026-11-30T17:20:36.748Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:25:21.422Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Adventures_of_Rad_Gravity_The_(U)PL.zip",
    "rozmiar": 2749,
@@ -22908,12 +21957,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22922,8 +21966,8 @@
    "autor": "bax001 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-awesome-adventures-of-captain-spirit/",
-   "sprawdzono": "2026-11-30T17:20:43.848Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:25:28.484Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "captainspirit-spolszczenie-12.zip",
    "rozmiar": 334578,
@@ -22933,12 +21977,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -22947,8 +21986,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-beast-within-a-gabriel-knight-mystery/",
-   "sprawdzono": "2026-12-01T11:48:21.828Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-01T03:25:36.521Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "gk2pl.zip",
    "rozmiar": 11756459,
@@ -22960,12 +21999,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (551) – sprawdza je ClamAV"
-    ],
-    "pliki": 1831,
-    "exe": 551,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -22974,8 +22008,8 @@
    "autor": "senmou i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-count-lucanor/",
-   "sprawdzono": "2026-11-30T17:21:20.976Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:06.756Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "the-count-lucanor-pl-16.zip",
    "rozmiar": 33945012,
@@ -22985,22 +22019,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 10,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:6eeac84df195": {
    "gra": "The Dark Eye: Demonicon [PC]",
-   "autor": "Mateu990",
+   "autor": "mateu990",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-dark-eye-demonicon/",
-   "sprawdzono": "2026-11-30T17:21:31.151Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:16.678Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "demonicon-spolszczenie-10.zip",
    "rozmiar": 725984,
@@ -23010,12 +22039,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 35,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23024,8 +22048,8 @@
    "autor": "bemberg i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-dig/",
-   "sprawdzono": "2026-11-30T17:22:01.814Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:25.589Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "the_dig_spolszczenie.rar",
    "rozmiar": 42907804,
@@ -23035,22 +22059,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:53e24dbc1b7c": {
-   "gra": "The Legend of Zelda [Nintendo NES]",
+   "gra": "The Legend of Zelda [NES / Famicom]",
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/948/",
-   "sprawdzono": "2026-11-30T17:22:12.155Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:35.996Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "zelda_nes_1.0pl.zip",
    "rozmiar": 2257,
@@ -23060,12 +22079,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23074,8 +22088,8 @@
    "autor": "RPG i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/616/",
-   "sprawdzono": "2026-11-30T17:22:19.095Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:43.301Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ZeldaMM64_PL.zip",
    "rozmiar": 1835560,
@@ -23087,12 +22101,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23101,8 +22110,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-ocarina-of-time/",
-   "sprawdzono": "2026-11-30T17:22:30.109Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:26:54.390Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ZeldaOOT_64.zip",
    "rozmiar": 2092941,
@@ -23114,12 +22123,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23128,8 +22132,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-links-awakening-dx/",
-   "sprawdzono": "2026-11-30T17:22:41.771Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:27:05.920Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "zeldadx_gbc_1.0pl.zip",
    "rozmiar": 28045,
@@ -23139,12 +22143,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23153,8 +22152,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-legend-of-zelda-the-minish-cap/",
-   "sprawdzono": "2026-11-30T17:22:49.050Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:27:13.151Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "zelda_minish_cap (1).zip",
    "rozmiar": 113675,
@@ -23164,22 +22163,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:1fd0e46ec987": {
-   "gra": "The Little Mermaid [Nintendo NES]",
+   "gra": "The Little Mermaid [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-little-mermaid/",
-   "sprawdzono": "2026-11-30T17:22:56.608Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:27:20.976Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Little Mermaid, The (U) [!].ips",
    "rozmiar": 2134,
@@ -23189,12 +22183,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23203,8 +22192,8 @@
    "autor": "DonVip",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-room/",
-   "sprawdzono": "2026-11-30T17:23:03.781Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:27:28.485Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "The_Room_Spolszczenie_v0.95.rar",
    "rozmiar": 406620960,
@@ -23214,12 +22203,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 8,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23228,8 +22212,8 @@
    "autor": "DonVip",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-room-2/",
-   "sprawdzono": "2026-11-30T17:23:32.756Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:27:57.991Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "the-room-2-spolszczenie-v091.rar",
    "rozmiar": 98307409,
@@ -23239,12 +22223,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 9,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23253,8 +22232,8 @@
    "autor": "SCUMMPL",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-secret-of-monkey-island/",
-   "sprawdzono": "2026-11-30T17:23:45.765Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:28:11.915Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TSoMI_PL.exe",
    "rozmiar": 692916,
@@ -23266,12 +22245,7 @@
     "znalezione": [],
     "opis": [
      "to instalator .exe – sprawdza go tylko ClamAV"
-    ],
-    "pliki": 0,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23280,8 +22254,8 @@
    "autor": "damiannos i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-secret-of-monkey-island-special-edition/",
-   "sprawdzono": "2026-11-30T17:23:54.269Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:28:20.579Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "mi1sepla.zip",
    "rozmiar": 11805900,
@@ -23291,12 +22265,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 87,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23305,8 +22274,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-walking-dead-season-1/",
-   "sprawdzono": "2026-11-30T17:25:02.733Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:29:28.647Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TWDS1_400.zip",
    "rozmiar": 25672401,
@@ -23318,12 +22287,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23332,8 +22296,8 @@
    "autor": "GimmyBreaker i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-walking-dead-season-2/",
-   "sprawdzono": "2026-11-30T17:25:46.425Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:30:13.061Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "ZT_S2_PL.exe",
    "rozmiar": 5149189,
@@ -23345,12 +22309,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 31,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23359,8 +22318,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-walking-dead-a-new-frontier/",
-   "sprawdzono": "2026-11-30T17:26:02.198Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:30:28.489Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TWDANF_PL.exe",
    "rozmiar": 2113725,
@@ -23372,12 +22331,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 85,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23386,8 +22340,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-walking-dead-michonne/",
-   "sprawdzono": "2026-11-30T17:26:14.209Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:30:40.368Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TWDM_PL.exe",
    "rozmiar": 5737708,
@@ -23399,22 +22353,17 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 82,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
   "u:969fc731564f": {
    "gra": "The Walking Dead: Survival Instinct [PC]",
-   "autor": "Winegar i inni",
+   "autor": "WinegaR i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-walking-dead-survival-instinct/",
-   "sprawdzono": "2026-11-30T17:26:32.282Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:30:58.455Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "polonizacja_the_walking_dead_survival_instinct_10.rar",
    "rozmiar": 702429,
@@ -23424,12 +22373,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23438,8 +22382,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/twdtfs/",
-   "sprawdzono": "2026-11-30T17:26:40.341Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:07.028Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TWDTFS_PL.exe",
    "rozmiar": 982690,
@@ -23451,12 +22395,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (3) – sprawdza je ClamAV"
-    ],
-    "pliki": 21,
-    "exe": 3,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23465,8 +22404,8 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/the-yakyuuken-special-psx/",
-   "sprawdzono": "2026-11-30T17:26:50.373Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:17.172Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "the-yakyuuken-special-ps1-polska-wersja.rar",
    "rozmiar": 212374,
@@ -23476,12 +22415,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 3,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23490,8 +22424,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/theme-hospital/",
-   "sprawdzono": "2026-11-30T17:26:58.541Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:24.820Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "theme_hospital_spolszczenie.zip",
    "rozmiar": 2955457,
@@ -23503,12 +22437,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23517,8 +22446,8 @@
    "autor": "Arkon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/thief-sword-another-stories-przygody-raiki/",
-   "sprawdzono": "2026-11-30T17:27:10.467Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:36.332Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Przygody_Raiki_1_2.zip",
    "rozmiar": 36284806,
@@ -23530,12 +22459,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23544,8 +22468,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/titp_gog/",
-   "sprawdzono": "2026-11-30T17:27:20.710Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:46.466Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TITP_GOG.zip",
    "rozmiar": 3997930,
@@ -23557,12 +22481,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23571,8 +22490,8 @@
    "autor": "Norek i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/titp_steam/",
-   "sprawdzono": "2026-11-30T17:27:34.392Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:31:59.718Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "TITP_Steam.zip",
    "rozmiar": 3998558,
@@ -23584,12 +22503,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23598,8 +22512,8 @@
    "autor": "mziab i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/time-hollow/",
-   "sprawdzono": "2026-11-30T17:27:48.099Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:32:13.558Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "timehollow_pl_v100.7z",
    "rozmiar": 966320,
@@ -23609,22 +22523,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:ec6fc2a7d2e8": {
-   "gra": "Tiny Toon Adventures [Nintendo NES]",
+   "gra": "Tiny Toon Adventures [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tiny-toon-adventures/",
-   "sprawdzono": "2026-11-30T17:27:56.440Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:32:22.492Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tiny Toon Adventures (U) [!].ips",
    "rozmiar": 1736,
@@ -23634,22 +22543,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:fd20ddb734f9": {
-   "gra": "Tom & Jerry [Nintendo NES]",
+   "gra": "Tom & Jerry [NES / Famicom]",
    "autor": "Markiz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/tom-jerry-and-tuffy/",
-   "sprawdzono": "2026-11-30T17:28:03.501Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:32:29.667Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Tom_&_Jerry_(and_Tuffy)_(U)_[!]_PL.zip",
    "rozmiar": 1097,
@@ -23659,22 +22563,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:7b725ea34f2f": {
-   "gra": "Top Gun [Nintendo NES]",
+   "gra": "Top Gun [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/top-gun/",
-   "sprawdzono": "2026-11-30T17:28:25.808Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:32:52.913Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Top Gun (U) (PRG0) [!].ips",
    "rozmiar": 503,
@@ -23684,22 +22583,17 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
   "u:135229d44143": {
-   "gra": "Ultimate Basketball [Nintendo NES]",
+   "gra": "Ultimate Basketball [NES / Famicom]",
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/ultimate-basketball/",
-   "sprawdzono": "2026-11-30T17:28:32.781Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:33:04.565Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Ultimate Basketball (U) [!].ips",
    "rozmiar": 652,
@@ -23709,12 +22603,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 0,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23723,8 +22612,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/unreal/",
-   "sprawdzono": "2026-11-30T17:28:39.778Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:33:11.582Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Unreal_Spolszczenie.zip",
    "rozmiar": 7960190,
@@ -23736,12 +22625,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23761,8 +22645,8 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/unreal-return-to-napali/",
-   "sprawdzono": "2026-11-30T17:29:23.939Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:33:49.389Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "RtNPPatch226b_PL-Beta.exe",
    "rozmiar": 9693391,
@@ -23774,12 +22658,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (21) – sprawdza je ClamAV"
-    ],
-    "pliki": 223,
-    "exe": 21,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23788,8 +22667,8 @@
    "autor": "Manuel Czaszka i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/velvet-assassin/",
-   "sprawdzono": "2026-11-30T17:29:49.592Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:15.212Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "atlasowy_zabojca.zip",
    "rozmiar": 408413,
@@ -23799,12 +22678,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23813,8 +22687,8 @@
    "autor": "SneakiestDuke68 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/vietcong-fist-alpha-red-dawn/",
-   "sprawdzono": "2026-11-30T17:29:57.739Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:23.478Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "vietcong-fist-alpha-pl7z.zip",
    "rozmiar": 2084779,
@@ -23826,12 +22700,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
-    ],
-    "pliki": 8,
-    "exe": 5,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23840,8 +22709,8 @@
    "autor": "SneakiestDuke68 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/vietcong-2/",
-   "sprawdzono": "2026-11-30T17:30:09.733Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:35.517Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "vietcong-2-pl.7z",
    "rozmiar": 1135263,
@@ -23851,12 +22720,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23865,8 +22729,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/villgust/",
-   "sprawdzono": "2026-11-30T17:30:18.101Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:34:43.804Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "villgust_snes_1.0pl.zip",
    "rozmiar": 18613,
@@ -23876,12 +22740,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23890,8 +22749,8 @@
    "autor": "P.G i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/wallace-gromits-grand-adventures/",
-   "sprawdzono": "2026-11-30T17:30:35.880Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:35:01.030Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "wallace-gromits-grand-adventures-spolszczenie.rar",
    "rozmiar": 33955333,
@@ -23903,12 +22762,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (7) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 7,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 7,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23917,8 +22771,8 @@
    "autor": "Noktis",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/warcraft-ii-battle-net-edition/",
-   "sprawdzono": "2026-11-30T17:30:45.611Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:35:10.962Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "warcraft2pl.zip",
    "rozmiar": 148364459,
@@ -23930,12 +22784,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23944,8 +22793,8 @@
    "autor": "Noktis",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/warcraft/",
-   "sprawdzono": "2026-11-30T17:31:00.958Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:35:26.574Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "warcraft-pl.zip",
    "rozmiar": 16736514,
@@ -23957,12 +22806,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 2,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -23971,8 +22815,8 @@
    "autor": "aRPI",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/wings-of-fury/",
-   "sprawdzono": "2026-11-30T17:31:27.198Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:35:52.042Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "gbc_wings_of_fury.zip",
    "rozmiar": 15529,
@@ -23982,12 +22826,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 2,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -23996,8 +22835,8 @@
    "autor": "mziab",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/wonder-project-j/",
-   "sprawdzono": "2026-11-30T17:31:34.512Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:35:59.603Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "wpjpl_v10.zip",
    "rozmiar": 941242,
@@ -24007,12 +22846,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -24021,8 +22855,8 @@
    "autor": "RPG",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/worms-armageddon/",
-   "sprawdzono": "2026-11-30T17:31:43.350Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:36:08.352Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "worms_gbc_1.0pl.zip",
    "rozmiar": 3795,
@@ -24032,12 +22866,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -24046,8 +22875,8 @@
    "autor": "PaCo666-PC",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/wrath-aeon-of-ruin/",
-   "sprawdzono": "2026-11-30T17:31:50.417Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:36:15.427Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "wrath-pl-subtitles.7z",
    "rozmiar": 5829004,
@@ -24057,12 +22886,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 386,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -24097,8 +22921,8 @@
    "autor": "karhorus",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/xenonauts/",
-   "sprawdzono": "2026-11-30T17:32:11.515Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:36:27.211Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "xenonauts.zip",
    "rozmiar": 6059039,
@@ -24110,12 +22934,7 @@
     "znalezione": [],
     "opis": [
      "w środku są kolejne archiwa (3) – ich zawartość sprawdza tylko ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 3,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -24124,8 +22943,8 @@
    "autor": "goliat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/yooka-laylee/",
-   "sprawdzono": "2026-11-30T17:32:28.962Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:36:44.683Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "instalator-spolszczenia-yooka-laylee.zip",
    "rozmiar": 308232,
@@ -24137,12 +22956,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 4,
-    "exe": 1,
-    "skrypty": 2,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -24151,8 +22965,8 @@
    "autor": "senmou i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/yume-nikki/",
-   "sprawdzono": "2026-11-30T17:32:37.104Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:36:52.650Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "yn-pl-10.zip",
    "rozmiar": 258106,
@@ -24164,12 +22978,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 86,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -24178,8 +22987,8 @@
    "autor": "Frey79",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/yuusha-kara-wa-nigerarenai/",
-   "sprawdzono": "2026-11-30T17:32:46.071Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:37:01.700Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "tlumaczenie-pl-yuusha_kara_wa_nigerarenai (1).zip",
    "rozmiar": 5628002,
@@ -24192,12 +23001,7 @@
     "opis": [
      "w środku są kolejne archiwa (1) – ich zawartość sprawdza tylko ClamAV",
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 5,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 1,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -24206,8 +23010,8 @@
    "autor": "Johnny i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/zak-mckracken-and-the-alien-mindbenders/",
-   "sprawdzono": "2026-11-30T17:33:02.698Z",
-   "skaner": 13,
+   "sprawdzono": "2027-01-01T03:37:18.381Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "McKracken_FM-TOWNS_PL_v0.99.zip",
    "rozmiar": 188362,
@@ -24219,12 +23023,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 1,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -30345,8 +29144,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/W2JmRb7S#Mu19DgCozaAe9j0fiznKhw",
-   "sprawdzono": "2026-12-01T10:49:52.244Z",
-   "skaner": 15,
+   "sprawdzono": "2027-01-01T02:38:22.756Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Aragami2_V1.0_Vetix+Lisa_do_podmiany.zip, Aragami2_V1.0_Vetix+Lisa_instalator.zip)",
    "rozmiar": 144908078,
@@ -30404,8 +29203,8 @@
    "autor": "Vetix",
    "wersja": "1.0",
    "url": "https://mega.nz/folder/2ygk3KqJ#rnec3c_wrI58jH0T9MZ9Sw",
-   "sprawdzono": "2026-12-01T15:34:40.938Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-01T02:39:16.447Z",
+   "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "2 plików (Persona5StrikersPodmiana_V1.0_Vetix.zip, Persona5Strikers_V1.0_Vetix.zip)",
    "rozmiar": 181519272,
