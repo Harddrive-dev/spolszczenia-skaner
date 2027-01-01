@@ -160,19 +160,24 @@
   "vet:bayonetta": {
    "gra": "Bayonetta",
    "autor": "Vetix",
-   "wersja": "1.0",
-   "url": "https://mega.nz/folder/SyonHaZC#uR7IYPlv5sQOdkbAD8oMSg",
-   "sprawdzono": "2026-12-29T20:54:05.681Z",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/6y5lkRTB#Dcc6VRITMdxTU9o8sBVSiw",
+   "sprawdzono": "2027-01-01T14:45:21.817Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Bayonetta_PL_V1.0_Vetix_Switch.zip",
-   "rozmiar": 129316307,
-   "sha256": "44807b29b0d2f40b45eb1f3d25b6b9ae1ac699434157ba316a0e1b1ff3d5ec6f",
+   "plik": "2 plików (BayonettaSwitch_V1.1_Vetix_do_podmiany.zip, BayonettaSwitch_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 209293900,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "Bayonetta_PL_V1.0_Vetix_Switch.zip",
-     "rozmiar": 129316307,
-     "sha256": "44807b29b0d2f40b45eb1f3d25b6b9ae1ac699434157ba316a0e1b1ff3d5ec6f"
+     "nazwa": "BayonettaSwitch_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 103926249,
+     "sha256": "1f96fd38f1eabf53a9fe99f1fbe0276e9b27b7b6c17e78067dc48d45c3aa9062"
+    },
+    {
+     "nazwa": "BayonettaSwitch_V1.1_Vetix_instalator.zip",
+     "rozmiar": 105367651,
+     "sha256": "0c6a3a8c7c18187f9b524923fa3119566dcd9b1fdf7bf2d8f38792b6aea97dd3"
     }
    ],
    "clam": {
@@ -180,26 +185,33 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   },
   "vet:bayonetta-2": {
    "gra": "Bayonetta 2 Nintendo Switch",
    "autor": "Vetix",
-   "wersja": "1.0",
-   "url": "https://mega.nz/folder/SrIVCQqZ#mdEusY_n0opRgnTMkYMbWA",
-   "sprawdzono": "2026-12-29T20:54:15.152Z",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/zmhQiJCC#g4P3_LO1K7-YqfWy6W5UPA",
+   "sprawdzono": "2027-01-01T14:45:33.750Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Bayonetta2_Spolszczenie_V1.0_Vetix.zip",
-   "rozmiar": 193045845,
-   "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc",
+   "plik": "2 plików (Bayonetta2_V1.1_Vetix_do_podmiany.zip, Bayonetta2_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 394614434,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "Bayonetta2_Spolszczenie_V1.0_Vetix.zip",
-     "rozmiar": 193045845,
-     "sha256": "9daeeb1f451715588092e86f2345b65e877d2e5110c35e91e897ef0af0128cfc"
+     "nazwa": "Bayonetta2_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 191461729,
+     "sha256": "4dbd4714aa4433678872861311d2ad2024d8859c160f90ab357ead48decd09ff"
+    },
+    {
+     "nazwa": "Bayonetta2_V1.1_Vetix_instalator.zip",
+     "rozmiar": 203152705,
+     "sha256": "abaf8f887316a7976f0da6f98afb23ab7fa7ca19e472f4dfff7d07d2e449da85"
     }
    ],
    "clam": {
@@ -207,26 +219,33 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   },
   "vet:bayonetta-3-nintendo-switch": {
    "gra": "Bayonetta 3 Nintendo Switch",
    "autor": "Vetix",
-   "wersja": "1.0",
-   "url": "https://mega.nz/folder/Hm5VnZoR#--M1q4tAyLh3TQ6MrPxdiA",
-   "sprawdzono": "2026-12-29T20:54:25.505Z",
+   "wersja": "1.1",
+   "url": "https://mega.nz/folder/23hg3KqA#cbQb2OYjWSQWqg5X6HO4gA",
+   "sprawdzono": "2027-01-01T14:45:48.304Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
-   "plik": "Bayonetta3_PL_Emulator_v1.0_Vetix.zip",
-   "rozmiar": 285166938,
-   "sha256": "cec61704dfb482462961050edb3b40492b7cfde838ac853169cb4029b00459ea",
+   "plik": "2 plików (Bayonetta3_V1.1_Vetix_do_podmiany.zip, Bayonetta3_V1.1_Vetix_instalator.zip)",
+   "rozmiar": 588445837,
+   "sha256": "",
    "pliki": [
     {
-     "nazwa": "Bayonetta3_PL_Emulator_v1.0_Vetix.zip",
-     "rozmiar": 285166938,
-     "sha256": "cec61704dfb482462961050edb3b40492b7cfde838ac853169cb4029b00459ea"
+     "nazwa": "Bayonetta3_V1.1_Vetix_do_podmiany.zip",
+     "rozmiar": 285623873,
+     "sha256": "e5b897a6bfc78b2e6c8abb4bdf9e07cda0ff9238f3e042d5a6b2c2607066584e"
+    },
+    {
+     "nazwa": "Bayonetta3_V1.1_Vetix_instalator.zip",
+     "rozmiar": 302821964,
+     "sha256": "1f78a3b902553e13aacb1d479533761724b66045afee18ecbc3d941db2169a68"
     }
    ],
    "clam": {
@@ -234,7 +253,9 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": []
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
    },
    "werdykt": "🟢"
   },
@@ -35682,14 +35703,14 @@
   "u:765a5915b697": {
    "gra": "Lands of Lore [PC]",
    "autor": "Rysław",
-   "wersja": "1.1",
+   "wersja": "1.2",
    "url": "https://ryslaw.pl/lands-of-lore/",
-   "sprawdzono": "2027-01-01T11:15:25.307Z",
+   "sprawdzono": "2027-01-01T14:45:10.960Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Lands-of-Lore-PL-1.1-DOSBox.zip",
-   "rozmiar": 309748,
-   "sha256": "0276563429969e6c6bd2eed469666f2dd6885dcbf005be2abe7786778217ade1",
+   "plik": "Lands-of-Lore-PL-1.2-DOSBox.zip",
+   "rozmiar": 330420,
+   "sha256": "2ebb0f44f01b489ce8dc72d5c149f517842940a8f8f44eda8c6b03153bc41f95",
    "clam": {
     "wynik": "czysty"
    },
@@ -35720,6 +35741,40 @@
      "nazwa": "Submerged_V1.0_Vetix&Kamilek005_instalator.zip",
      "rozmiar": 35832970,
      "sha256": "d902b2a26ed74809dcb081871d0b0b099e4aace363af566b75079baa9cd963eb"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:bayonetta-origins-cereza-and-the-lost-demon": {
+   "gra": "Bayonetta Origins: Cereza and the Lost Demon",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/i6ZhwBRC#fX96e4lr6u4s-V6tblbUPw",
+   "sprawdzono": "2027-01-01T14:46:08.206Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (BayonettaOriginsCerezaAndTheLostDemon_V1.0_Vetix_do_podmiany.zip, BayonettaOriginsCerezaAndTheLostDemon_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 464112159,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "BayonettaOriginsCerezaAndTheLostDemon_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 224827494,
+     "sha256": "3b7b0812ff2a0f9eac22d0c7e52c663fced378bf582a7ac3403be3f5c1757846"
+    },
+    {
+     "nazwa": "BayonettaOriginsCerezaAndTheLostDemon_V1.0_Vetix_instalator.zip",
+     "rozmiar": 239284665,
+     "sha256": "6d788a73f6d09dcc213dcdee5febf9c1b85ccc9c5e62bae1ec7ae5bc1c2f7f18"
     }
    ],
    "clam": {
