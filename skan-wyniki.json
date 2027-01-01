@@ -34809,6 +34809,50 @@
     ]
    },
    "werdykt": "🟢"
+  },
+  "u:b00602c5ace3": {
+   "gra": "Grand Theft Auto1: Definitive Retro Edition (GTA 1 + London '69 + London '61) [PC]",
+   "autor": "Na100procent",
+   "wersja": "2.18",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQB90ABHGRVPRb_muhr5eS4gAVdOqjf8P17RlZtxT3ZwSv8",
+   "sprawdzono": "2027-01-01T23:55:14.133Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "GTA1_DRE_2.18_PL.zip",
+   "rozmiar": 224194314,
+   "sha256": "39b34b7aee1f0df8f7cf3561ad934cd6ad6f6f1c3c3eca099b4a57634dd03cdb",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (23) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:e5b91b469e56": {
+   "gra": "GTA 2: Definitive Retro Edition [PC]",
+   "autor": "Na100procent",
+   "wersja": "1.42",
+   "url": "https://1drv.ms/u/c/5e4d82f5b78c87a4/IQC1DDc8WDSTTKjZ80W096eFAc19wdwKoLfkp4E_dm0Vu00",
+   "sprawdzono": "2027-01-01T23:55:26.181Z",
+   "skaner": 18,
+   "zrodlo": "OneDrive",
+   "plik": "GTA2_DRE_1.42_PL.zip",
+   "rozmiar": 488567237,
+   "sha256": "bf278550303ca86cc516c68f553eaac5d35527d770da7aeddfb02d89d353b351",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
