@@ -35698,6 +35698,40 @@
     "opis": []
    },
    "werdykt": "🟢"
+  },
+  "vet:submerged": {
+   "gra": "Submerged",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/fj5jiabb#ao7I0lRKOIMfPiHB2eyPWw",
+   "sprawdzono": "2027-01-01T12:05:16.676Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (Submerged_V1.0_Vetix&Kamilek005_do_podmiany.zip, Submerged_V1.0_Vetix&Kamilek005_instalator.zip)",
+   "rozmiar": 69690019,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "Submerged_V1.0_Vetix&Kamilek005_do_podmiany.zip",
+     "rozmiar": 33857049,
+     "sha256": "244e8be79adfa591630e5699253e31c13b7c4661f7b7ecd5e464a1120a8de0fa"
+    },
+    {
+     "nazwa": "Submerged_V1.0_Vetix&Kamilek005_instalator.zip",
+     "rozmiar": 35832970,
+     "sha256": "d902b2a26ed74809dcb081871d0b0b099e4aace363af566b75079baa9cd963eb"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
   }
  }
 }
