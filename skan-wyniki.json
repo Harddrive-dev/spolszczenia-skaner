@@ -34319,14 +34319,14 @@
   "u:d3d68ca5fb1e": {
    "gra": "Quantum Break [PC]",
    "autor": "DykuGierkuje",
-   "wersja": "1.0",
+   "wersja": "1.1",
    "url": "https://dykugierkuje.pl/spolszczenie/quantum-break",
-   "sprawdzono": "2026-12-30T02:39:16.297Z",
+   "sprawdzono": "2027-01-02T09:15:14.913Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "plik": "Spolszczenie-Quantum-Break-PL-v1.0.zip",
-   "rozmiar": 9838081,
-   "sha256": "ffa2c480784d6a5921570b6b7923a4a664601405b0cf9f885e643d29a1f9fd0e",
+   "plik": "Spolszczenie-Quantum-Break-PL-v1.1.zip",
+   "rozmiar": 9852018,
+   "sha256": "b9259c7aa99389c1a8306fe51111635b9b33533d9fb4a5682714bf2004a310de",
    "clam": {
     "wynik": "czysty"
    },
