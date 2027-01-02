@@ -442,7 +442,7 @@
    "autor": "Misstgun",
    "wersja": "1.1",
    "url": "https://mega.nz/folder/fmBSiSTY#8ES6jHsdZAXiEzXad4x4Xw",
-   "sprawdzono": "2026-12-03T02:38:03.490Z",
+   "sprawdzono": "2027-01-02T19:00:13.314Z",
    "skaner": 18,
    "zrodlo": "Mega (folder)",
    "plik": "COD2_Big_Red_One_Spolszczenie_V1.1_Misstgun.zip",
@@ -4450,7 +4450,7 @@
    "autor": "bearded1305",
    "wersja": "2026-09-23 14:54:07",
    "url": "https://www.mediafire.com/file/ucji6rxhzfjllf9/AleAbbey_Spolszczenie_1.0.zip/file",
-   "sprawdzono": "2026-12-03T03:22:43.726Z",
+   "sprawdzono": "2027-01-02T19:02:33.540Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
    "blad": "HTTP 404",
@@ -4724,11 +4724,20 @@
    "autor": "GameSub",
    "wersja": "1.2",
    "url": "https://gamesub.pl/spolszczenie-papers-please/",
-   "sprawdzono": "2026-12-03T03:23:01.031Z",
+   "sprawdzono": "2027-01-02T19:02:46.414Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "Mega: ERROR: Download failed for 'https://mega.co.nz/#!XQVlVSbB!RIAFklrZUT-ljbvBL3nWCH0dTGxyhBA08lDJG146PZw': API call 'g' fai",
-   "werdykt": "✗"
+   "plik": "Papers-Please-PL-v1.2.rar",
+   "rozmiar": 290439,
+   "sha256": "e2bd4fc82c62dc00773f497523bde11eb96306f7091360556cae76b04ca3082a",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:67cc73957500": {
    "gra": "Shadow Complex Remastered [PC]",
@@ -4795,11 +4804,20 @@
    "autor": "GameSub",
    "wersja": "9.7",
    "url": "https://gamesub.pl/spolszczenie-vampire-the-masquerade-bloodlines/",
-   "sprawdzono": "2026-12-03T03:23:08.244Z",
+   "sprawdzono": "2027-01-02T19:02:53.554Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "fetch failed",
-   "werdykt": "✗"
+   "plik": "VTMBup97.zip",
+   "rozmiar": 467171148,
+   "sha256": "9fbf59ec703b71d3fe2735567b179b15ac0903f5ee0dda884bf8d6d8f637a2f1",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:f47e7255ef48": {
    "gra": "X-Men Origins: Wolverine [PC]",
@@ -5898,7 +5916,7 @@
    "autor": "kofii12345",
    "wersja": "2026-11-11 15:17:26",
    "url": "https://www.mediafire.com/folder/28s1qvwx47v8n/Crisol",
-   "sprawdzono": "2026-12-03T03:02:24.055Z",
+   "sprawdzono": "2027-01-02T19:02:21.502Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "2 plików (dubbing.zip, napisy.zip)",
@@ -8555,7 +8573,7 @@
    "autor": "kofii12345",
    "wersja": "2026-10-30 10:19:28",
    "url": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/339",
-   "sprawdzono": "2026-12-03T03:22:39.602Z",
+   "sprawdzono": "2027-01-02T19:02:29.450Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -8952,7 +8970,7 @@
    "autor": "kofii12345",
    "wersja": "2026-09-15 09:12:02",
    "url": "https://www.mediafire.com/folder/kx0xgotvcvccj/Nobody+wants+to+die",
-   "sprawdzono": "2026-12-03T03:22:48.026Z",
+   "sprawdzono": "2027-01-02T19:02:37.776Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "blad": "MediaFire (folder): pusty folder albo brak dostępu",
@@ -11234,7 +11252,7 @@
    "autor": "kofii12345",
    "wersja": "2026-08-23 09:12:17",
    "url": "https://www.nexusmods.com/subnautica2/mods/464",
-   "sprawdzono": "2026-12-03T03:22:56.500Z",
+   "sprawdzono": "2027-01-02T19:02:41.970Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -11938,7 +11956,7 @@
    "autor": "kofii12345",
    "wersja": "2026-12-02 12:49:54",
    "url": "https://www.mediafire.com/folder/1s5zr45b2az4k/Octopath+Traveler",
-   "sprawdzono": "2026-12-03T03:01:50.730Z",
+   "sprawdzono": "2027-01-02T19:01:43.421Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "SPOLSZCZENIE_2026-12-02-13-46_P.zip",
@@ -12523,17 +12541,22 @@
    "autor": "kofii12345",
    "wersja": "2026-12-02 12:44:15",
    "url": "https://www.mediafire.com/folder/xudr3fnf3333k/The+Midnight+Walk",
-   "sprawdzono": "2026-12-03T03:02:07.332Z",
+   "sprawdzono": "2027-01-02T19:02:02.186Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
-   "plik": "SPOLSZCZENIE_2026-12-02-13-24_P.pak",
-   "rozmiar": 450246,
-   "sha256": "87ab54cbe0e11eb1e56f5712362dffd94b6191d64a4edb39d8bbe7f2667409c3",
+   "plik": "2 plików (SPOLSZCZENIE_2026-12-02-13-24_P.pak, TheMidnightWalk-Dubbing_PL_P.zip)",
+   "rozmiar": 433386833,
+   "sha256": "",
    "pliki": [
     {
      "nazwa": "SPOLSZCZENIE_2026-12-02-13-24_P.pak",
      "rozmiar": 450246,
      "sha256": "87ab54cbe0e11eb1e56f5712362dffd94b6191d64a4edb39d8bbe7f2667409c3"
+    },
+    {
+     "nazwa": "TheMidnightWalk-Dubbing_PL_P.zip",
+     "rozmiar": 432936587,
+     "sha256": "9fd9b1de36bc04806763a190ad62a0be0878f739e8014b6871a48682e8c806e1"
     }
    ],
    "clam": {
@@ -12917,11 +12940,11 @@
    "werdykt": "🟢"
   },
   "u:629fec108b34": {
-   "gra": "Bloodrayne 2 (wersja bez filmów) [PC]",
+   "gra": "Bloodrayne 2 [PC]",
    "autor": "—",
-   "wersja": "—",
+   "wersja": "bez filmów",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-bez-filmow/",
-   "sprawdzono": "2026-12-31T03:13:24.864Z",
+   "sprawdzono": "2027-01-02T19:03:31.720Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "bloodrayne_2_v12_lite.zip",
@@ -12937,11 +12960,11 @@
    "werdykt": "🟢"
   },
   "u:0706cd4f5772": {
-   "gra": "Bloodrayne 2 (wersja z filmami) [PC]",
+   "gra": "Bloodrayne 2 [PC]",
    "autor": "—",
-   "wersja": "—",
+   "wersja": "z filmami",
    "url": "https://grajpopolsku.pl/download/bloodrayne-2-wersja-z-filmami/",
-   "sprawdzono": "2026-12-31T03:13:38.025Z",
+   "sprawdzono": "2027-01-02T19:03:13.523Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "BloodRayne 2 - Spolszczenie Full v1.2.1.exe",
@@ -13987,11 +14010,11 @@
    "werdykt": "🟢"
   },
   "u:d2ac473f5406": {
-   "gra": "Diablo (GOG) [PC]",
+   "gra": "Diablo [PC]",
    "autor": "Noktis i inni",
-   "wersja": "—",
+   "wersja": "GOG",
    "url": "https://grajpopolsku.pl/download/diablo-gog/",
-   "sprawdzono": "2026-12-31T03:21:18.218Z",
+   "sprawdzono": "2027-01-02T19:03:45.368Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "diablo-pl-gog-v1.zip",
@@ -14333,11 +14356,11 @@
    "werdykt": "🟢"
   },
   "u:5363bffe7d20": {
-   "gra": "Dreamfall Chapters: The Final Cut [Linux x86-64] [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.4.4, Linux (Humble Bundle)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters-linux/",
-   "sprawdzono": "2026-12-31T03:24:05.004Z",
+   "sprawdzono": "2027-01-02T19:06:05.095Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_Linux_x86-64_5-7-4-4-20180417.tar.xz",
@@ -14353,11 +14376,11 @@
    "werdykt": "🟢"
   },
   "u:45bdf51a2866": {
-   "gra": "Dreamfall Chapters: The Final Cut [MacOSX x86-64] (Humble Bundle) [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.4.4, Mac (Humble Bundle)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters-mac/",
-   "sprawdzono": "2026-12-31T03:24:24.659Z",
+   "sprawdzono": "2027-01-02T19:05:48.163Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_macOSX_x86-64_5-7-4-4-20180417.tar.bz2",
@@ -14373,11 +14396,11 @@
    "werdykt": "🟢"
   },
   "u:85e75a539f66": {
-   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-32] (Humble Bundle) [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.4.4, Windows 32-bit (Humble Bundle)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters-32bit-hb/",
-   "sprawdzono": "2026-12-31T03:24:44.582Z",
+   "sprawdzono": "2027-01-02T19:05:25.132Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_Windows_x86-32_5-7-4-4-20180417.7z",
@@ -14395,11 +14418,11 @@
    "werdykt": "🟢"
   },
   "u:b1a40a21e015": {
-   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-32] (Steam, GOG) [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.8.3, Windows 32-bit (Steam, GOG)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters-32bit/",
-   "sprawdzono": "2026-12-31T03:25:10.202Z",
+   "sprawdzono": "2027-01-02T19:04:30.593Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_Windows_x86-32_STEAM_5-7-8-3-20190402.7z",
@@ -14417,11 +14440,11 @@
    "werdykt": "🟢"
   },
   "u:54a6b22b1292": {
-   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-64] (Humble Bundle) [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.4.4, Windows 64-bit (Humble Bundle)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters-hb/",
-   "sprawdzono": "2026-12-31T03:25:48.336Z",
+   "sprawdzono": "2027-01-02T19:05:02.467Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_Windows_x86-64_5-7-4-4-20180417.7z",
@@ -14439,11 +14462,11 @@
    "werdykt": "🟢"
   },
   "u:b28496d99fff": {
-   "gra": "Dreamfall Chapters: The Final Cut [Windows x86-64] (Steam, GOG) [PC]",
+   "gra": "Dreamfall Chapters: The Final Cut [PC]",
    "autor": "Monika Łebek i inni",
-   "wersja": "—",
+   "wersja": "5.7.8.3, Windows 64-bit (Steam, GOG)",
    "url": "https://grajpopolsku.pl/download/dreamfall-chapters/",
-   "sprawdzono": "2026-12-31T03:26:13.984Z",
+   "sprawdzono": "2027-01-02T19:03:57.454Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dreamfall-Chapters-PL_Windows_x86-64__STEAM_5-7-8-3-20190402.7z",
@@ -14693,7 +14716,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/metal-gear/grzybdev",
-   "sprawdzono": "2026-12-03T03:24:39.934Z",
+   "sprawdzono": "2027-01-02T19:07:03.449Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14727,7 +14750,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/oneshot-world-machine-edition/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:24:45.083Z",
+   "sprawdzono": "2027-01-02T19:07:35.770Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14764,7 +14787,7 @@
    "autor": "GrzybDev i inni",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/quantum-break/grzybdev",
-   "sprawdzono": "2026-12-03T03:24:50.149Z",
+   "sprawdzono": "2027-01-02T19:07:40.632Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14861,7 +14884,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-house-of-ashes/grzybdev",
-   "sprawdzono": "2026-12-03T03:25:23.471Z",
+   "sprawdzono": "2027-01-02T19:08:19.653Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14878,7 +14901,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-little-hope/grzybdev",
-   "sprawdzono": "2026-12-03T03:25:41.529Z",
+   "sprawdzono": "2027-01-02T19:08:58.667Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14895,7 +14918,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-man-of-medan/grzybdev",
-   "sprawdzono": "2026-12-03T03:25:46.330Z",
+   "sprawdzono": "2027-01-02T19:09:03.302Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -14912,7 +14935,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/the-dark-pictures-anthology-the-devil-in-me/grzybdev",
-   "sprawdzono": "2026-12-03T03:25:51.078Z",
+   "sprawdzono": "2027-01-02T19:09:07.829Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15175,7 +15198,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://spolszczenia.pl/gry/just-cause/",
-   "sprawdzono": "2026-12-03T03:27:20.925Z",
+   "sprawdzono": "2027-01-02T19:10:16.882Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -15208,23 +15231,20 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://1drv.ms/u/c/014275b5e2fb6d98/IQBp8MyI-NBJTKMoTY3IoFi8ARf2HfgN5B82WX6HG1Zmg8c?e=UcKd6T",
-   "sprawdzono": "2026-12-03T03:27:25.172Z",
+   "sprawdzono": "2027-01-02T19:10:20.997Z",
    "skaner": 18,
-   "zrodlo": "strona",
-   "strona": {
-    "adres": "https://onedrive.live.com/?id=14275B5E2FB6D98%21s88ccf069d0f84c49a3284d8dc8a058bc&cid=014275B5E2FB6D98&spopath=014275B5E2FB6D98%21s88ccf069d0f84c49a3284d8dc8a058bc&listurl=%2Fpersonal%2F014275b5e2fb6d98%2FDocuments&e=UcKd6T&parent=%2Fpersonal%2F014275b5e2fb6d98%2FDocuments%2F%2ESHARED&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy8wMTQyNzViNWUyZmI2ZDk4L0lRQnA4TXlJLU5CSlRLTW9UWTNJb0ZpOEFSZjJIZmdONUI4MldYNkhHMVptZzhjP2U9VWNLZDZU&reauth=1&ga=1",
-    "linki": [
-     "/_layouts/15/spwebappmanifest.ashx?app=OneDriveConsumer",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/en-us/odc-files.resx.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odc-prefetch.js",
-     "https://res.public.onecdn.static.microsoft/files/odsp-web-prod_2026-11-20.004/odbspartan/odcfiles.js",
-     "https://res.public.onecdn.static.microsoft/files/sp-client/odsp.react-18/odsp.react.lib-4003fd57.js"
-    ],
-    "logowanie": false,
-    "captcha": false
+   "zrodlo": "OneDrive",
+   "plik": "Spolszczenie - Project IGI.7z",
+   "rozmiar": 33858,
+   "sha256": "2b21231c796d4f93b99a60f94722aa8f9ce77ec5d4e7d1452fab15b2cd23b3d6",
+   "clam": {
+    "wynik": "czysty"
    },
-   "blad": "strona: strona bez linku do pliku",
-   "werdykt": "✗"
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:bce1f146c679": {
    "gra": "Grand Theft Auto IV: The Complete Edition [PC]",
@@ -15288,10 +15308,10 @@
   },
   "u:9be88190d528": {
    "gra": "Spec Ops: The Line [PC]",
-   "autor": "IronSquad",
+   "autor": "Iron Squad",
    "wersja": "—",
    "url": "https://spolszczenia.pl/gry/spec-ops-the-line/",
-   "sprawdzono": "2026-12-03T03:27:30.795Z",
+   "sprawdzono": "2027-01-02T19:10:26.388Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -15322,7 +15342,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/getting-over-it-with-bennett-foddy/grzybdev",
-   "sprawdzono": "2026-12-03T03:27:34.868Z",
+   "sprawdzono": "2027-01-02T19:10:30.438Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15339,7 +15359,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-4/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:27:39.844Z",
+   "sprawdzono": "2027-01-02T19:10:35.110Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15378,7 +15398,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/touhou-luna-nights/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:27:44.549Z",
+   "sprawdzono": "2027-01-02T19:10:39.630Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15395,7 +15415,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-3/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:27:49.236Z",
+   "sprawdzono": "2027-01-02T19:10:44.210Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15412,7 +15432,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-2/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:27:53.966Z",
+   "sprawdzono": "2027-01-02T19:10:48.785Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15429,7 +15449,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:27:58.793Z",
+   "sprawdzono": "2027-01-02T19:10:53.719Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15446,7 +15466,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/five-nights-at-freddys-sister-location/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:28:04.095Z",
+   "sprawdzono": "2027-01-02T19:10:58.265Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15463,7 +15483,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/baldis-basics-classic-remastered/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:28:09.174Z",
+   "sprawdzono": "2027-01-02T19:11:03.124Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15480,7 +15500,7 @@
    "autor": "Grupa Karambola",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/start-again-a-prologue/grupa-karambola",
-   "sprawdzono": "2026-12-03T03:28:14.179Z",
+   "sprawdzono": "2027-01-02T19:11:08.014Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15497,7 +15517,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/metal-gear-metal-gear-2-solid-snake/grzybdev",
-   "sprawdzono": "2026-12-03T03:28:18.908Z",
+   "sprawdzono": "2027-01-02T19:11:12.525Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15514,7 +15534,7 @@
    "autor": "Nimbostratus",
    "wersja": "1.0",
    "url": "https://bazaspolszczen.pl/games/alisa/nimbostratus",
-   "sprawdzono": "2026-12-03T03:28:23.470Z",
+   "sprawdzono": "2027-01-02T19:11:17.099Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15531,7 +15551,7 @@
    "autor": "Nimbostratus",
    "wersja": "1.0",
    "url": "https://bazaspolszczen.pl/games/cult-of-the-lamb/nimbostratus",
-   "sprawdzono": "2026-12-03T03:28:28.168Z",
+   "sprawdzono": "2027-01-02T19:11:21.662Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15548,7 +15568,7 @@
    "autor": "S3rafin i inni",
    "wersja": "1.2.2",
    "url": "https://bazaspolszczen.pl/games/life-is-strange-2/s3rafin",
-   "sprawdzono": "2026-12-03T03:28:33.013Z",
+   "sprawdzono": "2027-01-02T19:11:26.249Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15565,7 +15585,7 @@
    "autor": "S3rafin i inni",
    "wersja": "1.0.1",
    "url": "https://bazaspolszczen.pl/games/life-is-strange-double-exposure/s3rafin",
-   "sprawdzono": "2026-12-03T03:28:37.735Z",
+   "sprawdzono": "2027-01-02T19:11:30.860Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15582,7 +15602,7 @@
    "autor": "S3rafin i inni",
    "wersja": "1.1",
    "url": "https://bazaspolszczen.pl/games/tell-me-why/s3rafin",
-   "sprawdzono": "2026-12-03T03:28:53.913Z",
+   "sprawdzono": "2027-01-02T19:11:48.201Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15599,7 +15619,7 @@
    "autor": "Grupa Baxa",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/dead-age-2-the-zombie-survival-rpg/grupa-baxa",
-   "sprawdzono": "2026-12-03T03:28:58.736Z",
+   "sprawdzono": "2027-01-02T19:11:52.852Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15616,7 +15636,7 @@
    "autor": "TheLaughingMan",
    "wersja": "—",
    "url": "https://www.gta-mods.pl/pliki/444/spolszczenie-do-gta-1#google_vignette",
-   "sprawdzono": "2026-12-03T03:29:03.437Z",
+   "sprawdzono": "2027-01-02T19:11:57.423Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -15642,20 +15662,20 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
-   "sprawdzono": "2026-12-03T03:29:14.978Z",
+   "sprawdzono": "2027-01-02T19:12:02.819Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
     "linki": [
      "https://www.gry-online.pl/download/call-of-duty-spolszczenie-polish-language-mod-v2/z41428e",
+     "/graroku/",
      "/download/",
      "/download/mody-i-dodatki/",
      "/download/patche/",
      "/download/gry-i-dema/",
      "/download/trainery/",
-     "/download/cheat-engine/",
-     "/download/najlepsze/"
+     "/download/cheat-engine/"
     ],
     "logowanie": true,
     "captcha": false
@@ -15668,20 +15688,20 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
-   "sprawdzono": "2026-12-03T03:29:19.511Z",
+   "sprawdzono": "2027-01-02T19:12:07.284Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
     "linki": [
      "https://www.gry-online.pl/download/call-of-duty-2-spolszczenie-polish-language-mod-v12/z51428f",
+     "/graroku/",
      "/download/",
      "/download/mody-i-dodatki/",
      "/download/patche/",
      "/download/gry-i-dema/",
      "/download/trainery/",
-     "/download/cheat-engine/",
-     "/download/najlepsze/"
+     "/download/cheat-engine/"
     ],
     "logowanie": true,
     "captcha": false
@@ -16019,7 +16039,7 @@
    "autor": "VOXALTER",
    "wersja": "2025-05-12",
    "url": "https://voxalter.io/games/fallout4",
-   "sprawdzono": "2026-12-03T03:31:57.727Z",
+   "sprawdzono": "2027-01-02T19:13:18.583Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16036,7 +16056,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/fallout-nv",
-   "sprawdzono": "2026-12-03T03:32:02.317Z",
+   "sprawdzono": "2027-01-02T19:13:23.104Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16053,7 +16073,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/kotor",
-   "sprawdzono": "2026-12-03T03:32:06.474Z",
+   "sprawdzono": "2027-01-02T19:13:27.240Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16070,7 +16090,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/portal2",
-   "sprawdzono": "2026-12-03T03:32:10.632Z",
+   "sprawdzono": "2027-01-02T19:13:31.376Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16087,7 +16107,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/gothic2nb",
-   "sprawdzono": "2026-12-03T03:32:14.791Z",
+   "sprawdzono": "2027-01-02T19:13:35.510Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16104,7 +16124,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/dos2",
-   "sprawdzono": "2026-12-03T03:32:18.949Z",
+   "sprawdzono": "2027-01-02T19:13:39.647Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16121,7 +16141,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/enderal",
-   "sprawdzono": "2026-12-03T03:32:23.106Z",
+   "sprawdzono": "2027-01-02T19:13:43.783Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16138,7 +16158,7 @@
    "autor": "VOXALTER",
    "wersja": "—",
    "url": "https://voxalter.io/games/oblivion",
-   "sprawdzono": "2026-12-03T03:32:27.264Z",
+   "sprawdzono": "2027-01-02T19:13:47.919Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16155,7 +16175,7 @@
    "autor": "VOXALTER",
    "wersja": "2025-05-12",
    "url": "https://voxalter.io/games/southpark",
-   "sprawdzono": "2026-12-03T03:32:31.421Z",
+   "sprawdzono": "2027-01-02T19:13:52.051Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16172,7 +16192,7 @@
    "autor": "VOXALTER",
    "wersja": "2025-05-31",
    "url": "https://voxalter.io/games/oblivion-remastered",
-   "sprawdzono": "2026-12-03T03:32:35.579Z",
+   "sprawdzono": "2027-01-02T19:13:56.187Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16189,7 +16209,7 @@
    "autor": "Grupa Baxa",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/humanitz/grupa-baxa",
-   "sprawdzono": "2026-12-03T03:32:39.737Z",
+   "sprawdzono": "2027-01-02T19:14:00.322Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16206,7 +16226,7 @@
    "autor": "S3rafin i inni",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/lost-records-bloom-rage/s3rafin",
-   "sprawdzono": "2026-12-03T03:32:44.998Z",
+   "sprawdzono": "2027-01-02T19:14:04.962Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16243,13 +16263,13 @@
    "autor": "Skrybowie Tamriel",
    "wersja": "—",
    "url": "https://eso-spolszczenie.eu/",
-   "sprawdzono": "2026-12-03T03:32:49.726Z",
+   "sprawdzono": "2027-01-02T19:14:09.496Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://eso-spolszczenie.eu/",
     "linki": [
-     "https://eso-spolszczenie.eu/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.3.10"
+     "https://eso-spolszczenie.eu/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.4.0"
     ],
     "logowanie": false,
     "captcha": false
@@ -16262,7 +16282,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/metal-gear-solid-master-collection-version/grzybdev",
-   "sprawdzono": "2026-12-03T03:32:54.585Z",
+   "sprawdzono": "2027-01-02T19:14:14.210Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16279,7 +16299,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/metal-gear-solid/grzybdev",
-   "sprawdzono": "2026-12-03T03:32:59.160Z",
+   "sprawdzono": "2027-01-02T19:14:18.734Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -16296,7 +16316,7 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/white-whisper/grzybdev",
-   "sprawdzono": "2026-12-03T03:33:04.176Z",
+   "sprawdzono": "2027-01-02T19:14:23.378Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -17296,11 +17316,11 @@
    "autor": "Lukasvista",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/fifa-manager-12/",
-   "sprawdzono": "2026-12-03T03:24:08.868Z",
+   "sprawdzono": "2027-01-02T19:06:21.954Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
-    "adres": "https://grajpopolsku.pl/download/fifa-manager-12/?wpdmdl=730&refresh=mx6zql8p",
+    "adres": "https://grajpopolsku.pl/download/fifa-manager-12/?wpdmdl=730&refresh=myeslu7y",
     "linki": [
      "https://grajpopolsku.pl/download/fifa-manager-12/",
      "https://grajpopolsku.pl/download/fifa-manager-12/feed/",
@@ -18277,11 +18297,11 @@
    "autor": "GrzybDev",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/gylt/",
-   "sprawdzono": "2026-12-03T03:24:17.266Z",
+   "sprawdzono": "2027-01-02T19:06:30.006Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
-    "adres": "https://grajpopolsku.pl/download/gylt/?wpdmdl=3468&refresh=mx6zqrmc",
+    "adres": "https://grajpopolsku.pl/download/gylt/?wpdmdl=3468&refresh=myesm0k3",
     "linki": [
      "https://grajpopolsku.pl/download/gylt/",
      "https://grajpopolsku.pl/download/gylt/feed/",
@@ -19638,9 +19658,9 @@
   "u:5548712d1b8e": {
    "gra": "Obscure [PC]",
    "autor": "Hikooo",
-   "wersja": "—",
+   "wersja": "Steam",
    "url": "https://grajpopolsku.pl/download/obscure/",
-   "sprawdzono": "2027-01-01T03:05:56.656Z",
+   "sprawdzono": "2027-01-02T19:07:08.609Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "obscure-nieoficjlane-spolszczenie-1-0-1.zip",
@@ -19658,11 +19678,11 @@
    "werdykt": "🟢"
   },
   "u:ca2ae778a14c": {
-   "gra": "Obscure (GOG) [PC]",
+   "gra": "Obscure [PC]",
    "autor": "Hikooo",
-   "wersja": "—",
+   "wersja": "GOG",
    "url": "https://grajpopolsku.pl/download/obscure-gog/",
-   "sprawdzono": "2027-01-01T03:06:09.238Z",
+   "sprawdzono": "2027-01-02T19:07:18.906Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "obscure-nieoficjalne-spolszczenie-gog-1-0-1.zip",
@@ -20959,11 +20979,11 @@
    "autor": "belek666 i inni",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/silent-hill-2-x-2/",
-   "sprawdzono": "2026-12-03T03:24:54.858Z",
+   "sprawdzono": "2027-01-02T19:07:45.457Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
-    "adres": "https://grajpopolsku.pl/download/silent-hill-2-x-2/?wpdmdl=956&refresh=mx6zrklg",
+    "adres": "https://grajpopolsku.pl/download/silent-hill-2-x-2/?wpdmdl=956&refresh=myesnmxv",
     "linki": [
      "https://grajpopolsku.pl/download/silent-hill-2-x-2/",
      "https://grajpopolsku.pl/download/silent-hill-2-x-2/feed/",
@@ -22392,7 +22412,7 @@
    "autor": "—",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/unreal-tournament/",
-   "sprawdzono": "2026-12-03T03:26:29.699Z",
+   "sprawdzono": "2027-01-02T19:09:53.407Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "terminated",
@@ -22653,11 +22673,11 @@
    "autor": "Browar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/download/xenogears/",
-   "sprawdzono": "2026-12-03T03:26:36.658Z",
+   "sprawdzono": "2027-01-02T19:09:59.968Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
-    "adres": "https://grajpopolsku.pl/download/xenogears/?wpdmdl=863&refresh=mx6ztr40",
+    "adres": "https://grajpopolsku.pl/download/xenogears/?wpdmdl=863&refresh=myesqiq0",
     "linki": [
      "https://grajpopolsku.pl/download/xenogears/",
      "https://grajpopolsku.pl/download/xenogears/feed/",
@@ -23128,11 +23148,20 @@
    "autor": "Hikooo",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4951",
-   "sprawdzono": "2026-12-03T03:33:15.606Z",
+   "sprawdzono": "2027-01-02T19:14:28.160Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "Mega: ERROR: Download failed for 'https://mega.nz/file/6dBmADgB#R-SEw_5RA6tU0w4WEKh9zmMs6Ez2GIPgmL6iFLtmcWY': API call 'g' fai",
-   "werdykt": "✗"
+   "plik": "SilentHillOrigins-Recomp-macOS-1.0.zip",
+   "rozmiar": 45867820,
+   "sha256": "29c5c3777725fface3371ef924e121bf5c5f455ebcdc844145525b52d8529f04",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:871bd2aa3b73": {
    "gra": "PowerSlave Exhumed [PC]",
@@ -23467,19 +23496,19 @@
    "autor": "Chuckles",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4465",
-   "sprawdzono": "2026-12-03T03:33:48.944Z",
+   "sprawdzono": "2027-01-02T19:14:37.865Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4465",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=15536&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=14660&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=6759&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=850&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=9cfeaa60487aee8e530774a9db55843f",
-     "./memberlist.php?mode=viewprofile&amp;u=15035&amp;sid=9cfeaa60487aee8e530774a9db55843f",
+     "./memberlist.php?mode=viewprofile&amp;u=15536&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=14660&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=6759&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=850&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
+     "./memberlist.php?mode=viewprofile&amp;u=15035&amp;sid=dd8b0095bd4437fbc6703f0b2b31a5ed",
      "https://steamcommunity.com/sharedfiles/filedetails/?id=3695257696&amp;preview=true"
     ],
     "logowanie": true,
@@ -23533,7 +23562,7 @@
    "autor": "ozi_ns",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3554",
-   "sprawdzono": "2026-12-03T03:33:53.481Z",
+   "sprawdzono": "2027-01-02T19:14:42.323Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -23661,16 +23690,16 @@
    "autor": "Infi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4922",
-   "sprawdzono": "2026-12-03T03:34:15.745Z",
+   "sprawdzono": "2027-01-02T19:14:48.652Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4922",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=10476&amp;sid=2a4fdb8d0c6f850ec3cebbaafb302d3c",
+     "./memberlist.php?mode=viewprofile&amp;u=10476&amp;sid=f9611bf2517517f05b591fa0413a2745",
      "https://www.moddb.com/games/lords-of-the-realm/downloads/gog-fix1",
      "https://www.moddb.com/games/lords-of-the-realm/downloads/spolszczenie-gog",
-     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=2a4fdb8d0c6f850ec3cebbaafb302d3c"
+     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=f9611bf2517517f05b591fa0413a2745"
     ],
     "logowanie": true,
     "captcha": false
@@ -23877,17 +23906,17 @@
    "autor": "Courtroom",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3200",
-   "sprawdzono": "2026-12-03T03:34:20.269Z",
+   "sprawdzono": "2027-01-02T19:14:53.131Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3200",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12762&amp;sid=412c7e5f586f384fadd31fc89eb29746",
-     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=412c7e5f586f384fadd31fc89eb29746",
-     "./memberlist.php?mode=viewprofile&amp;u=12798&amp;sid=412c7e5f586f384fadd31fc89eb29746",
-     "./memberlist.php?mode=viewprofile&amp;u=5187&amp;sid=412c7e5f586f384fadd31fc89eb29746",
-     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=412c7e5f586f384fadd31fc89eb29746"
+     "./memberlist.php?mode=viewprofile&amp;u=12762&amp;sid=2adb2e88c1c2d876eaed7b0a7eec8223",
+     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=2adb2e88c1c2d876eaed7b0a7eec8223",
+     "./memberlist.php?mode=viewprofile&amp;u=12798&amp;sid=2adb2e88c1c2d876eaed7b0a7eec8223",
+     "./memberlist.php?mode=viewprofile&amp;u=5187&amp;sid=2adb2e88c1c2d876eaed7b0a7eec8223",
+     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=2adb2e88c1c2d876eaed7b0a7eec8223"
     ],
     "logowanie": true,
     "captcha": false
@@ -23983,14 +24012,14 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3286",
-   "sprawdzono": "2026-12-03T03:34:39.621Z",
+   "sprawdzono": "2027-01-02T19:14:57.614Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3286",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=038e71a3fc296a6100fb07d9e5f9b169",
-     "./memberlist.php?mode=viewprofile&amp;u=12942&amp;sid=038e71a3fc296a6100fb07d9e5f9b169"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=135d739e06bf5ac2848b3e056cb78ff7",
+     "./memberlist.php?mode=viewprofile&amp;u=12942&amp;sid=135d739e06bf5ac2848b3e056cb78ff7"
     ],
     "logowanie": true,
     "captcha": false
@@ -24142,17 +24171,17 @@
   },
   "u:cd7a11d76692": {
    "gra": "Fabledom [PC]",
-   "autor": "Vantoro Polish Localization",
+   "autor": "Vantoro Polish Localizations",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4784",
-   "sprawdzono": "2026-12-03T03:34:44.241Z",
+   "sprawdzono": "2027-01-02T19:15:02.334Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4784",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=17033&amp;sid=15e88efbf6e83b283d8c6f8fa1a08515",
-     "./memberlist.php?mode=viewprofile&amp;u=118&amp;sid=15e88efbf6e83b283d8c6f8fa1a08515"
+     "./memberlist.php?mode=viewprofile&amp;u=17033&amp;sid=9d48eb0c9d9b44106aae5fd0d8f5766f",
+     "./memberlist.php?mode=viewprofile&amp;u=118&amp;sid=9d48eb0c9d9b44106aae5fd0d8f5766f"
     ],
     "logowanie": true,
     "captcha": false
@@ -24257,15 +24286,15 @@
    "autor": "jose77",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3456",
-   "sprawdzono": "2026-12-03T03:35:02.130Z",
+   "sprawdzono": "2027-01-02T19:15:06.904Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3456",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=13480&amp;sid=6ba0921476d3c06fbab0fad841c6c40b",
-     "./memberlist.php?mode=viewprofile&amp;u=13433&amp;sid=6ba0921476d3c06fbab0fad841c6c40b",
-     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=6ba0921476d3c06fbab0fad841c6c40b"
+     "./memberlist.php?mode=viewprofile&amp;u=13480&amp;sid=9414ac069467ceb0c6d1dac1c02fb6ec",
+     "./memberlist.php?mode=viewprofile&amp;u=13433&amp;sid=9414ac069467ceb0c6d1dac1c02fb6ec",
+     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=9414ac069467ceb0c6d1dac1c02fb6ec"
     ],
     "logowanie": true,
     "captcha": false
@@ -24318,13 +24347,13 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3488",
-   "sprawdzono": "2026-12-03T03:35:06.753Z",
+   "sprawdzono": "2027-01-02T19:15:11.441Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3488",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=3602baeb33b49d56d2dde70e0be030ce",
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=da6eded5704630f8673021c947a840c9",
      "https://www.romhacking.net/download/translations/5036/"
     ],
     "logowanie": true,
@@ -24398,7 +24427,7 @@
    "autor": "krzys837",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3853",
-   "sprawdzono": "2026-12-03T03:35:11.261Z",
+   "sprawdzono": "2027-01-02T19:15:15.899Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -24409,7 +24438,7 @@
    "autor": "killjoypl",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2442",
-   "sprawdzono": "2026-12-03T03:35:17.454Z",
+   "sprawdzono": "2027-01-02T19:15:22.056Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 401",
@@ -24440,16 +24469,16 @@
    "autor": "goliat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4641",
-   "sprawdzono": "2026-12-03T03:35:28.020Z",
+   "sprawdzono": "2027-01-02T19:15:32.497Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4641",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=3b73687427c5faaf5f185453cb7455e3",
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=eb70baf36631313a29d559fc439132e1",
      "https://www.moddb.com/mods/wolfenstein-3d-spolszczenie/downloads/wolfenstein-3d-spolszczenie",
-     "./memberlist.php?mode=viewprofile&amp;u=9791&amp;sid=3b73687427c5faaf5f185453cb7455e3",
-     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=3b73687427c5faaf5f185453cb7455e3"
+     "./memberlist.php?mode=viewprofile&amp;u=9791&amp;sid=eb70baf36631313a29d559fc439132e1",
+     "./memberlist.php?mode=viewprofile&amp;u=9016&amp;sid=eb70baf36631313a29d559fc439132e1"
     ],
     "logowanie": true,
     "captcha": false
@@ -24577,17 +24606,17 @@
    "autor": "COSWORTH9",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2161",
-   "sprawdzono": "2026-12-03T03:35:48.168Z",
+   "sprawdzono": "2027-01-02T19:15:41.715Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2161",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8061&amp;sid=9dead4c3f470af00d65a0360697d152c",
-     "./memberlist.php?mode=viewprofile&amp;u=56&amp;sid=9dead4c3f470af00d65a0360697d152c",
-     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=9dead4c3f470af00d65a0360697d152c",
-     "./memberlist.php?mode=viewprofile&amp;u=95&amp;sid=9dead4c3f470af00d65a0360697d152c",
-     "./memberlist.php?mode=viewprofile&amp;u=115&amp;sid=9dead4c3f470af00d65a0360697d152c"
+     "./memberlist.php?mode=viewprofile&amp;u=8061&amp;sid=d45f3bb2ebff8adc00c8c44bd6196845",
+     "./memberlist.php?mode=viewprofile&amp;u=56&amp;sid=d45f3bb2ebff8adc00c8c44bd6196845",
+     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=d45f3bb2ebff8adc00c8c44bd6196845",
+     "./memberlist.php?mode=viewprofile&amp;u=95&amp;sid=d45f3bb2ebff8adc00c8c44bd6196845",
+     "./memberlist.php?mode=viewprofile&amp;u=115&amp;sid=d45f3bb2ebff8adc00c8c44bd6196845"
     ],
     "logowanie": true,
     "captcha": false
@@ -24600,13 +24629,13 @@
    "autor": "goliat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4573",
-   "sprawdzono": "2026-12-03T03:35:52.701Z",
+   "sprawdzono": "2027-01-02T19:15:46.187Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4573",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=60b1368d37832121c6e86fc335842dfb"
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=74358dc96fa0930083c14b330fc08000"
     ],
     "logowanie": true,
     "captcha": false
@@ -24771,26 +24800,35 @@
    "autor": "BroVaR",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3952",
-   "sprawdzono": "2026-12-03T03:36:08.387Z",
+   "sprawdzono": "2027-01-02T19:15:55.135Z",
    "skaner": 18,
    "zrodlo": "strona",
-   "blad": "Mega: ERROR: Download failed for 'https://mega.nz/file/7UV23TqK#XbNQoXEulHhB0VCy7fuQjt-QQufP_VHRLC3KAVnycPU': API call 'g' fai",
-   "werdykt": "✗"
+   "plik": "(2024 - 2025) Spolszczenie dialogÃ³w 'Thief Gold HD Texture Mod' ver. 2.1 by BroVaR - SoVaR & Thief Wiki.rar",
+   "rozmiar": 80465,
+   "sha256": "a8e8a3065d18d5d8f8dc982142dbbe3e7931bd62512d7b332ce77f49e423c9ba",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": []
+   },
+   "werdykt": "🟢"
   },
   "u:e440580fdd8d": {
    "gra": "Thief 2: The Metal Age [PC]",
    "autor": "BruceD",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4463",
-   "sprawdzono": "2026-12-03T03:36:14.897Z",
+   "sprawdzono": "2027-01-02T19:16:03.856Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4463",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14951&amp;sid=56f6c860a31ebbe0608d0fd0aef501fc",
+     "./memberlist.php?mode=viewprofile&amp;u=14951&amp;sid=2bda3dc5bc9664b46229abeb729376f3",
      "https://steamcommunity.com/sharedfiles/filedetails/?id=3567443064",
-     "./memberlist.php?mode=viewprofile&amp;u=15077&amp;sid=56f6c860a31ebbe0608d0fd0aef501fc"
+     "./memberlist.php?mode=viewprofile&amp;u=15077&amp;sid=2bda3dc5bc9664b46229abeb729376f3"
     ],
     "logowanie": true,
     "captcha": false
@@ -24949,7 +24987,7 @@
    "autor": "korribanstudio",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4341",
-   "sprawdzono": "2026-12-03T03:36:32.655Z",
+   "sprawdzono": "2027-01-02T19:16:08.302Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -25147,13 +25185,13 @@
    "autor": "goliat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4243",
-   "sprawdzono": "2026-12-03T03:36:43.559Z",
+   "sprawdzono": "2027-01-02T19:16:14.397Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4243",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=483b5e61d98f77c18ad4e09ac4e26b38"
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=2299f1e6bdd86a1efda3f5ca3854cadb"
     ],
     "logowanie": true,
     "captcha": false
@@ -25351,7 +25389,7 @@
    "autor": "SneakiestDuke68 i inni",
    "wersja": "1.3",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3451",
-   "sprawdzono": "2026-12-03T03:37:14.283Z",
+   "sprawdzono": "2027-01-02T19:16:23.309Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -25427,17 +25465,17 @@
    "autor": "lismati",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1080",
-   "sprawdzono": "2026-12-03T03:37:20.456Z",
+   "sprawdzono": "2027-01-02T19:16:29.338Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1080",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=3503&amp;sid=f0ceb0bffbb36bfa32339da2f74abe20",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=f0ceb0bffbb36bfa32339da2f74abe20",
+     "./memberlist.php?mode=viewprofile&amp;u=3503&amp;sid=b40b42c5c020e4686f3dca1a40d87b76",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=b40b42c5c020e4686f3dca1a40d87b76",
      "http://www.megaupload.com/?d=NMMZQZMS",
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=f0ceb0bffbb36bfa32339da2f74abe20",
-     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=f0ceb0bffbb36bfa32339da2f74abe20"
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=b40b42c5c020e4686f3dca1a40d87b76",
+     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=b40b42c5c020e4686f3dca1a40d87b76"
     ],
     "logowanie": true,
     "captcha": false
@@ -25502,7 +25540,7 @@
    "autor": "dark_archon",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3946",
-   "sprawdzono": "2026-12-03T03:37:29.549Z",
+   "sprawdzono": "2027-01-02T19:16:33.806Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -25690,7 +25728,7 @@
    "autor": "Annica88",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3306",
-   "sprawdzono": "2026-12-03T03:37:44.907Z",
+   "sprawdzono": "2027-01-02T19:16:40.108Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -25723,7 +25761,7 @@
    "autor": "marcinzabrze",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2636",
-   "sprawdzono": "2026-12-03T03:37:51.177Z",
+   "sprawdzono": "2027-01-02T19:16:46.267Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -25734,19 +25772,19 @@
    "autor": "Talaith",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3546",
-   "sprawdzono": "2026-12-03T03:38:00.666Z",
+   "sprawdzono": "2027-01-02T19:16:55.681Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3546",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=11926&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=5981&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=12697&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=11883&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=12120&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=14130&amp;sid=00defca54c7dec742bf462e19d7a68d6",
-     "./memberlist.php?mode=viewprofile&amp;u=13167&amp;sid=00defca54c7dec742bf462e19d7a68d6"
+     "./memberlist.php?mode=viewprofile&amp;u=11926&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=5981&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=12697&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=11883&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=12120&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=14130&amp;sid=8b79d52979c525d6fbd69c3a42d394ee",
+     "./memberlist.php?mode=viewprofile&amp;u=13167&amp;sid=8b79d52979c525d6fbd69c3a42d394ee"
     ],
     "logowanie": true,
     "captcha": false
@@ -25799,16 +25837,16 @@
    "autor": "wik1992",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1575",
-   "sprawdzono": "2026-12-03T03:38:05.191Z",
+   "sprawdzono": "2027-01-02T19:17:00.124Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1575",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=395&amp;sid=5e09c2f3dba322c7328865260f9ac007",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=5e09c2f3dba322c7328865260f9ac007",
+     "./memberlist.php?mode=viewprofile&amp;u=395&amp;sid=052e04b9e012f7e17fc5d5c0dffb8ee5",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=052e04b9e012f7e17fc5d5c0dffb8ee5",
      "http://hmt.pl/translate/mode/file/file/hm_3F18000_0/start/90/",
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=5e09c2f3dba322c7328865260f9ac007"
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=052e04b9e012f7e17fc5d5c0dffb8ee5"
     ],
     "logowanie": true,
     "captcha": false
@@ -25865,7 +25903,7 @@
    "autor": "Pawcio5021",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3766",
-   "sprawdzono": "2026-12-03T03:38:09.778Z",
+   "sprawdzono": "2027-01-02T19:17:04.595Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -25972,21 +26010,21 @@
    "werdykt": "🟢"
   },
   "u:90e3b9ddbc8c": {
-   "gra": "Captain Tsubasa 2 [Nintendo NES]",
+   "gra": "Captain Tsubasa 2 [NES / Famicom]",
    "autor": "akira5",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=540",
-   "sprawdzono": "2026-12-03T03:38:16.029Z",
+   "sprawdzono": "2027-01-02T19:17:10.830Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=540",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=237&amp;sid=616d7375ef8dda7cfe9d23071cdbe925",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=616d7375ef8dda7cfe9d23071cdbe925",
-     "./memberlist.php?mode=viewprofile&amp;u=520&amp;sid=616d7375ef8dda7cfe9d23071cdbe925",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=616d7375ef8dda7cfe9d23071cdbe925",
-     "./memberlist.php?mode=viewprofile&amp;u=566&amp;sid=616d7375ef8dda7cfe9d23071cdbe925"
+     "./memberlist.php?mode=viewprofile&amp;u=237&amp;sid=8bb4a60cf1306aa4532c12a47a7ff74e",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=8bb4a60cf1306aa4532c12a47a7ff74e",
+     "./memberlist.php?mode=viewprofile&amp;u=520&amp;sid=8bb4a60cf1306aa4532c12a47a7ff74e",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=8bb4a60cf1306aa4532c12a47a7ff74e",
+     "./memberlist.php?mode=viewprofile&amp;u=566&amp;sid=8bb4a60cf1306aa4532c12a47a7ff74e"
     ],
     "logowanie": true,
     "captcha": false
@@ -25999,13 +26037,13 @@
    "autor": "Stonek",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3804",
-   "sprawdzono": "2026-12-03T03:38:20.580Z",
+   "sprawdzono": "2027-01-02T19:17:15.327Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3804",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14748&amp;sid=ca31aed9efc09881476cf6262b17aaa1",
+     "./memberlist.php?mode=viewprofile&amp;u=14748&amp;sid=f15aa1a38aa0e92f2cf662f030b8e05e",
      "https://steamcommunity.com/sharedfiles/filedetails/?id=2706245329&amp;searchtext="
     ],
     "logowanie": true,
@@ -26039,16 +26077,16 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3338",
-   "sprawdzono": "2026-12-03T03:38:29.602Z",
+   "sprawdzono": "2027-01-02T19:17:24.240Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3338",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=040bbe415fdc12e5b358ab08c72c4d5a",
-     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=040bbe415fdc12e5b358ab08c72c4d5a",
-     "./memberlist.php?mode=viewprofile&amp;u=12737&amp;sid=040bbe415fdc12e5b358ab08c72c4d5a",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=040bbe415fdc12e5b358ab08c72c4d5a"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=7c1067364a6802b7a1e13505f0510b4d",
+     "./memberlist.php?mode=viewprofile&amp;u=10573&amp;sid=7c1067364a6802b7a1e13505f0510b4d",
+     "./memberlist.php?mode=viewprofile&amp;u=12737&amp;sid=7c1067364a6802b7a1e13505f0510b4d",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=7c1067364a6802b7a1e13505f0510b4d"
     ],
     "logowanie": true,
     "captcha": false
@@ -26061,13 +26099,13 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3789",
-   "sprawdzono": "2026-12-03T03:38:34.141Z",
+   "sprawdzono": "2027-01-02T19:17:28.660Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3789",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=45a29456b2d8a833b03d0d11f691fe51"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=c747bfa91c03873e9872e4b46b3fb0d4"
     ],
     "logowanie": true,
     "captcha": false
@@ -26091,16 +26129,16 @@
    "autor": "MoonbowJelly",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3697",
-   "sprawdzono": "2026-12-03T03:38:46.795Z",
+   "sprawdzono": "2027-01-02T19:17:33.080Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3697",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14370&amp;sid=3af4c4e97d02fc70563b09685d5bb570",
-     "./memberlist.php?mode=viewprofile&amp;u=13433&amp;sid=3af4c4e97d02fc70563b09685d5bb570",
-     "./memberlist.php?mode=viewprofile&amp;u=14371&amp;sid=3af4c4e97d02fc70563b09685d5bb570",
-     "./memberlist.php?mode=viewprofile&amp;u=5548&amp;sid=3af4c4e97d02fc70563b09685d5bb570"
+     "./memberlist.php?mode=viewprofile&amp;u=14370&amp;sid=403d94f6c2c9bda4f4a6b743b29159e7",
+     "./memberlist.php?mode=viewprofile&amp;u=13433&amp;sid=403d94f6c2c9bda4f4a6b743b29159e7",
+     "./memberlist.php?mode=viewprofile&amp;u=14371&amp;sid=403d94f6c2c9bda4f4a6b743b29159e7",
+     "./memberlist.php?mode=viewprofile&amp;u=5548&amp;sid=403d94f6c2c9bda4f4a6b743b29159e7"
     ],
     "logowanie": true,
     "captcha": false
@@ -26113,14 +26151,14 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3678",
-   "sprawdzono": "2026-12-03T03:38:51.346Z",
+   "sprawdzono": "2027-01-02T19:17:37.538Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3678",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=7065cb4c408c4e8814b4fa190f3c8d17",
-     "./memberlist.php?mode=viewprofile&amp;u=9114&amp;sid=7065cb4c408c4e8814b4fa190f3c8d17"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=2865c73312630e45144af0ebf560a152",
+     "./memberlist.php?mode=viewprofile&amp;u=9114&amp;sid=2865c73312630e45144af0ebf560a152"
     ],
     "logowanie": true,
     "captcha": false
@@ -26175,17 +26213,17 @@
    "autor": "Chalinator",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3503",
-   "sprawdzono": "2026-12-03T03:38:55.872Z",
+   "sprawdzono": "2027-01-02T19:17:41.982Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3503",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12707&amp;sid=47a47e439e5ac16af619239bab57e7e4",
-     "./memberlist.php?mode=viewprofile&amp;u=401&amp;sid=47a47e439e5ac16af619239bab57e7e4",
-     "./memberlist.php?mode=viewprofile&amp;u=13766&amp;sid=47a47e439e5ac16af619239bab57e7e4",
-     "./memberlist.php?mode=viewprofile&amp;u=13480&amp;sid=47a47e439e5ac16af619239bab57e7e4",
-     "./memberlist.php?mode=viewprofile&amp;u=14178&amp;sid=47a47e439e5ac16af619239bab57e7e4"
+     "./memberlist.php?mode=viewprofile&amp;u=12707&amp;sid=f248c59b0919623fc1febe1a073d5de5",
+     "./memberlist.php?mode=viewprofile&amp;u=401&amp;sid=f248c59b0919623fc1febe1a073d5de5",
+     "./memberlist.php?mode=viewprofile&amp;u=13766&amp;sid=f248c59b0919623fc1febe1a073d5de5",
+     "./memberlist.php?mode=viewprofile&amp;u=13480&amp;sid=f248c59b0919623fc1febe1a073d5de5",
+     "./memberlist.php?mode=viewprofile&amp;u=14178&amp;sid=f248c59b0919623fc1febe1a073d5de5"
     ],
     "logowanie": true,
     "captcha": false
@@ -26219,19 +26257,19 @@
    "autor": "Piotrek1113",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1519",
-   "sprawdzono": "2026-12-03T03:39:04.992Z",
+   "sprawdzono": "2027-01-02T19:17:46.413Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1519",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=6674&amp;sid=8e4aa64ce819a6f64d93341803999589",
+     "./memberlist.php?mode=viewprofile&amp;u=6674&amp;sid=542abbd869cf65bc04236851d44e288e",
      "http://www.smwcentral.net/download.php?id=6187&amp;type=hack",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=8e4aa64ce819a6f64d93341803999589",
-     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=8e4aa64ce819a6f64d93341803999589",
-     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=8e4aa64ce819a6f64d93341803999589",
-     "./memberlist.php?mode=viewprofile&amp;u=11757&amp;sid=8e4aa64ce819a6f64d93341803999589",
-     "./memberlist.php?mode=viewprofile&amp;u=11741&amp;sid=8e4aa64ce819a6f64d93341803999589"
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=542abbd869cf65bc04236851d44e288e",
+     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=542abbd869cf65bc04236851d44e288e",
+     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=542abbd869cf65bc04236851d44e288e",
+     "./memberlist.php?mode=viewprofile&amp;u=11757&amp;sid=542abbd869cf65bc04236851d44e288e",
+     "./memberlist.php?mode=viewprofile&amp;u=11741&amp;sid=542abbd869cf65bc04236851d44e288e"
     ],
     "logowanie": true,
     "captcha": false
@@ -26244,14 +26282,14 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3559",
-   "sprawdzono": "2026-12-03T03:39:09.531Z",
+   "sprawdzono": "2027-01-02T19:17:50.860Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3559",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=b9ea3cf44ddcadd1a3f7d5d680eca210",
-     "./memberlist.php?mode=viewprofile&amp;u=9114&amp;sid=b9ea3cf44ddcadd1a3f7d5d680eca210"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=2c2b58c7957fa27fc77188477fea4d01",
+     "./memberlist.php?mode=viewprofile&amp;u=9114&amp;sid=2c2b58c7957fa27fc77188477fea4d01"
     ],
     "logowanie": true,
     "captcha": false
@@ -26260,17 +26298,17 @@
    "werdykt": "✗"
   },
   "u:be9b936a0dc0": {
-   "gra": "EarthBound Beginnings [Nintendo NES]",
+   "gra": "EarthBound Beginnings [NES / Famicom]",
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3507",
-   "sprawdzono": "2026-12-03T03:39:14.021Z",
+   "sprawdzono": "2027-01-02T19:17:55.280Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3507",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=bc57aad81ad8aeee29f40b82cf9f0940"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=89c9e15407ef73e1a76f37b23d8ce6a8"
     ],
     "logowanie": true,
     "captcha": false
@@ -26283,13 +26321,13 @@
    "autor": "bialypc",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3595",
-   "sprawdzono": "2026-12-03T03:39:18.544Z",
+   "sprawdzono": "2027-01-02T19:17:59.698Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3595",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=1854&amp;sid=ddcaa317eaa41482123b97743ae81cf1"
+     "./memberlist.php?mode=viewprofile&amp;u=1854&amp;sid=ffbef1d6248042122dd6012e295b19e3"
     ],
     "logowanie": true,
     "captcha": false
@@ -26302,7 +26340,7 @@
    "autor": "sb8gapi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2587",
-   "sprawdzono": "2026-12-03T03:39:23.087Z",
+   "sprawdzono": "2027-01-02T19:18:04.126Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -26310,8 +26348,8 @@
     "linki": [
      "https://plus.google.com/+mediafire",
      "https://www.mediafire.com/file/l0bj4wx7qhphgep/CastleClashPL_noOBB.apk/file",
-     "http://download1346.mediafire.com/943ogplwt7lgY4x7kvy8p0CSLpoqmW0bdlvM91xUcnZUzYqydSILYsBy2xL90xEH51TeXYzqLdSi3ZmFp6GibNERmBKKTKp2OODhjlkO0lzdgTTqTLg1R9-ouGdG5wwFw6P9WyTAMqA7jlcnd_w15xqL6viSOz6GQUn-3rEyuw/l0bj4wx7qhphgep/CastleClashPL_noOBB.apk",
-     "http://www.mediafire.com/download_repair.php?qkey=l0bj4wx7qhphgep&amp;dkey=943ogplwt7l&amp;template=59&amp;origin=click_button",
+     "http://download1346.mediafire.com/asssdn9mg34gppYQc9SdAR-DHKKr1uKlD9Ww6wGv4B6J5fCdTCkQ_UTVkNNSFtTvuqC9e94WoRg6Em6uBG_3c1rqIGRKZIgGlXGXtCC3XzbIvktjN8dLXL1qHXL-ztZ_Oj8Az-Bawnu_h4OOkYAHIhV436r8s0PhTPIt5kbUpThNl3I/l0bj4wx7qhphgep/CastleClashPL_noOBB.apk",
+     "http://www.mediafire.com/download_repair.php?qkey=l0bj4wx7qhphgep&amp;dkey=asssdn9mg34&amp;template=59&amp;origin=click_button",
      "/customer_diagnosis/questionnaire.php?url=https%3A%2F%2Fwww.mediafire.com%2Ffile%2Fl0bj4wx7qhphgep%2FCastleClashPL_noOBB.apk%2Ffile",
      "https://facebook.com/share.php?u=https://www.mediafire.com/file/l0bj4wx7qhphgep/CastleClashPL_noOBB.apk/file",
      "http://blog.mediafire.com/",
@@ -26350,7 +26388,7 @@
    "autor": "tomo92s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3463",
-   "sprawdzono": "2026-12-03T03:39:42.876Z",
+   "sprawdzono": "2027-01-02T19:18:23.845Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -26383,13 +26421,13 @@
    "autor": "Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1105",
-   "sprawdzono": "2026-12-03T03:39:49.259Z",
+   "sprawdzono": "2027-01-02T19:18:29.951Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1105",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=924d1214e10d2f8c83e3f12ac1d47a52",
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=e9b8fe11b54d2b74ccaf0d550ea0f406",
      "http://www.mbrepository.com/file.php?id=2466"
     ],
     "logowanie": true,
@@ -26403,14 +26441,14 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3311",
-   "sprawdzono": "2026-12-03T03:39:53.932Z",
+   "sprawdzono": "2027-01-02T19:18:34.447Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3311",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=6835073a7a22030f5b75ab6e7357d6e2",
-     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=6835073a7a22030f5b75ab6e7357d6e2"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=b58c2a3221af80e307c32c62678ecfea",
+     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=b58c2a3221af80e307c32c62678ecfea"
     ],
     "logowanie": true,
     "captcha": false
@@ -26423,19 +26461,19 @@
    "autor": "Kecel",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2901",
-   "sprawdzono": "2026-12-03T03:39:58.639Z",
+   "sprawdzono": "2027-01-02T19:18:38.914Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2901",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=11869&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=9705&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=5187&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=10620&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=9741&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=4931323792775c27a639258e67db6329",
-     "./memberlist.php?mode=viewprofile&amp;u=11982&amp;sid=4931323792775c27a639258e67db6329"
+     "./memberlist.php?mode=viewprofile&amp;u=11869&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=9705&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=5187&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=10620&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=9741&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=4ee5beeb33114ff4027536d8fcee9942",
+     "./memberlist.php?mode=viewprofile&amp;u=11982&amp;sid=4ee5beeb33114ff4027536d8fcee9942"
     ],
     "logowanie": true,
     "captcha": false
@@ -26448,13 +26486,13 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3411",
-   "sprawdzono": "2026-12-03T03:40:03.185Z",
+   "sprawdzono": "2027-01-02T19:18:43.406Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3411",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=6483481845f79d46a64e9987b9ddacd2"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=9a88da114aeda155eb9ae282be37f9b0"
     ],
     "logowanie": true,
     "captcha": false
@@ -26467,13 +26505,13 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3405",
-   "sprawdzono": "2026-12-03T03:40:07.938Z",
+   "sprawdzono": "2027-01-02T19:18:47.831Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3405",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=e13b50e87e3abd69b2598f7f4e484958"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=d4d7849d38b66cf55faa202eca34bbf0"
     ],
     "logowanie": true,
     "captcha": false
@@ -26506,13 +26544,13 @@
    "autor": "Mech",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3351",
-   "sprawdzono": "2026-12-03T03:40:12.501Z",
+   "sprawdzono": "2027-01-02T19:19:23.101Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3351",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=13177&amp;sid=d662850d45fab3eaea2d3da10c369fee"
+     "./memberlist.php?mode=viewprofile&amp;u=13177&amp;sid=d89ffe5f8e957df13077959ee643cc80"
     ],
     "logowanie": true,
     "captcha": false
@@ -26525,20 +26563,20 @@
    "autor": "Elum",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3061",
-   "sprawdzono": "2026-12-03T03:40:17.462Z",
+   "sprawdzono": "2027-01-02T19:19:27.755Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3061",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=fcdebb7bddce0832274003d71873dc2b",
+     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=32eda4ba8e192e3b0e01ee8897e1f44d",
      "http://www.przygodoskop.pl/download/bunkpl_1.jpg",
      "http://www.przygodoskop.pl/download/bunkpl_2.jpg",
      "http://www.przygodoskop.pl/download/bunkpl_3.jpg",
-     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=fcdebb7bddce0832274003d71873dc2b",
-     "./memberlist.php?mode=viewprofile&amp;u=12330&amp;sid=fcdebb7bddce0832274003d71873dc2b",
-     "./memberlist.php?mode=viewprofile&amp;u=9705&amp;sid=fcdebb7bddce0832274003d71873dc2b",
-     "./memberlist.php?mode=viewprofile&amp;u=9797&amp;sid=fcdebb7bddce0832274003d71873dc2b"
+     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=32eda4ba8e192e3b0e01ee8897e1f44d",
+     "./memberlist.php?mode=viewprofile&amp;u=12330&amp;sid=32eda4ba8e192e3b0e01ee8897e1f44d",
+     "./memberlist.php?mode=viewprofile&amp;u=9705&amp;sid=32eda4ba8e192e3b0e01ee8897e1f44d",
+     "./memberlist.php?mode=viewprofile&amp;u=9797&amp;sid=32eda4ba8e192e3b0e01ee8897e1f44d"
     ],
     "logowanie": true,
     "captcha": false
@@ -26551,15 +26589,15 @@
    "autor": "FateSick",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3312",
-   "sprawdzono": "2026-12-03T03:40:22.029Z",
+   "sprawdzono": "2027-01-02T19:19:32.211Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3312",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12618&amp;sid=e158adea959f1e28f42dfdd996bcce81",
-     "./memberlist.php?mode=viewprofile&amp;u=12766&amp;sid=e158adea959f1e28f42dfdd996bcce81",
-     "./memberlist.php?mode=viewprofile&amp;u=13100&amp;sid=e158adea959f1e28f42dfdd996bcce81"
+     "./memberlist.php?mode=viewprofile&amp;u=12618&amp;sid=1dc3ffc0f056e3db2197d36486284fac",
+     "./memberlist.php?mode=viewprofile&amp;u=12766&amp;sid=1dc3ffc0f056e3db2197d36486284fac",
+     "./memberlist.php?mode=viewprofile&amp;u=13100&amp;sid=1dc3ffc0f056e3db2197d36486284fac"
     ],
     "logowanie": true,
     "captcha": false
@@ -26615,13 +26653,13 @@
    "autor": "Voxar",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3245",
-   "sprawdzono": "2026-12-03T03:40:33.200Z",
+   "sprawdzono": "2027-01-02T19:19:36.668Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3245",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=bfd83ec8791f8f96187add66d2b3b69e"
+     "./memberlist.php?mode=viewprofile&amp;u=12864&amp;sid=98971c9f7a087d0df28e97dac7396de8"
     ],
     "logowanie": true,
     "captcha": false
@@ -26634,17 +26672,17 @@
    "autor": "GreenScream",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3062",
-   "sprawdzono": "2026-12-03T03:40:37.702Z",
+   "sprawdzono": "2027-01-02T19:19:41.140Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3062",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=31acc2fa3c239ed23b29e1248702d5f9",
-     "./memberlist.php?mode=viewprofile&amp;u=12374&amp;sid=31acc2fa3c239ed23b29e1248702d5f9",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=31acc2fa3c239ed23b29e1248702d5f9",
-     "./memberlist.php?mode=viewprofile&amp;u=11947&amp;sid=31acc2fa3c239ed23b29e1248702d5f9",
-     "./memberlist.php?mode=viewprofile&amp;u=12275&amp;sid=31acc2fa3c239ed23b29e1248702d5f9"
+     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=12b0a2213ca7d79e9bfaad25b6fd50c7",
+     "./memberlist.php?mode=viewprofile&amp;u=12374&amp;sid=12b0a2213ca7d79e9bfaad25b6fd50c7",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=12b0a2213ca7d79e9bfaad25b6fd50c7",
+     "./memberlist.php?mode=viewprofile&amp;u=11947&amp;sid=12b0a2213ca7d79e9bfaad25b6fd50c7",
+     "./memberlist.php?mode=viewprofile&amp;u=12275&amp;sid=12b0a2213ca7d79e9bfaad25b6fd50c7"
     ],
     "logowanie": true,
     "captcha": false
@@ -26657,18 +26695,18 @@
    "autor": "Treno00",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2804",
-   "sprawdzono": "2026-12-03T03:40:42.247Z",
+   "sprawdzono": "2027-01-02T19:19:45.888Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2804",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=10911&amp;sid=16efb02fab6907c0941e4a1f3fd9f698",
-     "./memberlist.php?mode=viewprofile&amp;u=7823&amp;sid=16efb02fab6907c0941e4a1f3fd9f698",
-     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=16efb02fab6907c0941e4a1f3fd9f698",
-     "./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=16efb02fab6907c0941e4a1f3fd9f698",
-     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=16efb02fab6907c0941e4a1f3fd9f698",
-     "./memberlist.php?mode=viewprofile&amp;u=10557&amp;sid=16efb02fab6907c0941e4a1f3fd9f698"
+     "./memberlist.php?mode=viewprofile&amp;u=10911&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21",
+     "./memberlist.php?mode=viewprofile&amp;u=7823&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21",
+     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21",
+     "./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21",
+     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21",
+     "./memberlist.php?mode=viewprofile&amp;u=10557&amp;sid=b8d67feaab69ebdc12aed6713fd6ec21"
     ],
     "logowanie": true,
     "captcha": false
@@ -26681,17 +26719,17 @@
    "autor": "Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=391",
-   "sprawdzono": "2026-12-03T03:40:46.981Z",
+   "sprawdzono": "2027-01-02T19:19:50.346Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=391",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=bdf4f6811afe59783dd956a33f00628b",
-     "./memberlist.php?mode=viewprofile&amp;u=336&amp;sid=bdf4f6811afe59783dd956a33f00628b",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=bdf4f6811afe59783dd956a33f00628b",
-     "./memberlist.php?mode=viewprofile&amp;u=650&amp;sid=bdf4f6811afe59783dd956a33f00628b",
-     "./memberlist.php?mode=viewprofile&amp;u=662&amp;sid=bdf4f6811afe59783dd956a33f00628b"
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=143a9cd3c55a1cdf2d2399884b6988f9",
+     "./memberlist.php?mode=viewprofile&amp;u=336&amp;sid=143a9cd3c55a1cdf2d2399884b6988f9",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=143a9cd3c55a1cdf2d2399884b6988f9",
+     "./memberlist.php?mode=viewprofile&amp;u=650&amp;sid=143a9cd3c55a1cdf2d2399884b6988f9",
+     "./memberlist.php?mode=viewprofile&amp;u=662&amp;sid=143a9cd3c55a1cdf2d2399884b6988f9"
     ],
     "logowanie": true,
     "captcha": false
@@ -26704,16 +26742,16 @@
    "autor": "mason23",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=274",
-   "sprawdzono": "2026-12-03T03:40:51.513Z",
+   "sprawdzono": "2027-01-02T19:19:54.802Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=274",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=244&amp;sid=53cd13cb32e35743be043d2552d41ffb",
-     "./memberlist.php?mode=viewprofile&amp;u=78&amp;sid=53cd13cb32e35743be043d2552d41ffb",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=53cd13cb32e35743be043d2552d41ffb",
-     "./memberlist.php?mode=viewprofile&amp;u=245&amp;sid=53cd13cb32e35743be043d2552d41ffb"
+     "./memberlist.php?mode=viewprofile&amp;u=244&amp;sid=b2a04749ceda47e20ebfef9582c9ea16",
+     "./memberlist.php?mode=viewprofile&amp;u=78&amp;sid=b2a04749ceda47e20ebfef9582c9ea16",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=b2a04749ceda47e20ebfef9582c9ea16",
+     "./memberlist.php?mode=viewprofile&amp;u=245&amp;sid=b2a04749ceda47e20ebfef9582c9ea16"
     ],
     "logowanie": true,
     "captcha": false
@@ -26772,7 +26810,7 @@
    "autor": "TajemnikTV",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2767",
-   "sprawdzono": "2026-12-03T03:41:00.623Z",
+   "sprawdzono": "2027-01-02T19:19:59.412Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -26852,19 +26890,19 @@
    "autor": "Ysska",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1349",
-   "sprawdzono": "2026-12-03T03:41:13.332Z",
+   "sprawdzono": "2027-01-02T19:20:05.532Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1349",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=1973&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=5148&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=5955&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=6131&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a",
-     "./memberlist.php?mode=viewprofile&amp;u=5120&amp;sid=f71a942e126bdaa791d60d01c2d9fd7a"
+     "./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=1973&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=5148&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=5955&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=6131&amp;sid=f860aeb0b2d966290aa8324ee798cfde",
+     "./memberlist.php?mode=viewprofile&amp;u=5120&amp;sid=f860aeb0b2d966290aa8324ee798cfde"
     ],
     "logowanie": true,
     "captcha": false
@@ -26909,20 +26947,20 @@
    "autor": "Elum",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2704",
-   "sprawdzono": "2026-12-03T03:41:26.998Z",
+   "sprawdzono": "2027-01-02T19:20:10.002Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2704",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=fe4c4f8d5f67a1e4a11c533eba9d4158",
+     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=30e28b80c1a59b59789b84d56052c450",
      "http://www.przygodoskop.pl/download/texpl_1.jpg",
      "http://www.przygodoskop.pl/download/texpl_2.jpg",
      "http://www.przygodoskop.pl/download/texpl_3.jpg",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=fe4c4f8d5f67a1e4a11c533eba9d4158",
-     "./memberlist.php?mode=viewprofile&amp;u=3614&amp;sid=fe4c4f8d5f67a1e4a11c533eba9d4158",
-     "./memberlist.php?mode=viewprofile&amp;u=7846&amp;sid=fe4c4f8d5f67a1e4a11c533eba9d4158",
-     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=fe4c4f8d5f67a1e4a11c533eba9d4158"
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=30e28b80c1a59b59789b84d56052c450",
+     "./memberlist.php?mode=viewprofile&amp;u=3614&amp;sid=30e28b80c1a59b59789b84d56052c450",
+     "./memberlist.php?mode=viewprofile&amp;u=7846&amp;sid=30e28b80c1a59b59789b84d56052c450",
+     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=30e28b80c1a59b59789b84d56052c450"
     ],
     "logowanie": true,
     "captcha": false
@@ -26935,13 +26973,13 @@
    "autor": "GreenScream",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3123",
-   "sprawdzono": "2026-12-03T03:41:31.572Z",
+   "sprawdzono": "2027-01-02T19:20:14.458Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3123",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=5064b7ba7c376ab0870c8693d7d6a9e3"
+     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=83c2fc8a518d5f43cc8cbd6c490b9f27"
     ],
     "logowanie": true,
     "captcha": false
@@ -27013,10 +27051,10 @@
   },
   "u:8c97f9bbcb6c": {
    "gra": "Secret Files 3 [PC]",
-   "autor": "hydefromt70s",
+   "autor": "HydeFromT70s",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1564",
-   "sprawdzono": "2026-12-03T03:41:36.097Z",
+   "sprawdzono": "2027-01-02T19:20:19.027Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "fetch failed",
@@ -27027,16 +27065,16 @@
    "autor": "Terrag",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2851",
-   "sprawdzono": "2026-12-03T03:41:45.487Z",
+   "sprawdzono": "2027-01-02T19:20:28.336Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2851",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=11512&amp;sid=150841c4d5f86e5e929f4b837a882cbb",
-     "./memberlist.php?mode=viewprofile&amp;u=6938&amp;sid=150841c4d5f86e5e929f4b837a882cbb",
-     "./memberlist.php?mode=viewprofile&amp;u=11759&amp;sid=150841c4d5f86e5e929f4b837a882cbb",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=150841c4d5f86e5e929f4b837a882cbb"
+     "./memberlist.php?mode=viewprofile&amp;u=11512&amp;sid=6be4086d89dc283827897ee5b2d35637",
+     "./memberlist.php?mode=viewprofile&amp;u=6938&amp;sid=6be4086d89dc283827897ee5b2d35637",
+     "./memberlist.php?mode=viewprofile&amp;u=11759&amp;sid=6be4086d89dc283827897ee5b2d35637",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=6be4086d89dc283827897ee5b2d35637"
     ],
     "logowanie": true,
     "captcha": false
@@ -27071,7 +27109,7 @@
    "autor": "VxDxE",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2866",
-   "sprawdzono": "2026-12-03T03:41:50.004Z",
+   "sprawdzono": "2027-01-02T19:20:32.798Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -27082,7 +27120,7 @@
    "autor": "zjadamkredki",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2578",
-   "sprawdzono": "2026-12-03T03:41:56.240Z",
+   "sprawdzono": "2027-01-02T19:20:38.878Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "zamiast spolszczenia przyszedł obrazek albo plik strony",
@@ -27133,13 +27171,13 @@
    "autor": "pawlodar_10",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1220",
-   "sprawdzono": "2026-12-03T03:42:02.491Z",
+   "sprawdzono": "2027-01-02T19:20:45.005Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1220",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=4526&amp;sid=cfef35cd7b02f45db92301bef11a2a64"
+     "./memberlist.php?mode=viewprofile&amp;u=4526&amp;sid=38830e03f185c3d433468517f9eb520b"
     ],
     "logowanie": true,
     "captcha": false
@@ -27152,17 +27190,17 @@
    "autor": "rysiekjea1",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2758",
-   "sprawdzono": "2026-12-03T03:42:07.033Z",
+   "sprawdzono": "2027-01-02T19:20:49.437Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2758",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7697&amp;sid=47464f6fec8898218d0e0c3ad940e79c",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=47464f6fec8898218d0e0c3ad940e79c",
-     "./memberlist.php?mode=viewprofile&amp;u=10691&amp;sid=47464f6fec8898218d0e0c3ad940e79c",
+     "./memberlist.php?mode=viewprofile&amp;u=7697&amp;sid=41e387d944db6cf07abeb2beff4766f1",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=41e387d944db6cf07abeb2beff4766f1",
+     "./memberlist.php?mode=viewprofile&amp;u=10691&amp;sid=41e387d944db6cf07abeb2beff4766f1",
      "http://www76.zippyshare.com/v/RfTp97wm/file.html",
-     "./memberlist.php?mode=viewprofile&amp;u=11445&amp;sid=47464f6fec8898218d0e0c3ad940e79c"
+     "./memberlist.php?mode=viewprofile&amp;u=11445&amp;sid=41e387d944db6cf07abeb2beff4766f1"
     ],
     "logowanie": true,
     "captcha": false
@@ -27215,18 +27253,18 @@
    "autor": "Ales",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1129",
-   "sprawdzono": "2026-12-03T03:42:11.562Z",
+   "sprawdzono": "2027-01-02T19:20:53.849Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1129",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=3951&amp;sid=b51b4692713ff2bddbebbb49cc3d2044",
-     "./memberlist.php?mode=viewprofile&amp;u=520&amp;sid=b51b4692713ff2bddbebbb49cc3d2044",
-     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=b51b4692713ff2bddbebbb49cc3d2044",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=b51b4692713ff2bddbebbb49cc3d2044",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=b51b4692713ff2bddbebbb49cc3d2044",
-     "./memberlist.php?mode=viewprofile&amp;u=6895&amp;sid=b51b4692713ff2bddbebbb49cc3d2044"
+     "./memberlist.php?mode=viewprofile&amp;u=3951&amp;sid=09366f3a17fd6fcf50c599296f4d06b9",
+     "./memberlist.php?mode=viewprofile&amp;u=520&amp;sid=09366f3a17fd6fcf50c599296f4d06b9",
+     "./memberlist.php?mode=viewprofile&amp;u=587&amp;sid=09366f3a17fd6fcf50c599296f4d06b9",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=09366f3a17fd6fcf50c599296f4d06b9",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=09366f3a17fd6fcf50c599296f4d06b9",
+     "./memberlist.php?mode=viewprofile&amp;u=6895&amp;sid=09366f3a17fd6fcf50c599296f4d06b9"
     ],
     "logowanie": true,
     "captcha": false
@@ -27239,18 +27277,18 @@
    "autor": "Grahf Wiseman",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=366",
-   "sprawdzono": "2026-12-03T03:42:16.111Z",
+   "sprawdzono": "2027-01-02T19:20:58.304Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=366",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=78&amp;sid=55b0e4999944e681ec56fbf545effc73",
-     "./memberlist.php?mode=viewprofile&amp;u=86&amp;sid=55b0e4999944e681ec56fbf545effc73",
-     "./memberlist.php?mode=viewprofile&amp;u=325&amp;sid=55b0e4999944e681ec56fbf545effc73",
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=55b0e4999944e681ec56fbf545effc73",
-     "./memberlist.php?mode=viewprofile&amp;u=339&amp;sid=55b0e4999944e681ec56fbf545effc73",
-     "./memberlist.php?mode=viewprofile&amp;u=56&amp;sid=55b0e4999944e681ec56fbf545effc73"
+     "./memberlist.php?mode=viewprofile&amp;u=78&amp;sid=c4e87bea268bc90be29deb4dcaaf288a",
+     "./memberlist.php?mode=viewprofile&amp;u=86&amp;sid=c4e87bea268bc90be29deb4dcaaf288a",
+     "./memberlist.php?mode=viewprofile&amp;u=325&amp;sid=c4e87bea268bc90be29deb4dcaaf288a",
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=c4e87bea268bc90be29deb4dcaaf288a",
+     "./memberlist.php?mode=viewprofile&amp;u=339&amp;sid=c4e87bea268bc90be29deb4dcaaf288a",
+     "./memberlist.php?mode=viewprofile&amp;u=56&amp;sid=c4e87bea268bc90be29deb4dcaaf288a"
     ],
     "logowanie": true,
     "captcha": false
@@ -27263,15 +27301,15 @@
    "autor": "ToRRent",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2546",
-   "sprawdzono": "2026-12-03T03:42:20.642Z",
+   "sprawdzono": "2027-01-02T19:21:02.733Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2546",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7859&amp;sid=6ff6416ae1accfb331bdb2cb75f181e5",
+     "./memberlist.php?mode=viewprofile&amp;u=7859&amp;sid=7ab6bda8f67a4e1f5202d2963b623199",
      "http://steamcommunity.com/sharedfiles/filedetails/?id=369409400",
-     "./memberlist.php?mode=viewprofile&amp;u=6895&amp;sid=6ff6416ae1accfb331bdb2cb75f181e5"
+     "./memberlist.php?mode=viewprofile&amp;u=6895&amp;sid=7ab6bda8f67a4e1f5202d2963b623199"
     ],
     "logowanie": true,
     "captcha": false
@@ -27284,16 +27322,16 @@
    "autor": "mrozio2a",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2147",
-   "sprawdzono": "2026-12-03T03:42:25.140Z",
+   "sprawdzono": "2027-01-02T19:21:07.188Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2147",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=4304&amp;sid=112f505a52656aef06beebf2deafdb26",
+     "./memberlist.php?mode=viewprofile&amp;u=4304&amp;sid=e8da8d10dddb727fd99777ed73eaec06",
      "http://www58.zippyshare.com/v/3857186/file.html",
-     "./memberlist.php?mode=viewprofile&amp;u=8000&amp;sid=112f505a52656aef06beebf2deafdb26",
-     "./memberlist.php?mode=viewprofile&amp;u=344&amp;sid=112f505a52656aef06beebf2deafdb26"
+     "./memberlist.php?mode=viewprofile&amp;u=8000&amp;sid=e8da8d10dddb727fd99777ed73eaec06",
+     "./memberlist.php?mode=viewprofile&amp;u=344&amp;sid=e8da8d10dddb727fd99777ed73eaec06"
     ],
     "logowanie": true,
     "captcha": false
@@ -27326,13 +27364,13 @@
    "autor": "ZlotyBanan",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2485",
-   "sprawdzono": "2026-12-03T03:42:34.223Z",
+   "sprawdzono": "2027-01-02T19:21:16.279Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2485",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8936&amp;sid=5ddee36130a78b4c9a5b0bd694b91c73"
+     "./memberlist.php?mode=viewprofile&amp;u=8936&amp;sid=6836c043a7d699de7fa82dc950941422"
     ],
     "logowanie": true,
     "captcha": false
@@ -27345,13 +27383,13 @@
    "autor": "zielek88",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2456",
-   "sprawdzono": "2026-12-03T03:42:38.728Z",
+   "sprawdzono": "2027-01-02T19:21:20.720Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2456",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=3618&amp;sid=f7eaa02efc6c44fd6060112691919899"
+     "./memberlist.php?mode=viewprofile&amp;u=3618&amp;sid=fe7bd5d56174ae9d07872385493ac6b3"
     ],
     "logowanie": true,
     "captcha": false
@@ -27384,16 +27422,16 @@
    "autor": "sixtyfourbit",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2370",
-   "sprawdzono": "2026-12-03T03:42:43.240Z",
+   "sprawdzono": "2027-01-02T19:21:25.180Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2370",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8569&amp;sid=b4e27ddcfacf5a4f26112e7d3b651025",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=b4e27ddcfacf5a4f26112e7d3b651025",
-     "./memberlist.php?mode=viewprofile&amp;u=95&amp;sid=b4e27ddcfacf5a4f26112e7d3b651025",
-     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=b4e27ddcfacf5a4f26112e7d3b651025"
+     "./memberlist.php?mode=viewprofile&amp;u=8569&amp;sid=bc6472830a2a4e541d8cb8594b5ee4e1",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=bc6472830a2a4e541d8cb8594b5ee4e1",
+     "./memberlist.php?mode=viewprofile&amp;u=95&amp;sid=bc6472830a2a4e541d8cb8594b5ee4e1",
+     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=bc6472830a2a4e541d8cb8594b5ee4e1"
     ],
     "logowanie": true,
     "captcha": false
@@ -27460,15 +27498,15 @@
    "autor": "WIAFilms",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2178",
-   "sprawdzono": "2026-12-03T03:43:01.371Z",
+   "sprawdzono": "2027-01-02T19:21:34.123Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2178",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=58c467003c8a824806827c34fd7903ca",
-     "./memberlist.php?mode=viewprofile&amp;u=7920&amp;sid=58c467003c8a824806827c34fd7903ca",
-     "./memberlist.php?mode=viewprofile&amp;u=691&amp;sid=58c467003c8a824806827c34fd7903ca"
+     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=4caa84a876cbc7237f58b5eab8bafa98",
+     "./memberlist.php?mode=viewprofile&amp;u=7920&amp;sid=4caa84a876cbc7237f58b5eab8bafa98",
+     "./memberlist.php?mode=viewprofile&amp;u=691&amp;sid=4caa84a876cbc7237f58b5eab8bafa98"
     ],
     "logowanie": true,
     "captcha": false
@@ -27481,13 +27519,13 @@
    "autor": "bemberg",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2239",
-   "sprawdzono": "2026-12-03T03:43:05.877Z",
+   "sprawdzono": "2027-01-02T19:21:38.603Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2239",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=b960058c2143e359b33e32a52e374e32",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=0fef45a5a1a035437f0ec2c4a901314e",
      "http://www.bdip.pl/download/"
     ],
     "logowanie": true,
@@ -27523,13 +27561,13 @@
    "autor": "Tins",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2182",
-   "sprawdzono": "2026-12-03T03:43:10.417Z",
+   "sprawdzono": "2027-01-02T19:21:43.037Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2182",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7815&amp;sid=2ed56049e6d93fd7c2e54edcfb8f808b"
+     "./memberlist.php?mode=viewprofile&amp;u=7815&amp;sid=24360f8516e6a8c9648bc2c7172893fe"
     ],
     "logowanie": true,
     "captcha": false
@@ -27554,13 +27592,13 @@
    "autor": "bemberg",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2071",
-   "sprawdzono": "2026-12-03T03:43:21.216Z",
+   "sprawdzono": "2027-01-02T19:21:47.469Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2071",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=caea45f4bc4f7c72be347768bd3bf452"
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=08594191c12aca4bef1405fe80d6dc80"
     ],
     "logowanie": true,
     "captcha": false
@@ -27573,7 +27611,7 @@
    "autor": "krejd",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=491",
-   "sprawdzono": "2026-12-03T03:43:25.746Z",
+   "sprawdzono": "2027-01-02T19:21:52.037Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -27590,13 +27628,13 @@
    "autor": "WIAFilms",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1871",
-   "sprawdzono": "2026-12-03T03:43:32.732Z",
+   "sprawdzono": "2027-01-02T19:21:58.900Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1871",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=6e312e522379143c02b6041361609ce3",
+     "./memberlist.php?mode=viewprofile&amp;u=7266&amp;sid=bf903fe76b926da2002228a4221de616",
      "http://www.sendspace.pl/file/199dc86e18d0eb3d09e0cdd/lslpl-wiafilms-dd-blog"
     ],
     "logowanie": true,
@@ -27683,16 +27721,16 @@
    "autor": "jakubcjusz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1187",
-   "sprawdzono": "2026-12-03T03:43:46.519Z",
+   "sprawdzono": "2027-01-02T19:22:03.312Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=1187",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=572&amp;sid=1d2b1298b4cb77bdbefc20a23e50d1eb",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=1d2b1298b4cb77bdbefc20a23e50d1eb",
-     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=1d2b1298b4cb77bdbefc20a23e50d1eb",
-     "./memberlist.php?mode=viewprofile&amp;u=5809&amp;sid=1d2b1298b4cb77bdbefc20a23e50d1eb"
+     "./memberlist.php?mode=viewprofile&amp;u=572&amp;sid=b0525cc666f70f1996518126ac254730",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=b0525cc666f70f1996518126ac254730",
+     "./memberlist.php?mode=viewprofile&amp;u=745&amp;sid=b0525cc666f70f1996518126ac254730",
+     "./memberlist.php?mode=viewprofile&amp;u=5809&amp;sid=b0525cc666f70f1996518126ac254730"
     ],
     "logowanie": true,
     "captcha": false
@@ -27745,19 +27783,19 @@
    "autor": "Tobi",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=414",
-   "sprawdzono": "2026-12-03T03:43:51.039Z",
+   "sprawdzono": "2027-01-02T19:22:07.818Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=414",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=246&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=169&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=190&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a",
-     "./memberlist.php?mode=viewprofile&amp;u=107&amp;sid=e23b7cd82acb4c61a44d36b5b87d056a"
+     "./memberlist.php?mode=viewprofile&amp;u=246&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=169&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=190&amp;sid=682845d10c2fe6d1a80163fdb059536f",
+     "./memberlist.php?mode=viewprofile&amp;u=107&amp;sid=682845d10c2fe6d1a80163fdb059536f"
     ],
     "logowanie": true,
     "captcha": false
@@ -27790,7 +27828,7 @@
    "autor": "RadolSzczecin",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=1084",
-   "sprawdzono": "2026-12-03T03:43:55.630Z",
+   "sprawdzono": "2027-01-02T19:22:12.309Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 403",
@@ -27841,7 +27879,7 @@
    "autor": "Shorty",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=693",
-   "sprawdzono": "2026-12-03T03:44:03.481Z",
+   "sprawdzono": "2027-01-02T19:22:20.274Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -27852,7 +27890,7 @@
    "autor": "Shorty",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=688",
-   "sprawdzono": "2026-12-03T03:44:10.259Z",
+   "sprawdzono": "2027-01-02T19:22:26.838Z",
    "skaner": 18,
    "zrodlo": "strona",
    "blad": "HTTP 404",
@@ -27883,18 +27921,18 @@
    "autor": "Len",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=422",
-   "sprawdzono": "2026-12-03T03:44:16.987Z",
+   "sprawdzono": "2027-01-02T19:22:33.498Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=422",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=297&amp;sid=c67bab26f33003aecbb12ad77207d7b5",
+     "./memberlist.php?mode=viewprofile&amp;u=297&amp;sid=55dff272695e5f2176ceb8462c2ee01a",
      "http://grajpopolsku.pl/forum/memberlist.php?mode=viewprofile&amp;u=72",
-     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=c67bab26f33003aecbb12ad77207d7b5",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=c67bab26f33003aecbb12ad77207d7b5",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=c67bab26f33003aecbb12ad77207d7b5",
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=c67bab26f33003aecbb12ad77207d7b5"
+     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=55dff272695e5f2176ceb8462c2ee01a",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=55dff272695e5f2176ceb8462c2ee01a",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=55dff272695e5f2176ceb8462c2ee01a",
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=55dff272695e5f2176ceb8462c2ee01a"
     ],
     "logowanie": true,
     "captcha": false
@@ -27928,16 +27966,16 @@
    "autor": "Manuel Czaszka",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=474",
-   "sprawdzono": "2026-12-03T03:44:26.398Z",
+   "sprawdzono": "2027-01-02T19:22:38.058Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=474",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=47f4ec9fd990dacdec9d2054e231a9bc",
+     "./memberlist.php?mode=viewprofile&amp;u=337&amp;sid=976451b5269420718bf8d236d5ef9635",
      "http://wyslijplik.pl/download.php?sid=L8xbq2kH",
-     "./memberlist.php?mode=viewprofile&amp;u=445&amp;sid=47f4ec9fd990dacdec9d2054e231a9bc",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=47f4ec9fd990dacdec9d2054e231a9bc"
+     "./memberlist.php?mode=viewprofile&amp;u=445&amp;sid=976451b5269420718bf8d236d5ef9635",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=976451b5269420718bf8d236d5ef9635"
     ],
     "logowanie": true,
     "captcha": false
@@ -27946,17 +27984,17 @@
    "werdykt": "✗"
   },
   "u:2dba5092cb4b": {
-   "gra": "Gimmick! (Dark Gimmick!) [Nintendo NES]",
+   "gra": "Gimmick! (Dark Gimmick!) [NES / Famicom]",
    "autor": "Berion",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=255",
-   "sprawdzono": "2026-12-03T03:44:31.245Z",
+   "sprawdzono": "2027-01-02T19:22:42.687Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=255",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=aa66bb7ce5569c48774b8754c3b2119b"
+     "./memberlist.php?mode=viewprofile&amp;u=72&amp;sid=355cf8eea5e68ef4b01cd555082e2464"
     ],
     "logowanie": true,
     "captcha": false
@@ -28296,8 +28334,8 @@
    "autor": "ghs",
    "wersja": "1.1",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5036",
-   "sprawdzono": "2026-12-01T15:36:31.435Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-02T19:22:47.105Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "Deck_of_Ashes_LOC_PL_v.1.1.zip",
    "rozmiar": 69105958,
@@ -28307,12 +28345,7 @@
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 1,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -28321,23 +28354,18 @@
    "autor": "Voxar",
    "wersja": "0.4",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?p=49963#p49963",
-   "sprawdzono": "2026-12-01T15:36:40.807Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-02T19:22:56.089Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "fr0.4pl.7z",
-   "rozmiar": 1243704,
-   "sha256": "5ac3cc9f5d6d448e5812fd0690b405d8baabd9b1b82efee56992160139a798e6",
+   "rozmiar": 1231592,
+   "sha256": "37714e866d71e1a9c78c3015fcaf5aa56ba9a90cc465199004064c7df6758fcb",
    "clam": {
     "wynik": "czysty"
    },
    "czujnik": {
     "znalezione": [],
-    "opis": [],
-    "pliki": 4,
-    "exe": 0,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    "opis": []
    },
    "werdykt": "🟢"
   },
@@ -28346,12 +28374,12 @@
    "autor": "Itami",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=5029",
-   "sprawdzono": "2026-12-01T15:36:48.031Z",
-   "skaner": 17,
+   "sprawdzono": "2027-01-02T19:23:03.328Z",
+   "skaner": 18,
    "zrodlo": "strona",
    "plik": "JeÅ¼ MgieÅka 2 Spolszczenie.zip",
-   "rozmiar": 389967113,
-   "sha256": "74bfdbd5f89b146dc32cf1dbc879b58518a99be107757bf18a06ff8b30934080",
+   "rozmiar": 411506187,
+   "sha256": "1cd9e7e625594f3f2eaa291bc09929e4336a56e1686d9288d5974660dd2c2ee4",
    "clam": {
     "wynik": "czysty"
    },
@@ -28359,12 +28387,7 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
-    ],
-    "pliki": 3,
-    "exe": 1,
-    "skrypty": 0,
-    "archiwa": 0,
-    "haslo": false
+    ]
    },
    "werdykt": "🟢"
   },
@@ -28589,16 +28612,16 @@
    "autor": "Roxson (RXS)",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4372",
-   "sprawdzono": "2026-12-03T03:35:37.282Z",
+   "sprawdzono": "2027-01-02T19:15:36.962Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4372",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14999&amp;sid=733b7df39a85f2888332f9b21875193a",
-     "./memberlist.php?mode=viewprofile&amp;u=9791&amp;sid=733b7df39a85f2888332f9b21875193a",
-     "./memberlist.php?mode=viewprofile&amp;u=15590&amp;sid=733b7df39a85f2888332f9b21875193a",
-     "./memberlist.php?mode=viewprofile&amp;u=15106&amp;sid=733b7df39a85f2888332f9b21875193a"
+     "./memberlist.php?mode=viewprofile&amp;u=14999&amp;sid=535060fea8ebd248883e31a37eca0278",
+     "./memberlist.php?mode=viewprofile&amp;u=9791&amp;sid=535060fea8ebd248883e31a37eca0278",
+     "./memberlist.php?mode=viewprofile&amp;u=15590&amp;sid=535060fea8ebd248883e31a37eca0278",
+     "./memberlist.php?mode=viewprofile&amp;u=15106&amp;sid=535060fea8ebd248883e31a37eca0278"
     ],
     "logowanie": true,
     "captcha": false
@@ -28631,13 +28654,13 @@
    "autor": "goliat",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=4462",
-   "sprawdzono": "2026-12-03T03:35:57.581Z",
+   "sprawdzono": "2027-01-02T19:15:50.650Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=4462",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=03abc721205e58d67dbcfba139fdc908",
+     "./memberlist.php?mode=viewprofile&amp;u=14271&amp;sid=e8ca54740b6c930fcd6ebc20f8f66055",
      "https://www.gry-online.pl/download/empire-of-sin-spolszczenie-polish-translation-v1-mod/zc153b1"
     ],
     "logowanie": true,
@@ -28671,19 +28694,19 @@
    "autor": "sectop",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2915",
-   "sprawdzono": "2026-12-03T03:36:56.862Z",
+   "sprawdzono": "2027-01-02T19:16:18.854Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2915",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=11903&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=293612dabfc631c0f6fef61fd2ae2843",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=293612dabfc631c0f6fef61fd2ae2843"
+     "./memberlist.php?mode=viewprofile&amp;u=11903&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=9754&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=4657&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=53&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=548&amp;sid=a8011085533797c53df27526e0405b92",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=a8011085533797c53df27526e0405b92"
     ],
     "logowanie": true,
     "captcha": false
@@ -28724,18 +28747,18 @@
    "autor": "opelit",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=3624",
-   "sprawdzono": "2026-12-03T03:38:25.078Z",
+   "sprawdzono": "2027-01-02T19:17:19.753Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=3624",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=14142&amp;sid=a2f18a13b7a0a8fb33590c7196469506",
+     "./memberlist.php?mode=viewprofile&amp;u=14142&amp;sid=802717ab524b6972474446e8cf453f27",
      "https://steamcommunity.com/sharedfiles/filedetails/?id=2374836896",
-     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=a2f18a13b7a0a8fb33590c7196469506",
-     "./memberlist.php?mode=viewprofile&amp;u=10863&amp;sid=a2f18a13b7a0a8fb33590c7196469506",
-     "./memberlist.php?mode=viewprofile&amp;u=5548&amp;sid=a2f18a13b7a0a8fb33590c7196469506",
-     "./memberlist.php?mode=viewprofile&amp;u=12170&amp;sid=a2f18a13b7a0a8fb33590c7196469506"
+     "./memberlist.php?mode=viewprofile&amp;u=4053&amp;sid=802717ab524b6972474446e8cf453f27",
+     "./memberlist.php?mode=viewprofile&amp;u=10863&amp;sid=802717ab524b6972474446e8cf453f27",
+     "./memberlist.php?mode=viewprofile&amp;u=5548&amp;sid=802717ab524b6972474446e8cf453f27",
+     "./memberlist.php?mode=viewprofile&amp;u=12170&amp;sid=802717ab524b6972474446e8cf453f27"
     ],
     "logowanie": true,
     "captcha": false
@@ -28770,13 +28793,13 @@
    "autor": "Szewfcu",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2132",
-   "sprawdzono": "2026-12-03T03:42:29.655Z",
+   "sprawdzono": "2027-01-02T19:21:11.837Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2132",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=7677&amp;sid=9d2c257cd8c041a6167cc8367bae6556"
+     "./memberlist.php?mode=viewprofile&amp;u=7677&amp;sid=de24bdd81b88aac18f2fd677d2cf4b1a"
     ],
     "logowanie": true,
     "captcha": false
@@ -28789,16 +28812,16 @@
    "autor": "Piteriuz",
    "wersja": "—",
    "url": "https://grajpopolsku.pl/forum/viewtopic.php?t=2138",
-   "sprawdzono": "2026-12-03T03:42:52.292Z",
+   "sprawdzono": "2027-01-02T19:21:29.616Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
     "adres": "https://grajpopolsku.pl/forum/viewtopic.php?t=2138",
     "linki": [
-     "./memberlist.php?mode=viewprofile&amp;u=8058&amp;sid=f8d87c72ec1574d48f4189bcc8b1a238",
-     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=f8d87c72ec1574d48f4189bcc8b1a238",
-     "./memberlist.php?mode=viewprofile&amp;u=7657&amp;sid=f8d87c72ec1574d48f4189bcc8b1a238",
-     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=f8d87c72ec1574d48f4189bcc8b1a238"
+     "./memberlist.php?mode=viewprofile&amp;u=8058&amp;sid=f78131048722e786b53778a5e1b6e8f6",
+     "./memberlist.php?mode=viewprofile&amp;u=67&amp;sid=f78131048722e786b53778a5e1b6e8f6",
+     "./memberlist.php?mode=viewprofile&amp;u=7657&amp;sid=f78131048722e786b53778a5e1b6e8f6",
+     "./memberlist.php?mode=viewprofile&amp;u=141&amp;sid=f78131048722e786b53778a5e1b6e8f6"
     ],
     "logowanie": true,
     "captcha": false
@@ -28859,7 +28882,7 @@
    "autor": "bearded1305",
    "wersja": "2026-12-02 17:27:09",
    "url": "https://mega.nz/file/IYAw2IhY#gi7Wc9O3ia6rF4eSJCoQ4AxqG-AApf39u2ofG2bLmBk",
-   "sprawdzono": "2026-12-03T03:01:36.215Z",
+   "sprawdzono": "2027-01-02T19:01:27.259Z",
    "skaner": 18,
    "zrodlo": "Mega",
    "plik": "EnderMagnolia_PL_1.0.0.zip",
@@ -28888,7 +28911,7 @@
    "autor": "kofii12345",
    "wersja": "2026-12-02 14:58:02",
    "url": "https://www.mediafire.com/folder/xsgqc1rlsufx8/Hela",
-   "sprawdzono": "2026-12-03T03:01:43.316Z",
+   "sprawdzono": "2027-01-02T19:01:34.746Z",
    "skaner": 18,
    "zrodlo": "MediaFire (folder)",
    "plik": "v2.zip",
@@ -28915,7 +28938,7 @@
    "autor": "bearded1305",
    "wersja": "2026-12-02 13:04:30",
    "url": "https://mega.nz/file/JIgnSJTQ#ydHx-KKgp5XblEUtLKUnMXI6KjWPupE2h6Gi_r9J2rw",
-   "sprawdzono": "2026-12-03T03:02:12.989Z",
+   "sprawdzono": "2027-01-02T19:02:12.292Z",
    "skaner": 18,
    "zrodlo": "Mega",
    "plik": "FallenAces_PL_0.8.2.zip",
@@ -28941,11 +28964,11 @@
    "werdykt": "🟢"
   },
   "u:3afdd45655a5": {
-   "gra": "Dink Smallwood HD [PC]",
-   "autor": "ikskoks (GNU FreeDink)",
+   "gra": "Dink Smallwood (GNU FreeDink) [PC]",
+   "autor": "ikskoks",
    "wersja": "1.0",
    "url": "https://ikskoks.pl/download/pc-dink-smallwood-gnu-freedink-spolszczenie-v1-0/",
-   "sprawdzono": "2026-12-03T03:23:56.420Z",
+   "sprawdzono": "2027-01-02T19:23:15.157Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Dink_Smallwood_FreeDink_spolszczenie_v1.0.zip",
@@ -28965,7 +28988,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/medievil-spolszczenie-napisy-dubbing/",
-   "sprawdzono": "2026-12-03T03:24:25.624Z",
+   "sprawdzono": "2027-01-02T19:06:38.228Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "MediEvil PL napisy + dubbing.rar",
@@ -28987,7 +29010,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/icon-pc-super-space-pug-spolszczenie-v1-0-pl-dubbing/",
-   "sprawdzono": "2026-12-03T03:25:03.064Z",
+   "sprawdzono": "2027-01-02T19:07:53.898Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Super-Space-Pug-spolszczenie-v1.0-PL-DUBBING.zip",
@@ -29007,7 +29030,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.0",
    "url": "https://dykugierkuje.pl/spolszczenie/the-awesome-adventures-of-captain-spirit",
-   "sprawdzono": "2026-12-03T03:25:15.515Z",
+   "sprawdzono": "2027-01-02T19:08:11.949Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-Captain-Spirit-PL-v1.0.zip",
@@ -29027,7 +29050,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.0",
    "url": "https://dykugierkuje.pl/spolszczenie/the-dark-pictures-house-of-ashes",
-   "sprawdzono": "2026-12-03T03:25:28.255Z",
+   "sprawdzono": "2027-01-02T19:08:24.369Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-House-of-Ashes-PL-v1.0.zip",
@@ -29047,7 +29070,7 @@
    "autor": "ikskoks",
    "wersja": "—",
    "url": "https://ikskoks.pl/download/pc-the-silent-age-polski-dubbing-v1-0/",
-   "sprawdzono": "2026-12-03T03:25:56.038Z",
+   "sprawdzono": "2027-01-02T19:09:12.343Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "The_Silent_Age_PL_dubbing_v1.0.zip",
@@ -29064,10 +29087,10 @@
   },
   "u:de007a7a2b6b": {
    "gra": "Phantom Blade Zero [PC]",
-   "autor": "promptowy",
+   "autor": "Promptowy",
    "wersja": "—",
    "url": "https://promptowy.com/phantom/",
-   "sprawdzono": "2026-12-03T03:26:44.867Z",
+   "sprawdzono": "2027-01-02T19:10:08.461Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "PBZ-PL-Promptowy-0.1-beta-Setup.exe",
@@ -29107,7 +29130,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.0",
    "url": "https://dykugierkuje.pl/spolszczenie/life-is-strange-double-exposure",
-   "sprawdzono": "2026-12-03T03:28:42.443Z",
+   "sprawdzono": "2027-01-02T19:11:35.386Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-Life-is-Strange-Double-Exposure-PL-v1.0.zip",
@@ -29127,7 +29150,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/beast-of-reincarnation",
-   "sprawdzono": "2026-12-03T03:29:24.138Z",
+   "sprawdzono": "2027-01-02T19:12:11.649Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-Beast-of-Reincarnation-PL-v1.2.zip",
@@ -29209,7 +29232,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.2",
    "url": "https://dykugierkuje.pl/spolszczenie/nier-replicant",
-   "sprawdzono": "2026-12-03T03:31:06.694Z",
+   "sprawdzono": "2027-01-02T19:12:35.991Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-NieR-Replicant-PL-v1.2.zip",
@@ -29231,7 +29254,7 @@
    "autor": "DykuGierkuje",
    "wersja": "1.4",
    "url": "https://dykugierkuje.pl/spolszczenie/escape-from-duckov",
-   "sprawdzono": "2026-12-03T03:31:30.101Z",
+   "sprawdzono": "2027-01-02T19:13:05.308Z",
    "skaner": 18,
    "zrodlo": "strona",
    "plik": "Spolszczenie-Escape-from-Duckov-PL-v1.4.zip",
@@ -29254,7 +29277,7 @@
    "autor": "S3rafin",
    "wersja": "—",
    "url": "https://bazaspolszczen.pl/games/life-is-strange-reunion/s3rafin",
-   "sprawdzono": "2026-12-03T03:31:39.192Z",
+   "sprawdzono": "2027-01-02T19:13:13.928Z",
    "skaner": 18,
    "zrodlo": "strona",
    "strona": {
@@ -34919,6 +34942,74 @@
      "nazwa": "DIRT5_V1.0_Vetix+Kamilek005_instalator.zip",
      "rozmiar": 74415834,
      "sha256": "176059b2c4c9ea2bb68b20130f4dab94ea2da29470a3f304be91fff2dd83b4f1"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:xenoblade-chronicles-2": {
+   "gra": "Xenoblade Chronicles 2",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/z75A2BoL#g5ME58vwS26HWJWxIlqDxA",
+   "sprawdzono": "2027-01-02T19:00:21.224Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (XenobladeChronicles2_V1.0_Vetix_do_podmiany.zip, XenobladeChronicles2_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 28021190,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "XenobladeChronicles2_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 13936567,
+     "sha256": "50c911f102d6b606ef70161b8ab78263f702b179cfc3473d252e1340246d8f2f"
+    },
+    {
+     "nazwa": "XenobladeChronicles2_V1.0_Vetix_instalator.zip",
+     "rozmiar": 14084623,
+     "sha256": "2da23fd88df7ae9aaba83429d9e4f1b1222db696c53141ceed0e333fc670475c"
+    }
+   ],
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (1) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "vet:xenoblade-chronicles-x-definitive-edition": {
+   "gra": "Xenoblade Chronicles X: Definitive Edition",
+   "autor": "Vetix",
+   "wersja": "1.0",
+   "url": "https://mega.nz/folder/LmYmhbCC#HwrRLAXPbB4361TlSaZ9vg",
+   "sprawdzono": "2027-01-02T19:01:18.268Z",
+   "skaner": 18,
+   "zrodlo": "Mega (folder)",
+   "plik": "2 plików (XenobladeChroniclesXDefinitiveEdition_V1.0_Vetix_do_podmiany.zip, XenobladeChroniclesXDefinitiveEdition_V1.0_Vetix_instalator.zip)",
+   "rozmiar": 169629995,
+   "sha256": "",
+   "pliki": [
+    {
+     "nazwa": "XenobladeChroniclesXDefinitiveEdition_V1.0_Vetix_do_podmiany.zip",
+     "rozmiar": 85909214,
+     "sha256": "54417a9524e0c143a0d258a4cc361b1f1891c41a83e80203d5e4298820104b73"
+    },
+    {
+     "nazwa": "XenobladeChroniclesXDefinitiveEdition_V1.0_Vetix_instalator.zip",
+     "rozmiar": 83720781,
+     "sha256": "b014c0a16d6dd8f370403ec2b12a2e47225a61317ed998e20240914335ac24fd"
     }
    ],
    "clam": {
