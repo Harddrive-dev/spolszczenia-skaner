@@ -16973,14 +16973,14 @@
   "u:ac35bb565c08": {
    "gra": "CHRONO CROSS: THE RADICAL DREAMERS EDITION [PC]",
    "autor": "TalesOfManiac",
-   "wersja": "1.5",
+   "wersja": "1.6",
    "url": "https://talesofmaniac.pl/#projekt-chrono-cross",
-   "sprawdzono": "2026-12-03T03:44:35.804Z",
+   "sprawdzono": "2027-01-02T12:05:25.538Z",
    "skaner": 18,
    "zrodlo": "MediaFire",
-   "plik": "Chrono_Cross_PL_v1.5_Instalator.rar",
-   "rozmiar": 458266620,
-   "sha256": "35b42dc1cc8a2f110759ec97444cb779deca0b3989839fca8a195f78122eac59",
+   "plik": "Chrono_Cross_PL_v1.6_Instalator.rar",
+   "rozmiar": 449912528,
+   "sha256": "6f518e3da9cbf2e06966215ba29369d94e581883b6e5808891b73e0af60d618e",
    "clam": {
     "wynik": "czysty"
    },
@@ -34850,6 +34850,28 @@
     "znalezione": [],
     "opis": [
      "zawiera programy .exe/.dll (83) – sprawdza je ClamAV"
+    ]
+   },
+   "werdykt": "🟢"
+  },
+  "u:994a0de75187": {
+   "gra": "Tales of the Abyss Definitive Edition [Sony PS2]",
+   "autor": "TalesOfManiac",
+   "wersja": "1.0",
+   "url": "https://talesofmaniac.pl/#projekt-abyss",
+   "sprawdzono": "2027-01-02T12:05:33.090Z",
+   "skaner": 18,
+   "zrodlo": "MediaFire",
+   "plik": "Tales_of_the_Abyss_Definitive_Edition_PL_1.0_PS2_Kompakt.zip",
+   "rozmiar": 189043760,
+   "sha256": "d7c24fa86e75ca211eb55b5006a5d73eff6aa62e7aeb7b2ed7def3433a54211f",
+   "clam": {
+    "wynik": "czysty"
+   },
+   "czujnik": {
+    "znalezione": [],
+    "opis": [
+     "zawiera programy .exe/.dll (5) – sprawdza je ClamAV"
     ]
    },
    "werdykt": "🟢"
